@@ -1,0 +1,28 @@
+[project]
+name = "aya-ai"
+version = "0.0.0"
+description = "松浦亜弥 非公式情報アーカイブの MCP サーバと RAG"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "mcp",
+  "onnxruntime",
+  "sentence-transformers",
+  "sentencepiece",
+  "sqlite-vec",
+  "torch",
+]
+
+[tool.uv]
+package = false
+# 動かすのは vm-lab（Linux x86_64）だけ（docs/PLAN.md §2.4）
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+# PyTorch は CPU 版を使う。CUDA 版は数GBになり、vm-lab のディスクに収まらない
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

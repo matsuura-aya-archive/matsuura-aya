@@ -1,0 +1,6 @@
+# このリポジトリで使うツール。vm-lab の再構築は ops/vm-lab/setup.sh で行う。
+[tools]
+node = "26"
+pnpm = "12.26.0"
+python = "3.12.3"
+uv = "0.11"
