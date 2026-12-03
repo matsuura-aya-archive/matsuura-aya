@@ -1,0 +1,13 @@
+{
+  "name": "@aya/cli",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "aya": "./src/main.ts"
+  },
+  "dependencies": {
+    "@aya/schema": "workspace:*"
+  }
+}

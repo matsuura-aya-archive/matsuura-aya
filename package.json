@@ -7,6 +7,12 @@
   "engines": {
     "node": ">=26"
   },
+  "scripts": {
+    "aya": "node packages/cli/src/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p .",
+    "gen:schemas": "node packages/schema/scripts/gen-json-schema.ts"
+  },
   "devDependencies": {
     "@types/node": "^26.6.11",
     "typescript": "~6.0.3",

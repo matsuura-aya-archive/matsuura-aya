@@ -1,0 +1,220 @@
+import { describe, expect, it } from "vitest";
+import {
+  EdtfDate,
+  computeStatus,
+  covers,
+  formatPath,
+  leaves,
+  parseEntityText,
+  parsePath,
+  requiredLeaves,
+  validateDataset,
+  type EntityFile,
+  type SourceInfo,
+} from "../src/index.ts";
+
+const sources = new Map<string, SourceInfo>([
+  ["sources/official", { reliability: "A", kind: "web" }],
+  ["sources/disc", { reliability: "A", kind: "physical" }],
+  ["sources/wiki", { reliability: "C", kind: "web" }],
+  ["sources/rumor", { reliability: "D", kind: "web" }],
+]);
+
+describe("日付", () => {
+  it.each(["2001", "2001-09", "2001-09-05", "2001?", "2001-09-05?", "2001/2008", "2001-04/..", "../2008"])(
+    "%s を受け付ける",
+    (v) => expect(EdtfDate.safeParse(v).success).toBe(true),
+  );
+  it.each(["01-09-05", "2001-13", "2001-09-32", "../..", "2001/09/05", "200"])("%s を拒む", (v) =>
+    expect(EdtfDate.safeParse(v).success).toBe(false),
+  );
+});
+
+describe("パス", () => {
+  it("読み書きが往復する", () => {
+    for (const p of ["release_date", "name.ja", "tracks[3].title", "tracks[*].credits[lyricist]", "tracks[2.3]"]) {
+      expect(formatPath(parsePath(p))).toBe(p);
+    }
+  });
+  it("誤った書き方を拒む", () => {
+    for (const p of ["", "tracks[]", "tracks.", "Tracks", "tracks[3]x"]) expect(() => parsePath(p)).toThrow();
+  });
+  it("祖先と [*] で包含する", () => {
+    const target = parsePath("tracks[3].credits[lyricist]");
+    expect(covers(parsePath("tracks"), target)).toBe(true);
+    expect(covers(parsePath("tracks[*].credits"), target)).toBe(true);
+    expect(covers(parsePath("tracks[3]"), target)).toBe(true);
+    expect(covers(parsePath("tracks[4]"), target)).toBe(false);
+    expect(covers(parsePath("tracks[3].title"), target)).toBe(false);
+  });
+  it("配列の項目を鍵で指す", () => {
+    const data = {
+      tracks: [
+        { no: 1, title: "A" },
+        { disc: 2, no: 1, work: "works/b", credits: [{ role: "lyricist", as: "x" }] },
+      ],
+      setlist: [{ order: 5, work: "works/a", partial: false }],
+      aliases: ["x"],
+    };
+    expect(leaves(data).map((l) => l.text)).toEqual([
+      "tracks[1].no",
+      "tracks[1].title",
+      "tracks[2.1].disc",
+      "tracks[2.1].no",
+      "tracks[2.1].work",
+      "tracks[2.1].credits[lyricist].role",
+      "tracks[2.1].credits[lyricist].as",
+      "setlist[5].order",
+      "setlist[5].work",
+      "aliases",
+    ]);
+  });
+  it("識別子や管理用の値には出典を求めない", () => {
+    const data = {
+      id: "works/a",
+      type: "work",
+      name: { ja: "曲", kana: "きょく" },
+      aliases: ["x"],
+      sources: [],
+      updated: "2026-12-04",
+    };
+    expect(requiredLeaves(data).map((l) => l.text)).toEqual(["name.ja"]);
+  });
+});
+
+describe("確認状態", () => {
+  const base = {
+    id: "release-groups/x",
+    type: "release-group",
+    name: { ja: "作品" },
+    kind: "single",
+    first_release_date: "2001-09-05",
+    updated: "2026-12-04",
+  };
+
+  it("A・B があれば確認済み、C だけなら未確認、なければ出典なし", () => {
+    const s = computeStatus(
+      { ...base, sources: [{ ref: "sources/official", supports: ["name"] }, { ref: "sources/wiki", supports: ["kind"] }] },
+      sources,
+    );
+    const byPath = Object.fromEntries(s.fields.map((f) => [f.path, f.state]));
+    expect(byPath).toEqual({ "name.ja": "verified", kind: "unverified", first_release_date: "missing" });
+    expect(s.state).toBe("partial");
+  });
+
+  it("D は未確認として扱う", () => {
+    const s = computeStatus({ ...base, sources: [{ ref: "sources/rumor", supports: ["name", "kind", "first_release_date"] }] }, sources);
+    expect(s.state).toBe("unverified");
+  });
+
+  it("理由のない食い違いは「食い違いあり」、理由付きで採用したものは確認済み＋注記", () => {
+    const sourcesField = [{ ref: "sources/official", supports: ["name", "kind", "first_release_date"] }];
+    const values = [
+      { value: "2001-09-05", sources: ["sources/official"] },
+      { value: "2001-09-06", sources: ["sources/wiki"] },
+    ];
+    const open = computeStatus({ ...base, sources: sourcesField, conflicts: [{ field: "first_release_date", values }] }, sources);
+    expect(open.fields.find((f) => f.path === "first_release_date")!.state).toBe("conflict");
+
+    const resolved = computeStatus(
+      {
+        ...base,
+        sources: sourcesField,
+        conflicts: [{ field: "first_release_date", values, adopted: "2001-09-05", reason: "公式を採る" }],
+      },
+      sources,
+    );
+    const f = resolved.fields.find((x) => x.path === "first_release_date")!;
+    expect(f.state).toBe("verified");
+    expect(f.resolvedConflict).toBe("公式を採る");
+    expect(resolved.state).toBe("verified");
+  });
+
+  it("全項目が現物で支えられたときだけ「現物で確認済み」", () => {
+    const some = computeStatus(
+      { ...base, sources: [{ ref: "sources/disc", supports: ["name", "kind"] }, { ref: "sources/official", supports: ["first_release_date"] }] },
+      sources,
+    );
+    expect(some.physical).toBe(false);
+    const all = computeStatus({ ...base, sources: [{ ref: "sources/disc", supports: ["name", "kind", "first_release_date"] }] }, sources);
+    expect(all.physical).toBe(true);
+  });
+
+  it("値のない項目を指すパスを見つける", () => {
+    const s = computeStatus({ ...base, sources: [{ ref: "sources/official", supports: ["name", "kind", "first_release_date", "chart"] }] }, sources);
+    expect(s.danglingSupports.map((d) => d.path)).toEqual(["chart"]);
+  });
+});
+
+describe("読み込み", () => {
+  it("frontmatter と本文を分け、年だけの日付を文字列にする", () => {
+    const r = parseEntityText("---\nid: news/x\ndate: 2003\n---\n\n本文\n");
+    expect(r).toEqual({ data: { id: "news/x", date: "2003", body: "本文" } });
+  });
+  it("frontmatter がなければ誤り", () => {
+    expect(parseEntityText("本文")).toHaveProperty("error");
+  });
+});
+
+function file(path: string, data: Record<string, unknown>): EntityFile {
+  return { file: path, data };
+}
+
+describe("データ全体の検査", () => {
+  const official = file("data/sources/official.md", {
+    id: "sources/official",
+    type: "source",
+    title: "公式",
+    kind: "web",
+    reliability: "A",
+    url: "https://example.com/",
+    updated: "2026-12-04",
+  });
+  const person = (id: string, extra: Record<string, unknown> = {}) =>
+    file(`data/${id}.md`, {
+      id,
+      type: "person",
+      name: { ja: "人" },
+      sources: [{ ref: "sources/official", supports: ["name", ...Object.keys(extra)] }],
+      updated: "2026-12-04",
+      ...extra,
+    });
+
+  it("正しいデータには誤りがない", () => {
+    const { issues } = validateDataset([official, person("people/matsuura-aya", { birthplace: "兵庫県" })]);
+    expect(issues).toEqual([]);
+  });
+
+  it("松浦以外の私生活の項目、参照切れ、位置の誤りを見つける", () => {
+    const other = person("people/someone", { birthplace: "どこか" });
+    const broken = file("data/groups/g.md", {
+      id: "groups/other",
+      type: "group",
+      name: { ja: "G" },
+      kind: "group",
+      members: [{ person: "people/nobody" }],
+      sources: [{ ref: "sources/official", supports: ["name", "kind", "members"] }],
+      updated: "2026-12-04",
+    });
+    const messages = validateDataset([official, other, broken]).issues.map((i) => `${i.file}: ${i.message}`);
+    expect(messages).toContain("data/people/someone.md: birthplace は松浦本人にだけ書ける");
+    expect(messages).toContain("data/groups/g.md: id はファイルの位置と同じ groups/g にする");
+    expect(messages).toContain("data/groups/g.md: 参照先がない: people/nobody");
+  });
+
+  it("引用の長さと、非公開のパスの混入を見つける", () => {
+    const quote = file("data/quotes/q.md", {
+      id: "quotes/q",
+      type: "quote",
+      speaker: "people/matsuura-aya",
+      summary: "短い要旨",
+      excerpt: "要旨より長い引用の文章",
+      context: "/media/recordings/matsuura-aya-private/sources/x",
+      sources: [{ ref: "sources/official", supports: ["speaker", "summary", "excerpt", "context"] }],
+      updated: "2026-12-04",
+    });
+    const messages = validateDataset([official, person("people/matsuura-aya"), quote]).issues.map((i) => i.message);
+    expect(messages).toContain("引用は要旨より短くする");
+    expect(messages.some((m) => m.startsWith("非公開領域のパス"))).toBe(true);
+  });
+});
