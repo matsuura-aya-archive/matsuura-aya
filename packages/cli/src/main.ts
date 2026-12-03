@@ -1,0 +1,194 @@
+#!/usr/bin/env node
+// aya コマンド（docs/PLAN.md §16 のステップ6）
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { parseArgs } from "node:util";
+import {
+  ENTITY_TYPES,
+  SLUG_RE,
+  TYPE_DIRS,
+  isEntityType,
+  loadDataset,
+  validateDataset,
+  type EntityStatus,
+  type FieldState,
+} from "@aya/schema";
+import { classify } from "./classify.ts";
+
+const USAGE = `使い方: aya <コマンド> [オプション]
+
+  new <種類> <スラッグ> [--name 名前]   雛形から実体を作る
+  validate [ファイル...] [--json]       data/ 全体を検査する（ファイルを指定すると、その分だけ表示）
+  queue [--type 種類] [--state 状態] [--json]
+                                        確認済みでない項目を一覧にする（状態: unverified / conflict / missing）
+  classify [--base main] [--branch 名前] [--force-review] [--json]
+                                        変更を「自動」と「要確認」に分ける（docs/adr/0006）
+
+共通: --root <リポジトリのルート>（省略時はカレントから上にたどる）
+種類: ${ENTITY_TYPES.join(", ")}`;
+
+function findRoot(start: string): string {
+  let dir = resolve(start);
+  for (;;) {
+    if (existsSync(join(dir, "pnpm-workspace.yaml")) && existsSync(join(dir, "templates"))) return dir;
+    const parent = dirname(dir);
+    if (parent === dir) throw new Error("リポジトリのルートが見つからない。--root で指定する");
+    dir = parent;
+  }
+}
+
+function today(): string {
+  const d = new Date();
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
+
+function cmdNew(root: string, args: string[], name: string | undefined): number {
+  const [type, slug] = args;
+  if (!type || !slug) {
+    console.error("aya new <種類> <スラッグ> [--name 名前]");
+    return 2;
+  }
+  if (!isEntityType(type)) {
+    console.error(`未知の種類: ${type}\n種類: ${ENTITY_TYPES.join(", ")}`);
+    return 2;
+  }
+  if (!SLUG_RE.test(slug)) {
+    console.error(`スラッグは ASCII の小文字ケバブケースにする（docs/PLAN.md §5.2）: ${slug}`);
+    return 2;
+  }
+  const id = `${TYPE_DIRS[type]}/${slug}`;
+  const file = join(root, "data", `${id}.md`);
+  if (existsSync(file)) {
+    console.error(`すでにある: data/${id}.md`);
+    return 1;
+  }
+  const template = readFileSync(join(root, "templates", `${type}.md`), "utf8");
+  const text = template
+    .replaceAll("{{id}}", id)
+    .replaceAll("{{today}}", today())
+    .replaceAll("{{name}}", name ? JSON.stringify(name) : '""');
+  mkdirSync(dirname(file), { recursive: true });
+  writeFileSync(file, text);
+  console.log(`data/${id}.md`);
+  return 0;
+}
+
+function cmdValidate(root: string, files: string[], json: boolean): number {
+  const { entities, errors } = loadDataset(root);
+  const { issues } = validateDataset(entities, errors);
+  const wanted = new Set(files.map((f) => f.replace(/^\.\//, "")));
+  const shown = wanted.size > 0 ? issues.filter((i) => wanted.has(i.file)) : issues;
+  const errorCount = shown.filter((i) => i.level === "error").length;
+  if (json) {
+    console.log(JSON.stringify({ files: entities.length + errors.length, issues: shown }, null, 2));
+  } else {
+    for (const i of shown) {
+      const label = i.level === "error" ? "誤り" : "注意";
+      console.log(`${label} ${i.file}${i.path ? ` ${i.path}` : ""}: ${i.message}`);
+    }
+    console.log(`${entities.length + errors.length} ファイル、誤り ${errorCount} 件、注意 ${shown.length - errorCount} 件`);
+  }
+  return errorCount > 0 ? 1 : 0;
+}
+
+const STATES: FieldState[] = ["unverified", "conflict", "missing"];
+const STATE_LABEL: Record<FieldState, string> = {
+  verified: "確認済み",
+  unverified: "未確認",
+  conflict: "食い違いあり",
+  missing: "出典なし",
+};
+
+function cmdQueue(root: string, type: string | undefined, state: string | undefined, json: boolean): number {
+  if (type && !isEntityType(type)) {
+    console.error(`未知の種類: ${type}`);
+    return 2;
+  }
+  if (state && !STATES.includes(state as FieldState)) {
+    console.error(`状態は ${STATES.join(" / ")} のどれか`);
+    return 2;
+  }
+  const { entities, errors } = loadDataset(root);
+  const { statuses, dataset } = validateDataset(entities, errors);
+  const want = (s: FieldState) => (state ? s === state : s !== "verified");
+  const items: { id: string; file: string; state: EntityStatus["state"]; fields: { path: string; state: FieldState; sources: string[] }[] }[] = [];
+  const summary: Record<string, Record<EntityStatus["state"], number>> = {};
+  for (const [id, s] of [...statuses].sort(([a], [b]) => a.localeCompare(b))) {
+    const t = String(dataset.byId.get(id)?.data.type);
+    if (type && t !== type) continue;
+    summary[t] ??= { verified: 0, partial: 0, unverified: 0 };
+    summary[t][s.state] += 1;
+    const fields = s.fields.filter((f) => want(f.state)).map((f) => ({ path: f.path, state: f.state, sources: f.supports.map((x) => x.ref) }));
+    if (fields.length > 0) items.push({ id, file: dataset.byId.get(id)!.file, state: s.state, fields });
+  }
+  if (json) {
+    console.log(JSON.stringify({ summary, items }, null, 2));
+    return 0;
+  }
+  for (const item of items) {
+    console.log(`${item.id}（${item.file}）`);
+    for (const f of item.fields) {
+      console.log(`  ${STATE_LABEL[f.state]} ${f.path}${f.sources.length ? `  ← ${f.sources.join(", ")}` : ""}`);
+    }
+  }
+  console.log("\n種類ごとの実体の数（全項目確認済み / 一部が未確認 / 未確認）");
+  for (const [t, c] of Object.entries(summary)) console.log(`  ${t}: ${c.verified} / ${c.partial} / ${c.unverified}`);
+  return 0;
+}
+
+function main(argv: string[]): number {
+  const { values, positionals } = parseArgs({
+    args: argv,
+    allowPositionals: true,
+    options: {
+      root: { type: "string" },
+      json: { type: "boolean", default: false },
+      name: { type: "string" },
+      type: { type: "string" },
+      state: { type: "string" },
+      base: { type: "string", default: "main" },
+      branch: { type: "string" },
+      "force-review": { type: "boolean", default: false },
+      help: { type: "boolean", short: "h", default: false },
+    },
+  });
+  const [command, ...rest] = positionals;
+  if (values.help || !command) {
+    console.log(USAGE);
+    return command ? 0 : 2;
+  }
+  const root = values.root ? resolve(values.root) : findRoot(process.cwd());
+  switch (command) {
+    case "new":
+      return cmdNew(root, rest, values.name);
+    case "validate":
+      return cmdValidate(root, rest, values.json);
+    case "queue":
+      return cmdQueue(root, values.type, values.state, values.json);
+    case "classify": {
+      const result = classify({
+        root,
+        base: values.base,
+        branch: values.branch ?? process.env.GITHUB_HEAD_REF,
+        forceReview: values["force-review"],
+      });
+      if (values.json) console.log(JSON.stringify(result, null, 2));
+      else {
+        console.log(result.decision === "auto" ? "判定: 自動" : "判定: 要確認");
+        for (const r of result.reasons) console.log(`  - ${r.message}${r.file ? `: ${r.file}` : ""}${r.path ? ` ${r.path}` : ""}`);
+      }
+      return 0;
+    }
+    default:
+      console.error(`未知のコマンド: ${command}\n\n${USAGE}`);
+      return 2;
+  }
+}
+
+try {
+  process.exitCode = main(process.argv.slice(2));
+} catch (e) {
+  console.error((e as Error).message);
+  process.exitCode = 2;
+}
