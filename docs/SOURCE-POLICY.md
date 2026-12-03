@@ -12,6 +12,7 @@
 | C | Wikipedia、Hello! Project Wiki、generasia、LiveFans、非公式の X 投稿 | 記録してよいが未確認 |
 | D | 伝聞、出典不明 | 原則として記録しない |
 
+- 週刊誌は B に含めない。週刊誌だけが報じた事実は `reported_only` として書く（[私生活の方針](PRIVACY-POLICY.md) §3）
 - 確認状態は手で書かず、出典から計算する（ADR 0002）
 - 出典同士が食い違うときは、`conflicts` に項目・値・出典・採用の理由を残す。片方を黙って捨てない
 - 一括取り込みした事実は、公式の情報と照合する。由来は `imported_from` に残す
