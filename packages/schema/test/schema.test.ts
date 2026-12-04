@@ -50,6 +50,11 @@ describe("盤のトラック", () => {
     expect(Release.safeParse(release([{ no: 1, work: "works/a", recording: "recordings/a" }])).success).toBe(false);
     expect(Release.safeParse(release([{ no: 1 }])).success).toBe(false);
   });
+  it("章の長さは m:ss で書く", () => {
+    const withChapter = (duration: string) => ({ ...release([]), chapters: [{ no: 1, title: "MC", duration }] });
+    expect(Release.safeParse(withChapter("10:18")).success).toBe(true);
+    expect(Release.safeParse(withChapter("10:78")).success).toBe(false);
+  });
 });
 
 describe("パス", () => {

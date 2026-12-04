@@ -6,7 +6,7 @@ kind: web
 reliability: A
 url: https://up-front-works.jp/release/detail/EPBE-5108/
 wayback: https://web.archive.org/web/20260216062347/https://up-front-works.jp/release/detail/EPBE-5108/
-private_copy: false
+private_copy: true
 publisher: アップフロントワークス
 published: null
 accessed: 2026-12-04

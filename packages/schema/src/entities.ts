@@ -50,6 +50,7 @@ function entity<T extends EntityType, S extends z.core.$ZodLooseShape>(
 }
 
 const count = z.number().int().nonnegative();
+const Duration = z.string().regex(/^\d{1,3}:[0-5]\d$/, { message: "m:ss で書く" });
 const urls = z.array(z.url()).nullish();
 
 export const Person = entity("person", {
@@ -124,7 +125,7 @@ export const Recording = entity("recording", {
   version: z.enum(["original", "remix", "live", "acoustic", "re-recording", "instrumental", "other"]),
   version_label: nullableText,
   recorded: EdtfDate.nullish(),
-  duration: z.string().regex(/^\d{1,3}:[0-5]\d$/, { message: "m:ss で書く" }).nullish(),
+  duration: Duration.nullish(),
   artist_credit: ArtistCredit,
   credits: z.array(Credit).nullish(),
   streaming: Streaming.nullish(),
@@ -175,6 +176,7 @@ const Chapter = z.strictObject({
   title: nullableText,
   // 公演の曲順の項目（`performances/<スラッグ>#<order>`）。公演の曲以外の章は null
   performance: ref(["performances"], { anchor: true }).nullish(),
+  duration: Duration.nullish(),
   note: nullableText,
 });
 

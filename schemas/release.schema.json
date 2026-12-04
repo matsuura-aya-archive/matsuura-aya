@@ -476,6 +476,17 @@
                   }
                 ]
               },
+              "duration": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^\\d{1,3}:[0-5]\\d$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
               "note": {
                 "anyOf": [
                   {
