@@ -7,5 +7,6 @@ description: "アップフロントとの専属マネージメント契約を終
 related: [people/tachibana-keita, organizations/up-front-create]
 sources:
   - { ref: sources/natalie-music-249067, supports: [date, kind, description] }
+  - { ref: sources/oricon-news-2097387, supports: [date, kind, description] }
 updated: 2026-12-04
 ---

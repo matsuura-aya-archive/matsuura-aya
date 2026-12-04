@@ -7,5 +7,6 @@ description: "中野サンプラザでのハロー！プロジェクトのカウ
 related: [groups/hello-project]
 sources:
   - { ref: sources/natalie-music-105730, supports: [date, kind, description] }
+  - { ref: sources/oricon-news-2031986, supports: [date, kind, description] }
 updated: 2026-12-04
 ---
