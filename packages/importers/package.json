@@ -8,6 +8,7 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@aya/schema": "workspace:*"
+    "@aya/schema": "workspace:*",
+    "yaml": "2.9.1"
   }
 }

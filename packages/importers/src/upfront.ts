@@ -89,7 +89,14 @@ export interface UfwDetail {
   category: string;
   date: string | null;
   label: string | null;
-  editions: { name: string | null; discs: UfwDisc[] }[];
+  /** 税抜価格（版が 1 つのページの見出しにある値） */
+  priceExTax: number | null;
+  editions: { name: string | null; priceExTax: number | null; discs: UfwDisc[] }[];
+}
+
+function exTax(html: string | undefined | null): number | null {
+  const m = /税抜価格\s*￥\s*([\d,]+)/.exec(html ?? "");
+  return m ? Number(m[1]!.replace(/,/g, "")) : null;
 }
 
 function text(html: string): string {
@@ -129,40 +136,43 @@ export function parseDetailPage(html: string, url: string): UfwDetail {
     category: head(/StatusLabel--category">([\s\S]*?)<\/span>/) ?? "",
     date: ufwDate(head(/<dt>発売日:<\/dt>\s*<dd>([\s\S]*?)<\/dd>/) ?? ""),
     label: head(/<dt>レーベル:\s*<\/dt>\s*<dd>([\s\S]*?)<\/dd>/),
+    priceExTax: exTax(text(/ReleaseHead__mainDetails[\s\S]*?<\/section>/.exec(html)?.[0] ?? "")),
     editions: [],
   };
 
   const token =
-    /class="ReleaseEdition[ "]|ReleaseEdition__name"><h2[^>]*>([\s\S]*?)<\/h2>|ReleaseEdition__mediaType">([\s\S]*?)<\/div><div[^>]*>([\s\S]*?)<\/div>|TrackList__head[^>]*><div[^>]*>([\s\S]*?)<\/div>|TrackListItem__index">([\s\S]*?)<\/div><div class="TrackListItem__title">([\s\S]*?)<\/div>(?:<div class="paragraph-sm TrackListItem__duration">([\s\S]*?)<\/div>)?(?:<div[^>]*TrackListItem__notes[^>]*>([\s\S]*?)<\/div><\/div>)?/g;
+    /class="ReleaseEdition[ "]|ReleaseEdition__name"><h2[^>]*>([\s\S]*?)<\/h2>|ReleaseEdition__coverName">([\s\S]*?)<\/div>|ReleaseEdition__mediaType">([\s\S]*?)<\/div><div[^>]*>([\s\S]*?)<\/div>|TrackList__head[^>]*><div[^>]*>([\s\S]*?)<\/div>|TrackListItem__index">([\s\S]*?)<\/div><div class="TrackListItem__title">([\s\S]*?)<\/div>(?:<div class="paragraph-sm TrackListItem__duration">([\s\S]*?)<\/div>)?(?:<div[^>]*TrackListItem__notes[^>]*>([\s\S]*?)<\/div><\/div>)?/g;
   let edition: UfwDetail["editions"][number] | null = null;
   let disc: UfwDisc | null = null;
   let group: UfwDisc["groups"][number] | null = null;
   for (const m of html.matchAll(token)) {
     if (m[0].startsWith('class="ReleaseEdition')) {
-      edition = { name: null, discs: [] };
+      edition = { name: null, priceExTax: null, discs: [] };
       detail.editions.push(edition);
     } else if (m[1] !== undefined) {
       if (edition) edition.name = text(m[1]) || null;
     } else if (m[2] !== undefined) {
-      if (!edition) detail.editions.push((edition = { name: null, discs: [] }));
-      disc = { media: text(m[2]), catalog: text(m[3]!), groups: [] };
+      if (edition) edition.priceExTax = exTax(text(m[2]));
+    } else if (m[3] !== undefined) {
+      if (!edition) detail.editions.push((edition = { name: null, priceExTax: null, discs: [] }));
+      disc = { media: text(m[3]), catalog: text(m[4]!), groups: [] };
       edition.discs.push(disc);
       group = null;
-    } else if (m[4] !== undefined) {
-      if (!disc) continue;
-      group = { heading: text(m[4]), tracks: [] };
-      disc.groups.push(group);
     } else if (m[5] !== undefined) {
       if (!disc) continue;
+      group = { heading: text(m[5]), tracks: [] };
+      disc.groups.push(group);
+    } else if (m[6] !== undefined) {
+      if (!disc) continue;
       if (!group) disc.groups.push((group = { heading: "", tracks: [] }));
-      const credits = [...(m[8] ?? "").matchAll(/<span[^>]*>([\s\S]*?)<\/span>/g)]
+      const credits = [...(m[9] ?? "").matchAll(/<span[^>]*>([\s\S]*?)<\/span>/g)]
         .map((c) => text(c[1]!))
         .map((c) => {
           const i = c.indexOf("：");
           return i > 0 ? { label: c.slice(0, i), value: c.slice(i + 1).trim() } : { label: "", value: c };
         })
         .filter((c) => c.value);
-      group.tracks.push({ no: Number(text(m[5]).replace(/\.$/, "")), title: text(m[6]!), duration: m[7] ? text(m[7]) || null : null, credits });
+      group.tracks.push({ no: Number(text(m[6]).replace(/\.$/, "")), title: text(m[7]!), duration: m[8] ? text(m[8]) || null : null, credits });
     }
   }
   return detail;

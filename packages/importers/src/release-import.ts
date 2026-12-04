@@ -1,0 +1,520 @@
+// 公式の 1 件（アップフロントワークスの個別のページ）から、作品・盤・音源・楽曲・出典を作る。
+// 事実は公式（信頼度 A）から取り、MusicBrainz（B）は JAN、長さの照合、ローマ字、外部 ID にだけ使う。
+// 既にある実体は上書きしない（MusicBrainz の ID か名前で見つけて、参照するだけ）
+import { MATSUURA_ID, SLUG_RE, type EntityFile } from "@aya/schema";
+import { fetchJson, type FetchOptions } from "./http.ts";
+import { MB_API, mbUrl, releaseGroupReleases, type MbReleaseGroup } from "./musicbrainz.ts";
+import { normTitle } from "./universe.ts";
+import type { UfwDetail, UfwDisc, UfwTrack } from "./upfront.ts";
+
+// ---- MusicBrainz の盤の詳細
+
+export interface MbTrack {
+  position: number;
+  title: string;
+  lengthMs: number | null;
+  recording: string;
+  works: { mbid: string; title: string }[];
+}
+
+export interface MbReleaseDetail {
+  mbid: string;
+  title: string;
+  barcode: string | null;
+  status: string | null;
+  media: { position: number; format: string | null; tracks: MbTrack[] }[];
+}
+
+interface RawMbRelease {
+  id: string;
+  title: string;
+  barcode?: string | null;
+  status?: string | null;
+  media?: {
+    position: number;
+    format?: string | null;
+    tracks?: {
+      position: number;
+      title: string;
+      length?: number | null;
+      recording: { id: string; relations?: { "target-type"?: string; type?: string; work?: { id: string; title: string } }[] };
+    }[];
+  }[];
+}
+
+export function parseMbReleaseDetail(raw: RawMbRelease): MbReleaseDetail {
+  return {
+    mbid: raw.id,
+    title: raw.title,
+    barcode: raw.barcode || null,
+    status: raw.status ?? null,
+    media: (raw.media ?? []).map((m) => ({
+      position: m.position,
+      format: m.format ?? null,
+      tracks: (m.tracks ?? []).map((t) => ({
+        position: t.position,
+        title: t.title,
+        lengthMs: t.length ?? null,
+        recording: t.recording.id,
+        works: (t.recording.relations ?? [])
+          .filter((r) => r["target-type"] === "work" && r.work)
+          .map((r) => ({ mbid: r.work!.id, title: r.work!.title })),
+      })),
+    })),
+  };
+}
+
+export async function mbReleaseDetail(mbid: string, options: FetchOptions = {}): Promise<MbReleaseDetail> {
+  return parseMbReleaseDetail(
+    await fetchJson<RawMbRelease>(`${MB_API}/release/${mbid}?inc=recordings+work-rels+recording-level-rels&fmt=json`, options),
+  );
+}
+
+// ---- 名前・スラッグ・値の変換
+
+// ヘボン式の音節だけで書ける語（英語の your、love などを除くため）
+const SYLLABLE = "(?:sh[aiueo]|ch[aiueo]|ts[u]|j[aiueo]|f[u]|[kgsztdnhbpmr]y?[aiueo]|[yw][aiueo]|[aiueo]|n(?![aiueoy])|([kstpgdbmzc])(?=\\1|ch))";
+const HEPBURN_WORD = new RegExp(`^(?:${SYLLABLE})+$`, "i");
+
+/** ローマ字の長音（ou、uu）を省く。ヘボン式の音節だけで書ける語に限る（docs/STYLE.md §1・§2） */
+export function dropLongVowels(latin: string): string {
+  return latin.replace(/[A-Za-z']+/g, (w) =>
+    HEPBURN_WORD.test(w.replace(/'/g, "")) ? w.replace(/ou/g, "o").replace(/Ou/g, "O").replace(/OU/g, "O").replace(/uu/g, "u").replace(/Uu/g, "U").replace(/UU/g, "U") : w,
+  );
+}
+
+/** ラテン文字の題名をスラッグにする（docs/STYLE.md §1） */
+export function slugFromLatin(latin: string): string | null {
+  const s = dropLongVowels(latin.normalize("NFKC"))
+    .toLowerCase()
+    .replace(/['’]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+  return SLUG_RE.test(s) ? s : null;
+}
+
+/** 「04:38」を「4:38」にする */
+export function mss(s: string | null | undefined): string | null {
+  const m = /^(\d+):(\d{2})$/.exec(s ?? "");
+  return m ? `${Number(m[1])}:${m[2]}` : null;
+}
+
+export function mssFromMs(ms: number | null | undefined): string | null {
+  if (!ms) return null;
+  const sec = Math.round(ms / 1000);
+  return `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, "0")}`;
+}
+
+const VERSION_RE = /^(.*?)\s*[(（]([^()（）]+)[)）]\s*$/;
+
+/** トラックの題名から、楽曲の題名と版（Instrumental など）を分ける */
+export function splitVersion(title: string, workTitle?: string | null): { base: string; version: RecordingVersion; label: string | null } {
+  const m = VERSION_RE.exec(title);
+  if (m && (!workTitle || normTitle(m[1]!) === normTitle(workTitle))) {
+    const label = m[2]!.trim();
+    const version: RecordingVersion = /instrumental|カラオケ|karaoke/i.test(label)
+      ? "instrumental"
+      : /remix|mix/i.test(label)
+        ? "remix"
+        : /live|ライブ/i.test(label)
+          ? "live"
+          : /acoustic|アコースティック/i.test(label)
+            ? "acoustic"
+            : "other";
+    // 楽曲の題名と照らせないときは、Instrumental だけを版とみなす（題名の一部の括弧を誤って切らない）
+    if (workTitle || version === "instrumental") return { base: m[1]!.trim(), version, label };
+  }
+  return { base: title, version: "original", label: null };
+}
+
+type RecordingVersion = "original" | "remix" | "live" | "acoustic" | "re-recording" | "instrumental" | "other";
+
+const FORMAT: Record<string, string> = { CD: "cd", DVD: "dvd", BD: "blu-ray", "BLU-RAY": "blu-ray", ANALOG: "vinyl", VHS: "vhs" };
+const VIDEO_MEDIA = new Set(["DVD", "BD", "BLU-RAY", "VHS"]);
+
+export function releaseFormat(discs: UfwDisc[]): string {
+  const set = [...new Set(discs.map((d) => FORMAT[d.media.toUpperCase()] ?? "other"))];
+  if (set.length === 1) return set[0]!;
+  if (set.length === 2 && set.includes("cd") && set.includes("dvd")) return "cd+dvd";
+  if (set.length === 2 && set.includes("cd") && set.includes("blu-ray")) return "cd+blu-ray";
+  return "other";
+}
+
+export function releaseGroupKind(category: string, mb: MbReleaseGroup | null): string {
+  if (/配信/.test(category)) return "digital-single";
+  if (/DVD|BD|Blu-?ray|映像/i.test(category)) return "video";
+  if (/シングル/.test(category)) return "single";
+  if (/アルバム/.test(category)) return mb?.secondaryTypes.includes("Compilation") ? "best" : "album";
+  return "other";
+}
+
+const CATALOG_RE = /^[A-Z]{2,5}-\d{3,6}[A-Z]?$/;
+
+// ---- 既存の実体の索引
+
+export class Existing {
+  readonly byId = new Map<string, EntityFile>();
+  private readonly byMb = new Map<string, string>();
+  private readonly byName = new Map<string, string[]>();
+  private readonly byCatalog = new Map<string, string>();
+
+  constructor(entities: EntityFile[]) {
+    for (const e of entities) this.add(String(e.data.id), e.data);
+  }
+
+  add(id: string, data: Record<string, unknown>) {
+    this.byId.set(id, { file: `data/${id}.md`, data });
+    const dir = id.split("/")[0]!;
+    const mb = (data.external_ids as { musicbrainz?: string | null } | undefined)?.musicbrainz;
+    if (mb) this.byMb.set(`${dir}:${mb}`, id);
+    const names = [(data.name as { ja?: string } | undefined)?.ja, ...((data.aliases as string[] | undefined) ?? [])].filter(Boolean) as string[];
+    for (const n of names) {
+      const key = `${dir}:${normTitle(n)}`;
+      const ids = this.byName.get(key) ?? [];
+      if (!ids.includes(id)) this.byName.set(key, [...ids, id]);
+    }
+    if (typeof data.catalog_number === "string") this.byCatalog.set(data.catalog_number.toUpperCase(), id);
+  }
+
+  findByMb(dir: string, mbid: string | null | undefined): string | null {
+    return mbid ? (this.byMb.get(`${dir}:${mbid}`) ?? null) : null;
+  }
+  /** 名前（name.ja と aliases）が同じものが 1 つだけなら、その ID */
+  findByName(dir: string, name: string): string | null {
+    const ids = this.byName.get(`${dir}:${normTitle(name)}`) ?? [];
+    return ids.length === 1 ? ids[0]! : null;
+  }
+  findByCatalog(catalog: string): string | null {
+    return this.byCatalog.get(catalog.toUpperCase()) ?? null;
+  }
+  has(id: string) {
+    return this.byId.has(id);
+  }
+}
+
+// ---- 取り込みの計画
+
+export interface PlannedEntity {
+  id: string;
+  data: Record<string, unknown>;
+}
+
+export interface ImportPlan {
+  create: PlannedEntity[];
+  reuse: { id: string; why: string }[];
+  warnings: string[];
+}
+
+export interface ImportInput {
+  ufw: UfwDetail;
+  /** 公式の盤の品番から引いた MusicBrainz の作品 */
+  mbGroup: MbReleaseGroup | null;
+  /** 品番ごとの MusicBrainz の盤（ローマ字の疑似盤は含めない） */
+  mbReleases: Map<string, MbReleaseDetail>;
+  /** ラテン文字の疑似盤（Pseudo-Release）。題名とトラックのローマ字に使う */
+  mbLatin: MbReleaseDetail | null;
+  existing: Existing;
+  today: string;
+}
+
+/** 名前が既存の人物・グループと一致すれば、その ID */
+function agentRefByName(existing: Existing, name: string): string | null {
+  if (name === "松浦亜弥") return MATSUURA_ID;
+  return existing.findByName("people", name) ?? existing.findByName("groups", name);
+}
+
+function artistCredit(existing: Existing, text: string) {
+  const ref = agentRefByName(existing, text);
+  return { text, parts: [ref ? { ref, as: text } : { as: text }] };
+}
+
+const CREDIT_ROLE: Record<string, string> = { 作詞: "lyricist", 作曲: "composer", 編曲: "arranger" };
+
+function credits(existing: Existing, track: UfwTrack, roles: string[]) {
+  const out: Record<string, unknown>[] = [];
+  for (const c of track.credits) {
+    const role = CREDIT_ROLE[c.label];
+    if (!role || !roles.includes(role)) continue;
+    const ref = existing.findByName("people", c.value);
+    out.push(ref ? { role, ref, as: c.value } : { role, as: c.value });
+  }
+  return out;
+}
+
+const singer = (t: UfwTrack) => t.credits.find((c) => c.label === "歌")?.value ?? null;
+
+/** 値のある項目だけを supports に並べる */
+function supportsOf(data: Record<string, unknown>, keys: string[]): string[] {
+  return keys.filter((k) => {
+    const v = data[k];
+    return v !== null && v !== undefined && !(Array.isArray(v) && v.length === 0);
+  });
+}
+
+export function planRelease(input: ImportInput): ImportPlan {
+  const { ufw, mbGroup, mbReleases, mbLatin, existing, today } = input;
+  const plan: ImportPlan = { create: [], reuse: [], warnings: [] };
+  const planned = new Map<string, PlannedEntity>();
+  const put = (id: string, data: Record<string, unknown>) => {
+    const e = { id, data: { id, ...data, updated: today } };
+    planned.set(id, e);
+    plan.create.push(e);
+    existing.add(id, e.data);
+  };
+
+  const catalogs = ufw.editions.map((e) => e.discs.find((d) => CATALOG_RE.test(d.catalog))?.catalog ?? null);
+  const mainCatalog = catalogs.find(Boolean);
+  if (!mainCatalog) throw new Error(`品番が読めない: ${ufw.url}`);
+
+  // 出典
+  const ufwSource = `sources/up-front-works-${mainCatalog.toLowerCase()}`;
+  if (!existing.has(ufwSource))
+    put(ufwSource, {
+      type: "source",
+      title: `UP-FRONT WORKS: ${ufw.title}（${mainCatalog}）`,
+      kind: "web",
+      reliability: "A",
+      url: ufw.url,
+      wayback: null,
+      private_copy: false,
+      publisher: "アップフロントワークス",
+      published: null,
+      accessed: today,
+      locator: "収録内容（作詞・作曲等の情報を表示）",
+    });
+  const mbSourceOf = (catalog: string, mb: MbReleaseDetail) => {
+    const id = `sources/musicbrainz-release-${catalog.toLowerCase()}`;
+    if (!existing.has(id))
+      put(id, {
+        type: "source",
+        title: `MusicBrainz: ${mb.title}（${catalog}）`,
+        kind: "import",
+        reliability: "B",
+        url: mbUrl("release", mb.mbid),
+        wayback: null,
+        private_copy: false,
+        publisher: "MusicBrainz",
+        published: null,
+        accessed: today,
+        locator: null,
+      });
+    return id;
+  };
+
+  // 作品
+  const groupLatin = mbLatin ? dropLongVowels(mbLatin.title) : null;
+  let groupId =
+    existing.findByMb("release-groups", mbGroup?.mbid) ??
+    existing.findByName("release-groups", ufw.title) ??
+    (mbGroup ? existing.findByName("release-groups", mbGroup.title) : null);
+  if (groupId) plan.reuse.push({ id: groupId, why: "作品は登録済み" });
+  else {
+    const slug = groupLatin ? slugFromLatin(groupLatin) : null;
+    if (!slug) throw new Error(`作品のスラッグを決められない（MusicBrainz にラテン文字の題名がない）: ${ufw.title}`);
+    groupId = `release-groups/${slug}`;
+    const dates = ufw.editions.length > 0 && ufw.date ? [ufw.date] : [];
+    const data: Record<string, unknown> = {
+      type: "release-group",
+      name: { ja: ufw.title, kana: null, romaji: groupLatin, en: null },
+      external_ids: mbGroup ? { musicbrainz: mbGroup.mbid } : null,
+      kind: releaseGroupKind(ufw.category, mbGroup),
+      artist_credit: artistCredit(existing, ufw.artist),
+      first_release_date: dates.sort()[0] ?? null,
+    };
+    data.sources = [{ ref: ufwSource, supports: supportsOf(data, ["name", "kind", "artist_credit", "first_release_date"]) }];
+    put(groupId, data);
+  }
+
+  // 音源と楽曲（盤ごとに作るが、同じ音源・楽曲は 1 つにまとめる）
+  const recordingFor = (track: UfwTrack, mbTrack: MbTrack | null, latinTitle: string | null, mbSource: string | null): string | null => {
+    const work = mbTrack?.works[0] ?? null;
+    const { base, version, label } = splitVersion(track.title, work?.title);
+    const latinBase = latinTitle ? dropLongVowels(splitVersion(latinTitle).base) : null;
+
+    // 楽曲
+    let workId = existing.findByMb("works", work?.mbid) ?? existing.findByName("works", base);
+    if (workId && !planned.has(workId) && !plan.reuse.some((r) => r.id === workId)) plan.reuse.push({ id: workId, why: `楽曲「${base}」は登録済み` });
+    if (!workId) {
+      const slug = latinBase ? slugFromLatin(latinBase) : null;
+      if (!slug) {
+        plan.warnings.push(`楽曲のスラッグを決められない（ラテン文字の題名がない）: ${base}`);
+        return null;
+      }
+      workId = `works/${slug}`;
+      if (existing.has(workId)) {
+        plan.warnings.push(`楽曲の ID が別の楽曲と重なる: ${workId}（${base}）`);
+        return null;
+      }
+      const data: Record<string, unknown> = {
+        type: "work",
+        name: { ja: base, kana: null, romaji: latinBase, en: null },
+        external_ids: work ? { musicbrainz: work.mbid } : null,
+        credits: credits(existing, track, ["lyricist", "composer"]),
+      };
+      data.sources = [{ ref: ufwSource, supports: supportsOf(data, ["name", "credits"]) }];
+      put(workId, data);
+    }
+
+    // 音源
+    let recId = existing.findByMb("recordings", mbTrack?.recording);
+    if (!recId) {
+      const candidate = `${workId.replace(/^works\//, "recordings/")}${version === "original" ? "" : `-${slugFromLatin(label ?? version) ?? version}`}`;
+      // MusicBrainz の ID がなく、同じ ID の音源が既にあれば、それを使う（同じ曲の同じ版）
+      if (existing.has(candidate)) {
+        const ext = (existing.byId.get(candidate)!.data.external_ids as { musicbrainz?: string } | undefined)?.musicbrainz;
+        if (!ext || !mbTrack) recId = candidate;
+        else {
+          plan.warnings.push(`音源の ID が MusicBrainz の別の音源と重なる: ${candidate}（${track.title}）`);
+          return null;
+        }
+      }
+      if (!recId) {
+        recId = candidate;
+        const duration = mss(track.duration);
+        const mbDuration = mssFromMs(mbTrack?.lengthMs);
+        const sing = singer(track);
+        const data: Record<string, unknown> = {
+          type: "recording",
+          name: { ja: track.title, kana: null, romaji: latinTitle ? dropLongVowels(latinTitle) : null, en: null },
+          external_ids: mbTrack ? { musicbrainz: mbTrack.recording } : null,
+          work: workId,
+          version,
+          version_label: label,
+          duration,
+          artist_credit: sing ? artistCredit(existing, sing) : null,
+          credits: credits(existing, track, ["arranger"]),
+        };
+        if (!data.artist_credit) {
+          plan.warnings.push(`歌の表記がない（音源の名義を書けない）: ${track.title}`);
+          return null;
+        }
+        const sources: Record<string, unknown>[] = [
+          { ref: ufwSource, supports: supportsOf(data, ["name", "work", "version", "version_label", "duration", "artist_credit", "credits"]) },
+        ];
+        if (mbSource && mbDuration) {
+          sources.push({ ref: mbSource, supports: ["duration"] });
+          if (duration && mbDuration !== duration)
+            data.conflicts = [
+              {
+                field: "duration",
+                values: [
+                  { value: duration, sources: [ufwSource] },
+                  { value: mbDuration, sources: [mbSource] },
+                ],
+                adopted: duration,
+                reason: "公式（信頼度 A）の表記を採る",
+              },
+            ];
+        }
+        data.sources = sources;
+        put(recId, data);
+      }
+    } else if (!planned.has(recId)) plan.reuse.push({ id: recId, why: `音源「${track.title}」は登録済み` });
+    return recId;
+  };
+
+  // 盤（版ごとに 1 つ）
+  ufw.editions.forEach((edition, i) => {
+    const catalog = catalogs[i];
+    if (!catalog) {
+      plan.warnings.push(`版「${edition.name ?? ""}」の品番が読めない`);
+      return;
+    }
+    const releaseId = existing.findByCatalog(catalog) ?? `releases/${catalog.toLowerCase()}`;
+    if (existing.has(releaseId)) {
+      plan.reuse.push({ id: releaseId, why: `盤 ${catalog} は登録済み` });
+      return;
+    }
+    const mb = mbReleases.get(catalog.toUpperCase()) ?? null;
+    if (!mb) plan.warnings.push(`MusicBrainz に盤 ${catalog} がない（JAN・長さの照合なし）`);
+    const mbSource = mb ? mbSourceOf(catalog, mb) : null;
+
+    const audio = edition.discs.filter((d) => !VIDEO_MEDIA.has(d.media.toUpperCase()));
+    const video = edition.discs.filter((d) => VIDEO_MEDIA.has(d.media.toUpperCase()));
+    const multiDisc = edition.discs.length > 1;
+    const tracks: Record<string, unknown>[] = [];
+    const chapters: Record<string, unknown>[] = [];
+    edition.discs.forEach((disc, di) => {
+      const discNo = di + 1;
+      const tracksOfDisc = disc.groups.flatMap((g) => g.tracks);
+      if (audio.includes(disc)) {
+        // 公式のディスクと MusicBrainz の媒体は、音のディスクの順で対応させる
+        const ai = audio.indexOf(disc);
+        const mbMedium = mb?.media.filter((m) => !/DVD|Blu-ray|VHS/i.test(m.format ?? ""))[ai] ?? null;
+        const latinMedium = mbLatin?.media.filter((m) => !/DVD|Blu-ray|VHS/i.test(m.format ?? ""))[ai] ?? null;
+        for (const t of tracksOfDisc) {
+          let mbTrack = mbMedium?.tracks.find((x) => x.position === t.no) ?? null;
+          if (mbTrack && !mbTrack.works.length && normTitle(mbTrack.title) !== normTitle(t.title)) mbTrack = null;
+          const latinTitle = latinMedium?.tracks.find((x) => x.position === t.no)?.title ?? null;
+          const rec = recordingFor(t, mbTrack, latinTitle, mbSource);
+          const base = multiDisc ? { disc: discNo, no: t.no } : { no: t.no };
+          tracks.push(rec ? { ...base, recording: rec } : { ...base, title: t.title });
+        }
+      } else {
+        for (const t of tracksOfDisc) {
+          const base = multiDisc ? { disc: discNo, no: t.no } : { no: t.no };
+          chapters.push({ ...base, title: t.title, ...(mss(t.duration) ? { duration: mss(t.duration) } : {}) });
+        }
+      }
+    });
+    if (video.length > 0 && audio.length > 0) plan.warnings.push(`盤 ${catalog} の映像のディスクは章として記録した（公演との対応は手で付ける）`);
+
+    const price = edition.priceExTax ?? (ufw.editions.length === 1 ? ufw.priceExTax : null);
+    const labelId = ufw.label ? existing.findByName("organizations", ufw.label) : null;
+    if (ufw.label && !labelId) plan.warnings.push(`レーベル「${ufw.label}」の組織が未登録（label を空にした）`);
+    const data: Record<string, unknown> = {
+      type: "release",
+      name: { ja: ufw.title, kana: null, romaji: groupLatin, en: null },
+      external_ids: mb ? { musicbrainz: mb.mbid } : null,
+      release_group: groupId,
+      edition: edition.name,
+      format: releaseFormat(edition.discs),
+      catalog_number: catalog,
+      jan: mb?.barcode && /^\d{8}(\d{5})?$/.test(mb.barcode) ? mb.barcode : null,
+      release_date: ufw.date,
+      price: price ? { yen: price, tax: "excluded" } : null,
+      label: labelId,
+      tracks: tracks.length ? tracks : undefined,
+      chapters: chapters.length ? chapters : undefined,
+    };
+    const sources: Record<string, unknown>[] = [
+      {
+        ref: ufwSource,
+        supports: supportsOf(data, ["name", "release_group", "edition", "format", "catalog_number", "release_date", "price", "label", "tracks", "chapters"]),
+      },
+    ];
+    if (mbSource) sources.push({ ref: mbSource, supports: supportsOf(data, ["jan", "catalog_number"]) });
+    data.sources = sources;
+    put(releaseId, data);
+  });
+
+  return plan;
+}
+
+/** 品番から MusicBrainz の作品と盤を引く。作品の一覧はキャッシュされたものを使う */
+export async function mbForCatalogs(
+  groups: MbReleaseGroup[],
+  catalogs: string[],
+  options: FetchOptions = {},
+): Promise<{ group: MbReleaseGroup | null; releases: Map<string, MbReleaseDetail>; latin: MbReleaseDetail | null }> {
+  const wanted = new Set(catalogs.map((c) => c.toUpperCase()));
+  for (const g of groups) {
+    const rels = await releaseGroupReleases(g.mbid, options);
+    const hit = rels.filter((r) => r.catalogNumbers.some((c) => wanted.has(c.toUpperCase())));
+    if (hit.length === 0) continue;
+    const releases = new Map<string, MbReleaseDetail>();
+    let latin: MbReleaseDetail | null = null;
+    // 疑似盤は元の盤と同じ品番を持つことがあるので、状態で分ける
+    for (const r of [...hit, ...rels.filter((x) => !hit.includes(x))]) {
+      if (!hit.includes(r) && latin) break;
+      const detail = await mbReleaseDetail(r.mbid, options);
+      if (detail.status === "Pseudo-Release") {
+        latin ??= detail;
+        continue;
+      }
+      for (const c of r.catalogNumbers) if (wanted.has(c.toUpperCase()) && !releases.has(c.toUpperCase())) releases.set(c.toUpperCase(), detail);
+    }
+    return { group: g, releases, latin };
+  }
+  return { group: null, releases: new Map(), latin: null };
+}

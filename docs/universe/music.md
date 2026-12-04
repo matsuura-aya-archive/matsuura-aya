@@ -6,12 +6,12 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。`pnpm ay
 - 公式のリリースは、品番で MusicBrainz の盤に結び、その作品の行に並べる
 - Wikipedia の記事「松浦亜弥」の作品の節（[取得した版](https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E6%B5%A6%E4%BA%9C%E5%BC%A5&oldid=111923750)。信頼度 C）は品番がないので、日付と題名で結ぶ。漏れを探すためだけに使い、Wikipedia にしかないものは出典を探してから登録する
 - 取得日: 2026-12-04
-- 件数: 102（公式 75、MusicBrainz 39、Wikidata 33、Wikipedia 83、MusicBrainz と Wikidata の両方 30）。登録済み 1
+- 件数: 102（公式 75、MusicBrainz 39、Wikidata 33、Wikipedia 83、MusicBrainz と Wikidata の両方 30）。登録済み 2
 
 | 題名 | 種類 | 発売日（公式） | 初出（MusicBrainz） | 初出（Wikidata） | 公式 | MusicBrainz | Wikidata | Wikipedia | 登録 | 注記 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | ドッキドキ! LOVEメール | Single | 2001-04-11 | 2001-04-11 | 2001-04-11 | [EPCE-5096](https://up-front-works.jp/release/2723/) | [4c6076bd](https://musicbrainz.org/release-group/4c6076bd-7174-369e-a7e6-deb5e78c5c71) | [Q3033830](https://www.wikidata.org/wiki/Q3033830) | シングル | `release-groups/dokki-doki-love-mail` |  |
-| トロピカ～ル恋して～る | Single | 2001-06-13 | 2001-06-13 | 2001-06-13 | [EPCE-5105](https://up-front-works.jp/release/2724/) | [a75fc9bd](https://musicbrainz.org/release-group/a75fc9bd-b7d9-3be5-b7b4-4bc069e15cb2) | [Q3052453](https://www.wikidata.org/wiki/Q3052453) | シングル |  |  |
+| トロピカ～ル恋して～る | Single | 2001-06-13 | 2001-06-13 | 2001-06-13 | [EPCE-5105](https://up-front-works.jp/release/2724/) | [a75fc9bd](https://musicbrainz.org/release-group/a75fc9bd-b7d9-3be5-b7b4-4bc069e15cb2) | [Q3052453](https://www.wikidata.org/wiki/Q3052453) | シングル | `release-groups/tropical-koishiteru` |  |
 | LOVE涙色 | Single | 2001-09-05 | 2001-09-05 | 2001-09-05 | [EPCE-5117](https://up-front-works.jp/release/2725/) | [49642816](https://musicbrainz.org/release-group/49642816-3dba-3437-a025-ce3b2ec32fba) | [Q3053018](https://www.wikidata.org/wiki/Q3053018) | シングル |  |  |
 | 100回のKISS | Single | 2001-11-28 | 2001-11-28 | 2001-11-28 | [EPCE-5128](https://up-front-works.jp/release/2726/) | [cfa2522b](https://musicbrainz.org/release-group/cfa2522b-2919-382a-875b-b393de076f3b) | [Q2806653](https://www.wikidata.org/wiki/Q2806653) | シングル |  |  |
 | Pocky Special Unit CD / Pretz Special Unit CD | EP + Audio drama |  | 2002 |  |  | [dbb99fb0](https://musicbrainz.org/release-group/dbb99fb0-4c08-4aa1-ad16-f633b2b3ba4a) |  |  |  |  |
