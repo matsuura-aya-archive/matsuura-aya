@@ -14,6 +14,7 @@ affiliations:
 sources:
   - { ref: sources/helloproject-matsuuraaya-20010517, supports: [name, birth_date, birthplace, periods, "affiliations[organizations/zetima]", body] }
   - { ref: sources/daily-sports-0010560534, supports: ["affiliations[organizations/up-front-create]", body] }
+  - { ref: sources/up-front-create-news-7606, supports: ["affiliations[organizations/up-front-create]"] }
   - { ref: sources/natalie-music-96464, supports: [body] }
   - { ref: sources/musicbrainz-artist-matsuura-aya, supports: [name, birth_date] }
 conflicts:
