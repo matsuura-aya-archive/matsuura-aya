@@ -1,0 +1,15 @@
+---
+id: release-groups/t-w-o
+type: release-group
+name: { ja: T・W・O, kana: null, romaji: T.W.O, en: null }
+external_ids: { musicbrainz: 696214e9-0599-364e-858b-2d28f43a63e4 }
+kind: album
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+first_release_date: 2003-01-29
+sources:
+  - { ref: sources/up-front-works-epce-5195, supports: [ name, kind, artist_credit, first_release_date ] }
+updated: 2026-12-04
+---

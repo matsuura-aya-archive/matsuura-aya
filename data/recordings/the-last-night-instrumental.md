@@ -1,0 +1,20 @@
+---
+id: recordings/the-last-night-instrumental
+type: recording
+name: { ja: THE LAST NIGHT(Instrumental), kana: null, romaji: THE LAST NIGHT(Instrumental), en: null }
+external_ids: { musicbrainz: 24018ee0-011d-4688-a2ee-bf11bd78b4bf }
+work: works/the-last-night
+version: instrumental
+version_label: Instrumental
+duration: "5:11"
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+credits:
+  - { role: arranger, as: 鈴木俊介/ｽﾄﾘﾝｸﾞｽｱﾚﾝｼﾞ:村山達哉 }
+sources:
+  - { ref: sources/up-front-works-epce-5239, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
+  - { ref: sources/musicbrainz-release-epce-5239, supports: [ duration ] }
+updated: 2026-12-04
+---

@@ -1,0 +1,27 @@
+---
+id: recordings/ki-ga-tsukeba-anata-instrumental
+type: recording
+name: { ja: 気がつけば あなた(Instrumental), kana: null, romaji: Ki ga Tsukeba Anata (Instrumental), en: null }
+external_ids: { musicbrainz: 6ded1dd5-d7ce-4476-b062-2056bc7dda82 }
+work: works/ki-ga-tsukeba-anata
+version: instrumental
+version_label: Instrumental
+duration: "4:31"
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+credits:
+  - { role: arranger, as: 鈴木Daichi秀行/名越由貴夫 }
+conflicts:
+  - field: duration
+    values:
+      - { value: "4:31", sources: [ sources/up-front-works-epce-5376 ] }
+      - { value: "4:29", sources: [ sources/musicbrainz-release-epce-5376 ] }
+    adopted: "4:31"
+    reason: 公式（信頼度 A）の表記を採る
+sources:
+  - { ref: sources/up-front-works-epce-5376, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
+  - { ref: sources/musicbrainz-release-epce-5376, supports: [ duration ] }
+updated: 2026-12-04
+---

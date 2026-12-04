@@ -1,0 +1,27 @@
+---
+id: recordings/hyacinth
+type: recording
+name: { ja: 風信子, kana: null, romaji: Hyacinth, en: null }
+external_ids: { musicbrainz: c0a1a4e7-f830-49fc-beb2-dc3feb6e7f5b }
+work: works/hyacinth
+version: original
+version_label: null
+duration: "4:41"
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+credits:
+  - { role: arranger, ref: people/kojima-hisamasa, as: 小島久政 }
+conflicts:
+  - field: duration
+    values:
+      - { value: "4:41", sources: [ sources/up-front-works-epce-5278 ] }
+      - { value: "4:44", sources: [ sources/musicbrainz-release-epce-5278 ] }
+    adopted: "4:41"
+    reason: 公式（信頼度 A）の表記を採る
+sources:
+  - { ref: sources/up-front-works-epce-5278, supports: [ name, work, version, duration, artist_credit, credits ] }
+  - { ref: sources/musicbrainz-release-epce-5278, supports: [ duration ] }
+updated: 2026-12-04
+---

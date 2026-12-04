@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 渡部チェル }
+  - { role: arranger, ref: people/watanabe-cher, as: 渡部チェル }
 sources:
   - { ref: sources/up-front-works-epce-5105, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5105, supports: [ duration ] }

@@ -89,6 +89,8 @@ export interface UfwDetail {
   category: string;
   date: string | null;
   label: string | null;
+  /** ページ上部に書かれた品番 */
+  headCatalogs: string[];
   /** 税抜価格（版が 1 つのページの見出しにある値） */
   priceExTax: number | null;
   editions: { name: string | null; priceExTax: number | null; discs: UfwDisc[] }[];
@@ -137,6 +139,7 @@ export function parseDetailPage(html: string, url: string): UfwDetail {
     date: ufwDate(head(/<dt>発売日:<\/dt>\s*<dd>([\s\S]*?)<\/dd>/) ?? ""),
     label: head(/<dt>レーベル:\s*<\/dt>\s*<dd>([\s\S]*?)<\/dd>/),
     priceExTax: exTax(text(/ReleaseHead__mainDetails[\s\S]*?<\/section>/.exec(html)?.[0] ?? "")),
+    headCatalogs: [...text(/ReleaseHead__mainDetails[\s\S]*?<\/section>/.exec(html)?.[0] ?? "").matchAll(/\b[A-Z]{2,5}-\d{3,6}[A-Z]?\b/g)].map((m) => m[0]),
     editions: [],
   };
 

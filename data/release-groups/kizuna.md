@@ -1,0 +1,15 @@
+---
+id: release-groups/kizuna
+type: release-group
+name: { ja: きずな, kana: null, romaji: Kizuna, en: null }
+external_ids: { musicbrainz: 7c2887f9-5855-398c-8378-caa62c17c09d }
+kind: single
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+first_release_date: 2008-05-21
+sources:
+  - { ref: sources/up-front-works-epce-5558, supports: [ name, kind, artist_credit, first_release_date ] }
+updated: 2026-12-04
+---

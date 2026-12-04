@@ -1,0 +1,15 @@
+---
+id: release-groups/first-kiss
+type: release-group
+name: { ja: ファースト KISS, kana: null, romaji: First Kiss, en: null }
+external_ids: { musicbrainz: 76975b56-b5ab-339a-ae07-055e15edaeba }
+kind: album
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+first_release_date: 2002-01-01
+sources:
+  - { ref: sources/up-front-works-epce-5136, supports: [ name, kind, artist_credit, first_release_date ] }
+updated: 2026-12-04
+---

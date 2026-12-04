@@ -1,0 +1,15 @@
+---
+id: release-groups/chocolate-damashii
+type: release-group
+name: { ja: チョコレート魂, kana: null, romaji: Chocolate Damashii, en: null }
+external_ids: { musicbrainz: 9cb4e20c-1cf1-37dc-aab2-8b0207f98f36 }
+kind: single
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+first_release_date: 2009-02-11
+sources:
+  - { ref: sources/up-front-works-epce-5617, supports: [ name, kind, artist_credit, first_release_date ] }
+updated: 2026-12-04
+---

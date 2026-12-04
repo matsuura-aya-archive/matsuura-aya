@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 渡部チェル }
+  - { role: arranger, ref: people/watanabe-cher, as: 渡部チェル }
 conflicts:
   - field: duration
     values:

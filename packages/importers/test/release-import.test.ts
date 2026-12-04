@@ -3,6 +3,9 @@ import { parseEntityText, validateDataset, type EntityFile } from "@aya/schema";
 import {
   Existing,
   dropLongVowels,
+  latinOf,
+  romajiFromSortName,
+  romajiOfArtist,
   entityToMarkdown,
   mss,
   mssFromMs,
@@ -21,6 +24,22 @@ describe("名前と値の変換", () => {
     expect(slugFromLatin("Onna no Yuujou Mondai")).toBe("onna-no-yujo-mondai");
     expect(slugFromLatin("Ren'ai")).toBe("renai");
     expect(slugFromLatin("♡")).toBeNull();
+  });
+  it("ラテン文字の題名と、人物の並び名からのローマ字", () => {
+    expect(latinOf("THE LAST NIGHT")).toBe("THE LAST NIGHT");
+    expect(latinOf("ＴＨＥ")).toBe("THE");
+    expect(latinOf("草原の人")).toBeNull();
+    expect(romajiFromSortName("Watanabe, Cher")).toBe("Watanabe Cher");
+    expect(romajiFromSortName("Kouno, Shin")).toBe("Kono Shin");
+    expect(romajiFromSortName("Kubota, Yōji")).toBe("Kubota Yoji");
+    expect(romajiOfArtist("Jesse Harris", "Harris, Jesse")).toBe("Jesse Harris");
+    expect(slugFromLatin("Click you Link me")).toBe("click-you-link-me");
+    expect(slugFromLatin("Suna wo Kamu You ni... Namida")).toBe("suna-wo-kamu-yo-ni-namida");
+    expect(slugFromLatin("Aya Matsuura 10TH ANNIVERSARY BEST")).toBe("aya-matsuura-10th-anniversary-best");
+  });
+  it("〜Instrumental〜 の形も版として切り、〜副題〜は切らない", () => {
+    expect(splitVersion("風信子〜Instrumental〜")).toEqual({ base: "風信子", version: "instrumental", label: "Instrumental" });
+    expect(splitVersion("YOUR SONG 〜青春宣誓〜").version).toBe("original");
   });
   it("長さを m:ss にする", () => {
     expect(mss("04:38")).toBe("4:38");
@@ -69,6 +88,7 @@ const ufw: UfwDetail = {
   date: "2001-06-13",
   label: "zetima",
   priceExTax: 971,
+  headCatalogs: ["EPCE-5105"],
   editions: [
     {
       name: null,
@@ -92,7 +112,15 @@ const ufw: UfwDetail = {
     },
   ],
 };
-const mbTrack = (position: number, title: string, lengthMs: number, rec: string, work: string) => ({ position, title, lengthMs, recording: rec, works: [{ mbid: work, title }] });
+const arranger = { role: "arranger", mbid: "00000000-0000-0000-0000-000000000009", name: "編曲者", sortName: "Henkyoku, Sha", type: "Person" };
+const mbTrack = (position: number, title: string, lengthMs: number, rec: string, work: string) => ({
+  position,
+  title,
+  lengthMs,
+  recording: rec,
+  works: [{ mbid: work, title }],
+  artists: [arranger],
+});
 const mbRelease: MbReleaseDetail = {
   mbid: "00000000-0000-0000-0000-000000000002",
   title: "曲A～",
@@ -128,6 +156,7 @@ describe("公式の 1 件からの取り込み", () => {
   it("既存の楽曲を名前で見つけて参照し、ないものだけ作る", () => {
     expect(plan.reuse.map((r) => r.id)).toEqual(["works/kyoku-a"]);
     expect(Object.keys(byId).sort()).toEqual([
+      "people/henkyoku-sha",
       "recordings/kyoku-a",
       "recordings/kyoku-a-instrumental",
       "recordings/yugure",
@@ -155,10 +184,10 @@ describe("公式の 1 件からの取り込み", () => {
     });
   });
 
-  it("長さが食い違えば公式を採り、両方を残す。人物が未登録なら ref を空にする", () => {
+  it("長さが食い違えば公式を採り、両方を残す。未登録の人物は MusicBrainz から作って結ぶ（D-028）", () => {
     const rec = byId["recordings/kyoku-a"]!;
-    expect(rec).toMatchObject({ duration: "4:38", version: "original", credits: [{ role: "arranger", as: "編曲者" }] });
-    expect((rec.credits as Record<string, unknown>[])[0]).not.toHaveProperty("ref");
+    expect(rec).toMatchObject({ duration: "4:38", version: "original", credits: [{ role: "arranger", ref: "people/henkyoku-sha", as: "編曲者" }] });
+    expect(byId["people/henkyoku-sha"]).toMatchObject({ name: { ja: "編曲者", romaji: "Henkyoku Sha" }, external_ids: { musicbrainz: arranger.mbid } });
     expect(rec.conflicts).toEqual([
       {
         field: "duration",
@@ -183,5 +212,39 @@ describe("公式の 1 件からの取り込み", () => {
     });
     const errors = validateDataset([...existingData, ...files]).issues.filter((i) => i.level === "error");
     expect(errors).toEqual([]);
+  });
+});
+
+describe("別の録音と、ローマ字のない作品", () => {
+  it("同じ曲の MusicBrainz の別の音源は「曲＋作品」の ID で other にし、ローマ字がなければ品番を ID にする（D-026・D-027）", () => {
+    const existing = new Existing([
+      ...existingData,
+      file("recordings/kyoku-a", {
+        type: "recording",
+        name: { ja: "曲A〜" },
+        external_ids: { musicbrainz: "00000000-0000-0000-0000-0000000000aa" },
+        work: "works/kyoku-a",
+        version: "original",
+        artist_credit: { text: "松浦亜弥", parts: [{ ref: "people/matsuura-aya", as: "松浦亜弥" }] },
+        sources: [{ ref: "sources/x", supports: ["name", "work", "version", "artist_credit"] }],
+        updated: "2026-12-04",
+      }),
+    ]);
+    const album: UfwDetail = {
+      ...ufw,
+      title: "アルバム",
+      category: "CDアルバム",
+      headCatalogs: [],
+      editions: [{ name: null, priceExTax: null, discs: [{ media: "CD", catalog: "EPCE-5440", groups: [{ heading: "収録内容", tracks: [{ no: 1, title: "曲A〜", duration: "03:00", credits }, { no: 2, title: "新しい曲", duration: "03:00", credits }] }] }] }],
+    };
+    const mb: MbReleaseDetail = { ...mbRelease, media: [{ position: 1, format: "CD", tracks: [mbTrack(1, "曲A〜", 180000, "00000000-0000-0000-0000-0000000000bb", "00000000-0000-0000-0000-000000000007")] }] };
+    const plan = planRelease({ ufw: album, mbGroup: null, mbReleases: new Map([["EPCE-5440", mb]]), mbLatin: null, existing, today: "2026-12-04" });
+    const byId = Object.fromEntries(plan.create.map((c) => [c.id, c.data]));
+    expect(byId["release-groups/epce-5440"]).toMatchObject({ name: { ja: "アルバム", romaji: null }, kind: "album" });
+    expect(byId["recordings/kyoku-a-epce-5440"]).toMatchObject({ version: "other", version_label: null, work: "works/kyoku-a" });
+    const srcs = byId["recordings/kyoku-a-epce-5440"]!.sources as { ref: string; supports: string[] }[];
+    expect(srcs.find((x) => x.ref.startsWith("sources/musicbrainz"))!.supports).toContain("version");
+    expect(srcs.find((x) => x.ref.startsWith("sources/up-front"))!.supports).not.toContain("version");
+    expect(byId["works/epce-5440-2"]).toMatchObject({ name: { ja: "新しい曲" } });
   });
 });

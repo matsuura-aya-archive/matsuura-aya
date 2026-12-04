@@ -1,0 +1,27 @@
+---
+id: recordings/watarasebashi
+type: recording
+name: { ja: 渡良瀬橋, kana: null, romaji: Watarasebashi, en: null }
+external_ids: { musicbrainz: 05ee9c3a-0d71-48bb-a6a8-a8d1c4395215 }
+work: works/watarasebashi
+version: original
+version_label: null
+duration: "4:14"
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+credits:
+  - { role: arranger, as: 馬飼野康二 }
+conflicts:
+  - field: duration
+    values:
+      - { value: "4:14", sources: [ sources/up-front-works-epce-5332 ] }
+      - { value: "4:17", sources: [ sources/musicbrainz-release-epce-5332 ] }
+    adopted: "4:14"
+    reason: 公式（信頼度 A）の表記を採る
+sources:
+  - { ref: sources/up-front-works-epce-5332, supports: [ name, work, version, duration, artist_credit, credits ] }
+  - { ref: sources/musicbrainz-release-epce-5332, supports: [ duration ] }
+updated: 2026-12-04
+---

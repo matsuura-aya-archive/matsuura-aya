@@ -1,0 +1,15 @@
+---
+id: release-groups/ne-e
+type: release-group
+name: { ja: ね〜え？, kana: null, romaji: Ne~e?, en: null }
+external_ids: { musicbrainz: 321d0f15-26db-3f38-8bce-0f879c2db2a5 }
+kind: single
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+first_release_date: 2003-03-12
+sources:
+  - { ref: sources/up-front-works-epce-5203, supports: [ name, kind, artist_credit, first_release_date ] }
+updated: 2026-12-04
+---

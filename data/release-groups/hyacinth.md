@@ -1,0 +1,15 @@
+---
+id: release-groups/hyacinth
+type: release-group
+name: { ja: 風信子, kana: null, romaji: Hyacinth, en: null }
+external_ids: { musicbrainz: b40d9885-b35e-3857-8607-7e73cedd8155 }
+kind: single
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+first_release_date: 2004-03-10
+sources:
+  - { ref: sources/up-front-works-epce-5278, supports: [ name, kind, artist_credit, first_release_date ] }
+updated: 2026-12-04
+---

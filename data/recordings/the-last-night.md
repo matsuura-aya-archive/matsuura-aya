@@ -1,0 +1,27 @@
+---
+id: recordings/the-last-night
+type: recording
+name: { ja: THE LAST NIGHT, kana: null, romaji: THE LAST NIGHT, en: null }
+external_ids: { musicbrainz: 7d269fff-119b-4cb7-b201-a517dd9bebce }
+work: works/the-last-night
+version: original
+version_label: null
+duration: "5:11"
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+credits:
+  - { role: arranger, as: 鈴木俊介/ｽﾄﾘﾝｸﾞｽｱﾚﾝｼﾞ:村山達哉 }
+conflicts:
+  - field: duration
+    values:
+      - { value: "5:11", sources: [ sources/up-front-works-epce-5239 ] }
+      - { value: "5:15", sources: [ sources/musicbrainz-release-epce-5239 ] }
+    adopted: "5:11"
+    reason: 公式（信頼度 A）の表記を採る
+sources:
+  - { ref: sources/up-front-works-epce-5239, supports: [ name, work, version, duration, artist_credit, credits ] }
+  - { ref: sources/musicbrainz-release-epce-5239, supports: [ duration ] }
+updated: 2026-12-04
+---

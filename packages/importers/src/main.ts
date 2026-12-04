@@ -33,6 +33,9 @@ const USAGE = `使い方: pnpm aya-import <コマンド> [--refresh]
 
   universe-music   公式・MusicBrainz・Wikidata・Wikipedia から松浦の作品の全件の一覧を作り、docs/universe/music.md に書く
 
+  release-all [--dry-run] [--only <題名の一部|品番>]
+                   公式の松浦のリリースをすべて（または --only で絞って）発売日の順に取り込む
+
   upfront-details  公式の松浦のリリースの個別のページをすべて取り（非公開領域のキャッシュに置く）、
                    読めたディスク・曲数と、読めなかったページを表示する。--json で読んだ内容を出す
 
@@ -106,7 +109,7 @@ async function importRelease(arg: string | undefined, refresh: boolean, dryRun: 
     return 2;
   }
   const ufw = await upfrontDetail(url, { refresh });
-  const catalogs = ufw.editions.flatMap((e) => e.discs.map((d) => d.catalog));
+  const catalogs = [...ufw.editions.flatMap((e) => e.discs.map((d) => d.catalog)), ...ufw.headCatalogs];
   const groups = await artistReleaseGroups(MATSUURA_MBID, { refresh });
   const mb = await mbForCatalogs(groups, catalogs, { refresh });
   const { entities } = loadDataset(root);
@@ -135,9 +138,51 @@ async function importRelease(arg: string | undefined, refresh: boolean, dryRun: 
   return 0;
 }
 
+/** 公式の松浦のリリースをすべて、発売日の順に計画する。--dry-run なら書かずに、作るもの・止まったもの・注意を数える */
+async function importAll(refresh: boolean, dryRun: boolean, filter: string | undefined): Promise<number> {
+  const list = (await upfrontReleases("松浦亜弥", 2000, 2100, { refresh }))
+    .filter((r) => !filter || r.title.includes(filter) || r.catalogNos.includes(filter))
+    .sort((a, b) => (a.date ?? "").localeCompare(b.date ?? "") || a.id - b.id);
+  const groups = await artistReleaseGroups(MATSUURA_MBID, { refresh });
+  const { entities } = loadDataset(root);
+  const existing = new Existing(entities);
+  const created: { id: string; data: Record<string, unknown> }[] = [];
+  const failed: string[] = [];
+  const warnings: string[] = [];
+  for (const r of list) {
+    try {
+      const ufw = await upfrontDetail(r.url, { refresh });
+      const catalogs = [...ufw.editions.flatMap((e) => e.discs.map((d) => d.catalog)), ...ufw.headCatalogs, ...r.catalogNos];
+      const mb = await mbForCatalogs(groups, catalogs, { refresh });
+      const plan = planRelease({ ufw, mbGroup: mb.group, mbReleases: mb.releases, mbLatin: mb.latin, existing, today: today(), listCatalogs: r.catalogNos });
+      created.push(...plan.create);
+      for (const w of plan.warnings) warnings.push(`${r.title}（${r.catalogNos[0] ?? r.id}）: ${w}`);
+      console.log(`${r.date} ${r.title}: 作る ${plan.create.length}、参照 ${plan.reuse.length}、注意 ${plan.warnings.length}`);
+    } catch (e) {
+      failed.push(`${r.date} ${r.title}（${r.catalogNos[0] ?? r.id}）: ${(e as Error).message}`);
+    }
+  }
+  const byDir = new Map<string, number>();
+  for (const c of created) byDir.set(c.id.split("/")[0]!, (byDir.get(c.id.split("/")[0]!) ?? 0) + 1);
+  console.log(`\n作る: ${[...byDir].map(([d, n]) => `${d} ${n}`).join("、")}`);
+  for (const f of failed) console.log(`止まった: ${f}`);
+  for (const w of warnings) console.log(`注意: ${w}`);
+  console.log(`止まった ${failed.length} 件、注意 ${warnings.length} 件`);
+  if (dryRun) return 0;
+  const errors = validateDataset([...entities, ...created.map((c) => ({ file: `data/${c.id}.md`, data: c.data }))]).issues.filter((i) => i.level === "error");
+  if (errors.length > 0) {
+    for (const e of errors.slice(0, 50)) console.error(`誤り: ${e.file}: ${e.message}`);
+    console.error(`誤り ${errors.length} 件。検査に通らないので、書かなかった`);
+    return 1;
+  }
+  for (const c of created) writeEntity(root, c.id, c.data);
+  console.log(`${created.length} 件を書いた`);
+  return 0;
+}
+
 const { values, positionals } = parseArgs({
   allowPositionals: true,
-  options: { refresh: { type: "boolean" }, json: { type: "boolean" }, "dry-run": { type: "boolean" }, help: { type: "boolean" } },
+  options: { refresh: { type: "boolean" }, json: { type: "boolean" }, "dry-run": { type: "boolean" }, only: { type: "string" }, help: { type: "boolean" } },
 });
 const [cmd] = positionals;
 if (values.help || !cmd) {
@@ -150,6 +195,9 @@ switch (cmd) {
     break;
   case "release":
     process.exitCode = await importRelease(positionals[1], values.refresh ?? false, values["dry-run"] ?? false);
+    break;
+  case "release-all":
+    process.exitCode = await importAll(values.refresh ?? false, values["dry-run"] ?? false, values.only);
     break;
   case "upfront-details":
     // process.exit は標準出力の書き出しを待たないので使わない

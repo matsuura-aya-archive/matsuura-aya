@@ -1,0 +1,27 @@
+---
+id: recordings/koishite-gomen-ne
+type: recording
+name: { ja: 恋してごめんね, kana: null, romaji: Koishite Gomen ne, en: null }
+external_ids: { musicbrainz: e801d56e-a988-4ebf-890d-c4b3d5d67fad }
+work: works/koishite-gomen-ne
+version: original
+version_label: null
+duration: "5:15"
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+credits:
+  - { role: arranger, ref: people/kono-shin, as: 河野伸 }
+conflicts:
+  - field: duration
+    values:
+      - { value: "5:15", sources: [ sources/up-front-works-epce-5259 ] }
+      - { value: "5:18", sources: [ sources/musicbrainz-release-epce-5259 ] }
+    adopted: "5:15"
+    reason: 公式（信頼度 A）の表記を採る
+sources:
+  - { ref: sources/up-front-works-epce-5259, supports: [ name, work, version, duration, artist_credit, credits ] }
+  - { ref: sources/musicbrainz-release-epce-5259, supports: [ duration ] }
+updated: 2026-12-04
+---

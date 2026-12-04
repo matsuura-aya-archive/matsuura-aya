@@ -1,0 +1,27 @@
+---
+id: recordings/ima-wa-let-it-be
+type: recording
+name: { ja: 今はレットイットビー, kana: null, romaji: Ima wa Let it Be, en: null }
+external_ids: { musicbrainz: 8130c246-31ef-49b0-8bf9-4fe6b0cc939a }
+work: works/ima-wa-let-it-be
+version: original
+version_label: null
+duration: "4:51"
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+credits:
+  - { role: arranger, as: BULGE/柳沢英樹 }
+conflicts:
+  - field: duration
+    values:
+      - { value: "4:51", sources: [ sources/up-front-works-epce-5501 ] }
+      - { value: "4:54", sources: [ sources/musicbrainz-release-epce-5501 ] }
+    adopted: "4:51"
+    reason: 公式（信頼度 A）の表記を採る
+sources:
+  - { ref: sources/up-front-works-epce-5501, supports: [ name, work, version, duration, artist_credit, credits ] }
+  - { ref: sources/musicbrainz-release-epce-5501, supports: [ duration ] }
+updated: 2026-12-04
+---

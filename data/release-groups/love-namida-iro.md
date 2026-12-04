@@ -1,0 +1,15 @@
+---
+id: release-groups/love-namida-iro
+type: release-group
+name: { ja: LOVE涙色, kana: null, romaji: LOVE Namida Iro, en: null }
+external_ids: { musicbrainz: 49642816-3dba-3437-a025-ce3b2ec32fba }
+kind: single
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+first_release_date: 2001-09-05
+sources:
+  - { ref: sources/up-front-works-epce-5117, supports: [ name, kind, artist_credit, first_release_date ] }
+updated: 2026-12-04
+---

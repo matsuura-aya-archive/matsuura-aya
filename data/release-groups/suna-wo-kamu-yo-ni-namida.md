@@ -1,0 +1,15 @@
+---
+id: release-groups/suna-wo-kamu-yo-ni-namida
+type: release-group
+name: { ja: 砂を噛むように…NAMIDA, kana: null, romaji: Suna wo Kamu Yo ni... Namida, en: null }
+external_ids: { musicbrainz: 3fc33f5c-8693-399b-bffa-5d355f6cd629 }
+kind: single
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+first_release_date: 2006-02-01
+sources:
+  - { ref: sources/up-front-works-epce-5385, supports: [ name, kind, artist_credit, first_release_date ] }
+updated: 2026-12-04
+---
