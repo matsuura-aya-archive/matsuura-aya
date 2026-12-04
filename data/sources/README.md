@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-239 件。[データの一覧に戻る](../README.md)
+246 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -28,6 +28,7 @@
 | [放送文化基金賞 受賞一覧 The HBF Prize Awards 1975—2009](hbf-awards-1975-2009.md) | 2009-06 | A |
 | [音楽ナタリー: 松浦亜弥がブログ開始「ライブツアーは2～3年お休み」](natalie-music-20427.md) | 2009-08-26 | B |
 | [ORICON NEWS: 松浦亜弥が初めてブログ開設、ツアーリハーサルの様子公開](oricon-news-68583.md) | 2009-08-26 | B |
+| [神戸新聞NEXT: 新兵庫人 第6部 音魂を伝える（1-1）スターの肖像](kobe-np-hyogo-jin2-0005550959.md) | 2009-09-06 | B |
 | [音楽ナタリー: 松浦亜弥バレンタイン＆ホワイトデーのスペシャルライブ](natalie-music-26000.md) | 2010-01-06 | B |
 | [音楽ナタリー: 松浦亜弥、ヤクルト×ドラゴンズ戦で国家独唱＆始球式](natalie-music-29182.md) | 2010-03-17 | B |
 | [ORICON NEWS: ジャンルと世代を超え「日本を元気に」! 実力派歌手6名が豪華新ユニット結成](oricon-news-80628.md) | 2010-10-04 | B |
@@ -87,6 +88,8 @@
 | [松浦亜弥×藤本美貴　新ユニット『GAM(ギャム)』　結成](helloproject-newslist-gam-0606152600.md) |  | A |
 | [ニッポン放送podcast「松浦亜弥のオールナイトニッポン　水深25時」スタート!](helloproject-newslist-matsuura-0609292035.md) |  | A |
 | [WOWOW「コラボ☆ラボ」に松浦亜弥がレギュラー出演決定！](helloproject-newslist-matsuura-0804011330.md) |  | A |
+| [安倍総理の動き: 薬物乱用防止キャンペーン](kantei-abephoto-20070615-yakubutu.md) |  | A |
+| [小泉総理の動き: 薬物乱用防止キャンペーン](kantei-koizumiphoto-20060616-yakubutu.md) |  | A |
 | [MusicBrainz: DEF.DIVA](musicbrainz-artist-def-diva.md) |  | B |
 | [MusicBrainz: GAM](musicbrainz-artist-gam.md) |  | B |
 | [MusicBrainz: ごまっとう](musicbrainz-artist-gomattou.md) |  | B |
@@ -159,6 +162,10 @@
 | [WEBザテレビジョン: 第56回NHK紅白歌合戦](thetv-kouhaku-56.md) |  | B |
 | [WEBザテレビジョン: 第57回NHK紅白歌合戦](thetv-kouhaku-57.md) |  | B |
 | [松浦亜弥 プロフィール \| アップフロントクリエイト](up-front-create-aya-matsuura-profile.md) |  | A |
+| [ディスコグラフィー｜松浦亜弥｜アップフロントクリエイト](up-front-create-matuura-discography-20131005.md) |  | A |
+| [アップフロントクリエイト（トップ）](up-front-create-top-20130921.md) |  | A |
+| [UP-FRONT PROMOTION -アップフロントプロモーション-（トップ）](up-front-promotion-top-20130928.md) |  | A |
+| [UP-FRONT PROMOTION -アップフロントプロモーション-（トップ）](up-front-promotion-top-20131027.md) |  | A |
 | [UP-FRONT WORKS: FOLK SONGS 2（DCH-14037）](up-front-works-dch-14037.md) |  | A |
 | [UP-FRONT WORKS: 松浦亜弥 ファーストコンサートツアー2002 春 “ファーストデート”2002.6.02 at 東京国際フォーラム（EPBE-5039）](up-front-works-epbe-5039.md) |  | A |
 | [UP-FRONT WORKS: 松浦シングルMクリップス①（EPBE-5044）](up-front-works-epbe-5044.md) |  | A |
