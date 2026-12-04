@@ -1,0 +1,37 @@
+# main への PR を経由しない変更を見つけて知らせる（docs/PLAN.md §10.5）
+name: guard-main
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  issues: write
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.AYA_DISCORD_WEBHOOK }}
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const direct = [];
+            for (const c of context.payload.commits ?? []) {
+              const prs = (await github.rest.repos.listPullRequestsAssociatedWithCommit({ owner, repo, commit_sha: c.id })).data;
+              if (!prs.some((p) => p.merged_at)) direct.push(c);
+            }
+            if (direct.length === 0) return;
+            const list = direct.map((c) => `- ${c.id.slice(0, 7)} ${c.message.split("\n")[0]}（${c.author?.name ?? "?"}）`).join("\n");
+            const issue = await github.rest.issues.create({
+              owner, repo,
+              title: "main に PR を経由しない変更があった",
+              body: `次のコミットが PR を経由せずに main に入った。内容を確認する。\n\n${list}`,
+            });
+            if (process.env.DISCORD_WEBHOOK) {
+              await fetch(process.env.DISCORD_WEBHOOK, {
+                method: "POST",
+                headers: { "content-type": "application/json" },
+                body: JSON.stringify({ content: `matsuura-aya: main に PR を経由しない変更があった ${issue.data.html_url}` }),
+              });
+            }

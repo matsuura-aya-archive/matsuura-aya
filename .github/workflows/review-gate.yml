@@ -1,0 +1,93 @@
+# レビュー判定（docs/adr/0006）
+#
+# - 判定のコードは、マージ先（main）のものを使う。PR の側のコードは実行しない。PR からはデータのファイルを読むだけ
+# - 「自動」ならチェックを通す。「要確認」なら、ユーザー（リポジトリ変数 AYA_REVIEWER）が今のコミットを承認するまで失敗にする
+# - 判定の理由を PR にコメントし、PR の本文に Review: auto / human を書く（マージのコミットに残る）
+name: review-gate
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+  pull_request_review:
+    types: [submitted, dismissed]
+permissions:
+  contents: read
+  pull-requests: write
+concurrency:
+  group: review-gate-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 判定のコード（main）
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.ref }}
+          path: base
+      - name: PR のデータ（実行しない）
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          path: pr
+          fetch-depth: 0
+          persist-credentials: false
+      - name: マージ先を PR の側に取り込む
+        run: git -C pr fetch --no-tags "${{ github.server_url }}/${{ github.repository }}" "${{ github.event.pull_request.base.ref }}:refs/aya/base"
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: base/package.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+      - run: pnpm install --frozen-lockfile
+        working-directory: base
+      - name: 判定
+        id: classify
+        env:
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          FORCE_REVIEW: ${{ vars.AYA_FORCE_REVIEW }}
+        run: |
+          args=(classify --root "$GITHUB_WORKSPACE/pr" --base refs/aya/base --branch "$HEAD_REF" --json)
+          [[ "$FORCE_REVIEW" == "true" ]] && args+=(--force-review)
+          node base/packages/cli/src/main.ts "${args[@]}" > classify.json
+          cat classify.json
+      - name: 結果を PR に書き、チェックの成否を決める
+        uses: actions/github-script@v7
+        env:
+          REVIEWER: ${{ vars.AYA_REVIEWER }}
+        with:
+          script: |
+            const fs = require("node:fs");
+            const result = JSON.parse(fs.readFileSync("classify.json", "utf8"));
+            const pr = context.payload.pull_request;
+            const { owner, repo } = context.repo;
+            const reviewer = process.env.REVIEWER;
+
+            let approved = false;
+            if (result.decision === "review" && reviewer) {
+              const reviews = await github.paginate(github.rest.pulls.listReviews, { owner, repo, pull_number: pr.number });
+              const mine = reviews.filter((r) => r.user.login === reviewer && r.commit_id === pr.head.sha);
+              approved = mine.length > 0 && mine[mine.length - 1].state === "APPROVED";
+            }
+            const mode = result.decision === "auto" ? "auto" : "human";
+
+            // 本文の Review: 行を書き換える
+            const body = (pr.body ?? "").replace(/\n?Review: (auto|human)\s*$/m, "");
+            const newBody = `${body.trimEnd()}\n\nReview: ${mode}\n`;
+            if (newBody !== pr.body) await github.rest.pulls.update({ owner, repo, pull_number: pr.number, body: newBody });
+
+            // 理由のコメント（1 件を書き換えて使う）
+            const marker = "<!-- aya-review-gate -->";
+            const lines = result.decision === "auto"
+              ? ["判定: **自動**。検査がすべて通れば自動でマージする。"]
+              : ["判定: **要確認**。承認するまでマージしない。", "", ...result.reasons.map((r) => `- ${r.message}${r.file ? `: \`${r.file}\`` : ""}${r.path ? ` \`${r.path}\`` : ""}`)];
+            const text = `${marker}\n${lines.join("\n")}\n\n判定したコード: \`${context.payload.pull_request.base.ref}\`、コミット ${pr.head.sha.slice(0, 7)}`;
+            const comments = await github.paginate(github.rest.issues.listComments, { owner, repo, issue_number: pr.number });
+            const existing = comments.find((c) => c.body?.startsWith(marker));
+            if (existing) await github.rest.issues.updateComment({ owner, repo, comment_id: existing.id, body: text });
+            else await github.rest.issues.createComment({ owner, repo, issue_number: pr.number, body: text });
+
+            if (result.decision === "review" && !approved) {
+              core.setFailed(reviewer ? `要確認: ${reviewer} の承認を待っている` : "要確認: リポジトリ変数 AYA_REVIEWER が設定されていない");
+            }
