@@ -58,3 +58,116 @@ export async function upfrontReleases(name: string, fromYear: number, toYear: nu
   }
   return out;
 }
+
+// ---- 個別のページ（/release/<番号>/）
+
+export interface UfwCredit {
+  /** ページの表記（作詞、作曲、編曲、出演など） */
+  label: string;
+  value: string;
+}
+
+export interface UfwTrack {
+  no: number;
+  title: string;
+  duration: string | null;
+  credits: UfwCredit[];
+}
+
+export interface UfwDisc {
+  /** CD、DVD、Blu-ray など */
+  media: string;
+  /** 品番。付属ディスクでは「付属DVD」などの表記 */
+  catalog: string;
+  groups: { heading: string; tracks: UfwTrack[] }[];
+}
+
+export interface UfwDetail {
+  url: string;
+  title: string;
+  artist: string;
+  category: string;
+  date: string | null;
+  label: string | null;
+  editions: { name: string | null; discs: UfwDisc[] }[];
+}
+
+function text(html: string): string {
+  return html
+    .replace(/<!-- -->/g, "")
+    .replace(/<[^>]+>/g, "")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#x27;|&#39;/g, "'")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/** 「2004.2.4」を YYYY-MM-DD にする */
+export function ufwDate(s: string): string | null {
+  const m = /^(\d{4})\.(\d{1,2})\.(\d{1,2})$/.exec(s.trim());
+  return m ? `${m[1]}-${m[2]!.padStart(2, "0")}-${m[3]!.padStart(2, "0")}` : null;
+}
+
+/**
+ * 個別のページの HTML から、発売日、レーベル、版ごとのディスクと収録内容を読む。
+ * ページの部品（ReleaseEdition、TrackListItem など）の並びを順に読む
+ */
+export function parseDetailPage(html: string, url: string): UfwDetail {
+  const head = (re: RegExp) => {
+    const m = re.exec(html);
+    return m ? text(m[1]!) : null;
+  };
+  const title = head(/<h1 class="ReleaseHead__mainName">([\s\S]*?)<\/h1>/);
+  if (!title) throw new Error(`アップフロントワークスのページを読めなかった（作りが変わった可能性）: ${url}`);
+  const detail: UfwDetail = {
+    url,
+    title,
+    artist: head(/<\/h1>\s*<div class="paragraph-sm">([\s\S]*?)<\/div>/) ?? "",
+    category: head(/StatusLabel--category">([\s\S]*?)<\/span>/) ?? "",
+    date: ufwDate(head(/<dt>発売日:<\/dt>\s*<dd>([\s\S]*?)<\/dd>/) ?? ""),
+    label: head(/<dt>レーベル:\s*<\/dt>\s*<dd>([\s\S]*?)<\/dd>/),
+    editions: [],
+  };
+
+  const token =
+    /class="ReleaseEdition[ "]|ReleaseEdition__name"><h2[^>]*>([\s\S]*?)<\/h2>|ReleaseEdition__mediaType">([\s\S]*?)<\/div><div[^>]*>([\s\S]*?)<\/div>|TrackList__head[^>]*><div[^>]*>([\s\S]*?)<\/div>|TrackListItem__index">([\s\S]*?)<\/div><div class="TrackListItem__title">([\s\S]*?)<\/div>(?:<div class="paragraph-sm TrackListItem__duration">([\s\S]*?)<\/div>)?(?:<div[^>]*TrackListItem__notes[^>]*>([\s\S]*?)<\/div><\/div>)?/g;
+  let edition: UfwDetail["editions"][number] | null = null;
+  let disc: UfwDisc | null = null;
+  let group: UfwDisc["groups"][number] | null = null;
+  for (const m of html.matchAll(token)) {
+    if (m[0].startsWith('class="ReleaseEdition')) {
+      edition = { name: null, discs: [] };
+      detail.editions.push(edition);
+    } else if (m[1] !== undefined) {
+      if (edition) edition.name = text(m[1]) || null;
+    } else if (m[2] !== undefined) {
+      if (!edition) detail.editions.push((edition = { name: null, discs: [] }));
+      disc = { media: text(m[2]), catalog: text(m[3]!), groups: [] };
+      edition.discs.push(disc);
+      group = null;
+    } else if (m[4] !== undefined) {
+      if (!disc) continue;
+      group = { heading: text(m[4]), tracks: [] };
+      disc.groups.push(group);
+    } else if (m[5] !== undefined) {
+      if (!disc) continue;
+      if (!group) disc.groups.push((group = { heading: "", tracks: [] }));
+      const credits = [...(m[8] ?? "").matchAll(/<span[^>]*>([\s\S]*?)<\/span>/g)]
+        .map((c) => text(c[1]!))
+        .map((c) => {
+          const i = c.indexOf("：");
+          return i > 0 ? { label: c.slice(0, i), value: c.slice(i + 1).trim() } : { label: "", value: c };
+        })
+        .filter((c) => c.value);
+      group.tracks.push({ no: Number(text(m[5]).replace(/\.$/, "")), title: text(m[6]!), duration: m[7] ? text(m[7]) || null : null, credits });
+    }
+  }
+  return detail;
+}
+
+export async function upfrontDetail(url: string, options: FetchOptions = {}): Promise<UfwDetail> {
+  return parseDetailPage(await fetchText(url, options), url);
+}

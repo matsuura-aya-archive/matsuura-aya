@@ -5,7 +5,7 @@ import { join } from "node:path";
 import { parseArgs } from "node:util";
 import { loadDataset } from "@aya/schema";
 import { MATSUURA_MBID, artistReleaseGroups, releaseGroupReleases } from "./musicbrainz.ts";
-import { upfrontReleases } from "./upfront.ts";
+import { upfrontDetail, upfrontReleases } from "./upfront.ts";
 import { attachWikipedia, mergeUniverse, renderUniverse, type Registered } from "./universe.ts";
 import { MATSUURA_QID, performerWorks } from "./wikidata.ts";
 import { fetchWikitext, parseWorksList, wpUrl } from "./wikipedia.ts";
@@ -31,7 +31,10 @@ const USAGE = `使い方: pnpm aya-import <コマンド> [--refresh]
 
   universe-music   公式・MusicBrainz・Wikidata・Wikipedia から松浦の作品の全件の一覧を作り、docs/universe/music.md に書く
 
-  --refresh        キャッシュ（~/.cache/aya-importers、AYA_IMPORT_CACHE）を使わずに取り直す`;
+  upfront-details  公式の松浦のリリースの個別のページをすべて取り（非公開領域のキャッシュに置く）、
+                   読めたディスク・曲数と、読めなかったページを表示する。--json で読んだ内容を出す
+
+  --refresh        キャッシュ（非公開領域の cache/importers、AYA_IMPORT_CACHE）を使わずに取り直す`;
 
 const root = join(import.meta.dirname, "../../..");
 
@@ -63,7 +66,33 @@ async function universeMusic(refresh: boolean): Promise<number> {
   return 0;
 }
 
-const { values, positionals } = parseArgs({ allowPositionals: true, options: { refresh: { type: "boolean" }, help: { type: "boolean" } } });
+async function upfrontDetails(refresh: boolean, json: boolean): Promise<number> {
+  const list = await upfrontReleases("松浦亜弥", 2000, 2100, { refresh });
+  const details = [];
+  const problems: string[] = [];
+  for (const r of list) {
+    try {
+      const d = await upfrontDetail(r.url, { refresh });
+      details.push(d);
+      const discs = d.editions.flatMap((e) => e.discs);
+      const tracks = discs.flatMap((x) => x.groups.flatMap((g) => g.tracks));
+      if (discs.length === 0 || tracks.length === 0) problems.push(`収録内容がない: ${r.title} ${r.url}`);
+      if (!d.date) problems.push(`発売日を読めない: ${r.title} ${r.url}`);
+      if (!json) console.log(`${d.date ?? "?"} ${d.category}\t${d.title}\t版 ${d.editions.length}、ディスク ${discs.length}、曲 ${tracks.length}`);
+    } catch (e) {
+      problems.push(String(e));
+    }
+  }
+  if (json) console.log(JSON.stringify(details, null, 2));
+  for (const p of problems) console.error(`注意: ${p}`);
+  console.error(`${details.length} / ${list.length} 件を読んだ。注意 ${problems.length} 件`);
+  return 0;
+}
+
+const { values, positionals } = parseArgs({
+  allowPositionals: true,
+  options: { refresh: { type: "boolean" }, json: { type: "boolean" }, help: { type: "boolean" } },
+});
 const [cmd] = positionals;
 if (values.help || !cmd) {
   console.log(USAGE);
@@ -71,7 +100,12 @@ if (values.help || !cmd) {
 }
 switch (cmd) {
   case "universe-music":
-    process.exit(await universeMusic(values.refresh ?? false));
+    process.exitCode = await universeMusic(values.refresh ?? false);
+    break;
+  case "upfront-details":
+    // process.exit は標準出力の書き出しを待たないので使わない
+    process.exitCode = await upfrontDetails(values.refresh ?? false, values.json ?? false);
+    break;
   default:
     console.error(`未知のコマンド: ${cmd}\n\n${USAGE}`);
     process.exit(2);

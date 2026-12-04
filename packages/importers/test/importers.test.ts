@@ -7,7 +7,9 @@ import {
   stripMarkup,
   fromWikidata,
   mergeUniverse,
+  parseDetailPage,
   parseListPage,
+  ufwDate,
   parseRelease,
   parseReleaseGroup,
   parseUfw,
@@ -131,5 +133,50 @@ describe("Wikipedia", () => {
     expect(byTitle["曲A"]![0]).toEqual(["シングル"]);
     expect(byTitle["シングルV「曲A」"]).toEqual([["DVD/VHS（シングル）"], "Wikipedia の日付（2001-04-18）が違う"]);
     expect(byTitle["作品集 2（「歌」）"]![1]).toBe("Wikipedia にだけある（漏れの候補）");
+  });
+});
+
+describe("公式の個別のページ", () => {
+  // 実際のページの部品の並びを模した最小の HTML（本文は写さない）
+  const track = (no: number, title: string, notes: string) =>
+    `<div class="TrackListItem"><div class="paragraph-md TrackListItem__index">${no}<!-- -->.</div><div class="TrackListItem__title"><span><span class="">${title}</span></span></div><div class="paragraph-sm TrackListItem__duration">03:00</div><div data-toggle-target="x" class="toggleTarget TrackListItem__notes" aria-hidden="true"><div class="pt-1">${notes}</div></div></div>`;
+  const disc = (media: string, catalog: string, tracks: string) =>
+    `<div class="ReleaseEdition__headline"><div class="paragraph-sm ReleaseEdition__mediaType">${media}</div><div class="paragraph text-blueGray-300">${catalog}</div><div class="ml-auto"></div></div><div class="TrackList__head paragraph-sm"><div class="paragraph-xs text-blueGray-300">収録内容</div></div><div class="TrackList__content">${tracks}</div>`;
+  const html = `<span class="StatusLabel StatusLabel--category">CDシングル</span></div>
+    <h1 class="ReleaseHead__mainName">
+      曲A &amp; B
+    </h1>
+    <div class="paragraph-sm">
+      松浦亜弥
+    </div>
+    <dl class="contents"><dt>発売日:</dt>
+      <dd>
+        2001.4.11
+      </dd></dl>
+    <dl class="contents"><dt>レーベル: </dt><dd>zetima</dd></dl>
+    <div class="ReleaseEdition "><div class="ReleaseEdition__name"><h2 class="x">初回盤</h2></div>${disc("CD", "EPCE-1", track(1, "曲A", '<span class="pr-[1em]">作詞：<!-- -->つんく</span><span class="pr-[1em]">歌：<!-- -->松浦亜弥</span>') + track(2, "曲A（Instrumental）", ""))}${disc("DVD", "付属DVD", track(1, "映像", '<span class="pr-[1em]">出演：<!-- -->松浦亜弥</span>'))}</div>
+    <div class="ReleaseEdition "><div class="ReleaseEdition__name"><h2 class="x">通常盤</h2></div>${disc("CD", "EPCE-2", track(1, "曲A", ""))}</div>`;
+
+  it("発売日、レーベル、版ごとのディスクと曲順・クレジットを読む", () => {
+    const d = parseDetailPage(html, "https://up-front-works.jp/release/1/");
+    expect(d).toMatchObject({ title: "曲A & B", artist: "松浦亜弥", category: "CDシングル", date: "2001-04-11", label: "zetima" });
+    expect(d.editions.map((e) => [e.name, e.discs.map((x) => `${x.media} ${x.catalog} ${x.groups[0]!.tracks.length}`)])).toEqual([
+      ["初回盤", ["CD EPCE-1 2", "DVD 付属DVD 1"]],
+      ["通常盤", ["CD EPCE-2 1"]],
+    ]);
+    expect(d.editions[0]!.discs[0]!.groups[0]!.tracks[0]).toEqual({
+      no: 1,
+      title: "曲A",
+      duration: "03:00",
+      credits: [
+        { label: "作詞", value: "つんく" },
+        { label: "歌", value: "松浦亜弥" },
+      ],
+    });
+    expect(ufwDate("2004.2.4")).toBe("2004-02-04");
+  });
+
+  it("作りの違うページは読めないと知らせる", () => {
+    expect(() => parseDetailPage("<html></html>", "x")).toThrow();
   });
 });

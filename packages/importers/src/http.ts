@@ -25,8 +25,16 @@ export interface FetchOptions {
 const lastRequest = new Map<string, number>();
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
+export const PRIVATE_ROOT = "/media/recordings/matsuura-aya-private";
+
+/**
+ * 応答の置き場所。取得した出典の本文は非公開データなので、vm-lab のディスクではなく非公開領域に置く。
+ * 非公開領域がない環境（CI など）では、使い捨ての ~/.cache を使う
+ */
 export function cacheDir(): string {
-  return process.env.AYA_IMPORT_CACHE ?? join(homedir(), ".cache", "aya-importers");
+  if (process.env.AYA_IMPORT_CACHE) return process.env.AYA_IMPORT_CACHE;
+  if (existsSync(join(PRIVATE_ROOT, "sources"))) return join(PRIVATE_ROOT, "cache", "importers");
+  return join(homedir(), ".cache", "aya-importers");
 }
 
 /** JSON を取る。応答はキャッシュに置き、同じ URL は取り直さない（`refresh` を除く） */
