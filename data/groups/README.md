@@ -1,0 +1,26 @@
+<!-- 生成物。`pnpm aya index` で作り直す。手で書かない -->
+
+# グループ（groups）
+
+18 件。[データの一覧に戻る](../README.md)
+
+| 名前 | 種別 | 状態 |
+|---|---|---|
+| [コーラスジャパン](chorus-japan.md) |  | 確認済み |
+| [ココナッツ娘。](coconuts-musume.md) |  | 確認済み |
+| [カントリー娘。](country-musume.md) |  | 確認済み |
+| [DEF.DIVA](def-diva.md) |  | 確認済み |
+| [GAM](gam.md) |  | 確認済み |
+| [Gatas Brilhantes H.P.](gatas-brilhantes-hp.md) |  | 確認済み |
+| [ごまっとう](gomattou.md) |  | 確認済み |
+| [ハッピー♡7](happy-7.md) |  | 確認済み |
+| [ハロー！プロジェクト](hello-project.md) | project | 確認済み |
+| [H.P.オールスターズ](hp-all-stars.md) |  | 確認済み |
+| [メロン記念日](melon-kinenbi.md) |  | 確認済み |
+| [ミニモニ姫。](minimoni-hime.md) |  | 確認済み |
+| [モーニング娘。](morning-musume.md) |  | 確認済み |
+| [後浦なつみ](nochiura-natsumi.md) |  | 確認済み |
+| [おどる♡11](odoru-11.md) |  | 確認済み |
+| [SALT5](salt5.md) |  | 確認済み |
+| [三人祭](sanninmatsuri.md) |  | 確認済み |
+| [セクシー8](sexy-8.md) |  | 確認済み |

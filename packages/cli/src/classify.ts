@@ -1,6 +1,8 @@
 // レビュー判定（docs/adr/0006）。PR の変更を「自動」と「要確認」に分ける
 // CI では、マージ先（main）のコードで、PR を取り出したフォルダを判定する
 import { execFileSync } from "node:child_process";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import {
   MATSUURA_ONLY_FIELDS,
   computeStatus,
@@ -12,9 +14,11 @@ import {
   validateDataset,
   type EntityStatus,
 } from "@aya/schema";
+import { INDEX_FILE, buildFolderIndexes } from "./folder-index.ts";
 
 export type ReasonCode =
   | "non-data"
+  | "stale-index"
   | "deleted"
   | "removed-field"
   | "unverified"
@@ -104,7 +108,15 @@ export function classify(options: ClassifyOptions): Classification {
       .filter(Boolean),
   );
 
+  // 生成した索引（data/README.md、data/<フォルダ>/README.md）は、作り直した結果と同じなら数えない
+  const indexes = buildFolderIndexes(result);
   for (const { status, file } of changedFiles(root, base)) {
+    if (file === `data/${INDEX_FILE}` || new RegExp(`^data/[^/]+/${INDEX_FILE}$`).test(file)) {
+      const expected = indexes.get(file);
+      const current = status === "D" ? undefined : readFileSync(join(root, file), "utf8");
+      if (expected !== current) add({ code: "stale-index", file, message: "索引が生成した内容と違う（pnpm aya index で作り直す）" });
+      continue;
+    }
     const m = /^data\/([^/]+)\/[^/]+\.md$/.exec(file);
     if (!m || !isEntityDir(m[1]!)) {
       add({ code: "non-data", file, message: "データ以外の変更" });

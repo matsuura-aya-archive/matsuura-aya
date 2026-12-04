@@ -14,6 +14,7 @@ import {
   type FieldState,
 } from "@aya/schema";
 import { classify } from "./classify.ts";
+import { buildFolderIndexes, staleIndexes, writeIndexes } from "./folder-index.ts";
 
 const USAGE = `使い方: aya <コマンド> [オプション]
 
@@ -23,6 +24,7 @@ const USAGE = `使い方: aya <コマンド> [オプション]
                                         確認済みでない項目を一覧にする（状態: unverified / conflict / missing）
   classify [--base main] [--branch 名前] [--force-review] [--json]
                                         変更を「自動」と「要確認」に分ける（docs/adr/0006）
+  index [--check]                       data/ の各フォルダの索引（README.md）を作り直す（--check は古ければ 1 で終わる）
 
 共通: --root <リポジトリのルート>（省略時はカレントから上にたどる）
 種類: ${ENTITY_TYPES.join(", ")}`;
@@ -137,6 +139,21 @@ function cmdQueue(root: string, type: string | undefined, state: string | undefi
   return 0;
 }
 
+function cmdIndex(root: string, check: boolean): number {
+  const { entities, errors } = loadDataset(root);
+  const expected = buildFolderIndexes(validateDataset(entities, errors));
+  if (check) {
+    const stale = staleIndexes(root, expected);
+    for (const s of stale) console.log(`${s.reason === "extra" ? "要らない" : s.reason === "missing" ? "ない" : "古い"} ${s.file}`);
+    if (stale.length > 0) console.log("pnpm aya index で作り直す");
+    return stale.length > 0 ? 1 : 0;
+  }
+  const changed = writeIndexes(root, expected);
+  for (const f of changed) console.log(f);
+  console.log(`索引 ${expected.size} 件のうち ${changed.length} 件を書き直した`);
+  return 0;
+}
+
 function main(argv: string[]): number {
   const { values, positionals } = parseArgs({
     args: argv,
@@ -150,6 +167,7 @@ function main(argv: string[]): number {
       base: { type: "string", default: "main" },
       branch: { type: "string" },
       "force-review": { type: "boolean", default: false },
+      check: { type: "boolean", default: false },
       help: { type: "boolean", short: "h", default: false },
     },
   });
@@ -166,6 +184,8 @@ function main(argv: string[]): number {
       return cmdValidate(root, rest, values.json);
     case "queue":
       return cmdQueue(root, values.type, values.state, values.json);
+    case "index":
+      return cmdIndex(root, values.check);
     case "classify": {
       const result = classify({
         root,

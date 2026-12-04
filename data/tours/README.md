@@ -1,0 +1,12 @@
+<!-- 生成物。`pnpm aya index` で作り直す。手で書かない -->
+
+# ツアー（tours）
+
+4 件。[データの一覧に戻る](../README.md)
+
+| 名前 | 日付 | 種別 | 状態 |
+|---|---|---|---|
+| [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜](hello-project-2002-one-happy-summer-day.md) | 2002-07-13 | joint | 一部が未確認 |
+| [松浦亜弥コンサートツアー2003秋～あややヒットパレード！～](concert-tour-2003-aki-ayaya-hit-parade.md) | 2003-08-30 | solo | 確認済み |
+| [松浦亜弥コンサートツアー2004春～私と私とあなた～](concert-tour-2004-haru-watashi-to-watashi-to-anata.md) | 2004-04-03 | solo | 確認済み |
+| [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～](concert-tour-2007-aki-double-rainbow.md) |  | solo | 確認済み |

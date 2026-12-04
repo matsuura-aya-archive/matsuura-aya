@@ -3,8 +3,9 @@ import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } f
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { ENTITY_TYPES, SCHEMAS, parseEntityText } from "@aya/schema";
+import { ENTITY_TYPES, SCHEMAS, loadDataset, parseEntityText, validateDataset } from "@aya/schema";
 import { classify } from "../src/classify.ts";
+import { buildFolderIndexes, staleIndexes, writeIndexes } from "../src/folder-index.ts";
 
 const repoRoot = join(import.meta.dirname, "../../..");
 
@@ -107,5 +108,31 @@ updated: 2026-12-04
   it("検査の誤りがあれば要確認", () => {
     write("data/works/song.md", work("曲", "nothing"));
     expect(classify({ root, base: "main" }).reasons.map((x) => x.code)).toContain("invalid");
+  });
+
+  const indexes = () => {
+    const { entities, errors } = loadDataset(root);
+    return buildFolderIndexes(validateDataset(entities, errors));
+  };
+
+  it("作り直した索引は自動、手で書き換えた索引は要確認", () => {
+    write("data/works/song.md", work("曲名", "official"));
+    writeIndexes(root, indexes());
+    expect(classify({ root, base: "main" })).toMatchObject({ decision: "auto", reasons: [] });
+    write("data/works/README.md", "# 手で書いた\n");
+    const r = classify({ root, base: "main" });
+    expect(r.reasons).toEqual([expect.objectContaining({ code: "stale-index", file: "data/works/README.md" })]);
+  });
+
+  it("索引は名前・状態を載せ、古い索引と要らない索引を見つける", () => {
+    const expected = indexes();
+    expect([...expected.keys()].sort()).toEqual(["data/README.md", "data/sources/README.md", "data/works/README.md"]);
+    expect(expected.get("data/works/README.md")).toContain("| [曲](song.md) | 確認済み |");
+    expect(expected.get("data/README.md")).toContain("| [works](works/README.md) | 楽曲 | 1 |");
+    expect(staleIndexes(root, expected).map((s) => s.reason)).toEqual(["missing", "missing", "missing"]);
+    writeIndexes(root, expected);
+    expect(staleIndexes(root, expected)).toEqual([]);
+    write("data/venues/README.md", "x");
+    expect(staleIndexes(root, expected)).toEqual([{ file: "data/venues/README.md", reason: "extra" }]);
   });
 });
