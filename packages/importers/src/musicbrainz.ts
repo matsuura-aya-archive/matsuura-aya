@@ -49,3 +49,46 @@ export async function artistReleaseGroups(artistMbid: string, options: FetchOpti
 }
 
 export const mbUrl = (kind: string, mbid: string) => `https://musicbrainz.org/${kind}/${mbid}`;
+
+export interface MbRelease {
+  mbid: string;
+  title: string;
+  date: string | null;
+  catalogNumbers: string[];
+  releaseGroup: string;
+}
+
+interface RawRelease {
+  id: string;
+  title: string;
+  date?: string;
+  "label-info"?: { "catalog-number"?: string | null }[];
+  "release-group": { id: string };
+}
+
+export function parseRelease(raw: RawRelease): MbRelease {
+  return {
+    mbid: raw.id,
+    title: raw.title,
+    date: fromMusicBrainz(raw.date),
+    catalogNumbers: (raw["label-info"] ?? []).map((l) => l["catalog-number"]).filter((c): c is string => Boolean(c)),
+    releaseGroup: raw["release-group"].id,
+  };
+}
+
+/**
+ * 作品（release group）の盤（release）をすべて取る。品番（catalog number）付き。
+ * アーティストから盤をたどる API は 100 件で打ち切られるので、作品ごとに取る
+ */
+export async function releaseGroupReleases(rgMbid: string, options: FetchOptions = {}): Promise<MbRelease[]> {
+  const out: MbRelease[] = [];
+  for (let offset = 0; ; offset += 100) {
+    const page = await fetchJson<{ "release-count": number; releases: Omit<RawRelease, "release-group">[] }>(
+      `${MB_API}/release?release-group=${rgMbid}&inc=labels&limit=100&offset=${offset}&fmt=json`,
+      options,
+    );
+    out.push(...page.releases.map((r) => parseRelease({ ...r, "release-group": { id: rgMbid } })));
+    if (offset + 100 >= page["release-count"] || page.releases.length === 0) break;
+  }
+  return out;
+}

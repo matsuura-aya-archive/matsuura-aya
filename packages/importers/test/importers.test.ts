@@ -1,5 +1,16 @@
 import { describe, expect, it } from "vitest";
-import { fromMusicBrainz, fromWikidata, mergeUniverse, parseReleaseGroup, parseWorks, renderUniverse, sameDate } from "../src/index.ts";
+import {
+  fromMusicBrainz,
+  fromWikidata,
+  mergeUniverse,
+  parseListPage,
+  parseRelease,
+  parseReleaseGroup,
+  parseUfw,
+  parseWorks,
+  renderUniverse,
+  sameDate,
+} from "../src/index.ts";
 
 describe("日付", () => {
   it("MusicBrainz の日付はそのまま、空や不正は null", () => {
@@ -47,5 +58,26 @@ describe("全件の一覧", () => {
     const md = renderUniverse(rows, "2026-12-04");
     expect(md).toContain("登録済み 1");
     expect(md).toContain("`release-groups/a`");
+  });
+});
+
+describe("公式の一覧", () => {
+  it("一覧のページから版と年を読む", () => {
+    const html = `<x props="{&quot;versionDir&quot;:[0,&quot;v1-abc&quot;],&quot;years&quot;:[1,[[0,&quot;2001&quot;],[0,&quot;2002&quot;]]]}">`;
+    expect(parseListPage(html)).toEqual({ versionDir: "v1-abc", years: ["2001", "2002"] });
+    expect(() => parseListPage("<html></html>")).toThrow();
+  });
+
+  it("組の品番を分け、品番で MusicBrainz の作品に結ぶ", () => {
+    const o1 = parseUfw({ id: 1, title: "曲A", releaseName: "松浦亜弥", date: "2001-04-11", categoryLabel: "CDシングル", catalogNo: "EPCE-1,EPCE-2", link: "/release/1/" });
+    const o2 = parseUfw({ id: 2, title: "映像", releaseName: "松浦亜弥", date: "2002-01-01", categoryLabel: "DVD", catalogNo: "EPBE-9", link: "/release/2/" });
+    expect(o1.catalogNos).toEqual(["EPCE-1", "EPCE-2"]);
+    expect(o1.url).toBe("https://up-front-works.jp/release/1/");
+    const mbRel = parseRelease({ id: "r1", title: "曲A", date: "2001-04-12", "label-info": [{ "catalog-number": "EPCE-2" }], "release-group": { id: "aaaaaaaa-0000" } });
+    const rows = mergeUniverse([rg("aaaaaaaa-0000", "曲A", "2001-04-12")], [], [], { releases: [o1, o2], mbReleases: [mbRel] });
+    expect(rows.map((r) => [r.title, r.official.map((o) => o.id), r.notes])).toEqual([
+      ["曲A", [1], ["公式と MusicBrainz で初出の日付が違う"]],
+      ["映像", [2], ["MusicBrainz の松浦の作品にない（品番で結べない）"]],
+    ]);
   });
 });

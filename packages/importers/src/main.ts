@@ -4,13 +4,14 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
 import { loadDataset } from "@aya/schema";
-import { MATSUURA_MBID, artistReleaseGroups } from "./musicbrainz.ts";
+import { MATSUURA_MBID, artistReleaseGroups, releaseGroupReleases } from "./musicbrainz.ts";
+import { upfrontReleases } from "./upfront.ts";
 import { mergeUniverse, renderUniverse, type Registered } from "./universe.ts";
 import { MATSUURA_QID, performerWorks } from "./wikidata.ts";
 
 const USAGE = `使い方: pnpm aya-import <コマンド> [--refresh]
 
-  universe-music   MusicBrainz と Wikidata から松浦の作品の全件の一覧を作り、docs/universe/music.md に書く
+  universe-music   公式・MusicBrainz・Wikidata から松浦の作品の全件の一覧を作り、docs/universe/music.md に書く
 
   --refresh        キャッシュ（~/.cache/aya-importers、AYA_IMPORT_CACHE）を使わずに取り直す`;
 
@@ -21,7 +22,11 @@ function today(): string {
 }
 
 async function universeMusic(refresh: boolean): Promise<number> {
-  const [mb, wd] = [await artistReleaseGroups(MATSUURA_MBID, { refresh }), await performerWorks(MATSUURA_QID, { refresh })];
+  const mb = await artistReleaseGroups(MATSUURA_MBID, { refresh });
+  const mbReleases = [];
+  for (const rg of mb) mbReleases.push(...(await releaseGroupReleases(rg.mbid, { refresh })));
+  const wd = await performerWorks(MATSUURA_QID, { refresh });
+  const official = await upfrontReleases("松浦亜弥", 2000, 2100, { refresh });
   const { entities } = loadDataset(root);
   const registered: Registered[] = entities
     .filter((e) => e.data.type === "release-group")
@@ -29,11 +34,11 @@ async function universeMusic(refresh: boolean): Promise<number> {
       const ext = (e.data.external_ids ?? {}) as { musicbrainz?: string | null; wikidata?: string | null };
       return { id: String(e.data.id), musicbrainz: ext.musicbrainz, wikidata: ext.wikidata };
     });
-  const rows = mergeUniverse(mb, wd, registered);
+  const rows = mergeUniverse(mb, wd, registered, { releases: official, mbReleases });
   const dir = join(root, "docs/universe");
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "music.md"), renderUniverse(rows, today()));
-  console.log(`docs/universe/music.md: ${rows.length} 件（MusicBrainz ${mb.length}、Wikidata ${wd.length}）`);
+  console.log(`docs/universe/music.md: ${rows.length} 件（公式 ${official.length}、MusicBrainz ${mb.length}（盤 ${mbReleases.length}）、Wikidata ${wd.length}）`);
   return 0;
 }
 

@@ -31,9 +31,14 @@ export function cacheDir(): string {
 
 /** JSON を取る。応答はキャッシュに置き、同じ URL は取り直さない（`refresh` を除く） */
 export async function fetchJson<T = unknown>(url: string, options: FetchOptions = {}): Promise<T> {
+  return JSON.parse(await fetchText(url, { ...options, headers: { Accept: "application/json", ...options.headers } })) as T;
+}
+
+/** 本文を文字列で取る。キャッシュと再試行は fetchJson と同じ */
+export async function fetchText(url: string, options: FetchOptions = {}): Promise<string> {
   const key = createHash("sha256").update(url).digest("hex").slice(0, 32);
-  const file = join(cacheDir(), `${key}.json`);
-  if (!options.refresh && existsSync(file)) return JSON.parse(readFileSync(file, "utf8")) as T;
+  const file = join(cacheDir(), `${key}.txt`);
+  if (!options.refresh && existsSync(file)) return readFileSync(file, "utf8");
 
   const host = new URL(url).host;
   const interval = options.minIntervalMs ?? 1100;
@@ -42,12 +47,12 @@ export async function fetchJson<T = unknown>(url: string, options: FetchOptions 
     const wait = (lastRequest.get(host) ?? 0) + interval - Date.now();
     if (wait > 0) await sleep(wait);
     lastRequest.set(host, Date.now());
-    const res = await fetch(url, { headers: { "User-Agent": userAgent(), Accept: "application/json", ...options.headers } });
+    const res = await fetch(url, { headers: { "User-Agent": userAgent(), ...options.headers } });
     if (res.ok) {
-      const json = (await res.json()) as T;
+      const text = await res.text();
       mkdirSync(cacheDir(), { recursive: true });
-      writeFileSync(file, JSON.stringify(json));
-      return json;
+      writeFileSync(file, text);
+      return text;
     }
     // 混雑（503）と速度超過（429）は待って取り直す
     if ((res.status === 503 || res.status === 429) && attempt < retries) {
