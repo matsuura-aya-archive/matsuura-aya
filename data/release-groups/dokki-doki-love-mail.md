@@ -1,0 +1,18 @@
+---
+id: release-groups/dokki-doki-love-mail
+type: release-group
+name: { ja: ドッキドキ！LOVEメール, kana: どっきどきらぶめーる, romaji: Dokki Doki! LOVE Mail, en: null }
+aliases: [ドッキドキ! LOVEメール]
+external_ids: { musicbrainz: 4c6076bd-7174-369e-a7e6-deb5e78c5c71 }
+kind: single
+artist_credit:
+  text: 松浦亜弥
+  parts:
+    - { ref: people/matsuura-aya, as: 松浦亜弥 }
+first_release_date: 2001-04-11
+series_number: 1
+sources:
+  - { ref: sources/helloproject-matsuuraaya-20010517, supports: [name, kind, artist_credit, series_number] }
+  - { ref: sources/musicbrainz-release-epce-5096, supports: [first_release_date] }
+updated: 2026-12-04
+---
