@@ -24,13 +24,17 @@ const SINGLE = `${YEAR}(?:-${MONTH}(?:-${DAY})?)?\\??`;
 
 /**
  * 日付。EDTF の部分集合（§5.6）
- * `YYYY-MM-DD`、`YYYY-MM`、`YYYY`、末尾の `?`、範囲の `/`（片側が開いていれば `..`）
+ * `YYYY-MM-DD`、`YYYY-MM`、`YYYY`、末尾の `?`、範囲の `/`（片側が開いていれば `..`）、
+ * 期間のうちのどれか 1 日の `[A..B]`（D-011）
  */
 export const EdtfDate = z
   .string()
-  .regex(new RegExp(`^(?:${SINGLE}|(?:${SINGLE}|\\.\\.)/(?:${SINGLE}|\\.\\.))$`), {
-    message: "日付は YYYY-MM-DD、YYYY-MM、YYYY（不確実なら末尾に ?、範囲は /）で書く",
-  })
+  .regex(
+    new RegExp(`^(?:${SINGLE}|(?:${SINGLE}|\\.\\.)/(?:${SINGLE}|\\.\\.)|\\[${SINGLE}\\.\\.${SINGLE}\\])$`),
+    {
+      message: "日付は YYYY-MM-DD、YYYY-MM、YYYY（不確実なら末尾に ?、範囲は /、期間のうちの 1 日は [A..B]）で書く",
+    },
+  )
   .refine((value) => value !== "../..", { message: "範囲の両側を .. にはできない" });
 
 /** 正確な日（更新日、取得日など） */

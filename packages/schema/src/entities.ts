@@ -74,7 +74,7 @@ export const Person = entity("person", {
 });
 
 export const Group = entity("group", {
-  kind: z.enum(["group", "unit", "shuffle", "project"]),
+  kind: z.enum(["group", "unit", "shuffle", "project"]).nullish(),
   periods: z.array(Period).nullish(),
   members: z
     .array(
