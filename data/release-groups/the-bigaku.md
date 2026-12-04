@@ -9,7 +9,9 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 first_release_date: 2002-09-19
+series_number: 7
 sources:
+  - { ref: sources/helloproject-matsuuraaya-united-d, supports: [name, kind, first_release_date, series_number] }
   - { ref: sources/up-front-works-epce-5176, supports: [ name, kind, artist_credit, first_release_date ] }
 updated: 2026-12-04
 ---

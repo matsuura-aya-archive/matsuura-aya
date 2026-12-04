@@ -12,6 +12,7 @@ artist_credit:
 first_release_date: 2001-04-11
 series_number: 1
 sources:
+  - { ref: sources/helloproject-matsuuraaya-united-d, supports: [name, kind, first_release_date, series_number] }
   - { ref: sources/helloproject-matsuuraaya-20010517, supports: [name, kind, artist_credit, series_number] }
   - { ref: sources/up-front-works-epce-5096, supports: [name, artist_credit, first_release_date] }
   - { ref: sources/musicbrainz-release-epce-5096, supports: [first_release_date] }
