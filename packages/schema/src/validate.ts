@@ -114,6 +114,14 @@ export function validateDataset(entities: EntityFile[], loadErrors: LoadError[] 
   const dataset = indexDataset(entities);
   const statuses = new Map<string, EntityStatus>();
 
+  // 読み込めなかったファイルの ID。これを参照する項目では、参照切れと「出典がない」を
+  // 1 件の誤りにまとめ、元の誤り（読み込みの誤り）が埋もれないようにする
+  const unreadable = new Map<string, string>();
+  for (const e of loadErrors) {
+    const m = /^data\/([^/]+)\/([^/]+)\.md$/.exec(e.file);
+    if (m) unreadable.set(`${m[1]}/${m[2]}`, e.file);
+  }
+
   for (const e of entities) {
     const { file, data } = e;
     const type = data.type as EntityType;
@@ -128,10 +136,13 @@ export function validateDataset(entities: EntityFile[], loadErrors: LoadError[] 
     // 参照の整合性
     const refs: { path: string; ref: string }[] = [];
     collectRefs(data, "", refs);
+    const brokenRefs = new Set<string>();
     for (const { path, ref } of refs) {
       const [targetId, anchor] = ref.split("#") as [string, string | undefined];
       const target = dataset.byId.get(targetId);
-      if (!target) {
+      if (!target && unreadable.has(targetId)) {
+        brokenRefs.add(targetId);
+      } else if (!target) {
         const moved = redirects.get(targetId);
         error(file, moved ? `${targetId} は ${moved} に改名された` : `参照先がない: ${targetId}`, path);
       } else if (anchor !== undefined && !anchorExists(target, anchor)) {
@@ -141,16 +152,22 @@ export function validateDataset(entities: EntityFile[], loadErrors: LoadError[] 
     for (const s of (data.sources as { ref?: string }[] | undefined) ?? []) {
       const target = s?.ref ? dataset.byId.get(s.ref) : undefined;
       if (target && target.data.type !== "source") error(file, `出典ではない実体を sources に書いている: ${s.ref}`, "sources");
+      if (!target && s?.ref && unreadable.has(s.ref)) brokenRefs.add(s.ref);
+    }
+    for (const id of brokenRefs) {
+      error(file, `参照先 ${id} が読み込めない（先に ${unreadable.get(id)} の誤りを直す）`);
     }
 
-    // 出典と確認状態
+    // 出典と確認状態。読み込めない出典を参照しているときは、「出典がない」を個別に出さない
     if (type !== "source") {
       const status = computeStatus(data, dataset.sources);
       statuses.set(String(data.id), status);
       for (const d of status.danglingSupports) error(file, `supports のパス ${d.path}（${d.ref}）: ${d.reason}`, "sources");
       for (const c of status.danglingConflicts) error(file, `conflicts の field ${c} に当たる項目がない`, "conflicts");
-      for (const f of status.fields) {
-        if (f.state === "missing") error(file, "出典がない。sources[].supports に書く", f.path);
+      if (brokenRefs.size === 0) {
+        for (const f of status.fields) {
+          if (f.state === "missing") error(file, "出典がない。sources[].supports に書く", f.path);
+        }
       }
     }
 

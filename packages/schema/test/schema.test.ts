@@ -271,6 +271,23 @@ describe("データ全体の検査", () => {
     expect(messages).toContain("data/groups/g.md: 参照先がない: people/nobody");
   });
 
+  it("読み込めない出典を参照する項目は、1 件の誤りにまとめる", () => {
+    const user = file("data/groups/g.md", {
+      id: "groups/g",
+      type: "group",
+      name: { ja: "G" },
+      kind: "group",
+      sources: [{ ref: "sources/broken", supports: ["name", "kind"] }],
+      updated: "2026-12-04",
+    });
+    const loadErrors = [{ file: "data/sources/broken.md", message: "YAML の誤り: x" }];
+    const issues = validateDataset([official, user], loadErrors).issues.map((i) => `${i.file}: ${i.message}`);
+    expect(issues).toEqual([
+      "data/sources/broken.md: YAML の誤り: x",
+      "data/groups/g.md: 参照先 sources/broken が読み込めない（先に data/sources/broken.md の誤りを直す）",
+    ]);
+  });
+
   it("引用の長さと、非公開のパスの混入を見つける", () => {
     const quote = file("data/quotes/q.md", {
       id: "quotes/q",
