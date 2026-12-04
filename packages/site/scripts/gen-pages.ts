@@ -51,7 +51,8 @@ const ENTITY_STATE_LABEL: Record<EntityStatus["state"], string> = {
 };
 const BANNER = "ファンによる非公式の記録であり、本人・所属事務所とは無関係です。";
 
-const { entities, errors } = loadDataset(root);
+// プレビューでは、ブランチから取り出した data/ を AYA_DATA_ROOT で指す（ops/vm-lab/aya-preview）
+const { entities, errors } = loadDataset(process.env.AYA_DATA_ROOT ?? root);
 const { statuses, dataset, issues } = validateDataset(entities, errors);
 const errorCount = issues.filter((i) => i.level === "error").length;
 if (errorCount > 0) console.warn(`注意: aya validate の誤りが ${errorCount} 件ある。ページは作るが、表示が欠ける場合がある`);
