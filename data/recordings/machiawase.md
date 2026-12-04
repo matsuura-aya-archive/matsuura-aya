@@ -6,7 +6,7 @@ external_ids: { musicbrainz: d0d17ed4-d651-4aae-b705-d94d7ec23dfb }
 work: works/machiawase
 version: original
 version_label: null
-duration: "4:43"
+duration: "4:40"
 artist_credit:
   text: 松浦亜弥
   parts:
@@ -14,6 +14,14 @@ artist_credit:
 credits: 
   - { role: arranger, ref: people/akira, as: AKIRA }
 sources:
-  - { ref: sources/musicbrainz-recording-machiawase, supports: [name, work, version, duration, artist_credit, credits] }
+  - { ref: sources/up-front-works-epce-5096, supports: [name, work, duration, artist_credit, credits] }
+  - { ref: sources/musicbrainz-recording-machiawase, supports: [name, work, version, artist_credit, credits] }
+conflicts:
+  - field: duration
+    values:
+      - { value: "4:40", sources: [sources/up-front-works-epce-5096] }
+      - { value: "4:43", sources: [sources/musicbrainz-recording-machiawase] }
+    adopted: "4:40"
+    reason: 公式（信頼度 A）の表記を採る
 updated: 2026-12-04
 ---

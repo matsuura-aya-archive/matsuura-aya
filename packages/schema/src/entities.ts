@@ -162,7 +162,12 @@ const Track = z
     credits: z.array(Credit).nullish(),
     note: nullableText,
   })
-  .refine((t) => t.work || t.title, { message: "work か title のどちらかを書く（§5.3）" });
+  .refine((t) => t.recording || t.work || t.title, { message: "recording、work、title のどれかを書く（§5.3）" })
+  // 音源の楽曲は音源の側に書く。トラックに重ねて書かない（docs/DECISIONS.md の D-018）
+  .refine((t) => !(t.recording && t.work), { message: "recording があるときは work を書かない（音源の work を使う）" });
+
+// 価格。yen は税抜（本体価格）を基本にする。発売時の表記は Release の price_at_release（D-019）
+const Price = z.strictObject({ yen: count, tax: z.enum(["included", "excluded", "unknown"]) });
 
 const Chapter = z.strictObject({
   disc: z.number().int().positive().nullish(),
@@ -180,7 +185,8 @@ export const Release = entity("release", {
   catalog_number: nullableText,
   jan: z.string().regex(/^\d{8}(\d{5})?$/).nullish(),
   release_date: EdtfDate.nullish(),
-  price: z.strictObject({ yen: count, tax: z.enum(["included", "excluded", "unknown"]) }).nullish(),
+  price: Price.nullish(),
+  price_at_release: Price.nullish(),
   label: ref(["organizations"]).nullish(),
   bonus: z.array(z.string().min(1)).nullish(),
   tracks: z.array(Track).nullish(),

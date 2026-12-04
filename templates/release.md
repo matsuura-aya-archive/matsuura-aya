@@ -10,11 +10,13 @@ format: cd              # cd | cd+dvd | cd+blu-ray | dvd | blu-ray | vhs | casse
 catalog_number: null
 jan: null
 release_date: null
-price: null             # { yen: 1050, tax: included|excluded|unknown }
+price: null             # 税抜を基本にする { yen: 971, tax: excluded|included|unknown }
+price_at_release: null  # 発売時の公式の表記 { yen: 1020, tax: included }
 label: null             # organizations/…
 bonus: []
-# 曲は work（登録済みの楽曲）か title（曲名だけ。docs/PLAN.md §5.3）
-tracks: []             # [{ no: 1, work: works/…, recording: recordings/… }]
+# 曲は recording（登録済みの音源）、work（音源が未登録の楽曲）、title（曲名だけ。docs/PLAN.md §5.3）のどれか
+# recording を書いたら work は書かない（音源の work を使う）
+tracks: []             # [{ no: 1, recording: recordings/… }]
 # 映像作品の章。公演の曲は performance に performances/…#<曲順の order> を書く
 chapters: []           # [{ no: 1, title: null, performance: performances/…#1 }]
 streaming: { spotify: null, apple_music: null, youtube_music: null, youtube: null }

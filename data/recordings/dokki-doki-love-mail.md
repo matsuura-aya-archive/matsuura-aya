@@ -6,7 +6,7 @@ external_ids: { musicbrainz: cde05bab-a36c-4384-bc61-3ece1fbfb453 }
 work: works/dokki-doki-love-mail
 version: original
 version_label: null
-duration: "4:29"
+duration: "4:27"
 artist_credit:
   text: 松浦亜弥
   parts:
@@ -14,6 +14,14 @@ artist_credit:
 credits: 
   - { role: arranger, ref: people/takahashi-yuichi, as: 高橋諭一 }
 sources:
-  - { ref: sources/musicbrainz-recording-dokki-doki-love-mail, supports: [name, work, version, duration, artist_credit, credits] }
+  - { ref: sources/up-front-works-epce-5096, supports: [name, work, duration, artist_credit, credits] }
+  - { ref: sources/musicbrainz-recording-dokki-doki-love-mail, supports: [name, work, version, artist_credit, credits] }
+conflicts:
+  - field: duration
+    values:
+      - { value: "4:27", sources: [sources/up-front-works-epce-5096] }
+      - { value: "4:29", sources: [sources/musicbrainz-recording-dokki-doki-love-mail] }
+    adopted: "4:27"
+    reason: 公式（信頼度 A）の表記を採る
 updated: 2026-12-04
 ---

@@ -8,6 +8,7 @@ credits:
   - { role: composer, ref: people/tsunku, as: つんく }
 sources:
   - { ref: sources/helloproject-matsuuraaya-20010517, supports: [name] }
+  - { ref: sources/up-front-works-epce-5096, supports: [name, credits] }
   - { ref: sources/musicbrainz-work-machiawase, supports: [credits] }
 updated: 2026-12-04
 ---

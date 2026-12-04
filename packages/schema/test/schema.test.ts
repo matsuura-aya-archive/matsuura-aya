@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   EdtfDate,
+  Release,
   computeStatus,
   covers,
   formatPath,
@@ -28,6 +29,27 @@ describe("日付", () => {
   it.each(["01-09-05", "2001-13", "2001-09-32", "../..", "2001/09/05", "200", "[2002-07-13..]", "[..2002-07-28]"])("%s を拒む", (v) =>
     expect(EdtfDate.safeParse(v).success).toBe(false),
   );
+});
+
+describe("盤のトラック", () => {
+  const release = (tracks: unknown[]) => ({
+    id: "releases/x-1",
+    type: "release",
+    name: { ja: "盤" },
+    release_group: "release-groups/x",
+    format: "cd",
+    tracks,
+    sources: [{ ref: "sources/official", supports: ["name"] }],
+    updated: "2026-12-04",
+  });
+  it("recording、work、title のどれか 1 つで曲を指す", () => {
+    for (const t of [{ no: 1, recording: "recordings/a" }, { no: 1, work: "works/a" }, { no: 1, title: "曲" }])
+      expect(Release.safeParse(release([t])).success).toBe(true);
+  });
+  it("recording と work を重ねて書くと拒む", () => {
+    expect(Release.safeParse(release([{ no: 1, work: "works/a", recording: "recordings/a" }])).success).toBe(false);
+    expect(Release.safeParse(release([{ no: 1 }])).success).toBe(false);
+  });
 });
 
 describe("パス", () => {
