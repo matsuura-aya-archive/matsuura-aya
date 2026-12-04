@@ -2,6 +2,7 @@
 import { mbUrl, type MbRelease, type MbReleaseGroup } from "./musicbrainz.ts";
 import type { UfwRelease } from "./upfront.ts";
 import { wdUrl, type WdWork } from "./wikidata.ts";
+import type { WpItem } from "./wikipedia.ts";
 
 export interface Registered {
   id: string;
@@ -16,6 +17,8 @@ export interface UniverseRow {
   wd: WdWork | null;
   /** 公式（アップフロントワークス）の該当するリリース。品番で MusicBrainz の盤に結ぶ */
   official: UfwRelease[];
+  /** Wikipedia の記事の作品一覧の該当する項目（日付と題名で結ぶ） */
+  wikipedia?: WpItem[];
   registered: string | null;
   notes: string[];
 }
@@ -102,28 +105,121 @@ export function mergeUniverse(
   return rows.sort((a, b) => dateOf(a).localeCompare(dateOf(b)) || a.title.localeCompare(b.title, "ja"));
 }
 
+/** 題名を比べるための形（全角・半角、記号、空白の違いを除く） */
+export function normTitle(s: string): string {
+  return s
+    .normalize("NFKC")
+    .toLowerCase()
+    .replace(/[\s\p{P}\p{S}]/gu, "");
+}
+
+/** 文字の 2-gram の Dice 係数 */
+export function similarity(a: string, b: string): number {
+  const x = normTitle(a);
+  const y = normTitle(b);
+  if (x === y) return 1;
+  const grams = (s: string) => {
+    const m = new Map<string, number>();
+    for (let i = 0; i < s.length - 1; i++) m.set(s.slice(i, i + 2), (m.get(s.slice(i, i + 2)) ?? 0) + 1);
+    return m;
+  };
+  const gx = grams(x);
+  const gy = grams(y);
+  let common = 0;
+  for (const [g, n] of gx) common += Math.min(n, gy.get(g) ?? 0);
+  const total = Math.max(x.length - 1, 0) + Math.max(y.length - 1, 0);
+  return total === 0 ? 0 : (2 * common) / total;
+}
+
+function rowTitles(r: UniverseRow): string[] {
+  return [r.title, ...r.official.map((o) => o.title), ...(r.wd?.label ? [r.wd.label] : [])];
+}
+function rowDates(r: UniverseRow): string[] {
+  return [r.mb?.firstReleaseDate, r.wd?.date, ...r.official.map((o) => o.date)].filter((d): d is string => Boolean(d));
+}
+
+const VIDEO_RE = /DVD|BD|Blu-?ray|VHS|映像/i;
+/** 行が映像作品か音源かが、公式の分類か MusicBrainz の種類から分かるとき、その媒体 */
+function medium(r: UniverseRow): "video" | "audio" | null {
+  if (r.official.length > 0) {
+    if (r.official.every((o) => VIDEO_RE.test(o.category))) return "video";
+    if (r.official.every((o) => !VIDEO_RE.test(o.category))) return "audio";
+    return null;
+  }
+  if (r.mb && ["Single", "Album", "EP"].includes(r.mb.primaryType ?? "") && !r.mb.secondaryTypes.includes("Live")) return "audio";
+  return null;
+}
+
+/**
+ * Wikipedia の項目を行に結ぶ。媒体（映像・音源）が食い違う行には結ばない。同じ日付の行のうち題名が最も近いもの（Dice 0.3 以上）、
+ * なければ題名が同じ行、それもなければ同じ日の唯一の行（0.1 以上）。どれにも結べない項目は、漏れの候補として行を足す
+ */
+export function attachWikipedia(rows: UniverseRow[], items: WpItem[]): UniverseRow[] {
+  const out = rows.map((r) => ({ ...r, wikipedia: [...(r.wikipedia ?? [])], notes: [...r.notes] }));
+  const best = (cands: UniverseRow[], title: string, min: number) => {
+    let top: UniverseRow | null = null;
+    let score = min;
+    for (const r of cands) {
+      const s = Math.max(...rowTitles(r).map((t) => similarity(t, title)));
+      if (s >= score) [top, score] = [r, s];
+    }
+    return top;
+  };
+  for (const item of items) {
+    const itemMedium = VIDEO_RE.test(item.section) ? "video" : "audio";
+    const fits = out.filter((r) => {
+      const m = medium(r);
+      return m === null || m === itemMedium;
+    });
+    const sameDay = item.date ? fits.filter((r) => rowDates(r).includes(item.date!)) : [];
+    let row = best(sameDay, item.title, 0.3);
+    if (!row) {
+      row = best(fits, item.title, 1);
+      if (row && item.date && rowDates(row).length > 0 && !rowDates(row).some((d) => sameDate(d, item.date!))) {
+        row.notes.push(`Wikipedia の日付（${item.date}）が違う`);
+      }
+    }
+    // 同じ日の行が 1 つだけなら、題名の書き方が大きく違っても（「Live in 上海」と「上海ライブ」）結ぶ
+    if (!row && sameDay.length === 1) row = best(sameDay, item.title, 0.1);
+    if (row) row.wikipedia!.push(item);
+    else
+      out.push({
+        title: item.songs ? `${item.title}（${item.songs}）` : item.title,
+        kind: item.section,
+        mb: null,
+        wd: null,
+        official: [],
+        wikipedia: [item],
+        registered: null,
+        notes: ["Wikipedia にだけある（漏れの候補）"],
+      });
+  }
+  const dateOf = (r: UniverseRow) => rowDates(r).sort()[0] ?? r.wikipedia?.[0]?.date ?? "9999";
+  return out.sort((a, b) => dateOf(a).localeCompare(dateOf(b)) || a.title.localeCompare(b.title, "ja"));
+}
+
 const cell = (s: string) => s.replace(/\|/g, "\\|").replace(/([[\]])/g, "\\$1");
 
-export function renderUniverse(rows: UniverseRow[], accessed: string): string {
+export function renderUniverse(rows: UniverseRow[], accessed: string, wikipediaUrl?: string): string {
   const reg = rows.filter((r) => r.registered).length;
   let out = `# 全件の一覧: 松浦の音楽（作品）
 
 PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。\`pnpm aya-import universe-music\` で作る生成物なので、手で直さない。
-Wikipedia の作品一覧との突き合わせは、まだ入れていない。
 
 - 出典: アップフロントワークス公式サイトのリリース一覧（名義に「松浦亜弥」を含むもの。信頼度 A）、MusicBrainz（松浦亜弥の名義を含む release group）、Wikidata（演者 P175 が松浦亜弥 Q181844 の項目）。MusicBrainz と Wikidata は CC0
 - 公式のリリースは、品番で MusicBrainz の盤に結び、その作品の行に並べる
+- Wikipedia の記事「松浦亜弥」の作品の節（${wikipediaUrl ? `[取得した版](${wikipediaUrl})` : "版は不明"}。信頼度 C）は品番がないので、日付と題名で結ぶ。漏れを探すためだけに使い、Wikipedia にしかないものは出典を探してから登録する
 - 取得日: ${accessed}
-- 件数: ${rows.length}（公式 ${rows.filter((r) => r.official.length > 0).length}、MusicBrainz ${rows.filter((r) => r.mb).length}、Wikidata ${rows.filter((r) => r.wd).length}、両方 ${rows.filter((r) => r.mb && r.wd).length}）。登録済み ${reg}
+- 件数: ${rows.length}（公式 ${rows.filter((r) => r.official.length > 0).length}、MusicBrainz ${rows.filter((r) => r.mb).length}、Wikidata ${rows.filter((r) => r.wd).length}、Wikipedia ${rows.filter((r) => r.wikipedia?.length).length}、MusicBrainz と Wikidata の両方 ${rows.filter((r) => r.mb && r.wd).length}）。登録済み ${reg}
 
-| 題名 | 種類 | 発売日（公式） | 初出（MusicBrainz） | 初出（Wikidata） | 公式 | MusicBrainz | Wikidata | 登録 | 注記 |
-|---|---|---|---|---|---|---|---|---|---|
+| 題名 | 種類 | 発売日（公式） | 初出（MusicBrainz） | 初出（Wikidata） | 公式 | MusicBrainz | Wikidata | Wikipedia | 登録 | 注記 |
+|---|---|---|---|---|---|---|---|---|---|---|
 `;
   for (const r of rows) {
     const off = [...r.official].sort((a, b) => (a.date ?? "").localeCompare(b.date ?? ""));
     out += `| ${cell(r.title)} | ${cell(r.kind)} | ${off[0]?.date ?? ""} | ${r.mb?.firstReleaseDate ?? ""} | ${r.wd?.date ?? ""} | ${off.map((o) => `[${o.catalogNos[0] ?? o.id}](${o.url})`).join("、")} | ${
       r.mb ? `[${r.mb.mbid.slice(0, 8)}](${mbUrl("release-group", r.mb.mbid)})` : r.wd?.mbReleaseGroup ? `[${r.wd.mbReleaseGroup.slice(0, 8)}](${mbUrl("release-group", r.wd.mbReleaseGroup)})` : ""
-    } | ${r.wd ? `[${r.wd.qid}](${wdUrl(r.wd.qid)})` : ""} | ${r.registered ? `\`${r.registered}\`` : ""} | ${r.notes.join("、")} |\n`;
+    } | ${r.wd ? `[${r.wd.qid}](${wdUrl(r.wd.qid)})` : ""} | ${cell([...new Set((r.wikipedia ?? []).map((w) => w.section))].join("、"))} | ${r.registered ? `\`${r.registered}\`` : ""} | ${r.notes.join("、")} |\n`;
   }
   return out;
 }

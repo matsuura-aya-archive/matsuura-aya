@@ -1,6 +1,10 @@
 import { describe, expect, it } from "vitest";
 import {
+  attachWikipedia,
   fromMusicBrainz,
+  parseWorksList,
+  similarity,
+  stripMarkup,
   fromWikidata,
   mergeUniverse,
   parseListPage,
@@ -79,5 +83,53 @@ describe("公式の一覧", () => {
       ["曲A", [1], ["公式と MusicBrainz で初出の日付が違う"]],
       ["映像", [2], ["MusicBrainz の松浦の作品にない（品番で結べない）"]],
     ]);
+  });
+});
+
+describe("Wikipedia", () => {
+  const wikitext = `== 作品 ==
+=== シングル ===
+# [[曲A (曲)|曲A]]<ref>{{Cite web|url=x}}</ref>（2001年4月11日）
+#* 注記の行
+=== その他参加作品 ===
+{| class="wikitable"
+|-
+!発売日
+!曲名
+!収録された作品
+|-
+|style="white-space:nowrap" | 2002年5月22日
+|「[[歌]]」
+|[[作品集#2|作品集 2]]
+|}
+=== DVD/VHS（シングル） ===
+# シングルV・曲A（2001年4月18日）
+=== 関係のない節 ===
+# 無視する（2001年1月1日）`;
+
+  it("節の箇条書きと表から題名と日付を取る", () => {
+    expect(stripMarkup("[[a|b]]<ref>x</ref>{{t}} ''c''")).toBe("b c");
+    expect(parseWorksList(wikitext, ["シングル", "その他参加作品", "DVD/VHS（シングル）"])).toEqual([
+      { section: "シングル", title: "曲A", date: "2001-04-11" },
+      { section: "その他参加作品", title: "作品集 2", date: "2002-05-22", songs: "「歌」" },
+      { section: "DVD/VHS（シングル）", title: "シングルV・曲A", date: "2001-04-18" },
+    ]);
+  });
+
+  it("題名の近さは記号と全角・半角の違いを無視する", () => {
+    expect(similarity("ね〜え？", "ね～え?")).toBe(1);
+    expect(similarity("曲A", "まったく別")).toBe(0);
+  });
+
+  it("映像の節の項目を音源の行に結ばず、結べないものは漏れの候補にする", () => {
+    const cd = parseUfw({ id: 1, title: "曲A", releaseName: "松浦亜弥", date: "2001-04-11", categoryLabel: "CDシングル", catalogNo: "EPCE-1", link: "/release/1/" });
+    const v = parseUfw({ id: 2, title: "シングルV「曲A」", releaseName: "松浦亜弥", date: "2001-04-11", categoryLabel: "DVDシングルV", catalogNo: "EPBE-1", link: "/release/2/" });
+    const rows = mergeUniverse([], [], [], { releases: [cd, v], mbReleases: [] });
+    const items = parseWorksList(wikitext, ["シングル", "その他参加作品", "DVD/VHS（シングル）"]);
+    const out = attachWikipedia(rows, items);
+    const byTitle = Object.fromEntries(out.map((r) => [r.title, [(r.wikipedia ?? []).map((w) => w.section), r.notes.at(-1)]]));
+    expect(byTitle["曲A"]![0]).toEqual(["シングル"]);
+    expect(byTitle["シングルV「曲A」"]).toEqual([["DVD/VHS（シングル）"], "Wikipedia の日付（2001-04-18）が違う"]);
+    expect(byTitle["作品集 2（「歌」）"]![1]).toBe("Wikipedia にだけある（漏れの候補）");
   });
 });
