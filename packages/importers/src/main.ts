@@ -61,11 +61,17 @@ async function universeMusic(refresh: boolean): Promise<number> {
   const wpItems = parseWorksList(wp.wikitext, WP_SECTIONS);
   if (wpItems.length === 0) throw new Error("Wikipedia の作品の節を読めなかった（節の名前が変わった可能性）");
   const { entities } = loadDataset(root);
+  const catalogsOf = new Map<string, string[]>();
+  for (const e of entities) {
+    if (e.data.type !== "release" || typeof e.data.catalog_number !== "string") continue;
+    const g = String(e.data.release_group);
+    catalogsOf.set(g, [...(catalogsOf.get(g) ?? []), e.data.catalog_number]);
+  }
   const registered: Registered[] = entities
     .filter((e) => e.data.type === "release-group")
     .map((e) => {
       const ext = (e.data.external_ids ?? {}) as { musicbrainz?: string | null; wikidata?: string | null };
-      return { id: String(e.data.id), musicbrainz: ext.musicbrainz, wikidata: ext.wikidata };
+      return { id: String(e.data.id), musicbrainz: ext.musicbrainz, wikidata: ext.wikidata, catalogs: catalogsOf.get(String(e.data.id)) ?? [] };
     });
   const rows = attachWikipedia(mergeUniverse(mb, wd, registered, { releases: official, mbReleases }), wpItems);
   const dir = join(root, "docs/universe");

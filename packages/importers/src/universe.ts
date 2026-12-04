@@ -8,6 +8,8 @@ export interface Registered {
   id: string;
   musicbrainz?: string | null;
   wikidata?: string | null;
+  /** その作品の盤の品番 */
+  catalogs?: string[];
 }
 
 export interface UniverseRow {
@@ -58,6 +60,8 @@ export function mergeUniverse(
   }
   const regByMb = new Map(registered.filter((r) => r.musicbrainz).map((r) => [r.musicbrainz!, r.id]));
   const regByWd = new Map(registered.filter((r) => r.wikidata).map((r) => [r.wikidata!, r.id]));
+  const regByCatalog = new Map(registered.flatMap((r) => (r.catalogs ?? []).map((c) => [c.toUpperCase(), r.id] as const)));
+  const regByOfficial = (off: UfwRelease[]) => off.flatMap((o) => o.catalogNos).map((c) => regByCatalog.get(c.toUpperCase())).find(Boolean) ?? null;
 
   const rows: UniverseRow[] = [];
   const seenRg = new Set<string>();
@@ -77,7 +81,7 @@ export function mergeUniverse(
       mb: rg,
       wd: w,
       official: off,
-      registered: regByMb.get(rg.mbid) ?? (w ? regByWd.get(w.qid) ?? null : null),
+      registered: regByMb.get(rg.mbid) ?? (w ? regByWd.get(w.qid) : undefined) ?? regByOfficial(off),
       notes,
     });
   }
@@ -99,7 +103,7 @@ export function mergeUniverse(
   }
   // MusicBrainz の盤には結べたが、松浦の名義の作品の一覧にないもの・品番で結べないもの
   for (const o of [...[...officialByRg.values()].flat(), ...officialOnly]) {
-    rows.push({ title: o.title, kind: o.category, mb: null, wd: null, official: [o], registered: null, notes: ["MusicBrainz の松浦の作品にない（品番で結べない）"] });
+    rows.push({ title: o.title, kind: o.category, mb: null, wd: null, official: [o], registered: regByOfficial([o]), notes: ["MusicBrainz の松浦の作品にない（品番で結べない）"] });
   }
   const dateOf = (r: UniverseRow) => r.mb?.firstReleaseDate ?? r.official[0]?.date ?? r.wd?.date ?? "9999";
   return rows.sort((a, b) => dateOf(a).localeCompare(dateOf(b)) || a.title.localeCompare(b.title, "ja"));
