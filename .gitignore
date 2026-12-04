@@ -11,3 +11,4 @@ __pycache__/
 *.key
 /build/
 /cache/
+.claude/settings.local.json
