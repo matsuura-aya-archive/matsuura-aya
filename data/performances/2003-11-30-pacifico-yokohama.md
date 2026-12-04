@@ -5,6 +5,7 @@ kind: concert
 tour: tours/concert-tour-2003-aki-ayaya-hit-parade
 date: 2003-11-30
 venue: venues/pacifico-yokohama-kokuritsu-dai-hall
+setlist_basis: complete
 performers: [people/matsuura-aya, people/inaba-atsuko]
 # 映像作品が「完全収録」とされているので、曲順は章の並びから取る
 setlist:
@@ -24,7 +25,7 @@ setlist:
   - { order: 14, section: encore, work: works/egao-ni-namida, performers: [people/matsuura-aya] }
 video: [releases/epbe-5108]
 sources:
-  - { ref: sources/helloproject-matsuuraaya-discography-20040409, supports: [kind, tour, date, venue, video] }
+  - { ref: sources/helloproject-matsuuraaya-discography-20040409, supports: [kind, tour, date, venue, setlist_basis, video] }
   - { ref: sources/up-front-works-epbe-5108, supports: [performers, setlist] }
 updated: 2026-12-04
 ---

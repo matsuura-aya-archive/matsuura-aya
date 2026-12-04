@@ -220,6 +220,20 @@
         }
       ]
     },
+    "setlist_basis": {
+      "anyOf": [
+        {
+          "type": "string",
+          "enum": [
+            "complete",
+            "video"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
     "setlist": {
       "anyOf": [
         {
@@ -251,8 +265,26 @@
                 ]
               },
               "work": {
-                "type": "string",
-                "pattern": "^(?:works)\\/[a-z0-9]+(?:-[a-z0-9]+)*$"
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^(?:works)\\/[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "title": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
               },
               "recording": {
                 "anyOf": [
@@ -309,8 +341,7 @@
               }
             },
             "required": [
-              "order",
-              "work"
+              "order"
             ],
             "additionalProperties": false
           }

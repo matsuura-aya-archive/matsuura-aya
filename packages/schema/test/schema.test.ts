@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   EdtfDate,
+  Performance,
   Release,
   computeStatus,
   covers,
@@ -54,6 +55,27 @@ describe("盤のトラック", () => {
     const withChapter = (duration: string) => ({ ...release([]), chapters: [{ no: 1, title: "MC", duration }] });
     expect(Release.safeParse(withChapter("10:18")).success).toBe(true);
     expect(Release.safeParse(withChapter("10:78")).success).toBe(false);
+  });
+});
+
+describe("公演の曲順", () => {
+  const performance = (setlist: unknown[], extra: Record<string, unknown> = {}) => ({
+    id: "performances/2002-07-x",
+    type: "performance",
+    kind: "concert",
+    date: "[2002-07-13..2002-07-28]",
+    setlist,
+    sources: [{ ref: "sources/official", supports: ["setlist"] }],
+    updated: "2026-12-04",
+    ...extra,
+  });
+  it("楽曲の分からない項目は title で書ける", () => {
+    expect(Performance.safeParse(performance([{ order: 1, title: "ふるさとメドレー", section: "medley" }])).success).toBe(true);
+    expect(Performance.safeParse(performance([{ order: 1 }])).success).toBe(false);
+  });
+  it("曲順の根拠は complete か video", () => {
+    expect(Performance.safeParse(performance([], { setlist_basis: "video" })).success).toBe(true);
+    expect(Performance.safeParse(performance([], { setlist_basis: "guess" })).success).toBe(false);
   });
 });
 

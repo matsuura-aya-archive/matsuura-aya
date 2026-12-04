@@ -5,7 +5,9 @@ kind: concert
 tour: tours/hello-project-2002-one-happy-summer-day
 # 映像作品に収めた回。どの回かは出典で分からない（D-011）
 date: "[2002-07-13..2002-07-28]"
+# 映像作品に「完全収録」とないので、曲順は章の順（D-024）
 venue: null
+setlist_basis: video
 performers: [groups/happy-7, groups/sexy-8, groups/odoru-11, people/maeda-yuki, people/nakazawa-yuko, groups/country-musume, people/ishikawa-rika, people/heike-michiyo, groups/coconuts-musume, people/fujimoto-miki, people/goto-maki, groups/minimoni-hime, people/inaba-atsuko, people/ishii-rika, groups/melon-kinenbi, people/matsuura-aya, groups/morning-musume]
 setlist:
   - { order: 1, work: works/shiawase-beam-suki-suki-beam, performers: [groups/happy-7] }
@@ -29,10 +31,11 @@ setlist:
   - { order: 19, work: works/i-wish, performers: [groups/morning-musume] }
   - { order: 20, work: works/the-peace, performers: [groups/morning-musume] }
   - { order: 21, work: works/renai-revolution-21, performers: [groups/morning-musume] }
-  - { order: 22, work: works/soda-were-alive, note: "出演: 全員" }
+  - { order: 22, title: ふるさとメドレー, section: medley, performers: [groups/happy-7, groups/sexy-8, groups/odoru-11, people/maeda-yuki, people/nakazawa-yuko, groups/country-musume, people/ishikawa-rika, people/heike-michiyo, groups/coconuts-musume, people/fujimoto-miki, people/goto-maki, groups/minimoni-hime, people/inaba-atsuko, people/ishii-rika, groups/melon-kinenbi, people/matsuura-aya, groups/morning-musume], note: "メドレーの曲名は公式の収録内容にない" }
+  - { order: 23, work: works/soda-were-alive, performers: [groups/happy-7, groups/sexy-8, groups/odoru-11, people/maeda-yuki, people/nakazawa-yuko, groups/country-musume, people/ishikawa-rika, people/heike-michiyo, groups/coconuts-musume, people/fujimoto-miki, people/goto-maki, groups/minimoni-hime, people/inaba-atsuko, people/ishii-rika, groups/melon-kinenbi, people/matsuura-aya, groups/morning-musume] }
 video: [releases/hkbn-50021]
 sources:
-  - { ref: sources/up-front-works-hkbn-50021, supports: [kind, tour, performers, setlist, video] }
+  - { ref: sources/up-front-works-hkbn-50021, supports: [kind, tour, performers, setlist_basis, setlist, video] }
   - { ref: sources/wikipedia-hello-project-works-list, supports: [date] }
 updated: 2026-12-04
 ---

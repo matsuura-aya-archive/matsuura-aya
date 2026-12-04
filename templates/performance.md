@@ -11,6 +11,9 @@ venue: null             # venues/…
 appearance: null        # TV・ラジオで歌った回の appearances/…
 production: null        # 舞台の productions/…
 performers: []
+setlist_basis: null     # complete（実際の曲順）| video（映像作品の章の順。抜けや入れ替えがありうる）
+# 楽曲が分からない項目（中の曲が分からないメドレーなど）は work の代わりに title を書く
+# performers は全曲に書く。「全員」は公演の出演者を全部並べる。空は「分からない」
 setlist: []            # [{ order: 1, section: main, work: works/…, performers: [people/…], partial: false }]
 attendance_reported: null
 duration_minutes: null

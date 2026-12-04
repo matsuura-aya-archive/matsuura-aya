@@ -203,16 +203,20 @@ export const Tour = entity("tour", {
   video: z.array(ref(["release-groups"])).nullish(),
 });
 
-const SetlistItem = z.strictObject({
-  order: z.number().int().positive(),
-  section: z.enum(["opening", "main", "encore", "double-encore", "medley", "other"]).nullish(),
-  work: ref(["works"]),
-  recording: ref(["recordings"]).nullish(),
-  performers: z.array(agentRef).nullish(),
-  medley: nullableText,
-  partial: z.boolean().nullish(),
-  note: nullableText,
-});
+const SetlistItem = z
+  .strictObject({
+    order: z.number().int().positive(),
+    section: z.enum(["opening", "main", "encore", "double-encore", "medley", "other"]).nullish(),
+    work: ref(["works"]).nullish(),
+    // 楽曲が分からないとき（中の曲が分からないメドレーなど）の題名（D-022）
+    title: nullableText,
+    recording: ref(["recordings"]).nullish(),
+    performers: z.array(agentRef).nullish(),
+    medley: nullableText,
+    partial: z.boolean().nullish(),
+    note: nullableText,
+  })
+  .refine((s) => s.work || s.title, { message: "work か title のどちらかを書く" });
 
 export const Performance = entity(
   "performance",
@@ -225,6 +229,8 @@ export const Performance = entity(
     appearance: ref(["appearances"]).nullish(),
     production: ref(["productions"]).nullish(),
     performers: z.array(agentRef).nullish(),
+    // 曲順の根拠。complete: 実際の公演の曲順が分かる／video: 映像作品の章の順で、抜けや入れ替えがありうる（D-024）
+    setlist_basis: z.enum(["complete", "video"]).nullish(),
     setlist: z.array(SetlistItem).nullish(),
     attendance_reported: count.nullish(),
     duration_minutes: count.nullish(),
