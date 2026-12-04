@@ -12,7 +12,8 @@
     "test": "vitest run",
     "typecheck": "tsc -p .",
     "gen:schemas": "node packages/schema/scripts/gen-json-schema.ts",
-    "site:build": "pnpm --filter @aya/site build"
+    "site:build": "pnpm --filter @aya/site build",
+    "aya-import": "node packages/importers/src/main.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",

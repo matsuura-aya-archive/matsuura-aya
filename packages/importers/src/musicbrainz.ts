@@ -1,0 +1,51 @@
+// MusicBrainz の API（https://musicbrainz.org/doc/MusicBrainz_API）。データは CC0
+import { fromMusicBrainz } from "./dates.ts";
+import { fetchJson, type FetchOptions } from "./http.ts";
+
+export const MB_API = "https://musicbrainz.org/ws/2";
+export const MATSUURA_MBID = "6f11f22e-2a8f-48cc-b1b3-79760d317f76";
+
+export interface MbReleaseGroup {
+  mbid: string;
+  title: string;
+  primaryType: string | null;
+  secondaryTypes: string[];
+  firstReleaseDate: string | null;
+  disambiguation: string | null;
+}
+
+interface RawReleaseGroup {
+  id: string;
+  title: string;
+  "primary-type"?: string | null;
+  "secondary-types"?: string[];
+  "first-release-date"?: string;
+  disambiguation?: string;
+}
+
+export function parseReleaseGroup(raw: RawReleaseGroup): MbReleaseGroup {
+  return {
+    mbid: raw.id,
+    title: raw.title,
+    primaryType: raw["primary-type"] ?? null,
+    secondaryTypes: raw["secondary-types"] ?? [],
+    firstReleaseDate: fromMusicBrainz(raw["first-release-date"]),
+    disambiguation: raw.disambiguation || null,
+  };
+}
+
+/** アーティストの名義に含まれる作品（release group）をすべて取る */
+export async function artistReleaseGroups(artistMbid: string, options: FetchOptions = {}): Promise<MbReleaseGroup[]> {
+  const out: MbReleaseGroup[] = [];
+  for (let offset = 0; ; offset += 100) {
+    const page = await fetchJson<{ "release-group-count": number; "release-groups": RawReleaseGroup[] }>(
+      `${MB_API}/release-group?artist=${artistMbid}&limit=100&offset=${offset}&fmt=json`,
+      options,
+    );
+    out.push(...page["release-groups"].map(parseReleaseGroup));
+    if (offset + 100 >= page["release-group-count"] || page["release-groups"].length === 0) break;
+  }
+  return out;
+}
+
+export const mbUrl = (kind: string, mbid: string) => `https://musicbrainz.org/${kind}/${mbid}`;

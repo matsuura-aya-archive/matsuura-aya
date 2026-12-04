@@ -1,0 +1,59 @@
+// 外部 API の取得。速度の制限、再試行、手元のキャッシュ（docs/PLAN.md §2.4）
+import { createHash } from "node:crypto";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { homedir } from "node:os";
+import { join } from "node:path";
+
+/**
+ * User-Agent。MusicBrainz は連絡先を求めるが、窓口のメールが決まるまでは名前だけにする（PROGRESS）。
+ * 決まったら AYA_CONTACT に URL かメールを入れる。個人のアドレスは入れない
+ */
+export function userAgent(): string {
+  const contact = process.env.AYA_CONTACT;
+  return `matsuura-aya-archive/0.1 (unofficial non-commercial fan archive${contact ? `; ${contact}` : ""})`;
+}
+
+export interface FetchOptions {
+  /** 同じホストへの間隔（ミリ秒）。MusicBrainz は 1 秒に 1 回まで */
+  minIntervalMs?: number;
+  /** キャッシュを使わずに取り直す */
+  refresh?: boolean;
+  headers?: Record<string, string>;
+  retries?: number;
+}
+
+const lastRequest = new Map<string, number>();
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+export function cacheDir(): string {
+  return process.env.AYA_IMPORT_CACHE ?? join(homedir(), ".cache", "aya-importers");
+}
+
+/** JSON を取る。応答はキャッシュに置き、同じ URL は取り直さない（`refresh` を除く） */
+export async function fetchJson<T = unknown>(url: string, options: FetchOptions = {}): Promise<T> {
+  const key = createHash("sha256").update(url).digest("hex").slice(0, 32);
+  const file = join(cacheDir(), `${key}.json`);
+  if (!options.refresh && existsSync(file)) return JSON.parse(readFileSync(file, "utf8")) as T;
+
+  const host = new URL(url).host;
+  const interval = options.minIntervalMs ?? 1100;
+  const retries = options.retries ?? 4;
+  for (let attempt = 0; ; attempt++) {
+    const wait = (lastRequest.get(host) ?? 0) + interval - Date.now();
+    if (wait > 0) await sleep(wait);
+    lastRequest.set(host, Date.now());
+    const res = await fetch(url, { headers: { "User-Agent": userAgent(), Accept: "application/json", ...options.headers } });
+    if (res.ok) {
+      const json = (await res.json()) as T;
+      mkdirSync(cacheDir(), { recursive: true });
+      writeFileSync(file, JSON.stringify(json));
+      return json;
+    }
+    // 混雑（503）と速度超過（429）は待って取り直す
+    if ((res.status === 503 || res.status === 429) && attempt < retries) {
+      await sleep(interval * 2 ** (attempt + 1));
+      continue;
+    }
+    throw new Error(`取得に失敗した（${res.status}）: ${url}`);
+  }
+}
