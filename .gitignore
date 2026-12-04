@@ -12,3 +12,8 @@ __pycache__/
 /build/
 /cache/
 .claude/settings.local.json
+# Obsidian の端末ごとの状態（推奨設定だけを同梱する）
+.obsidian/workspace*.json
+.obsidian/plugins/
+.obsidian/community-plugins.json
+.obsidian/cache
