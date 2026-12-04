@@ -11,5 +11,6 @@ members:
 sources:
   - { ref: sources/nhk-kouhaku-history-57, supports: [name] }
   - { ref: sources/musicbrainz-artist-gam, supports: [periods, members] }
+  - { ref: sources/helloproject-newslist-gam-0606152600, supports: [name, members] }
 updated: 2026-12-04
 ---
