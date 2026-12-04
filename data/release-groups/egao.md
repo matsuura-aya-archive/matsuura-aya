@@ -9,7 +9,9 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 first_release_date: 2007-08-29
+series_number: 19
 sources:
+  - { ref: sources/billboard-japan-goods-87567, supports: [series_number] }
   - { ref: sources/up-front-works-epce-5495, supports: [ name, kind, artist_credit, first_release_date ] }
 updated: 2026-12-04
 ---
