@@ -9,6 +9,7 @@ birthplace: 兵庫県
 periods:
   - { from: 2001-04-11 }
 affiliations:
+  - { organization: organizations/up-front-agency, role: management, note: 2006 年 10 月 10 日の同社の発表で、松浦を「弊社アーティスト」と書いている。期間は分からない }
   - { organization: organizations/up-front-create, role: management, to: 2017-09-15 }
   - { organization: organizations/zetima, role: label, from: 2001-04-11 }
 sources:
@@ -16,6 +17,7 @@ sources:
   - { ref: sources/daily-sports-0010560534, supports: ["affiliations[organizations/up-front-create]", body] }
   - { ref: sources/up-front-create-news-7606, supports: ["affiliations[organizations/up-front-create]"] }
   - { ref: sources/natalie-music-96464, supports: [body] }
+  - { ref: sources/helloproject-news-matsuura-0610101200, supports: ["affiliations[organizations/up-front-agency]"] }
   - { ref: sources/musicbrainz-artist-matsuura-aya, supports: [name, birth_date] }
 conflicts:
   - field: birth_date
