@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   EdtfDate,
   Performance,
+  Production,
   Release,
   computeStatus,
   covers,
@@ -76,6 +77,25 @@ describe("公演の曲順", () => {
   it("曲順の根拠は complete か video", () => {
     expect(Performance.safeParse(performance([], { setlist_basis: "video" })).success).toBe(true);
     expect(Performance.safeParse(performance([], { setlist_basis: "guess" })).success).toBe(false);
+  });
+});
+
+describe("番組の放送枠", () => {
+  const production = (schedule: unknown[]) => ({
+    id: "productions/x",
+    type: "production",
+    name: { ja: "番組" },
+    kind: "tv-program",
+    schedule,
+    sources: [{ ref: "sources/official", supports: ["name", "kind", "schedule"] }],
+    updated: "2026-12-04",
+  });
+  it("時期ごとに曜日と時刻を書く。深夜は 24 時を超えて書ける", () => {
+    expect(Production.safeParse(production([{ as_of: "2001-05", days: ["mon", "fri"], time: "24:35-24:45" }])).success).toBe(true);
+  });
+  it("曜日のない枠や、誤った時刻を拒む", () => {
+    expect(Production.safeParse(production([{ as_of: "2001-05", days: [] }])).success).toBe(false);
+    expect(Production.safeParse(production([{ as_of: "2001-05", days: ["sat"], time: "21:50〜22:00" }])).success).toBe(false);
   });
 });
 

@@ -34,6 +34,7 @@ export const KEYED_ARRAYS: Record<string, KeyFn> = {
   affiliations: field("organization"),
   relations: field("kind"),
   tie_ups: (item) => field("production")(item),
+  schedule: field("as_of"),
 };
 
 export function parsePath(text: string): Path {

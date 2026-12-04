@@ -58,6 +58,7 @@
 | `affiliations` | `organization` |
 | `relations` | `kind` |
 | `tie_ups` | `production` |
+| `schedule` | `as_of` |
 
 曲順に漏れていた曲を見つけて `order` を振り直したときは、`supports` と章の参照（`performances/…#<order>`）も直す。`aya validate` は、値のない項目を指すパスと、存在しない `#<order>` を誤りにする。
 
@@ -129,3 +130,9 @@ Task: #<Issue の番号>
 - トラックは、登録済みの音源を `recording` で指す。音源が未登録なら楽曲を `work` で、楽曲も未登録なら曲名を `title` で書く。`recording` を書いたら `work` は書かない（楽曲は音源の側に書く。D-018）
 - `price` は税抜（本体価格）にする。発売時の公式の表記は `price_at_release` に残す（D-019）
 - 曲の長さなどが公式と他の出典で食い違うときは、`conflicts` に両方を残し、公式（信頼度 A）の値を採る
+
+## 11. 番組
+
+- 放送枠は `schedule` に時期ごとに書く。`as_of` はその枠だと出典で分かる日、`days` は曜日（`mon`〜`sun`）、`time` は `HH:MM-HH:MM`（深夜は `24:35` のように 24 時を超えて書く）（D-025）
+- `matsuura_role` には役割だけを書く。放送枠や時期を混ぜない
+- 回ごとの記録（appearance）がなくても、番組の実体を先に作ってよい（D-025）

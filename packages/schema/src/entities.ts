@@ -248,11 +248,21 @@ export const Venue = entity("venue", {
   capacity: count.nullish(),
 });
 
+// 放送枠。時期ごとに 1 件（D-025）。time は 24 時を超える深夜の表記（24:35）を許す
+const DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;
+const ScheduleItem = z.strictObject({
+  as_of: EdtfDate,
+  days: z.array(z.enum(DAYS)).min(1),
+  time: z.string().regex(/^([0-2]\d):[0-5]\d-([0-2]\d):[0-5]\d$/, { message: "HH:MM-HH:MM で書く" }).nullish(),
+  note: nullableText,
+});
+
 export const Production = entity("production", {
   kind: z.enum(["tv-program", "radio-program", "drama", "film", "stage", "cm", "web", "other"]),
   organizations: z.array(ref(["organizations"])).nullish(),
   period: Period.nullish(),
   regular: z.boolean().nullish(),
+  schedule: z.array(ScheduleItem).nullish(),
   theme_songs: z.array(ref(["works"])).nullish(),
   matsuura_role: nullableText,
 });
