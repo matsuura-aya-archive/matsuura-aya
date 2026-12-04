@@ -11,6 +11,7 @@ import {
   type EntityFile,
   type EntityStatus,
   type FieldState,
+  type FieldStatus,
 } from "@aya/schema";
 
 const root = join(import.meta.dirname, "../../..");
@@ -70,16 +71,16 @@ function titleOf(e: EntityFile): string {
   const refTitle = (id: unknown) => (typeof id === "string" && dataset.byId.has(id) ? titleOf(dataset.byId.get(id)!) : "");
   switch (d.type) {
     case "performance":
-      return [str(d.date), refTitle(d.tour) || refTitle(d.production), refTitle(d.venue)].filter(Boolean).join(" ");
+      return [fmtDate(d.date), refTitle(d.tour) || refTitle(d.production), refTitle(d.venue)].filter(Boolean).join(" ");
     case "appearance":
-      return `${refTitle(d.production)} ${str(d.date)}${d.episode ? ` ${str(d.episode)}` : ""}`;
+      return `${refTitle(d.production)} ${fmtDate(d.date)}${d.episode ? ` ${str(d.episode)}` : ""}`;
     case "feature":
       return `${refTitle(d.publication)} ${str(d.kind)}`;
     case "quote":
     case "news":
-      return `${str(d.date)} ${str(d.summary).slice(0, 30)}`.trim();
+      return `${fmtDate(d.date)} ${str(d.summary).slice(0, 30)}`.trim();
     case "milestone":
-      return `${str(d.date)} ${str(d.description).slice(0, 30)}`;
+      return `${fmtDate(d.date)} ${str(d.description).slice(0, 30)}`;
     default:
       return String(d.id);
   }
@@ -94,16 +95,127 @@ const href = (id: string) => {
 };
 const cell = (s: string) => s.replace(/\|/g, "\\|").replace(/\n/g, " ").replace(/([[\]])/g, "\\$1");
 
-function renderValue(v: unknown): string {
-  if (Array.isArray(v)) return v.map(renderValue).join("、");
-  if (v && typeof v === "object") return JSON.stringify(v);
+// ---- 表示用の名前（D-014: 項目名を日本語にする） ----
+
+const FIELD_LABEL: Record<string, string> = {
+  name: "名前", birth_date: "生年月日", birthplace: "出身地", real_name: "本名", schools: "出身校",
+  periods: "活動期間", affiliations: "所属", relation_to_matsuura: "松浦との関わり", kind: "種類",
+  artist_credit: "名義", first_release_date: "初出", series_number: "番号", release_group: "作品",
+  edition: "版", format: "形態", catalog_number: "品番", jan: "JAN", release_date: "発売日",
+  price: "価格（税抜）", price_at_release: "発売時の価格", label: "レーベル", bonus: "特典", streaming: "配信",
+  work: "楽曲", version: "版", version_label: "版の表記", duration: "長さ", credits: "クレジット",
+  tour: "ツアー", date: "日付", slot: "回", venue: "会場", performers: "出演者", setlist_basis: "曲順の根拠",
+  attendance_reported: "動員（報道）", duration_minutes: "時間（分）", video: "映像作品",
+  appearance: "出演の回", production: "制作物", organizations: "放送局・制作", period: "期間",
+  regular: "レギュラー", schedule: "放送枠", theme_songs: "主題歌", matsuura_role: "松浦の役割",
+  description: "内容", related: "関連", reported_only: "報道のみ", speaker: "話者", summary: "要旨",
+  excerpt: "引用", context: "状況", from: "出どころ", members: "メンバー", relations: "松浦との関係",
+  prefecture: "都道府県", address: "所在地", capacity: "収容人数", coordinates: "座標", episode: "回",
+  recorded: "収録日", role: "役", billing: "扱い", jasrac_code: "JASRAC 作品コード", lyrics_url: "歌詞",
+  cover_of: "原曲", chart: "チャート", tie_ups: "タイアップ", tracks: "トラック", chapters: "章", setlist: "曲順",
+  body: "本文",
+};
+const VALUE_LABEL: Record<string, Record<string, string>> = {
+  kind: {
+    single: "シングル", album: "アルバム", video: "映像作品", "tv-program": "テレビ番組", "radio-program": "ラジオ番組",
+    drama: "ドラマ", film: "映画", stage: "舞台", cm: "CM", web: "Web", concert: "コンサート", tv: "テレビ", radio: "ラジオ",
+    event: "イベント", festival: "フェス", fanclub: "ファンクラブ", solo: "単独", joint: "合同", "dinner-show": "ディナーショー",
+    agency: "事務所", label: "レーベル", "production-company": "制作会社", broadcaster: "放送局", publisher: "出版社",
+    career: "経歴", release: "発売", performance: "公演", personal: "私生活", group: "グループ", unit: "ユニット",
+    shuffle: "シャッフルユニット", project: "プロジェクト", other: "その他",
+  },
+  format: { cd: "CD", "cd+dvd": "CD+DVD", "cd+blu-ray": "CD+Blu-ray", dvd: "DVD", "blu-ray": "Blu-ray", vhs: "VHS", cassette: "カセット", vinyl: "レコード", digital: "配信", other: "その他" },
+  section: { opening: "オープニング", main: "本編", encore: "アンコール", "double-encore": "ダブルアンコール", medley: "メドレー", other: "その他" },
+  role: {
+    lyricist: "作詞", composer: "作曲", arranger: "編曲", producer: "プロデュース", director: "監督", performer: "演奏",
+    chorus: "コーラス", programming: "プログラミング", "recording-engineer": "録音", "mixing-engineer": "ミックス",
+    choreographer: "振付", other: "その他", management: "事務所", label: "レーベル",
+  },
+  setlist_basis: { complete: "実際の公演の曲順", video: "映像作品の章の順（抜けや入れ替えがありうる）" },
+  version: { original: "オリジナル", instrumental: "インスト" },
+  tax: { included: "税込", excluded: "税抜", unknown: "税込・税抜の別は不明" },
+  day: { mon: "月", tue: "火", wed: "水", thu: "木", fri: "金", sat: "土", sun: "日" },
+};
+const valueLabel = (field: string, v: unknown) => VALUE_LABEL[field]?.[str(v)] ?? str(v);
+
+/** 日付（STYLE §3）を読める形にする */
+function fmtDate(v: unknown): string {
   const s = str(v);
-  if (REF_RE.test(s)) {
-    const target = dataset.byId.get(s.split("#")[0]!);
-    const label = target ? titleOf(target) : s;
-    return `[${cell(label)}${s.includes("#") ? ` #${s.split("#")[1]}` : ""}](${href(s)})`;
+  const one = /^\[(.+)\.\.(.+)\]$/.exec(s);
+  if (one) return `${one[1]}〜${one[2]} のうちの 1 日`;
+  const range = s.split("/");
+  if (range.length === 2) return `${range[0] === ".." ? "" : range[0]}〜${range[1] === ".." ? "" : range[1]}`;
+  return s.endsWith("?") ? `${s.slice(0, -1)}（不確実）` : s;
+}
+const DATE_FIELDS = new Set(["birth_date", "first_release_date", "release_date", "date", "recorded", "from", "to", "as_of"]);
+
+function refLink(id: string): string {
+  const [base, anchor] = id.split("#");
+  const target = dataset.byId.get(base!);
+  if (!target) return cell(id);
+  if (anchor && target.data.type === "performance") {
+    const item = ((target.data.setlist as Record<string, unknown>[] | undefined) ?? []).find((s) => String(s.order) === anchor);
+    const song = item ? songTitle(item) : `#${anchor}`;
+    return `[${cell(song)}](${href(id)})`;
   }
-  return cell(s);
+  return `[${cell(titleOf(target))}](${href(id)})`;
+}
+function titleById(id: unknown): string {
+  const e = typeof id === "string" ? dataset.byId.get(id) : undefined;
+  return e ? titleOf(e) : str(id);
+}
+function songTitle(item: Record<string, unknown>): string {
+  return item.work ? titleById(item.work) : item.recording ? titleById(item.recording) : str(item.title);
+}
+
+function renderValue(v: unknown, field = ""): string {
+  if (Array.isArray(v)) return v.map((x) => renderValue(x, field)).join("、");
+  if (v && typeof v === "object") {
+    const o = v as Record<string, unknown>;
+    switch (field) {
+      case "price":
+      case "price_at_release":
+        return `${Number(o.yen).toLocaleString("ja-JP")} 円（${valueLabel("tax", o.tax)}）`;
+      case "period":
+      case "periods": {
+        const span = `${o.from ? fmtDate(o.from) : ""}〜${o.to ? fmtDate(o.to) : ""}`;
+        return o.note ? `${span}（${cell(str(o.note))}）` : span;
+      }
+      case "affiliations": {
+        const span = o.from || o.to ? `、${o.from ? fmtDate(o.from) : ""}〜${o.to ? fmtDate(o.to) : ""}` : "";
+        return `${refLink(str(o.organization))}（${valueLabel("role", o.role)}${span}）`;
+      }
+      case "credits":
+        return `${valueLabel("role", o.role)}: ${o.ref ? `[${cell(str(o.as))}](${href(str(o.ref))})` : cell(str(o.as))}`;
+      case "artist_credit":
+        return renderArtistCredit(o);
+      case "schedule": {
+        const days = ((o.days as string[] | undefined) ?? []).map((d) => valueLabel("day", d)).join("・");
+        return `${fmtDate(o.as_of)} 時点: ${days}${o.time ? ` ${str(o.time)}` : ""}${o.note ? `（${cell(str(o.note))}）` : ""}`;
+      }
+      case "name":
+        return cell(str(o.ja));
+      case "members":
+        return `${refLink(str(o.person))}${o.from || o.to ? `（${o.from ? fmtDate(o.from) : ""}〜${o.to ? fmtDate(o.to) : ""}）` : ""}`;
+      default:
+        return Object.entries(o)
+          .filter(([, x]) => x !== null && x !== undefined && x !== "")
+          .map(([k, x]) => `${FIELD_LABEL[k] ?? k}: ${renderValue(x, k)}`)
+          .join("、");
+    }
+  }
+  const s = str(v);
+  if (REF_RE.test(s)) return refLink(s);
+  if (typeof v === "boolean") return v ? "はい" : "いいえ";
+  if (DATE_FIELDS.has(field)) return cell(fmtDate(s));
+  if (/^https?:\/\//.test(s)) return `[${cell(s)}](${s})`;
+  return cell(valueLabel(field, s));
+}
+
+function renderArtistCredit(o: Record<string, unknown>): string {
+  const parts = (o.parts as Record<string, unknown>[] | undefined) ?? [];
+  if (parts.length === 0) return cell(str(o.text));
+  return parts.map((p) => `${p.ref ? `[${cell(str(p.as))}](${href(str(p.ref))})` : cell(str(p.as))}${str(p.join)}`).join("");
 }
 
 // 逆引き（どの実体から参照されているか）
@@ -140,37 +252,201 @@ function sourceLink(id: string): string {
   return `[${cell(titleOf(s))}](${href(id)})（${str(s.data.reliability)}）`;
 }
 
+// ---- 脚注（D-014: 出典は脚注にまとめ、確認済みでない項目だけに印を付ける） ----
+
+const STATE_RANK: Record<FieldState, number> = { verified: 0, unverified: 1, conflict: 2, missing: 3 };
+const STATE_MARK: Record<FieldState, string> = {
+  verified: "",
+  unverified: " **（未確認）**",
+  conflict: " **（食い違いあり）**",
+  missing: " **（出典なし）**",
+};
+
+class Notes {
+  private order: string[] = [];
+  private fields: FieldStatus[];
+  constructor(fields: FieldStatus[]) {
+    this.fields = fields;
+  }
+  /** パス（とその下の項目）の状態の印と、出典の脚注番号 */
+  mark(prefix: string): string {
+    const fs = this.fields.filter((f) => f.path === prefix || f.path.startsWith(`${prefix}.`) || f.path.startsWith(`${prefix}[`));
+    if (fs.length === 0) return "";
+    const worst = fs.reduce((a, f) => (STATE_RANK[f.state] > STATE_RANK[a] ? f.state : a), "verified" as FieldState);
+    const refs = [...new Set(fs.flatMap((f) => f.supports.map((s) => s.ref)))];
+    const nums = refs.map((r) => {
+      let i = this.order.indexOf(r);
+      if (i < 0) i = this.order.push(r) - 1;
+      return i + 1;
+    });
+    const sup = nums.length ? `<sup>${nums.sort((a, b) => a - b).map((n) => `[${n}](#src-${n})`).join(" ")}</sup>` : "";
+    const resolved = [...new Set(fs.map((f) => f.resolvedConflict).filter((r): r is string => !!r))];
+    const note = resolved.length ? `（出典に食い違いあり。${cell(resolved.join("。"))}）` : "";
+    return `${sup}${STATE_MARK[worst]}${note}`;
+  }
+  render(): string {
+    if (this.order.length === 0) return "";
+    return `\n## 出典\n\n${this.order.map((r, i) => `${i + 1}. <span id="src-${i + 1}"></span>${sourceLink(r)}`).join("\n")}\n`;
+  }
+}
+
+/** 一覧の表にする配列（PLAN の要望: 曲順・トラックを読みやすく） */
+const TABLE_FIELDS = new Set(["tracks", "chapters", "setlist"]);
+const SKIP_FIELDS = new Set(["id", "type", "name", "aliases", "external_ids", "sources", "conflicts", "updated", "body", "imported_from", "redirects"]);
+
+function trackKey(t: Record<string, unknown>): string {
+  return typeof t.disc === "number" && t.disc > 1 ? `${t.disc}.${str(t.no)}` : str(t.no);
+}
+
+function renderTracks(d: Record<string, unknown>, notes: Notes): string {
+  const tracks = (d.tracks as Record<string, unknown>[] | undefined) ?? [];
+  let out = "\n## トラック\n\n| # | 曲名 | 長さ | クレジット |\n|---|---|---|---|\n";
+  for (const t of tracks) {
+    const key = trackKey(t);
+    const rec = t.recording ? dataset.byId.get(str(t.recording))?.data : undefined;
+    const work = rec?.work ?? t.work;
+    const workData = work ? dataset.byId.get(str(work))?.data : undefined;
+    const name = t.recording ? refLink(str(t.recording)) : t.work ? refLink(str(t.work)) : cell(str(t.title));
+    const credits = [...((workData?.credits as unknown[]) ?? []), ...((rec?.credits as unknown[]) ?? []), ...((t.credits as unknown[]) ?? [])];
+    out += `| ${key} | ${name}${notes.mark(`tracks[${key}]`)} | ${str(rec?.duration)} | ${renderValue(credits, "credits")} |\n`;
+  }
+  return out;
+}
+
+function renderChapters(d: Record<string, unknown>, notes: Notes): string {
+  const chapters = (d.chapters as Record<string, unknown>[] | undefined) ?? [];
+  let out = "\n## 章\n\n| # | 内容 | 長さ |\n|---|---|---|\n";
+  for (const c of chapters) {
+    const key = trackKey(c);
+    const what = c.performance ? refLink(str(c.performance)) : cell(str(c.title));
+    out += `| <span id="ch-${key}"></span>${key} | ${what}${notes.mark(`chapters[${key}]`)} | ${str(c.duration)} |\n`;
+  }
+  return out;
+}
+
+function renderSetlist(d: Record<string, unknown>, notes: Notes): string {
+  const setlist = (d.setlist as Record<string, unknown>[] | undefined) ?? [];
+  // どの章がこの曲を収めたか
+  const chapterOf = new Map<string, string>();
+  for (const v of (d.video as string[] | undefined) ?? []) {
+    const rel = dataset.byId.get(v)?.data;
+    for (const c of (rel?.chapters as Record<string, unknown>[] | undefined) ?? []) {
+      const p = str(c.performance);
+      if (p.startsWith(`${str(d.id)}#`))
+        chapterOf.set(p.split("#")[1]!, `[${cell(str(rel?.catalog_number) || titleById(v))} 章 ${trackKey(c)}](${href(`${v}#ch-${trackKey(c)}`)})`);
+    }
+  }
+  let out = "\n## 曲順\n\n";
+  if (d.setlist_basis) out += `曲順の根拠: ${valueLabel("setlist_basis", d.setlist_basis)}${notes.mark("setlist_basis")}\n\n`;
+  out += "| # | 区分 | 曲 | 歌唱 | 映像 | 備考 |\n|---|---|---|---|---|---|\n";
+  // 「出演：全員」の曲（D-023）は、表では短く示す
+  const all = new Set((d.performers as string[] | undefined) ?? []);
+  const isAll = (ps: unknown) =>
+    Array.isArray(ps) && all.size > 1 && ps.length === all.size && ps.every((p) => all.has(p as string));
+  for (const s of setlist) {
+    const key = str(s.order);
+    const song = s.work ? refLink(str(s.work)) : cell(str(s.title));
+    const note = [s.medley ? `メドレー: ${str(s.medley)}` : "", s.partial ? "一部だけ" : "", str(s.note)].filter(Boolean).join("。");
+    out += `| <span id="${key}"></span>${key} | ${valueLabel("section", s.section)} | ${song}${notes.mark(`setlist[${key}]`)} | ${isAll(s.performers) ? "出演者全員" : renderValue(s.performers ?? [], "performers")} | ${chapterOf.get(key) ?? ""} | ${cell(note)} |\n`;
+  }
+  return out;
+}
+
+const MB_TYPE: Record<string, string> = {
+  person: "artist", group: "artist", organization: "label", work: "work", recording: "recording",
+  "release-group": "release-group", release: "release", venue: "place", tour: "series",
+};
+const EXTERNAL_LINK: Record<string, (v: string, type: string) => string | null> = {
+  wikidata: (v) => `https://www.wikidata.org/wiki/${v}`,
+  musicbrainz: (v, type) => (MB_TYPE[type] ? `https://musicbrainz.org/${MB_TYPE[type]}/${v}` : null),
+};
+
 function renderEntity(e: EntityFile): string {
   const d = e.data;
   const id = String(d.id);
   let out = frontmatter(titleOf(e), { description: `${TYPE_LABEL[String(d.type)]}: ${titleOf(e)}` });
-  out += `種類: ${TYPE_LABEL[String(d.type)]}　ID: \`${id}\`\n\n`;
+
+  // 名前の読み・別名・外部 ID（出典の要らない項目。STYLE §4）
+  const name = (d.name as Record<string, string | null> | null | undefined) ?? {};
+  const head = [TYPE_LABEL[String(d.type)]!, name.kana, name.romaji, name.en].filter(Boolean).join("　");
+  out += `${cell(head)}\n\n`;
+  const aliases = (d.aliases as string[] | undefined) ?? [];
+  if (aliases.length) out += `別名: ${aliases.map(cell).join("、")}\n\n`;
 
   if (d.type === "source") {
     out += "| 項目 | 値 |\n|---|---|\n";
     for (const leaf of leaves(d)) {
       if (["id", "type", "updated", "body"].includes(leaf.text)) continue;
-      out += `| ${leaf.text} | ${renderValue(leaf.value)} |\n`;
+      out += `| ${leaf.text} | ${renderValue(leaf.value, leaf.text)} |\n`;
     }
   } else {
     const status = statuses.get(id);
-    if (status) {
-      out += `:::${status.state === "verified" ? "tip" : "caution"}\n確認状態: ${ENTITY_STATE_LABEL[status.state]}${status.physical ? "（現物で確認済み）" : ""}\n:::\n\n`;
-      out += "| 項目 | 値 | 状態 | 出典 |\n|---|---|---|---|\n";
-      for (const f of status.fields) {
-        if (f.path === "body") continue;
-        const leaf = leaves(d).find((l) => l.text === f.path);
-        const note = f.resolvedConflict ? `（出典に食い違いあり。${cell(f.resolvedConflict)}）` : "";
-        out += `| ${f.path} | ${leaf ? renderValue(leaf.value) : ""} | ${STATE_LABEL[f.state]}${note} | ${f.supports.map((s) => sourceLink(s.ref)).join("、")} |\n`;
+    const notes = new Notes(status?.fields ?? []);
+    if (status && status.state !== "verified") {
+      out += `:::caution\n${ENTITY_STATE_LABEL[status.state]}の項目がある。印の付いた項目を見てほしい。\n:::\n\n`;
+    } else if (status?.physical) {
+      out += `:::tip\n現物で確認済み\n:::\n\n`;
+    }
+    let rows = "";
+    if (d.name && (d.name as Record<string, unknown>).ja) rows += `| 名前 | ${cell(str(name.ja))}${notes.mark("name")} |\n`;
+    for (const [k, v] of Object.entries(d)) {
+      if (SKIP_FIELDS.has(k) || TABLE_FIELDS.has(k)) continue;
+      if (v === null || v === undefined || v === "" || (Array.isArray(v) && v.length === 0)) continue;
+      if (d.type === "performance" && k === "setlist_basis") continue;
+      if (typeof v === "boolean" && !v) continue;
+      // 配列で鍵のあるもの（所属・クレジットなど）は、項目ごとに印を付ける
+      if (Array.isArray(v) && v.some((x) => x && typeof x === "object")) {
+        const items = v.map((x) => {
+          const o = x as Record<string, unknown>;
+          const key = o.organization ?? o.role ?? o.person ?? o.as_of ?? o.kind ?? o.production;
+          const mark = key !== undefined ? notes.mark(`${k}[${str(key)}]`) : "";
+          return `${renderValue(o, k)}${mark}`;
+        });
+        const keyed = v.some((x) => {
+          const o = x as Record<string, unknown>;
+          return (o.organization ?? o.role ?? o.person ?? o.as_of ?? o.kind ?? o.production) !== undefined;
+        });
+        rows += `| ${FIELD_LABEL[k] ?? k} | ${items.join("<br>")}${keyed ? "" : notes.mark(k)} |\n`;
+        continue;
       }
+      rows += `| ${FIELD_LABEL[k] ?? k} | ${renderValue(v, k)}${notes.mark(k)} |\n`;
+    }
+    if (rows) out += `| 項目 | 内容 |\n|---|---|\n${rows}`;
+
+    const ext = (d.external_ids as Record<string, string | null> | undefined) ?? {};
+    const extLinks = Object.entries(ext)
+      .filter(([, v]) => v)
+      .map(([k, v]) => {
+        const url = EXTERNAL_LINK[k]?.(v!, String(d.type));
+        return url ? `[${k}](${url})` : `${k}: ${cell(v!)}`;
+      });
+    if (extLinks.length) out += `\n外部 ID: ${extLinks.join("、")}\n`;
+
+    if (d.tracks) out += renderTracks(d, notes);
+    if (d.setlist) out += renderSetlist(d, notes);
+    if (d.chapters) out += renderChapters(d, notes);
+    if (typeof d.body === "string") out += `\n## 本文${notes.mark("body")}\n\n${d.body}\n`;
+    out += notes.render();
+
+    if (status) {
+      out += `\n<details>\n<summary>項目ごとの確認状態</summary>\n\n| 項目 | 状態 | 出典 |\n|---|---|---|\n`;
+      for (const f of status.fields) {
+        const note = f.resolvedConflict ? `（出典に食い違いあり。${cell(f.resolvedConflict)}）` : "";
+        out += `| \`${f.path}\` | ${STATE_LABEL[f.state]}${note} | ${f.supports.map((s) => sourceLink(s.ref)).join("、")} |\n`;
+      }
+      out += `\n</details>\n`;
     }
   }
-  if (typeof d.body === "string") out += `\n## 本文\n\n${d.body}\n`;
 
-  const back = [...(backrefs.get(id) ?? [])].sort();
+  const back = [...(backrefs.get(id) ?? [])].map((b) => dataset.byId.get(b)!).filter(Boolean);
   if (back.length > 0) {
-    out += `\n## ${d.type === "source" ? "この出典を使う記録" : "参照元"}\n\n`;
-    for (const b of back) out += `- [${cell(titleOf(dataset.byId.get(b)!))}](${href(b)})\n`;
+    out += `\n## ${d.type === "source" ? "この出典を使う記録" : "参照元"}\n`;
+    for (const type of ENTITY_TYPES) {
+      const group = back.filter((b) => b.data.type === type).sort((a, b) => titleOf(a).localeCompare(titleOf(b), "ja"));
+      if (group.length === 0) continue;
+      out += `\n### ${TYPE_LABEL[type]}\n\n`;
+      for (const b of group) out += `- [${cell(titleOf(b))}](${href(String(b.data.id))})\n`;
+    }
   }
   out += `\n---\n\n最終更新: ${str(d.updated)}　データ: \`${e.file}\`\n`;
   return out;
