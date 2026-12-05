@@ -6,6 +6,7 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { ENTITY_TYPES, SCHEMAS, loadDataset, parseEntityText, validateDataset } from "@aya/schema";
 import { classify } from "../src/classify.ts";
 import { buildFolderIndexes, staleIndexes, writeIndexes } from "../src/folder-index.ts";
+import { autoMergedFiles, pickFacts } from "../src/sample.ts";
 
 const repoRoot = join(import.meta.dirname, "../../..");
 
@@ -135,5 +136,95 @@ updated: 2026-12-04
     expect(staleIndexes(root, expected)).toEqual([]);
     write("data/venues/README.md", "x");
     expect(staleIndexes(root, expected)).toEqual([{ file: "data/venues/README.md", reason: "extra" }]);
+  });
+});
+
+describe("抜き取り検査の対象", () => {
+  let root: string;
+  const git = (...args: string[]) => execFileSync("git", ["-C", root, ...args], { encoding: "utf8" });
+  const write = (file: string, text: string) => {
+    mkdirSync(dirname(join(root, file)), { recursive: true });
+    writeFileSync(join(root, file), text);
+  };
+  const work = (slug: string, name: string) => `---
+id: works/${slug}
+type: work
+name: { ja: ${name} }
+sources:
+  - { ref: sources/official, supports: [name] }
+updated: 2026-12-04
+---
+`;
+
+  beforeEach(() => {
+    root = mkdtempSync(join(tmpdir(), "aya-sample-"));
+    git("init", "-q", "-b", "main");
+    git("config", "user.email", "test@example.com");
+    git("config", "user.name", "test");
+    write(
+      "data/sources/official.md",
+      `---
+id: sources/official
+type: source
+title: 公式
+kind: web
+reliability: A
+url: https://example.com/official
+updated: 2026-12-04
+---
+`,
+    );
+    write("data/works/a.md", work("a", "曲A"));
+    git("add", "-A");
+    git("commit", "-q", "-m", "feat: a\n\nReview: auto");
+    write("data/works/b.md", work("b", "曲B"));
+    git("add", "-A");
+    git("commit", "-q", "-m", "docs: b\n\nReview: human");
+    write("data/works/c.md", work("c", "曲C"));
+    write("data/README.md", "索引");
+    git("add", "-A");
+    git("commit", "-q", "-m", "feat: c\n\nReview: auto");
+  });
+  afterEach(() => rmSync(root, { recursive: true, force: true }));
+
+  it("Review: auto のコミットが変えたデータだけを、索引を除いて集める", () => {
+    const files = autoMergedFiles(root, "2000-01-01", "main");
+    expect([...files.keys()].sort()).toEqual(["data/sources/official.md", "data/works/a.md", "data/works/c.md"]);
+  });
+
+  it("出典は対象にせず、確認済みの項目を値と出典付きで選ぶ。同じ種なら同じ結果になる", () => {
+    const files = autoMergedFiles(root, "2000-01-01", "main");
+    const { entities, errors } = loadDataset(root);
+    const result = validateDataset(entities, errors);
+    const first = pickFacts(result, files, 1, "seed");
+    expect(first.candidates).toBe(2);
+    expect(first.facts).toHaveLength(1);
+    expect(first.facts[0]).toMatchObject({ path: "name.ja", sources: [{ id: "sources/official", url: "https://example.com/official", reliability: "A" }] });
+    expect(["曲A", "曲C"]).toContain(first.facts[0]!.value);
+    expect(pickFacts(result, files, 1, "seed").facts).toEqual(first.facts);
+    expect(pickFacts(result, files, 5, "seed").facts).toHaveLength(2);
+  });
+
+  it("参照の値は、参照先の名前に置き換えたものも添える", () => {
+    write(
+      "data/recordings/r.md",
+      `---
+id: recordings/r
+type: recording
+name: { ja: 録音 }
+work: works/a
+version: original
+sources:
+  - { ref: sources/official, supports: [name, work, version] }
+updated: 2026-12-04
+---
+`,
+    );
+    git("add", "-A");
+    git("commit", "-q", "-m", "feat: r\n\nReview: auto");
+    const files = autoMergedFiles(root, "2000-01-01", "main");
+    const { entities, errors } = loadDataset(root);
+    const { facts } = pickFacts(validateDataset(entities, errors), files, 100, "seed");
+    expect(facts.find((f) => f.path === "work")).toMatchObject({ value: "works/a", value_resolved: "曲A（works/a）" });
   });
 });

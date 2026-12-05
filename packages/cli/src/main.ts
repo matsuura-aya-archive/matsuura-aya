@@ -15,6 +15,7 @@ import {
 } from "@aya/schema";
 import { classify } from "./classify.ts";
 import { buildFolderIndexes, staleIndexes, writeIndexes } from "./folder-index.ts";
+import { autoMergedFiles, pickFacts } from "./sample.ts";
 
 const USAGE = `使い方: aya <コマンド> [オプション]
 
@@ -25,6 +26,8 @@ const USAGE = `使い方: aya <コマンド> [オプション]
   classify [--base main] [--branch 名前] [--force-review] [--json]
                                         変更を「自動」と「要確認」に分ける（docs/adr/0006）
   index [--check]                       data/ の各フォルダの索引（README.md）を作り直す（--check は古ければ 1 で終わる）
+  sample [--since 日付] [--count 件数] [--seed 種] [--ref main]
+                                        抜き取り検査の対象を選び、JSON で出す（docs/PLAN.md §10.10）
 
 共通: --root <リポジトリのルート>（省略時はカレントから上にたどる）
 種類: ${ENTITY_TYPES.join(", ")}`;
@@ -168,6 +171,10 @@ function main(argv: string[]): number {
       branch: { type: "string" },
       "force-review": { type: "boolean", default: false },
       check: { type: "boolean", default: false },
+      since: { type: "string" },
+      count: { type: "string", default: "5" },
+      seed: { type: "string" },
+      ref: { type: "string", default: "main" },
       help: { type: "boolean", short: "h", default: false },
     },
   });
@@ -186,6 +193,20 @@ function main(argv: string[]): number {
       return cmdQueue(root, values.type, values.state, values.json);
     case "index":
       return cmdIndex(root, values.check);
+    case "sample": {
+      const since = values.since ?? new Date(Date.now() - 7 * 86400 * 1000).toISOString().slice(0, 10);
+      const count = Number(values.count);
+      if (!Number.isInteger(count) || count < 1) {
+        console.error("--count は 1 以上の整数");
+        return 2;
+      }
+      const seed = values.seed ?? today();
+      const files = autoMergedFiles(root, since, values.ref);
+      const { entities, errors } = loadDataset(root);
+      const { candidates, facts } = pickFacts(validateDataset(entities, errors), files, count, seed);
+      console.log(JSON.stringify({ since, ref: values.ref, seed, files: files.size, candidates, facts }, null, 2));
+      return 0;
+    }
     case "classify": {
       const result = classify({
         root,
