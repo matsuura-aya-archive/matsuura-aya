@@ -25,6 +25,8 @@ export default defineConfig({
       components: { Footer: "./src/components/Footer.astro" },
       sidebar: [
         { label: "このサイトについて", link: "/about/" },
+        { label: "年表", link: "/timeline/" },
+        { label: "ディスコグラフィ", link: "/discography/" },
         ...groups.map(([label, dir]) => ({ label, collapsed: true, items: [{ autogenerate: { directory: dir } }] })),
       ],
     }),

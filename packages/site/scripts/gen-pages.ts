@@ -476,6 +476,88 @@ for (const type of ENTITY_TYPES) {
   counts.push(`| [${TYPE_LABEL[type]}](${link(`${dir}/`)}) | ${list.length} | ${type === "source" ? "—" : verified} |`);
 }
 
+// ---- 年表とディスコグラフィ（docs/PLAN.md §9.1） ----
+
+/** 並べるための日付。`[A..B]` や範囲は先頭の日付で並べる */
+function dateKey(v: unknown): string {
+  return /\d{4}(-\d{2}){0,2}/.exec(str(v))?.[0] ?? "";
+}
+const byDate = (a: { key: string; id: string }, b: { key: string; id: string }) => a.key.localeCompare(b.key) || a.id.localeCompare(b.id);
+const statusMark = (id: string) => (statuses.get(id)?.state === "verified" || !statuses.has(id) ? "" : " **（一部が未確認）**");
+
+{
+  type Row = { key: string; id: string; date: string; kind: string; text: string };
+  const rows: Row[] = [];
+  for (const e of entities) {
+    const d = e.data;
+    const id = String(d.id);
+    if (d.type === "milestone") {
+      rows.push({ key: dateKey(d.date), id, date: fmtDate(d.date), kind: valueLabel("kind", d.kind), text: `[${cell(str(d.description))}](${href(id)})${statusMark(id)}` });
+    } else if (d.type === "release-group" && d.first_release_date) {
+      const own = ((d.artist_credit as { parts?: { ref?: string }[] } | undefined)?.parts ?? []).some((p) => p.ref === "people/matsuura-aya");
+      rows.push({
+        key: dateKey(d.first_release_date), id, date: fmtDate(d.first_release_date), kind: own ? "発売" : "共演・参加",
+        text: `${valueLabel("kind", d.kind)}「[${cell(titleOf(e))}](${href(id)})」${own ? "" : `（${renderArtistCredit(d.artist_credit as Record<string, unknown>)}）`}${statusMark(id)}`,
+      });
+    } else if (d.type === "performance" && d.date) {
+      rows.push({ key: dateKey(d.date), id, date: fmtDate(d.date), kind: valueLabel("kind", d.kind), text: `[${cell(titleOf(e).replace(/^\S+ /, ""))}](${href(id)})${statusMark(id)}` });
+    }
+  }
+  rows.sort(byDate);
+  let page = frontmatter("年表", { description: "年表: 出来事、作品の発売、公演・出演" });
+  page += "出来事（マイルストーン）、作品の発売、公演・出演を日付の順に並べています。日付が範囲のものは、範囲の始めの位置に置いています。\n";
+  let year = "";
+  for (const r of rows) {
+    const y = r.key.slice(0, 4) || "日付なし";
+    if (y !== year) {
+      year = y;
+      page += `\n## ${y}\n\n| 日付 | 種類 | 内容 |\n|---|---|---|\n`;
+    }
+    page += `| ${cell(r.date)} | ${r.kind} | ${r.text} |\n`;
+  }
+  writeFileSync(join(outDir, "timeline.md"), page);
+}
+
+{
+  const KIND_ORDER = ["single", "digital-single", "album", "ep", "best", "compilation", "video", "other"];
+  const groups = new Map<string, EntityFile[]>();
+  for (const e of entities) {
+    if (e.data.type !== "release-group") continue;
+    const own = ((e.data.artist_credit as { parts?: { ref?: string }[] } | undefined)?.parts ?? []).some((p) => p.ref === "people/matsuura-aya");
+    const k = own ? str(e.data.kind) : "participation";
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k)!.push(e);
+  }
+  const releasesOf = new Map<string, EntityFile[]>();
+  for (const e of entities) {
+    if (e.data.type !== "release") continue;
+    const g = str(e.data.release_group);
+    if (!releasesOf.has(g)) releasesOf.set(g, []);
+    releasesOf.get(g)!.push(e);
+  }
+  const LABEL: Record<string, string> = {
+    single: "シングル", "digital-single": "配信シングル", album: "アルバム", ep: "EP", best: "ベスト", compilation: "コンピレーション",
+    video: "映像作品", other: "その他", participation: "共演・参加の作品",
+  };
+  let page = frontmatter("ディスコグラフィ", { description: "ディスコグラフィ: 作品を種類ごとに発売順で並べる" });
+  page += "作品を種類ごとに、初出の日付の順に並べています。番号は、公式や報道が「◯枚目」と書いているものだけです。「共演・参加の作品」は、名義が松浦だけでないもの（共演の名義、ほかの歌手の作品）です。\n";
+  for (const k of [...KIND_ORDER, "participation"]) {
+    const list = groups.get(k);
+    if (!list) continue;
+    list.sort((a, b) => byDate({ key: dateKey(a.data.first_release_date), id: String(a.data.id) }, { key: dateKey(b.data.first_release_date), id: String(b.data.id) }));
+    page += `\n## ${LABEL[k]}\n\n| 番号 | 題名 | 初出 | 盤 |\n|---|---|---|---|\n`;
+    for (const e of list) {
+      const id = String(e.data.id);
+      const rels = (releasesOf.get(id) ?? [])
+        .sort((a, b) => str(a.data.catalog_number).localeCompare(str(b.data.catalog_number)))
+        .map((r) => `[${cell(str(r.data.catalog_number) || valueLabel("format", r.data.format))}](${href(String(r.data.id))})`);
+      const title = k === "participation" ? `${renderArtistCredit(e.data.artist_credit as Record<string, unknown>)}「[${cell(titleOf(e))}](${href(id)})」` : `[${cell(titleOf(e))}](${href(id)})`;
+      page += `| ${k === "participation" ? "" : str(e.data.series_number)} | ${title}${statusMark(id)} | ${cell(fmtDate(e.data.first_release_date))} | ${rels.join("、")} |\n`;
+    }
+  }
+  writeFileSync(join(outDir, "discography.md"), page);
+}
+
 writeFileSync(
   join(outDir, "index.md"),
   frontmatter("松浦亜弥 非公式情報アーカイブ", { template: "splash" }) +
@@ -483,7 +565,7 @@ writeFileSync(
     `> ${BANNER}\n\n` +
     `## 収録件数\n\n| 種類 | 件数 | 全項目が確認済み |\n|---|---|---|\n${counts.join("\n")}\n\n` +
     `「確認済み」は、公式や現物など信頼度 A・B の出典で支えられた項目です。それ以外の項目には「未確認」と表示し、出典を示します。\n\n` +
-    `[このサイトについて](${link("about/")})\n`,
+    `[年表](${link("timeline/")})　[ディスコグラフィ](${link("discography/")})　[このサイトについて](${link("about/")})\n`,
 );
 writeFileSync(
   join(outDir, "about.md"),
