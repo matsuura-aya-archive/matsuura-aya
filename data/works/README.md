@@ -2,7 +2,7 @@
 
 # 楽曲（works）
 
-138 件。[データの一覧に戻る](../README.md)
+145 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -10,6 +10,7 @@
 | [愛子とのぼるのバラード](aiko-to-noboru-no-ballad.md) | 確認済み |
 | [アイ〜ン！ダンスの唄](ain-dance-no-uta.md) | 確認済み |
 | [逢いたくて](aitakute.md) | 確認済み |
+| [あなたに逢いたくて～Missing You～](anata-ni-aitakute-missing-you.md) | 確認済み |
 | [あなたに出逢えて](anata-ni-deaete.md) | 確認済み |
 | [あなたの彼女](anata-no-kanojo.md) | 確認済み |
 | [beautiful day](beautiful-day.md) | 確認済み |
@@ -27,10 +28,12 @@
 | [ドッキドキ！LOVEメール](dokki-doki-love-mail.md) | 確認済み |
 | [Don't Know Why](dont-know-why.md) | 確認済み |
 | [ダブル レインボウ](double-rainbow.md) | 確認済み |
+| [道化師のソネット](doukeshi-no-sonnet.md) | 確認済み |
 | [笑顔](egao.md) | 確認済み |
 | [笑顔に涙 〜THANK YOU! DEAR MY FRIENDS〜](egao-ni-namida.md) | 確認済み |
 | [映画館があるからさ！](eigakan-ga-arukaresa.md) | 確認済み |
 | [遠距離の恋愛](enkyori-no-renai.md) | 確認済み |
+| [あなたに会いたい](epce-5415-13.md) | 確認済み |
 | [みんなひとり](epce-5732-13.md) | 確認済み |
 | [横浜ロンド](epce-5732-4.md) | 確認済み |
 | [ホームにて](epce-5732-5.md) | 確認済み |
@@ -48,6 +51,7 @@
 | [ハピネス](happiness.md) | 確認済み |
 | [HAPPY TO GO!](happy-to-go.md) | 確認済み |
 | [初恋](hatsukoi.md) | 確認済み |
+| [ヘイ・ポーラ](hey-paula.md) | 確認済み |
 | [引越せない気持](hikkosenai-kimochi.md) | 確認済み |
 | [ひとり](hitori.md) | 確認済み |
 | [風信子](hyacinth.md) | 確認済み |
@@ -95,6 +99,9 @@
 | [さとうきび畑](pkcp-5006-16.md) | 確認済み |
 | [冬が来る前に](pkcp-5006-3.md) | 確認済み |
 | [ひこうき雲](pkcp-5006-7.md) | 確認済み |
+| [なごり雪](pkcp-5035-4.md) | 確認済み |
+| [スカボロー・フェア](pkcp-5035-8.md) | 確認済み |
+| [ラッパと娘](rappa-to-musume.md) | 確認済み |
 | [恋愛レボリューション21](renai-revolution-21.md) | 確認済み |
 | [レスキュー！レスキュー！](rescue-rescue.md) | 確認済み |
 | [Rock My Body](rock-my-body.md) | 確認済み |

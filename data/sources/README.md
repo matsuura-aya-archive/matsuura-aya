@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-247 件。[データの一覧に戻る](../README.md)
+256 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -15,6 +15,7 @@
 | [ORICON NEWS: 松浦亜弥、実話にもとづく奇跡の物語を熱演!](oricon-news-37178.md) | 2006-10-10 | B |
 | [音楽ナタリー: \[GAM\] GAM初のアルバム＆全国ツアー開催](natalie-music-1634.md) | 2007-05-07 | B |
 | [ORICON NEWS: 筧利夫、あやや&時東をスキャンダルから「守ります!」](oricon-news-45465.md) | 2007-06-13 | B |
+| [BARKS: 服部良一トリビュートに、関ジャニ∞、松浦亜弥](barks-news-1000033743.md) | 2007-08-22 | B |
 | [音楽ナタリー: 松浦亜弥、生バンドを引っさげたライブツアーがDVD化](natalie-music-4602.md) | 2007-12-16 | B |
 | [音楽ナタリー: あややが新曲でスペシャルオリンピックスを応援](natalie-music-5952.md) | 2008-03-09 | B |
 | [ORICON NEWS: 松浦亜弥、「早く食べたい」と興奮隠しきれず](oricon-news-52981.md) | 2008-03-18 | B |
@@ -24,6 +25,7 @@
 | [ORICON NEWS: ハロプロ卒業のあやや、矢口と同じく「何も変わったことはない」](oricon-news-59363.md) | 2008-10-24 | B |
 | [松浦亜弥に関するお知らせ](helloproject-news-aya-0901091250.md) | 2009-01-09 | A |
 | [音楽ナタリー: ハロプロよ永遠なれ！なっち、あややら感涙の卒業ライブ](natalie-music-13069.md) | 2009-02-03 | B |
+| [音楽ナタリー: 五木ひろし歌い続けて45年！記念盤にハロプロ勢参加](natalie-music-13179.md) | 2009-02-05 | B |
 | [ORICON NEWS: 松浦亜弥、年齢詐称説の真相告白 「母親が年齢を…」](oricon-news-65002.md) | 2009-04-08 | B |
 | [放送文化基金賞 受賞一覧 The HBF Prize Awards 1975—2009](hbf-awards-1975-2009.md) | 2009-06 | A |
 | [音楽ナタリー: 松浦亜弥がブログ開始「ライブツアーは2～3年お休み」](natalie-music-20427.md) | 2009-08-26 | B |
@@ -54,6 +56,7 @@
 | [音楽ナタリー: 松浦亜弥、後藤真希、藤本美貴、GAM、ごまっとうの楽曲がサブスク解禁](natalie-music-612917.md) | 2025-02-23 | B |
 | [音楽ナタリー: 松浦亜弥がめっちゃ歌う！“25周年同士”のコラボ「キシリクリスタル」新Web CM公開](natalie-music-674401.md) | 2026-06-02 | B |
 | [Wikipedia: ハロー!プロジェクトの作品・出演一覧（版 111750780）](wikipedia-hello-project-works-list.md) | 2026-11-13 | C |
+| [Apple Music: ふたり大阪 - Single - 松浦亜弥](apple-music-album-428879804.md) |  | A |
 | [Billboard JAPAN: 松浦亜弥「ファーストコンサートツアー　２００２春“ファーストデート”」 \| EPBE-5039 \| 4942463503994](billboard-japan-goods-86968.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「Ｙｅａｈ！めっちゃライブ　ａｔ　中野サンプラザ」 \| EPBE-5061 \| 4942463506193](billboard-japan-goods-86997.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「コンサートツアー２００３春　松リングＰＩＮＫ」 \| EPBE-5089 \| 4942463508999](billboard-japan-goods-87038.md) |  | B |
@@ -89,8 +92,10 @@
 | [松浦亜弥×藤本美貴　新ユニット『GAM(ギャム)』　結成](helloproject-newslist-gam-0606152600.md) |  | A |
 | [ニッポン放送podcast「松浦亜弥のオールナイトニッポン　水深25時」スタート!](helloproject-newslist-matsuura-0609292035.md) |  | A |
 | [WOWOW「コラボ☆ラボ」に松浦亜弥がレギュラー出演決定！](helloproject-newslist-matsuura-0804011330.md) |  | A |
+| [稲垣潤一 Official Site: 男と女 -TWO HEARTS TWO VOICES-](j-inagaki-discography-308.md) |  | A |
 | [安倍総理の動き: 薬物乱用防止キャンペーン](kantei-abephoto-20070615-yakubutu.md) |  | A |
 | [小泉総理の動き: 薬物乱用防止キャンペーン](kantei-koizumiphoto-20060616-yakubutu.md) |  | A |
+| [さだまさし オフィシャルサイト: さだまさしトリビュート さだのうた](masasingtown-discography-4489.md) |  | A |
 | [MusicBrainz: DEF.DIVA](musicbrainz-artist-def-diva.md) |  | B |
 | [MusicBrainz: GAM](musicbrainz-artist-gam.md) |  | B |
 | [MusicBrainz: ごまっとう](musicbrainz-artist-gomattou.md) |  | B |
@@ -238,18 +243,22 @@
 | [UP-FRONT WORKS: 気がつけば あなた（EPCE-5376）](up-front-works-epce-5376.md) |  | A |
 | [UP-FRONT WORKS: 好きすぎて バカみたい（EPCE-5381）](up-front-works-epce-5381.md) |  | A |
 | [UP-FRONT WORKS: 砂を噛むように…NAMIDA（EPCE-5385）](up-front-works-epce-5385.md) |  | A |
+| [UP-FRONT WORKS: 「リボンの騎士 ザ・ミュージカル」ソング・セレクション（EPCE-5415）](up-front-works-epce-5415.md) |  | A |
 | [UP-FRONT WORKS: Naked Songs（EPCE-5440）](up-front-works-epce-5440.md) |  | A |
 | [UP-FRONT WORKS: 笑顔（EPCE-5495）](up-front-works-epce-5495.md) |  | A |
 | [UP-FRONT WORKS: ダブル レインボウ（EPCE-5501）](up-front-works-epce-5501.md) |  | A |
 | [UP-FRONT WORKS: きずな（EPCE-5558）](up-front-works-epce-5558.md) |  | A |
+| [UP-FRONT WORKS: プッチベスト 9（EPCE-5590）](up-front-works-epce-5590.md) |  | A |
 | [UP-FRONT WORKS: 想いあふれて（EPCE-5611）](up-front-works-epce-5611.md) |  | A |
 | [UP-FRONT WORKS: チョコレート魂（EPCE-5617）](up-front-works-epce-5617.md) |  | A |
 | [UP-FRONT WORKS: Click you Link me（EPCE-5732）](up-front-works-epce-5732.md) |  | A |
 | [UP-FRONT WORKS: 松浦亜弥 10TH ANNIVERSARY BEST（EPCE-5831）](up-front-works-epce-5831.md) |  | A |
 | [UP-FRONT WORKS: 松浦亜弥 ラグジュアリー・クリスマス・ナイト 2013 at COTTON CLUB（EPXE-5061）](up-front-works-epxe-5061.md) |  | A |
 | [UP-FRONT WORKS: Hello! Project 2002 -ONE HAPPY SUMMER DAY-（HKBN-50021）](up-front-works-hkbn-50021.md) |  | A |
+| [UP-FRONT WORKS: 後浦なつみコンサートツアー★2005★ 春 トライアングルエナジー（HKBN-50053）](up-front-works-hkbn-50053.md) |  | A |
 | [UP-FRONT WORKS: Thanks!（HKCN-50037）](up-front-works-hkcn-50037.md) |  | A |
 | [UP-FRONT WORKS: FOLK SONGS 2（PKCP-5006）](up-front-works-pkcp-5006.md) |  | A |
 | [UP-FRONT WORKS: SHALL WE LOVE?（PKCP-5012）](up-front-works-pkcp-5012.md) |  | A |
+| [UP-FRONT WORKS: FS5 卒業（PKCP-5035）](up-front-works-pkcp-5035.md) |  | A |
 | [UP-FRONT WORKS: ファースト KISS（UFWT-9013）](up-front-works-ufwt-9013.md) |  | A |
 | [Wikidata: 松浦亜弥（Q181844）](wikidata-q181844.md) |  | B |
