@@ -5,7 +5,7 @@ import { homedir } from "node:os";
 import { join } from "node:path";
 
 /**
- * User-Agent。MusicBrainz は連絡先を求めるが、窓口のメールが決まるまでは名前だけにする（PROGRESS）。
+ * User-Agent。MusicBrainz は連絡先を求めるが、窓口のメールが決まるまでは名前だけにする（Issue #17）。
  * 決まったら AYA_CONTACT に URL かメールを入れる。個人のアドレスは入れない
  */
 export function userAgent(): string {
