@@ -4,3 +4,5 @@ node = "26"
 pnpm = "12.26.0"
 python = "3.12.3"
 uv = "0.11"
+# X の巡回（docs/sweep/x-targets.md）。クッキーで認証する読み取り用の CLI
+"npm:@steipete/bird" = "0.8.0"
