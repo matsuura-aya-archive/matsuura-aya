@@ -1,7 +1,7 @@
 ---
 id: recordings/yume
 type: recording
-name: { ja: 夢, kana: null, romaji: Yume, en: null }
+name: { ja: 夢, kana: ゆめ, romaji: Yume, en: null }
 external_ids: { musicbrainz: 785281f1-85c7-4d9e-8a89-cbb9364bbd95 }
 work: works/yume
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5353, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5353, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

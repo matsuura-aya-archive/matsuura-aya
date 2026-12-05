@@ -1,7 +1,7 @@
 ---
 id: recordings/enkyori-no-renai
 type: recording
-name: { ja: 遠距離の恋愛, kana: null, romaji: Enkyori no Ren'ai, en: null }
+name: { ja: 遠距離の恋愛, kana: えんきょりのれんあい, romaji: Enkyori no Ren'ai, en: null }
 external_ids: { musicbrainz: 1dfac156-8498-4f15-8969-749d273bf3f5 }
 work: works/enkyori-no-renai
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5141, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5141, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

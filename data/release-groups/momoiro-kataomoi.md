@@ -1,7 +1,7 @@
 ---
 id: release-groups/momoiro-kataomoi
 type: release-group
-name: { ja: ♡桃色片想い♡, kana: null, romaji: Momoiro Kataomoi, en: null }
+name: { ja: ♡桃色片想い♡, kana: ももいろかたおもい, romaji: Momoiro Kataomoi, en: null }
 external_ids: { musicbrainz: 7d860acb-b8a8-3b7a-86a3-6326bcbacc70 }
 kind: single
 artist_credit:
@@ -13,5 +13,5 @@ series_number: 5
 sources:
   - { ref: sources/helloproject-matsuuraaya-united-d, supports: [name, kind, first_release_date, series_number] }
   - { ref: sources/up-front-works-epce-5141, supports: [ name, kind, artist_credit, first_release_date ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

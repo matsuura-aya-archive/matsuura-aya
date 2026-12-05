@@ -1,7 +1,7 @@
 ---
 id: recordings/oshare
 type: recording
-name: { ja: オシャレ！, kana: null, romaji: Oshare!, en: null }
+name: { ja: オシャレ！, kana: おしゃれ, romaji: Oshare!, en: null }
 external_ids: { musicbrainz: 38019a21-6572-43b2-8843-4a3318be0c42 }
 work: works/oshare
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5136, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5136, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

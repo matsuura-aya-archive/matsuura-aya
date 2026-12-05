@@ -1,7 +1,7 @@
 ---
 id: recordings/hana-ichi-monme
 type: recording
-name: { ja: 花いちもんめ, kana: null, romaji: Hana Ichi Monme, en: null }
+name: { ja: 花いちもんめ, kana: はないちもんめ, romaji: Hana Ichi Monme, en: null }
 external_ids: { musicbrainz: aed316ed-da58-4dee-b185-fd2a75a67565 }
 work: works/hana-ichi-monme
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5831, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5831, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

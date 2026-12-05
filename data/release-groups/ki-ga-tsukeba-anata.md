@@ -1,7 +1,7 @@
 ---
 id: release-groups/ki-ga-tsukeba-anata
 type: release-group
-name: { ja: 気がつけば あなた, kana: null, romaji: Ki ga Tsukeba Anata, en: null }
+name: { ja: 気がつけば あなた, kana: きがつけばあなた, romaji: Ki ga Tsukeba Anata, en: null }
 external_ids: { musicbrainz: 3cc4adad-5647-3dff-8bda-68d9939f1f4f }
 kind: single
 artist_credit:
@@ -13,5 +13,5 @@ series_number: 17
 sources:
   - { ref: sources/billboard-japan-goods-87462, supports: [series_number] }
   - { ref: sources/up-front-works-epce-5376, supports: [ name, kind, artist_credit, first_release_date ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

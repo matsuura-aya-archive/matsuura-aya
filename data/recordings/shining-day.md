@@ -1,7 +1,7 @@
 ---
 id: recordings/shining-day
 type: recording
-name: { ja: シャイニング デイ, kana: null, romaji: Shining Day, en: null }
+name: { ja: シャイニング デイ, kana: しゃいにんぐでい, romaji: Shining Day, en: null }
 external_ids: { musicbrainz: c51c413a-e46d-44b6-a79c-16307f51dee1 }
 work: works/shining-day
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5292, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5292, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

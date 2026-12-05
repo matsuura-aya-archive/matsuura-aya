@@ -1,7 +1,7 @@
 ---
 id: recordings/kekkon-shinai-futari
 type: recording
-name: { ja: 結婚しない二人, kana: null, romaji: Kekkon Shinai Futari, en: null }
+name: { ja: 結婚しない二人, kana: けっこんしないふたり, romaji: Kekkon Shinai Futari, en: null }
 external_ids: { musicbrainz: e54b3c90-4240-4192-965e-7a45920b23ea }
 work: works/kekkon-shinai-futari
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5611, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5611, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

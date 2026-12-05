@@ -1,7 +1,7 @@
 ---
 id: recordings/so-ieba
 type: recording
-name: { ja: そう言えば, kana: null, romaji: So Ieba, en: null }
+name: { ja: そう言えば, kana: そういえば, romaji: So Ieba, en: null }
 external_ids: { musicbrainz: f86e2c9a-b0d0-4720-b131-3204bb56feda }
 work: works/so-ieba
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5136, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5136, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

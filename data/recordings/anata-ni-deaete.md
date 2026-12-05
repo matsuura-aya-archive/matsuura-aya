@@ -1,7 +1,7 @@
 ---
 id: recordings/anata-ni-deaete
 type: recording
-name: { ja: あなたに出逢えて, kana: null, romaji: Anata ni Deaete, en: null }
+name: { ja: あなたに出逢えて, kana: あなたにであえて, romaji: Anata ni Deaete, en: null }
 external_ids: { musicbrainz: 554ac893-c00d-49b9-8574-df4599e6b5af }
 work: works/anata-ni-deaete
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5495, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5495, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

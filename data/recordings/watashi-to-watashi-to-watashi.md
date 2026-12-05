@@ -1,7 +1,7 @@
 ---
 id: recordings/watashi-to-watashi-to-watashi
 type: recording
-name: { ja: 私と私と私, kana: null, romaji: Watashi to Watashi to Watashi, en: null }
+name: { ja: 私と私と私, kana: わたしとわたしとわたし, romaji: Watashi to Watashi to Watashi, en: null }
 external_ids: { musicbrainz: 0800741a-f5c7-4166-84eb-bca02678e9ef }
 work: works/watashi-to-watashi-to-watashi
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5259, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5259, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

@@ -1,7 +1,7 @@
 ---
 id: release-groups/double-rainbow
 type: release-group
-name: { ja: ダブル レインボウ, kana: null, romaji: Double Rainbow, en: null }
+name: { ja: ダブル レインボウ, kana: だぶるれいんぼう, romaji: Double Rainbow, en: null }
 external_ids: { musicbrainz: c006d512-b7c1-3fe3-b93b-8165b64a393c }
 kind: album
 artist_credit:
@@ -11,5 +11,5 @@ artist_credit:
 first_release_date: 2007-10-10
 sources:
   - { ref: sources/up-front-works-epce-5501, supports: [ name, kind, artist_credit, first_release_date ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

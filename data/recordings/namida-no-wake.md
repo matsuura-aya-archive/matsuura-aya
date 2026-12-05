@@ -1,7 +1,7 @@
 ---
 id: recordings/namida-no-wake
 type: recording
-name: { ja: 涙のわけ, kana: null, romaji: Namida no Wake, en: null }
+name: { ja: 涙のわけ, kana: なみだのわけ, romaji: Namida no Wake, en: null }
 external_ids: { musicbrainz: 2fc56070-7bf4-413a-b10f-ca3ab4248c93 }
 work: works/namida-no-wake
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5259, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5259, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

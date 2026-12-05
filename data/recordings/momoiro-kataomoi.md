@@ -1,7 +1,7 @@
 ---
 id: recordings/momoiro-kataomoi
 type: recording
-name: { ja: ♡桃色片想い♡, kana: null, romaji: Momoiro Kataomoi, en: null }
+name: { ja: ♡桃色片想い♡, kana: ももいろかたおもい, romaji: Momoiro Kataomoi, en: null }
 external_ids: { musicbrainz: 75770d11-c364-4ac3-991e-0984c3413293 }
 work: works/momoiro-kataomoi
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5141, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5141, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

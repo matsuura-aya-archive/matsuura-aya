@@ -1,7 +1,7 @@
 ---
 id: recordings/chuo-kaisatsu
 type: recording
-name: { ja: 中央改札, kana: null, romaji: Chuo Kaisatsu, en: null }
+name: { ja: 中央改札, kana: ちゅうおうかいさつ, romaji: Chuo Kaisatsu, en: null }
 external_ids: { musicbrainz: fa6bb386-158a-4855-ab0c-e594e0fc12e3 }
 work: works/chuo-kaisatsu
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5611, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5611, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

@@ -1,7 +1,7 @@
 ---
 id: recordings/dokki-doki-love-mail-naked-songs
 type: recording
-name: { ja: ドッキドキ！LOVEメール, kana: null, romaji: Dokki Doki! LOVE Mail, en: null }
+name: { ja: ドッキドキ！LOVEメール, kana: どっきどきらぶめーる, romaji: Dokki Doki! LOVE Mail, en: null }
 external_ids: { musicbrainz: a4d562f9-0c80-49c0-bf91-48a840bf730c }
 work: works/dokki-doki-love-mail
 version: other
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5440, supports: [ name, work, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5440, supports: [ version, duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

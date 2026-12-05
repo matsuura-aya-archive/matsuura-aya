@@ -1,7 +1,7 @@
 ---
 id: recordings/shinju
 type: recording
-name: { ja: 真珠, kana: null, romaji: Shinju, en: null }
+name: { ja: 真珠, kana: しんじゅ, romaji: Shinju, en: null }
 external_ids: { musicbrainz: 4036f6e7-924f-4ad0-8aa3-918b008d13bc }
 work: works/shinju
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5611, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5611, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

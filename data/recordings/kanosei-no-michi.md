@@ -1,7 +1,7 @@
 ---
 id: recordings/kanosei-no-michi
 type: recording
-name: { ja: 可能性の道, kana: null, romaji: Kanosei no Michi, en: null }
+name: { ja: 可能性の道, kana: かのうせいのみち, romaji: Kanosei no Michi, en: null }
 external_ids: { musicbrainz: 78b49137-d07c-495c-a23e-362d0c39999c }
 work: works/kanosei-no-michi
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5259, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5259, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

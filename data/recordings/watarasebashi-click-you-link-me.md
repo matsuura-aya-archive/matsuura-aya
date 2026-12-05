@@ -1,7 +1,7 @@
 ---
 id: recordings/watarasebashi-click-you-link-me
 type: recording
-name: { ja: 渡良瀬橋, kana: null, romaji: null, en: null }
+name: { ja: 渡良瀬橋, kana: わたらせばし, romaji: null, en: null }
 external_ids: { musicbrainz: 8e178dac-8903-4a8b-a386-c55f35268bd4 }
 work: works/watarasebashi
 version: other
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5732, supports: [ name, work, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5732, supports: [ version, duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

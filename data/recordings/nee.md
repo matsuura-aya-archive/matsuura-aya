@@ -1,7 +1,7 @@
 ---
 id: recordings/nee
 type: recording
-name: { ja: ね〜え？, kana: null, romaji: Ne~e?, en: null }
+name: { ja: ね〜え？, kana: ねーえ, romaji: Ne~e?, en: null }
 external_ids: { musicbrainz: 65765950-1964-4002-90af-244441496677 }
 work: works/nee
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5203, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5203, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

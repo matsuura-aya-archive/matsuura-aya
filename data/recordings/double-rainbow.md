@@ -1,7 +1,7 @@
 ---
 id: recordings/double-rainbow
 type: recording
-name: { ja: ダブル レインボウ, kana: null, romaji: Double Rainbow, en: null }
+name: { ja: ダブル レインボウ, kana: だぶるれいんぼう, romaji: Double Rainbow, en: null }
 external_ids: { musicbrainz: 945f3af8-4c35-4398-a015-3852a9ff6a1f }
 work: works/double-rainbow
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5501, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5501, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

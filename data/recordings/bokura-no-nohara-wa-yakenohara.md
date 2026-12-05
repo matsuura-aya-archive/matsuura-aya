@@ -1,7 +1,7 @@
 ---
 id: recordings/bokura-no-nohara-wa-yakenohara
 type: recording
-name: { ja: 僕らの野原は焼け野原, kana: null, romaji: Bokura no Nohara wa Yakenohara, en: null }
+name: { ja: 僕らの野原は焼け野原, kana: ぼくらののはらはやけのはら, romaji: Bokura no Nohara wa Yakenohara, en: null }
 external_ids: { musicbrainz: c72d2c4d-9542-41f5-a5d2-4e8f0386d266 }
 work: works/bokura-no-nohara-wa-yakenohara
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5202, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5202, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

@@ -1,7 +1,7 @@
 ---
 id: recordings/watashi-no-yotei
 type: recording
-name: { ja: 私の予定, kana: null, romaji: Watashi no Yotei, en: null }
+name: { ja: 私の予定, kana: わたしのよてい, romaji: Watashi no Yotei, en: null }
 external_ids: { musicbrainz: 8a7b77e9-aa1d-4ba1-8c59-8dbdff02109f }
 work: works/watashi-no-yotei
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5216, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5216, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

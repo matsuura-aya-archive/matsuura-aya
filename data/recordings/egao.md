@@ -1,7 +1,7 @@
 ---
 id: recordings/egao
 type: recording
-name: { ja: 笑顔, kana: null, romaji: Egao, en: null }
+name: { ja: 笑顔, kana: えがお, romaji: Egao, en: null }
 external_ids: { musicbrainz: 74133aca-6582-48d6-9e6f-b572b3f6aa89 }
 work: works/egao
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5495, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5495, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

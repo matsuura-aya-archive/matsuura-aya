@@ -1,7 +1,7 @@
 ---
 id: recordings/hyacinth
 type: recording
-name: { ja: 風信子, kana: null, romaji: Hyacinth, en: null }
+name: { ja: 風信子, kana: ひやしんす, romaji: Hyacinth, en: null }
 external_ids: { musicbrainz: c0a1a4e7-f830-49fc-beb2-dc3feb6e7f5b }
 work: works/hyacinth
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5278, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5278, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

@@ -1,7 +1,7 @@
 ---
 id: recordings/happiness
 type: recording
-name: { ja: ハピネス, kana: null, romaji: Happiness, en: null }
+name: { ja: ハピネス, kana: はぴねす, romaji: Happiness, en: null }
 external_ids: { musicbrainz: cbb078f3-612b-409f-afc8-1dc37abbf8de }
 work: works/happiness
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5385, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5385, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

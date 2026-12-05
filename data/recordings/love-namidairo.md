@@ -1,7 +1,7 @@
 ---
 id: recordings/love-namidairo
 type: recording
-name: { ja: LOVE涙色, kana: null, romaji: LOVE Namida Iro, en: null }
+name: { ja: LOVE涙色, kana: らぶなみだいろ, romaji: LOVE Namida Iro, en: null }
 external_ids: { musicbrainz: bd168375-2bbc-47c9-9785-d62b9dc6d575 }
 work: works/love-namidairo
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5117, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5117, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

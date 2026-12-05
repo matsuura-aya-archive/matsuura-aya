@@ -1,7 +1,7 @@
 ---
 id: recordings/oshare-naked-songs
 type: recording
-name: { ja: オシャレ！, kana: null, romaji: Oshare!, en: null }
+name: { ja: オシャレ！, kana: おしゃれ, romaji: Oshare!, en: null }
 external_ids: { musicbrainz: 982c235d-ebfc-4bc6-a6a8-209fad25e8c8 }
 work: works/oshare
 version: other
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5440, supports: [ name, work, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5440, supports: [ version, duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

@@ -1,7 +1,7 @@
 ---
 id: recordings/koishite-gomen-ne
 type: recording
-name: { ja: 恋してごめんね, kana: null, romaji: Koishite Gomen ne, en: null }
+name: { ja: 恋してごめんね, kana: こいしてごめんね, romaji: Koishite Gomen ne, en: null }
 external_ids: { musicbrainz: e801d56e-a988-4ebf-890d-c4b3d5d67fad }
 work: works/koishite-gomen-ne
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5259, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5259, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

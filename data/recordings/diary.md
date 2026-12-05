@@ -1,7 +1,7 @@
 ---
 id: recordings/diary
 type: recording
-name: { ja: ダイアリー, kana: null, romaji: Diary, en: null }
+name: { ja: ダイアリー, kana: だいありー, romaji: Diary, en: null }
 external_ids: { musicbrainz: dad641d7-87dc-4071-b23f-7347f0cb8af7 }
 work: works/diary
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5195, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5195, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

@@ -1,7 +1,7 @@
 ---
 id: recordings/rescue-rescue
 type: recording
-name: { ja: レスキュー！レスキュー！, kana: null, romaji: Rescue! Rescue!, en: null }
+name: { ja: レスキュー！レスキュー！, kana: れすきゅーれすきゅー, romaji: Rescue! Rescue!, en: null }
 external_ids: { musicbrainz: 1af0c8fb-9632-44ce-841b-22edb1b8c639 }
 work: works/rescue-rescue
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5611, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5611, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

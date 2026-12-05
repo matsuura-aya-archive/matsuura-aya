@@ -1,7 +1,7 @@
 ---
 id: recordings/kaze-ni-makasete
 type: recording
-name: { ja: 風に任せて, kana: null, romaji: Kaze ni Makasete, en: null }
+name: { ja: 風に任せて, kana: かぜにまかせて, romaji: Kaze ni Makasete, en: null }
 external_ids: { musicbrainz: 84914c4f-12d4-4bf0-bbe4-e56a974ad030 }
 work: works/kaze-ni-makasete
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5501, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5501, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

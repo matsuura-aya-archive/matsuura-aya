@@ -1,7 +1,7 @@
 ---
 id: recordings/aiko-to-noboru-no-ballad
 type: recording
-name: { ja: 愛子とのぼるのバラード, kana: null, romaji: Aiko to noboru no Ballad, en: null }
+name: { ja: 愛子とのぼるのバラード, kana: あいことのぼるのばらーど, romaji: Aiko to noboru no Ballad, en: null }
 external_ids: { musicbrainz: d9a1de81-be67-4b09-8457-e09e577f7e70 }
 work: works/aiko-to-noboru-no-ballad
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5202, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5202, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

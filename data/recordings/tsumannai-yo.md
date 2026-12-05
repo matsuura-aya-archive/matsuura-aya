@@ -1,7 +1,7 @@
 ---
 id: recordings/tsumannai-yo
 type: recording
-name: { ja: つまんないよ…, kana: null, romaji: Tsumannai yo..., en: null }
+name: { ja: つまんないよ…, kana: つまんないよ, romaji: Tsumannai yo..., en: null }
 external_ids: { musicbrainz: f10288a0-3495-4bf6-9a40-089fb1a613d3 }
 work: works/tsumannai-yo
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5158, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5158, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

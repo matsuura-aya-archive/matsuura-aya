@@ -1,7 +1,7 @@
 ---
 id: recordings/kiseki-no-kaori-dance
 type: recording
-name: { ja: 奇跡の香りダンス。, kana: null, romaji: Kiseki no Kaori Dance, en: null }
+name: { ja: 奇跡の香りダンス。, kana: きせきのかおりだんす, romaji: Kiseki no Kaori Dance, en: null }
 external_ids: { musicbrainz: bc99ac2e-05e4-49be-8010-a92fedde3e47 }
 work: works/kiseki-no-kaori-dance
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5262, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5262, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

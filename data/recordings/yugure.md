@@ -1,7 +1,7 @@
 ---
 id: recordings/yugure
 type: recording
-name: { ja: 夕暮れ, kana: null, romaji: Yugure, en: null }
+name: { ja: 夕暮れ, kana: ゆうぐれ, romaji: Yugure, en: null }
 external_ids: { musicbrainz: 9f6e45f1-2c27-421c-839b-656e2c30111f }
 work: works/yugure
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5105, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5105, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

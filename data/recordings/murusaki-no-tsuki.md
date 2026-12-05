@@ -1,7 +1,7 @@
 ---
 id: recordings/murusaki-no-tsuki
 type: recording
-name: { ja: 紫の月, kana: null, romaji: Murusaki no Tsuki, en: null }
+name: { ja: 紫の月, kana: むらさきのつき, romaji: Murusaki no Tsuki, en: null }
 external_ids: { musicbrainz: da930fe6-f331-4450-b66a-bae0c5686c4e }
 work: works/murusaki-no-tsuki
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5202, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5202, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

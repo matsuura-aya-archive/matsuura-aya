@@ -1,7 +1,7 @@
 ---
 id: recordings/tropical-koishiteru
 type: recording
-name: { ja: トロピカ〜ル恋して〜る, kana: null, romaji: Tropical Koishiteru, en: null }
+name: { ja: トロピカ〜ル恋して〜る, kana: とろぴかーるこいしてーる, romaji: Tropical Koishiteru, en: null }
 external_ids: { musicbrainz: 35fbb65d-74e5-4c5a-b44a-2bb169e47ca6 }
 work: works/tropical-koishiteru
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5105, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5105, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

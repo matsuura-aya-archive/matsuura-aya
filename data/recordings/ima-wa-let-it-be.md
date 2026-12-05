@@ -1,7 +1,7 @@
 ---
 id: recordings/ima-wa-let-it-be
 type: recording
-name: { ja: 今はレットイットビー, kana: null, romaji: Ima wa Let it Be, en: null }
+name: { ja: 今はレットイットビー, kana: いまはれっといっとびー, romaji: Ima wa Let it Be, en: null }
 external_ids: { musicbrainz: 8130c246-31ef-49b0-8bf9-4fe6b0cc939a }
 work: works/ima-wa-let-it-be
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5501, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5501, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

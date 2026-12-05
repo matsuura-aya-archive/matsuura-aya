@@ -1,7 +1,7 @@
 ---
 id: recordings/kizuna
 type: recording
-name: { ja: きずな, kana: null, romaji: Kizuna, en: null }
+name: { ja: きずな, kana: きずな, romaji: Kizuna, en: null }
 external_ids: { musicbrainz: 31249171-174a-4814-867a-2ec7483624b0 }
 work: works/kizuna
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5558, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5558, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

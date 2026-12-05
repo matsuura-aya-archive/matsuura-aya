@@ -1,7 +1,7 @@
 ---
 id: recordings/watashi-no-sugoi-hoho
 type: recording
-name: { ja: 私のすごい方法, kana: null, romaji: Watashi no Sugoi Hoho, en: null }
+name: { ja: 私のすごい方法, kana: わたしのすごいほうほう, romaji: Watashi no Sugoi Hoho, en: null }
 external_ids: { musicbrainz: b9d933bf-5cdf-44f2-857c-0c68f53062a5 }
 work: works/watashi-no-sugoi-hoho
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5136, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5136, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

@@ -1,7 +1,7 @@
 ---
 id: recordings/omoi-afurete
 type: recording
-name: { ja: 想いあふれて, kana: null, romaji: Omoi Afurete, en: null }
+name: { ja: 想いあふれて, kana: おもいあふれて, romaji: Omoi Afurete, en: null }
 external_ids: { musicbrainz: 29bc25f4-e39d-4188-a93d-001449b66dc2 }
 work: works/omoi-afurete
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5611, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5611, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

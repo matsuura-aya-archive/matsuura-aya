@@ -1,7 +1,7 @@
 ---
 id: recordings/eigakan-ga-arukaresa
 type: recording
-name: { ja: 映画館があるからさ！, kana: null, romaji: Eigakan ga Arukaresa!, en: null }
+name: { ja: 映画館があるからさ！, kana: えいがかんがあるからさ, romaji: Eigakan ga Arukaresa!, en: null }
 external_ids: { musicbrainz: 33fba6d6-822f-455a-95f8-00600790cf5b }
 work: works/eigakan-ga-arukaresa
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5202, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5202, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

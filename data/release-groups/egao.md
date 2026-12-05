@@ -1,7 +1,7 @@
 ---
 id: release-groups/egao
 type: release-group
-name: { ja: 笑顔, kana: null, romaji: Egao, en: null }
+name: { ja: 笑顔, kana: えがお, romaji: Egao, en: null }
 external_ids: { musicbrainz: 5b920762-8d67-367f-bb69-062522f59fc6 }
 kind: single
 artist_credit:
@@ -13,5 +13,5 @@ series_number: 19
 sources:
   - { ref: sources/billboard-japan-goods-87567, supports: [series_number] }
   - { ref: sources/up-front-works-epce-5495, supports: [ name, kind, artist_credit, first_release_date ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

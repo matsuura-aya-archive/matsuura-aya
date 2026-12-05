@@ -1,7 +1,7 @@
 ---
 id: recordings/sogen-no-hito
 type: recording
-name: { ja: 草原の人, kana: null, romaji: Sogen no Hito, en: null }
+name: { ja: 草原の人, kana: そうげんのひと, romaji: Sogen no Hito, en: null }
 external_ids: { musicbrainz: 8033b831-a11f-4a26-82b9-b9b7276db62f }
 work: works/sogen-no-hito
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5191, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5191, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

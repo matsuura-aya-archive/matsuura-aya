@@ -1,7 +1,7 @@
 ---
 id: recordings/original-jinsei
 type: recording
-name: { ja: オリジナル人生, kana: null, romaji: Original Jinsei, en: null }
+name: { ja: オリジナル人生, kana: おりじなるじんせい, romaji: Original Jinsei, en: null }
 external_ids: { musicbrainz: 3ca69bf1-2f34-4b26-be68-f4af6301bdae }
 work: works/original-jinsei
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5259, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5259, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

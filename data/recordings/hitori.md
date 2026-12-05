@@ -1,7 +1,7 @@
 ---
 id: recordings/hitori
 type: recording
-name: { ja: ひとり, kana: null, romaji: Hitori, en: null }
+name: { ja: ひとり, kana: ひとり, romaji: Hitori, en: null }
 external_ids: { musicbrainz: 0d3c9c60-8a88-4f61-a7d7-7baf0ed92ffd }
 work: works/hitori
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5440, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5440, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

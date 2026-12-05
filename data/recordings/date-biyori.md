@@ -1,7 +1,7 @@
 ---
 id: recordings/date-biyori
 type: recording
-name: { ja: デート日和, kana: null, romaji: Date Biyori, en: null }
+name: { ja: デート日和, kana: でーとびより, romaji: Date Biyori, en: null }
 external_ids: { musicbrainz: 4b833227-70c6-495c-9bcb-393cc15e4bed }
 work: works/date-biyori
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5195, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5195, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

@@ -1,7 +1,7 @@
 ---
 id: recordings/tropical-koishiteru-naked-songs
 type: recording
-name: { ja: トロピカ～ル恋して～る, kana: null, romaji: Tropical Koishiteru, en: null }
+name: { ja: トロピカ～ル恋して～る, kana: とろぴかーるこいしてーる, romaji: Tropical Koishiteru, en: null }
 external_ids: { musicbrainz: 65fbac1a-a8a5-4ebd-b34c-610feb00a24a }
 work: works/tropical-koishiteru
 version: other
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5440, supports: [ name, work, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5440, supports: [ version, duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

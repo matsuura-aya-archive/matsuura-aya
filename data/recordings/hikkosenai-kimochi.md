@@ -1,7 +1,7 @@
 ---
 id: recordings/hikkosenai-kimochi
 type: recording
-name: { ja: 引越せない気持, kana: null, romaji: Hikkosenai Kimochi, en: null }
+name: { ja: 引越せない気持, kana: ひっこせないきもち, romaji: Hikkosenai Kimochi, en: null }
 external_ids: { musicbrainz: d97482a1-26aa-42a7-bae5-34f0bbca9d82 }
 work: works/hikkosenai-kimochi
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5501, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5501, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

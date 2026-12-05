@@ -1,7 +1,7 @@
 ---
 id: recordings/ki-ga-tsukeba-anata
 type: recording
-name: { ja: 気がつけば あなた, kana: null, romaji: Ki ga Tsukeba Anata, en: null }
+name: { ja: 気がつけば あなた, kana: きがつけばあなた, romaji: Ki ga Tsukeba Anata, en: null }
 external_ids: { musicbrainz: d7d9a861-8012-4ea5-8169-786cfd95b571 }
 work: works/ki-ga-tsukeba-anata
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5376, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5376, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

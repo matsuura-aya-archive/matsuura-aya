@@ -1,7 +1,7 @@
 ---
 id: recordings/hajimete-kuchibiru-wo-kasaneta-yoru-naked-songs
 type: recording
-name: { ja: 初めて唇を重ねた夜, kana: null, romaji: Hajimete Kuchibiru wo Kasaneta Yoru, en: null }
+name: { ja: 初めて唇を重ねた夜, kana: はじめてくちびるをかさねたよる, romaji: Hajimete Kuchibiru wo Kasaneta Yoru, en: null }
 external_ids: { musicbrainz: 958dcbeb-a742-4378-a4e7-030b2a909576 }
 work: works/hajimete-kuchibiru-wo-kasaneta-yoru
 version: other
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5440, supports: [ name, work, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5440, supports: [ version, duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

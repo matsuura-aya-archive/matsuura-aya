@@ -1,7 +1,7 @@
 ---
 id: recordings/gatsun
 type: recording
-name: { ja: ガツン, kana: null, romaji: Gatsun, en: null }
+name: { ja: ガツン, kana: がつん, romaji: Gatsun, en: null }
 external_ids: { musicbrainz: 6b7a79a5-4d4c-4632-b6f7-53249ef4ea34 }
 work: works/gatsun
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5617, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5617, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

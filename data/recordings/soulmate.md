@@ -1,7 +1,7 @@
 ---
 id: recordings/soulmate
 type: recording
-name: { ja: ソウルメイト, kana: null, romaji: Soulmate, en: null }
+name: { ja: ソウルメイト, kana: そうるめいと, romaji: Soulmate, en: null }
 external_ids: { musicbrainz: bc454921-bdf8-4107-8d05-980336864a51 }
 work: works/soulmate
 version: original
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5501, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5501, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

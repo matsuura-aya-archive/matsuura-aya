@@ -1,7 +1,7 @@
 ---
 id: release-groups/kizuna
 type: release-group
-name: { ja: きずな, kana: null, romaji: Kizuna, en: null }
+name: { ja: きずな, kana: きずな, romaji: Kizuna, en: null }
 external_ids: { musicbrainz: 7c2887f9-5855-398c-8378-caa62c17c09d }
 kind: single
 artist_credit:
@@ -13,5 +13,5 @@ series_number: 20
 sources:
   - { ref: sources/billboard-japan-goods-87604, supports: [series_number] }
   - { ref: sources/up-front-works-epce-5558, supports: [ name, kind, artist_credit, first_release_date ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---
