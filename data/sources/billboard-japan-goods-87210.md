@@ -5,7 +5,7 @@ title: "Billboard JAPAN: ハロー！プロジェクト「ハロ☆プロ　パ�
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/goods/detail/87210
-wayback: null
+wayback: https://web.archive.org/web/20261122053845/https://www.billboard-japan.com/goods/detail/87210
 private_copy: true
 publisher: Billboard JAPAN
 published: null

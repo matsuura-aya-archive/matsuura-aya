@@ -5,7 +5,7 @@ title: "Billboard JAPAN: 松浦亜弥「Ｙｅａｈ！めっちゃライブ　�
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/goods/detail/86997
-wayback: null
+wayback: https://web.archive.org/web/20261205190119/https://www.billboard-japan.com/goods/detail/86997
 private_copy: true
 publisher: Billboard JAPAN
 published: null

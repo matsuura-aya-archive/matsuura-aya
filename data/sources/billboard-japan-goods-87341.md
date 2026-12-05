@@ -5,7 +5,7 @@ title: "Billboard JAPAN: 松浦亜弥「風信子　（ヒヤシンス）」 | E
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/goods/detail/87341
-wayback: null
+wayback: https://web.archive.org/web/20261205190721/https://www.billboard-japan.com/goods/detail/87341
 private_copy: true
 publisher: Billboard JAPAN
 published: null

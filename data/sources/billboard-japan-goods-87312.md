@@ -5,7 +5,7 @@ title: "Billboard JAPAN: 松浦亜弥「×３」 | EPCE-5259 | 4942463525927"
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/goods/detail/87312
-wayback: null
+wayback: https://web.archive.org/web/20261122223902/https://www.billboard-japan.com/goods/detail/87312
 private_copy: true
 publisher: Billboard JAPAN
 published: null
