@@ -88,6 +88,7 @@ updated: 2026-12-04
 
   it("データ以外の変更、削除、新しい種類、巡回のブランチは要確認", () => {
     write("docs/x.md", "x");
+    write(".github/workflows/x.yml", "x");
     rmSync(join(root, "data/sources/wiki.md"));
     write(
       "data/venues/hall.md",
@@ -102,7 +103,7 @@ updated: 2026-12-04
 `,
     );
     const codes = classify({ root, base: "main", branch: "claude/sweep-2026-12-05" }).reasons.map((x) => x.code);
-    expect(codes).toEqual(expect.arrayContaining(["non-data", "deleted", "new-type", "sweep-branch"]));
+    expect(codes).toEqual(expect.arrayContaining(["non-data", "workflow", "deleted", "new-type", "sweep-branch"]));
   });
 
   it("検査の誤りがあれば要確認", () => {

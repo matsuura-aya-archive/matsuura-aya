@@ -22,3 +22,5 @@ jobs:
       - name: schemas/ が最新か
         run: node packages/schema/scripts/gen-json-schema.ts --check
       - run: pnpm aya validate
+      - name: data/ の索引が最新か
+        run: pnpm aya index --check

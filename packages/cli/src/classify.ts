@@ -18,6 +18,7 @@ import { INDEX_FILE, buildFolderIndexes } from "./folder-index.ts";
 
 export type ReasonCode =
   | "non-data"
+  | "workflow"
   | "stale-index"
   | "deleted"
   | "removed-field"
@@ -118,6 +119,10 @@ export function classify(options: ClassifyOptions): Classification {
       continue;
     }
     const m = /^data\/([^/]+)\/[^/]+\.md$/.exec(file);
+    if (file.startsWith(".github/")) {
+      add({ code: "workflow", file, message: "ワークフローなど .github/ の変更（D-035。必ず人が確認する）" });
+      continue;
+    }
     if (!m || !isEntityDir(m[1]!)) {
       add({ code: "non-data", file, message: "データ以外の変更" });
       continue;
