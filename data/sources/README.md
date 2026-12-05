@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-246 件。[データの一覧に戻る](../README.md)
+247 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -58,6 +58,7 @@
 | [Billboard JAPAN: 松浦亜弥「Ｙｅａｈ！めっちゃライブ　ａｔ　中野サンプラザ」 \| EPBE-5061 \| 4942463506193](billboard-japan-goods-86997.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「コンサートツアー２００３春　松リングＰＩＮＫ」 \| EPBE-5089 \| 4942463508999](billboard-japan-goods-87038.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「松浦亜弥コンサートツアー２００５春　１０１回目のＫＩＳＳ　－ＨＡＮＤ　ＩＮ　ＨＡＮＤ－」 \| EPBE-5177 \| 4942463517793](billboard-japan-goods-87197.md) |  | B |
+| [Billboard JAPAN: ハロー！プロジェクト「ハロ☆プロ　パーティ！２００５～松浦亜弥キャプテン公演～」 \| EPBE-5185 \| 4942463518592](billboard-japan-goods-87210.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「松浦亜弥　コンサートツアー２００６春　Ｏｔｏｎａ　ｎｏ　Ｎａｍｉｄａ」 \| EPBE-5204 \| 4942463520496](billboard-japan-goods-87241.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「松浦亜弥コンサートツアー　２００６　秋『進化ノ季節…』」 \| EPBE-5225 \| 4942463522599](billboard-japan-goods-87267.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「×３」 \| EPCE-5259 \| 4942463525927](billboard-japan-goods-87312.md) |  | B |
