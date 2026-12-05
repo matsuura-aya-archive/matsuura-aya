@@ -2,7 +2,7 @@
 
 # 公演・出演（performances）
 
-20 件。[データの一覧に戻る](../README.md)
+21 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -19,6 +19,7 @@
 | [中野サンプラザ](2005-05-05-nakano-sunplaza.md) | 2005-05-05 | concert | 確認済み |
 | [神戸ポートピアホール](2005-06-25-kobe-portopia-hall.md) | 2005-06-25 | concert | 確認済み |
 | [第56回NHK紅白歌合戦](2005-12-31-nhk-hall.md) | 2005-12-31 | tv | 確認済み |
+| [新天地 ARK](2006-06-09-shanghai-xintiandi-ark.md) | 2006-06-09 | concert | 確認済み |
 | [東京厚生年金会館](2006-06-25-tokyo-kosei-nenkin-kaikan.md) | 2006-06-25 | concert | 確認済み |
 | [東京厚生年金会館](2006-10-22-tokyo-kosei-nenkin-kaikan.md) | 2006-10-22 | concert | 確認済み |
 | [第57回NHK紅白歌合戦](2006-12-31-nhk-hall.md) | 2006-12-31 | tv | 確認済み |
