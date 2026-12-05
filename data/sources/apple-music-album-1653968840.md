@@ -5,7 +5,7 @@ title: "Apple Music: Addicted - Single - 松浦亜弥"
 kind: web
 reliability: A
 url: https://music.apple.com/jp/album/1653968840
-wayback: null
+wayback: https://web.archive.org/web/20261205155114/https://music.apple.com/jp/album/addicted-single/1653968840
 private_copy: true
 publisher: Apple Music
 published: null
