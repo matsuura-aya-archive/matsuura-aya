@@ -10,7 +10,8 @@ duration: "1:54"
 artist_credit:
   text: 松浦亜弥・アンサンブル
   parts:
-    - { as: 松浦亜弥・アンサンブル }
+    - { ref: people/matsuura-aya, as: 松浦亜弥, join: "・" }
+    - { as: アンサンブル }
 credits:
   - { role: arranger, ref: people/takahashi-yuichi, as: 高橋諭一 }
 conflicts:
@@ -23,5 +24,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5202, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5202, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

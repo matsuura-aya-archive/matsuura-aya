@@ -274,14 +274,26 @@ export interface ImportInput {
 }
 
 /** 名前が既存の人物・グループと一致すれば、その ID */
-function agentRefByName(existing: Existing, name: string): string | null {
+function agentRefByName(existing: Pick<Existing, "findByName">, name: string): string | null {
   if (name === "松浦亜弥") return MATSUURA_ID;
   return existing.findByName("people", name) ?? existing.findByName("groups", name);
 }
 
-function artistCredit(existing: Existing, text: string) {
-  const ref = agentRefByName(existing, text);
-  return { text, parts: [ref ? { ref, as: text } : { as: text }] };
+/** 名義を区切り（･ ・ / with）で分け、名前が登録済みの部分を人物・グループに結ぶ。区切りは join に残す */
+export function artistCredit(existing: Pick<Existing, "findByName">, text: string) {
+  const whole = agentRefByName(existing, text);
+  if (whole) return { text, parts: [{ ref: whole, as: text }] };
+  const tokens = text.split(/(･|・|\/|with)/);
+  const parts: { ref?: string; as: string; join?: string }[] = [];
+  for (let i = 0; i < tokens.length; i += 2) {
+    const as = tokens[i]!;
+    const join = tokens[i + 1];
+    // 分けた部分のどれかが空なら、分けずに全体を 1 つにする
+    if (!as) return { text, parts: [{ as: text }] };
+    const ref = agentRefByName(existing, as);
+    parts.push({ ...(ref ? { ref } : {}), as, ...(join ? { join } : {}) });
+  }
+  return { text, parts };
 }
 
 const CREDIT_ROLE: Record<string, string> = { 作詞: "lyricist", 作曲: "composer", 編曲: "arranger" };

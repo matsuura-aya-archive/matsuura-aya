@@ -10,7 +10,8 @@ duration: "1:27"
 artist_credit:
   text: 松浦亜弥・柴田あゆみ
   parts:
-    - { as: 松浦亜弥・柴田あゆみ }
+    - { ref: people/matsuura-aya, as: 松浦亜弥, join: "・" }
+    - { ref: people/shibata-ayumi, as: 柴田あゆみ }
 credits:
   - { role: arranger, as: 湯浅公一 }
 conflicts:

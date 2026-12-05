@@ -10,7 +10,8 @@ duration: "4:26"
 artist_credit:
   text: 松浦亜弥with稲葉貴子
   parts:
-    - { as: 松浦亜弥with稲葉貴子 }
+    - { ref: people/matsuura-aya, as: 松浦亜弥, join: "with" }
+    - { ref: people/inaba-atsuko, as: 稲葉貴子 }
 credits:
   - { role: arranger, ref: people/kono-shin, as: 河野伸 }
 conflicts:
@@ -23,5 +24,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-epce-5262, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5262, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-05
 ---

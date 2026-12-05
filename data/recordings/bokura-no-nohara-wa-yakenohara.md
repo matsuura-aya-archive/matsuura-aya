@@ -10,7 +10,8 @@ duration: "1:16"
 artist_credit:
   text: 松浦亜弥・加藤紀子
   parts:
-    - { as: 松浦亜弥・加藤紀子 }
+    - { ref: people/matsuura-aya, as: 松浦亜弥, join: "・" }
+    - { as: 加藤紀子 }
 credits:
   - { role: arranger, as: 米光亮 }
 conflicts:

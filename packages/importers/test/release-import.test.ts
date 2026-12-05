@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { parseEntityText, validateDataset, type EntityFile } from "@aya/schema";
 import {
+  artistCredit,
   Existing,
   dropLongVowels,
   latinOf,
@@ -246,5 +247,28 @@ describe("別の録音と、ローマ字のない作品", () => {
     expect(srcs.find((x) => x.ref.startsWith("sources/musicbrainz"))!.supports).toContain("version");
     expect(srcs.find((x) => x.ref.startsWith("sources/up-front"))!.supports).not.toContain("version");
     expect(byId["works/epce-5440-2"]).toMatchObject({ name: { ja: "新しい曲" } });
+  });
+});
+
+describe("名義の分割", () => {
+  const existing = {
+    findByName: (dir: string, name: string) => (dir === "people" && name === "藤本美貴" ? "people/fujimoto-miki" : null),
+  };
+  it("区切りで分け、登録済みの名前だけを結ぶ", () => {
+    expect(artistCredit(existing, "松浦亜弥･藤本美貴")).toEqual({
+      text: "松浦亜弥･藤本美貴",
+      parts: [
+        { ref: "people/matsuura-aya", as: "松浦亜弥", join: "･" },
+        { ref: "people/fujimoto-miki", as: "藤本美貴" },
+      ],
+    });
+    expect(artistCredit(existing, "松浦亜弥with稲葉貴子").parts).toEqual([
+      { ref: "people/matsuura-aya", as: "松浦亜弥", join: "with" },
+      { as: "稲葉貴子" },
+    ]);
+  });
+  it("全体が登録済みの名前なら分けない。区切りの前後が空なら分けない", () => {
+    expect(artistCredit(existing, "松浦亜弥").parts).toEqual([{ ref: "people/matsuura-aya", as: "松浦亜弥" }]);
+    expect(artistCredit(existing, "/X").parts).toEqual([{ as: "/X" }]);
   });
 });
