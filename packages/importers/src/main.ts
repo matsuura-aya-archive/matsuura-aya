@@ -6,6 +6,7 @@ import { parseArgs } from "node:util";
 import { loadDataset, validateDataset } from "@aya/schema";
 import { Existing, mbForCatalogs, planRelease } from "./release-import.ts";
 import { writeEntity } from "./write.ts";
+import { archiveSources } from "./archive-run.ts";
 import { MATSUURA_MBID, artistReleaseGroups, releaseGroupReleases } from "./musicbrainz.ts";
 import { upfrontDetail, upfrontReleases } from "./upfront.ts";
 import { attachWikipedia, mergeUniverse, renderUniverse, type Registered } from "./universe.ts";
@@ -43,9 +44,14 @@ const USAGE = `使い方: pnpm aya-import <コマンド> [--refresh]
                    公式の個別のページ（https://up-front-works.jp/release/<番号>/）から、作品・盤・音源・楽曲・出典を
                    data/ に作る。既にある実体は上書きせず参照する。書いた後に aya validate と同じ検査をする
 
+  archive-sources [--limit 件数] [--write]
+                   出典の非公開の写しと Wayback の保存を作る（PLAN §6.2）。--write で data/sources/ の
+                   wayback と private_copy を書き換える。結果の要約を JSON で出す
+
   --refresh        キャッシュ（非公開領域の cache/importers、AYA_IMPORT_CACHE）を使わずに取り直す`;
 
-const root = join(import.meta.dirname, "../../..");
+// AYA_ROOT で別の作業コピー（runner の一時的な worktree など）を対象にできる
+const root = process.env.AYA_ROOT ?? join(import.meta.dirname, "../../..");
 
 function today(): string {
   return new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
@@ -188,7 +194,7 @@ async function importAll(refresh: boolean, dryRun: boolean, filter: string | und
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
-  options: { refresh: { type: "boolean" }, json: { type: "boolean" }, "dry-run": { type: "boolean" }, only: { type: "string" }, help: { type: "boolean" } },
+  options: { refresh: { type: "boolean" }, json: { type: "boolean" }, "dry-run": { type: "boolean" }, only: { type: "string" }, help: { type: "boolean" }, limit: { type: "string", default: "10" }, write: { type: "boolean" } },
 });
 const [cmd] = positionals;
 if (values.help || !cmd) {
@@ -208,6 +214,9 @@ switch (cmd) {
   case "upfront-details":
     // process.exit は標準出力の書き出しを待たないので使わない
     process.exitCode = await upfrontDetails(values.refresh ?? false, values.json ?? false);
+    break;
+  case "archive-sources":
+    process.exitCode = await archiveSources(root, Number(values.limit), values.write ?? false, today());
     break;
   default:
     console.error(`未知のコマンド: ${cmd}\n\n${USAGE}`);
