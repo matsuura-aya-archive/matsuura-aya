@@ -2,11 +2,12 @@
 
 # 楽曲（works）
 
-145 件。[データの一覧に戻る](../README.md)
+146 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
 | [100回のKISS](100kai-no-kiss.md) | 確認済み |
+| [Addicted](addicted.md) | 確認済み |
 | [愛子とのぼるのバラード](aiko-to-noboru-no-ballad.md) | 確認済み |
 | [アイ〜ン！ダンスの唄](ain-dance-no-uta.md) | 確認済み |
 | [逢いたくて](aitakute.md) | 確認済み |

@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-256 件。[データの一覧に戻る](../README.md)
+259 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -51,11 +51,13 @@
 | [クランクイン！: 橘慶太、「家族が増えました」第3子誕生報告　松浦亜弥と家族5人で手を重ねた写真を公開](crank-in-83959.md) | 2020-12-09 | B |
 | [音楽ナタリー: マシュー南が大人の都合を宇宙へ捨てて緊急来日、ポッドキャストの初回ゲストは松浦亜弥](natalie-music-463320.md) | 2022-01-27 | B |
 | [音楽ナタリー: 松浦亜弥、夫・橘慶太が手がけた新曲のリリックビデオ公開](natalie-music-502776.md) | 2022-11-25 | B |
+| [THE FIRST TIMES: 松浦亜弥、13年ぶりの新曲「Addicted」を配信リリース。夫・橘慶太（w-inds.）が制作し未発表だった楽曲](thefirsttimes-215526.md) | 2022-11-25 | B |
 | [音楽ナタリー: 松浦亜弥と藤本美貴のMV、YouTubeで一挙公開](natalie-music-536486.md) | 2023-08-10 | B |
 | [音楽ナタリー: 竹内まりや10年ぶりアルバム発売、タイトルは「Precious Days」](natalie-music-581770.md) | 2024-07-11 | B |
 | [音楽ナタリー: 松浦亜弥、後藤真希、藤本美貴、GAM、ごまっとうの楽曲がサブスク解禁](natalie-music-612917.md) | 2025-02-23 | B |
 | [音楽ナタリー: 松浦亜弥がめっちゃ歌う！“25周年同士”のコラボ「キシリクリスタル」新Web CM公開](natalie-music-674401.md) | 2026-06-02 | B |
 | [Wikipedia: ハロー!プロジェクトの作品・出演一覧（版 111750780）](wikipedia-hello-project-works-list.md) | 2026-11-13 | C |
+| [Apple Music: Addicted - Single - 松浦亜弥](apple-music-album-1653968840.md) |  | A |
 | [Apple Music: ふたり大阪 - Single - 松浦亜弥](apple-music-album-428879804.md) |  | A |
 | [Billboard JAPAN: 松浦亜弥「ファーストコンサートツアー　２００２春“ファーストデート”」 \| EPBE-5039 \| 4942463503994](billboard-japan-goods-86968.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「Ｙｅａｈ！めっちゃライブ　ａｔ　中野サンプラザ」 \| EPBE-5061 \| 4942463506193](billboard-japan-goods-86997.md) |  | B |
@@ -86,6 +88,7 @@
 | [松浦亜弥 official web site ニュース（2004年6月5日の保存）](helloproject-matsuuraaya-news-20040605.md) |  | A |
 | [松浦亜弥 official web site ニュース（2004年11月16日の保存）](helloproject-matsuuraaya-news-20041116.md) |  | A |
 | [松浦亜弥 公式サイト ディスコグラフィー（united/d.html）](helloproject-matsuuraaya-united-d.md) |  | A |
+| [松浦亜弥 公式サイト ディスコグラフィー（united/d.html）2004-12-15 の保存](helloproject-matsuuraaya-united-d-20041215.md) |  | A |
 | [松浦亜弥 公式サイト ニュース（united/news.html）](helloproject-matsuuraaya-united-news-20040619.md) |  | A |
 | [松浦亜弥　資生堂ティセラCM出演決定！](helloproject-news-aya-cm.md) |  | A |
 | [☆松浦亜弥、1日警察署長に挑戦☆](helloproject-news-aya-syotyo.md) |  | A |

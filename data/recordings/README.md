@@ -2,12 +2,13 @@
 
 # 音源（recordings）
 
-165 件。[データの一覧に戻る](../README.md)
+166 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
 | [100回のKISS](100kai-no-kiss.md) | 確認済み |
 | [100回のKISS(Instrumental)](100kai-no-kiss-instrumental.md) | 確認済み |
+| [Addicted](addicted.md) | 確認済み |
 | [愛子とのぼるのバラード](aiko-to-noboru-no-ballad.md) | 確認済み |
 | [逢いたくて](aitakute.md) | 確認済み |
 | [あなたに逢いたくて～Missing You～](anata-ni-aitakute-missing-you.md) | 確認済み |

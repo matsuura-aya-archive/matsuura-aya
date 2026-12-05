@@ -2,7 +2,7 @@
 
 # 作品（release-groups）
 
-84 件。[データの一覧に戻る](../README.md)
+86 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -53,6 +53,7 @@
 | [松浦亜弥コンサートツアー2004 春 私と私とあなた](epbe-5143.md) | 2004-08-11 | video | 確認済み |
 | [渡良瀬橋](watarasebashi.md) | 2004-10-20 | single | 確認済み |
 | [シングルV「渡良瀬橋」](epbe-5148.md) | 2004-11-10 | video | 確認済み |
+| [天才！LET'S GOあややム](epce-5331.md) | 2004-11-26 | single | 確認済み |
 | [松浦亜弥コンサートツアー2004秋 〜松◇クリスタル◇代々木スペシャル〜](epbe-5155.md) | 2004-12-01 | video | 確認済み |
 | [ずっと 好きでいいですか](zutto-suki-de-ii-desu-ka.md) | 2005-02-23 | single | 確認済み |
 | [シングルV「ずっと 好きでいいですか」](epbe-5166.md) | 2005-03-02 | video | 確認済み |
@@ -89,4 +90,5 @@
 | [ふたり大阪](futari-osaka-digital.md) | 2011-03-30 | digital-single | 確認済み |
 | [松浦亜弥 10TH ANNIVERSARY BEST](aya-matsuura-10th-anniversary-best.md) | 2011-12-21 | best | 確認済み |
 | [松浦亜弥 ラグジュアリー・クリスマス・ナイト 2013 at COTTON CLUB](epxe-5061.md) | 2015-02-11 | video | 確認済み |
+| [Addicted](addicted.md) | 2022-11-25 | digital-single | 確認済み |
 | [Precious Days](precious-days.md) | 2024-10-16 | album | 確認済み |
