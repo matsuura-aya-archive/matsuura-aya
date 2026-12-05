@@ -24,6 +24,7 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.base.ref }}
           path: base
+          fetch-depth: 0
       - name: PR のデータ（実行しない）
         uses: actions/checkout@v4
         with:
@@ -32,8 +33,9 @@ jobs:
           path: pr
           fetch-depth: 0
           persist-credentials: false
+      # 非公開リポジトリでも認証なしで取れるよう、手元の main のチェックアウトから取り込む
       - name: マージ先を PR の側に取り込む
-        run: git -C pr fetch --no-tags "${{ github.server_url }}/${{ github.repository }}" "${{ github.event.pull_request.base.ref }}:refs/aya/base"
+        run: git -C pr fetch --no-tags "$GITHUB_WORKSPACE/base" "HEAD:refs/aya/base"
       - uses: pnpm/action-setup@v4
         with:
           package_json_file: base/package.json

@@ -6,6 +6,8 @@ on:
 permissions:
   contents: read
   issues: write
+  # コミットに結び付いた PR を読む（listPullRequestsAssociatedWithCommit）
+  pull-requests: read
 jobs:
   guard:
     runs-on: ubuntu-latest
@@ -16,6 +18,8 @@ jobs:
         with:
           script: |
             const { owner, repo } = context.repo;
+            // ブランチを作った push（リモートへの最初の push）は、それまでの履歴を数えない
+            if (context.payload.created) return;
             const direct = [];
             for (const c of context.payload.commits ?? []) {
               const prs = (await github.rest.repos.listPullRequestsAssociatedWithCommit({ owner, repo, commit_sha: c.id })).data;
