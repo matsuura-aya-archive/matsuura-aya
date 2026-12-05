@@ -1,0 +1,46 @@
+# 土曜の週次巡回が記録を残したかを、日曜に確かめる（docs/PLAN.md §8.6・§12.1）
+# 記録は「巡回」ラベルの Issue「週次巡回の記録」へのコメント（news-sweep スキル）
+# 巡回を始めるまではリポジトリ変数 AYA_SWEEP_ENABLED を true にしない（止まっている間に Issue を作らないため）
+name: heartbeat
+on:
+  schedule:
+    - cron: "0 3 * * 0" # 日曜 12:00（日本時間）
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    if: vars.AYA_SWEEP_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.AYA_DISCORD_WEBHOOK }}
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const logs = await github.rest.issues.listForRepo({ owner, repo, labels: "巡回", state: "open", per_page: 10 });
+            const log = logs.data.find((i) => i.title === "週次巡回の記録");
+            let problem = null;
+            if (!log) {
+              problem = "「巡回」ラベルの Issue「週次巡回の記録」が見つからない";
+            } else {
+              const since = new Date(Date.now() - 2 * 24 * 3600 * 1000).toISOString();
+              const comments = await github.paginate(github.rest.issues.listComments, { owner, repo, issue_number: log.number, since });
+              const recent = comments.filter((c) => c.user?.type === "Bot" && c.body?.startsWith("巡回 "));
+              if (recent.length === 0) problem = `直近 2 日の巡回の記録が #${log.number} にない`;
+            }
+            if (!problem) return;
+            const issue = await github.rest.issues.create({
+              owner, repo,
+              title: "週次巡回の記録がない",
+              body: `${problem}。runner の aya-weekly-sweep と vm-lab の T3 を確かめる。`,
+            });
+            if (process.env.DISCORD_WEBHOOK) {
+              await fetch(process.env.DISCORD_WEBHOOK, {
+                method: "POST",
+                headers: { "content-type": "application/json" },
+                body: JSON.stringify({ content: `matsuura-aya: 週次巡回の記録がない ${issue.data.html_url}` }),
+              });
+            }
