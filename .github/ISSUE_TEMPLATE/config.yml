@@ -1,0 +1,6 @@
+# 外部からの Issue は 2 つのフォームだけで受け付ける（docs/DECISIONS.md の D-052）
+blank_issues_enabled: false
+contact_links:
+  - name: 削除・訂正の要請（本人・所属事務所・権利者の方）
+    url: https://github.com/matsuura-aya-archive/matsuura-aya/blob/main/CONTACT.md
+    about: 公開の場に残さないよう、Issue ではなく CONTACT.md の窓口で受け付けます。

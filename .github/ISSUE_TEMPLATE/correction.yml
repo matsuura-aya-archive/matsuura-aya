@@ -1,0 +1,40 @@
+# 誤りの報告（D-052）。サイトの「誤りを報告する」リンクは、このファイル名と欄の id「target」を使う
+name: 誤りの報告
+description: 記録の誤りを知らせる
+title: "誤りの報告: "
+labels: ["誤りの報告"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ありがとうございます。正しいと考える内容を、出典を添えてお知らせください。出典を確かめてから直します。
+
+        - 本人・所属事務所・権利者の方からの削除や訂正の要請は、Issue ではなく [CONTACT.md](https://github.com/matsuura-aya-archive/matsuura-aya/blob/main/CONTACT.md) の窓口へお願いします
+        - ご自身や他の人の連絡先などの個人情報は書かないでください。この Issue は公開されます
+  - type: input
+    id: target
+    attributes:
+      label: 対象のページ
+      description: サイトのページの URL か、データの ID（例 release-groups/100kai-no-kiss）
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: 誤っている箇所
+      description: どの項目のどの値が誤っているか
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: 正しいと考える内容
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: 出典
+      description: Web ページの URL、資料名と号・ページ、盤の品番など
+    validations:
+      required: true

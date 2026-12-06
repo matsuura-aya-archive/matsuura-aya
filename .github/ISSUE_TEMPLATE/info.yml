@@ -1,0 +1,34 @@
+# 情報提供（D-052）。サイトの「情報を提供する」リンクは、このファイル名と欄の id「target」を使う
+name: 情報提供
+description: 記録にない事実や、未確認の項目を確かめられる出典を知らせる
+title: "情報提供: "
+labels: ["情報提供"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ありがとうございます。このアーカイブは、出典で確かめられた事実だけを記録します。お知らせいただいた内容は、出典を確かめてから反映します。
+
+        - 出典（Web ページの URL、雑誌の号とページ、盤の品番など）を必ず添えてください。記憶や伝聞だけでは記録できません
+        - 私生活は、公表され主要な報道で扱われた範囲だけを記録します（[私生活の方針](https://github.com/matsuura-aya-archive/matsuura-aya/blob/main/docs/PRIVACY-POLICY.md)）
+        - 歌詞や画像、記事の全文は貼らないでください（[権利の方針](https://github.com/matsuura-aya-archive/matsuura-aya/blob/main/docs/COPYRIGHT-POLICY.md)）
+        - ご自身や他の人の連絡先などの個人情報は書かないでください。この Issue は公開されます
+  - type: input
+    id: target
+    attributes:
+      label: 対象のページ
+      description: サイトのページの URL か、データの ID（例 people/matsuura-aya）。まだ記録にない事柄なら空のままで構いません
+  - type: textarea
+    id: content
+    attributes:
+      label: 内容
+      description: 記録してほしい事実を書いてください
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: 出典
+      description: Web ページの URL、資料名と号・ページ、盤の品番など。手元の現物なら、その旨と品番を書いてください
+    validations:
+      required: true
