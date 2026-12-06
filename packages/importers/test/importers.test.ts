@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  attachRegistered,
   attachWikipedia,
   fromMusicBrainz,
   parseWorksList,
@@ -133,6 +134,25 @@ describe("Wikipedia", () => {
     expect(byTitle["曲A"]![0]).toEqual(["シングル"]);
     expect(byTitle["シングルV「曲A」"]).toEqual([["DVD/VHS（シングル）"], "Wikipedia の日付（2001-04-18）が違う"]);
     expect(byTitle["作品集 2（「歌」）"]![1]).toBe("Wikipedia にだけある（漏れの候補）");
+  });
+
+  it("外部の ID で結べない行を、登録済みの作品に題名と日付で結ぶ", () => {
+    const row = (title: string, date: string | null, songs?: string) => ({
+      title,
+      kind: "その他参加作品",
+      mb: null,
+      wd: null,
+      official: [],
+      wikipedia: [{ section: "その他参加作品", title, date, songs: songs ?? null } as never],
+      registered: null,
+      notes: ["Wikipedia にだけある（漏れの候補）"],
+    });
+    const out = attachRegistered(
+      [row("Precious Days (竹内まりやのアルバム)", "2024-10-16", "「Subject:さようなら」"), row("別の作品", "2024-10-16"), row("ふたり", null)],
+      [{ id: "release-groups/precious-days", name: "Precious Days", date: "2024-10-16" }, { id: "release-groups/futari", name: "ふたり大阪", date: "2011-03-30" }],
+    );
+    expect(out.map((r) => r.registered)).toEqual(["release-groups/precious-days", null, null]);
+    expect(out[0]!.notes).toEqual([]);
   });
 });
 

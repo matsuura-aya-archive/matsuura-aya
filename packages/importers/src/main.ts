@@ -9,7 +9,7 @@ import { writeEntity } from "./write.ts";
 import { archiveSources } from "./archive-run.ts";
 import { MATSUURA_MBID, artistReleaseGroups, releaseGroupReleases } from "./musicbrainz.ts";
 import { upfrontDetail, upfrontReleases } from "./upfront.ts";
-import { attachWikipedia, mergeUniverse, renderUniverse, type Registered } from "./universe.ts";
+import { attachRegistered, attachWikipedia, mergeUniverse, renderUniverse, type Registered } from "./universe.ts";
 import { MATSUURA_QID, performerWorks } from "./wikidata.ts";
 import { fetchWikitext, parseWorksList, wpUrl } from "./wikipedia.ts";
 
@@ -77,9 +77,11 @@ async function universeMusic(refresh: boolean): Promise<number> {
     .filter((e) => e.data.type === "release-group")
     .map((e) => {
       const ext = (e.data.external_ids ?? {}) as { musicbrainz?: string | null; wikidata?: string | null };
-      return { id: String(e.data.id), musicbrainz: ext.musicbrainz, wikidata: ext.wikidata, catalogs: catalogsOf.get(String(e.data.id)) ?? [] };
+      const name = (e.data.name as { ja?: string } | undefined)?.ja ?? null;
+      const date = typeof e.data.first_release_date === "string" ? e.data.first_release_date : null;
+      return { id: String(e.data.id), musicbrainz: ext.musicbrainz, wikidata: ext.wikidata, catalogs: catalogsOf.get(String(e.data.id)) ?? [], name, date };
     });
-  const rows = attachWikipedia(mergeUniverse(mb, wd, registered, { releases: official, mbReleases }), wpItems);
+  const rows = attachRegistered(attachWikipedia(mergeUniverse(mb, wd, registered, { releases: official, mbReleases }), wpItems), registered);
   const dir = join(root, "docs/universe");
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "music.md"), renderUniverse(rows, today(), wpUrl(WP_PAGE, wp.revid)));

@@ -10,6 +10,9 @@ export interface Registered {
   wikidata?: string | null;
   /** その作品の盤の品番 */
   catalogs?: string[];
+  /** 作品の名前と初出の日付（外部の ID や公式の品番で結べないときに、題名と日付で結ぶ） */
+  name?: string | null;
+  date?: string | null;
 }
 
 export interface UniverseRow {
@@ -226,4 +229,29 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。\`pnpm a
     } | ${r.wd ? `[${r.wd.qid}](${wdUrl(r.wd.qid)})` : ""} | ${cell([...new Set((r.wikipedia ?? []).map((w) => w.section))].join("、"))} | ${r.registered ? `\`${r.registered}\`` : ""} | ${r.notes.join("、")} |\n`;
   }
   return out;
+}
+
+/**
+ * 外部の ID や公式の品番で結べなかった行を、登録済みの作品に題名と日付で結ぶ
+ * （公式の一覧にない参加作品・配信の作品を、出典を探して手で登録したもの）。
+ * 日付が同じなら題名の似方 0.3 以上、日付が分からないか違うなら 0.9 以上で、いちばん似ているものに結ぶ
+ */
+export function attachRegistered(rows: UniverseRow[], registered: Registered[]): UniverseRow[] {
+  const named = registered.filter((r) => r.name);
+  return rows.map((row) => {
+    if (row.registered) return row;
+    // Wikipedia の題名の末尾の補足（「（竹内まりやのアルバム）」など）は外して比べる
+    const bare = (t: string) => t.replace(/\s*[（(][^（）()]*[）)]\s*$/, "");
+    const titles = [...rowTitles(row), ...(row.wikipedia ?? []).flatMap((w) => [w.title, bare(w.title)])];
+    // 曲名（「着うたなどDL販売のみ」の「ふたり大阪」など）は、日付が合うときだけ比べる
+    const songs = (row.wikipedia ?? []).flatMap((w) => (w.songs ? w.songs.split(/[、,]/).map((s) => s.replace(/[「」『』]/g, "").trim()) : []));
+    const dates = [...rowDates(row), ...(row.wikipedia ?? []).map((w) => w.date).filter((d): d is string => Boolean(d))];
+    let best: { id: string; score: number } | null = null;
+    for (const reg of named) {
+      const dated = Boolean(reg.date && dates.some((d) => sameDate(d, reg.date!)));
+      const score = Math.max(...[...titles, ...(dated ? songs : [])].map((t) => similarity(t, reg.name!)));
+      if (score >= (dated ? 0.3 : 0.9) && (!best || score > best.score)) best = { id: reg.id, score };
+    }
+    return best ? { ...row, registered: best.id, notes: row.notes.filter((n) => !n.startsWith("Wikipedia にだけある")) } : row;
+  });
 }
