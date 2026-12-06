@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-284 件。[データの一覧に戻る](../README.md)
+285 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -289,4 +289,5 @@
 | [UP-FRONT WORKS: ファースト KISS（UFWT-9013）](up-front-works-ufwt-9013.md) |  | A |
 | [Wikidata: 松浦亜弥（Q181844）](wikidata-q181844.md) |  | B |
 | [Wikidata: Musical "Sōgen no Hito" Original Cast Ban（Q3328526）](wikidata-q3328526.md) |  | B |
+| [Wikipedia: KAN（版 111683297）](wikipedia-kan-111683297.md) |  | C |
 | [Wikipedia: 松浦亜弥（版 111923750）](wikipedia-matsuura-aya-111923750.md) |  | C |
