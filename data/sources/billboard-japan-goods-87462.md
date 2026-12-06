@@ -5,7 +5,7 @@ title: "Billboard JAPAN: 松浦亜弥「気がつけば　あなた」 | EPCE-53
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/goods/detail/87462
-wayback: null
+wayback: https://web.archive.org/web/20261206190704/https://www.billboard-japan.com/goods/detail/87462
 private_copy: true
 publisher: Billboard JAPAN
 published: null

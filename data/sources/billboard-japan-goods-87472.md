@@ -5,7 +5,7 @@ title: "Billboard JAPAN: 松浦亜弥「砂を噛むように…ＮＡＭＩＤ�
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/goods/detail/87472
-wayback: null
+wayback: https://web.archive.org/web/20261121161407/https://www.billboard-japan.com/goods/detail/87472
 private_copy: true
 publisher: Billboard JAPAN
 published: null

@@ -5,7 +5,7 @@ title: "Billboard JAPAN: （オムニバス）「ＦＳ５　卒業」 | PKCP-50
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/goods/detail/60306
-wayback: null
+wayback: https://web.archive.org/web/20261206190029/https://www.billboard-japan.com/goods/detail/60306
 private_copy: true
 publisher: Billboard JAPAN
 published: null

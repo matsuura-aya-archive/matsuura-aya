@@ -5,7 +5,7 @@ title: "Billboard JAPAN: 松浦亜弥「ずっと　好きでいいですか」 
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/goods/detail/87436
-wayback: null
+wayback: https://web.archive.org/web/20261206190523/https://www.billboard-japan.com/goods/detail/87436
 private_copy: true
 publisher: Billboard JAPAN
 published: null

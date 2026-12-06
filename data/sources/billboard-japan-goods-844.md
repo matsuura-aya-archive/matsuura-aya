@@ -5,7 +5,7 @@ title: "Billboard JAPAN: （オムニバス）「さだまさしトリビュー�
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/goods/detail/844
-wayback: null
+wayback: https://web.archive.org/web/20261206190119/https://www.billboard-japan.com/goods/detail/844
 private_copy: true
 publisher: Billboard JAPAN
 published: null

@@ -5,7 +5,7 @@ title: "Billboard JAPAN: 松浦亜弥「松浦亜弥コンサートツアー２�
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/goods/detail/87447
-wayback: null
+wayback: https://web.archive.org/web/20261206190620/https://www.billboard-japan.com/goods/detail/87447
 private_copy: true
 publisher: Billboard JAPAN
 published: null

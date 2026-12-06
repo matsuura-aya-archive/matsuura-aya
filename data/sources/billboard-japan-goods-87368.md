@@ -5,7 +5,7 @@ title: "Billboard JAPAN: 松浦亜弥「ＹＯＵＲ　ＳＯＮＧ　～青春�
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/goods/detail/87368
-wayback: null
+wayback: https://web.archive.org/web/20261206190253/https://www.billboard-japan.com/goods/detail/87368
 private_copy: true
 publisher: Billboard JAPAN
 published: null

@@ -5,7 +5,7 @@ title: "Billboard JAPAN: （オムニバス）「「リボンの騎士　ザ・�
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/goods/detail/87503
-wayback: null
+wayback: https://web.archive.org/web/20261206190801/https://www.billboard-japan.com/goods/detail/87503
 private_copy: true
 publisher: Billboard JAPAN
 published: null
