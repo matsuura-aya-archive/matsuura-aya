@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-285 件。[データの一覧に戻る](../README.md)
+286 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -192,6 +192,7 @@
 | [WEBザテレビジョン: 第55回NHK紅白歌合戦](thetv-kouhaku-55.md) |  | B |
 | [WEBザテレビジョン: 第56回NHK紅白歌合戦](thetv-kouhaku-56.md) |  | B |
 | [WEBザテレビジョン: 第57回NHK紅白歌合戦](thetv-kouhaku-57.md) |  | B |
+| [つんく♂オフィシャルサイト 松浦亜弥のページ（matsuura_aya.htm）2004-10-22 の保存](tsunku-net-matsuura-aya-20041022.md) |  | A |
 | [Many Happy Returns\[CD\] - Chage - UNIVERSAL MUSIC JAPAN](universal-music-chage-umck-1299.md) |  | A |
 | [松浦亜弥 プロフィール \| アップフロントクリエイト](up-front-create-aya-matsuura-profile.md) |  | A |
 | [ディスコグラフィー｜松浦亜弥｜アップフロントクリエイト](up-front-create-matuura-discography-20131005.md) |  | A |

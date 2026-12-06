@@ -14,7 +14,7 @@
 | [tours](tours/README.md) | ツアー | 4 |
 | [performances](performances/README.md) | 公演・出演 | 21 |
 | [venues](venues/README.md) | 会場 | 7 |
-| [productions](productions/README.md) | 番組・作品 | 2 |
+| [productions](productions/README.md) | 番組・作品 | 5 |
 | [milestones](milestones/README.md) | 年表 | 78 |
 | [quotes](quotes/README.md) | 発言 | 1 |
-| [sources](sources/README.md) | 出典 | 285 |
+| [sources](sources/README.md) | 出典 | 286 |
