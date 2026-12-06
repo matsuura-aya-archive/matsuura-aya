@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-279 件。[データの一覧に戻る](../README.md)
+286 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -128,6 +128,7 @@
 | [MusicBrainz: ドッキドキ! LOVEメール (instrumental)（録音）](musicbrainz-recording-dokki-doki-love-mail-instrumental.md) |  | B |
 | [MusicBrainz: 待ち合わせ（録音）](musicbrainz-recording-machiawase.md) |  | B |
 | [MusicBrainz: 天才!LET'S GO あややム（EPCE-5331）](musicbrainz-release-1e1eff71.md) |  | B |
+| [MusicBrainz: Folk Songs 2（PKCP-5006）](musicbrainz-release-4133a142.md) |  | B |
 | [MusicBrainz: シングルV「きずな」（EPBE-5293）](musicbrainz-release-epbe-5293.md) |  | B |
 | [MusicBrainz: AYA The Witch（EPBE-5303）](musicbrainz-release-epbe-5303.md) |  | B |
 | [MusicBrainz: ドッキドキ! LOVEメール（EPCE-5096）](musicbrainz-release-epce-5096.md) |  | B |
@@ -171,9 +172,15 @@
 | [MusicBrainz: チョコレート魂（EPCE-5617）](musicbrainz-release-epce-5617.md) |  | B |
 | [MusicBrainz: Click you Link me（EPCE-5732）](musicbrainz-release-epce-5732.md) |  | B |
 | [MusicBrainz: 松浦亜弥 10TH ANNIVERSARY BEST（EPCE-5831）](musicbrainz-release-epce-5831.md) |  | B |
+| [MusicBrainz: アメリカンポップス＆スタンダード〜テネシーワルツ〜（FKCX-5041）](musicbrainz-release-f7702bf3.md) |  | B |
 | [MusicBrainz: パイナップルパラダイス（release group）](musicbrainz-release-group-f60fa04f.md) |  | B |
+| [MusicBrainz: あなたに逢いたくて〜Missing You〜（楽曲）](musicbrainz-work-anata-ni-aitakute-missing-you.md) |  | B |
 | [MusicBrainz: ドッキドキ! LOVEメール（楽曲）](musicbrainz-work-dokki-doki-love-mail.md) |  | B |
+| [MusicBrainz: 道化師のソネット（楽曲）](musicbrainz-work-doukeshi-no-sonnet.md) |  | B |
+| [MusicBrainz: Hey Paula（楽曲）](musicbrainz-work-hey-paula.md) |  | B |
+| [MusicBrainz: 飾りじゃないのよ涙は（楽曲）](musicbrainz-work-kazari-ja-nai-no-yo-namida-wa.md) |  | B |
 | [MusicBrainz: 待ち合わせ（楽曲）](musicbrainz-work-machiawase.md) |  | B |
+| [MusicBrainz: ラッパと娘（楽曲）](musicbrainz-work-rappa-to-musume.md) |  | B |
 | [NHK紅白歌合戦 紅白の歴史: 第52回（2001年）](nhk-kouhaku-history-52.md) |  | A |
 | [NHK紅白歌合戦 紅白の歴史: 第53回（2002年）](nhk-kouhaku-history-53.md) |  | A |
 | [NHK紅白歌合戦 紅白の歴史: 第54回（2003年）](nhk-kouhaku-history-54.md) |  | A |

@@ -10,6 +10,6 @@ private_copy: false
 publisher: MusicBrainz
 published: null
 accessed: 2026-12-06
-locator: barcode
+locator: barcode、tracklist
 updated: 2026-12-06
 ---
