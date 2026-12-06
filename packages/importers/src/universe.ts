@@ -215,7 +215,7 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。\`pnpm a
 
 - 出典: アップフロントワークス公式サイトのリリース一覧（名義に「松浦亜弥」を含むもの。信頼度 A）、MusicBrainz（松浦亜弥の名義を含む release group）、Wikidata（演者 P175 が松浦亜弥 Q181844 の項目）。MusicBrainz と Wikidata は CC0
 - 公式のリリースは、品番で MusicBrainz の盤に結び、その作品の行に並べる
-- Wikipedia の記事「松浦亜弥」の作品の節（${wikipediaUrl ? `[取得した版](${wikipediaUrl})` : "版は不明"}。信頼度 C）は品番がないので、日付と題名で結ぶ。漏れを探すためだけに使い、Wikipedia にしかないものは出典を探してから登録する
+- Wikipedia の記事「松浦亜弥」の作品の節（${wikipediaUrl ? `[取得した版](${wikipediaUrl})` : "版は不明"}。信頼度 C）は品番がないので、日付と題名で結ぶ。漏れを探すために使う。Wikipedia にしかないものは未確認として登録し、A・B の出典を探す（D-047）
 - 取得日: ${accessed}
 - 件数: ${rows.length}（公式 ${rows.filter((r) => r.official.length > 0).length}、MusicBrainz ${rows.filter((r) => r.mb).length}、Wikidata ${rows.filter((r) => r.wd).length}、Wikipedia ${rows.filter((r) => r.wikipedia?.length).length}、MusicBrainz と Wikidata の両方 ${rows.filter((r) => r.mb && r.wd).length}）。登録済み ${reg}
 

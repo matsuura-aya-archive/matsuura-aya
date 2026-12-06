@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-286 件。[データの一覧に戻る](../README.md)
+284 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -86,9 +86,7 @@
 | [Billboard JAPAN: （オムニバス）「プッチベスト９」 \| EPCE-5590 \| 4942463559021](billboard-japan-goods-87627.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「チョコレート魂」 \| EPCE-5617 \| 4942463561727](billboard-japan-goods-87643.md) |  | B |
 | [Billboard JAPAN: 後浦なつみ「後浦なつみコンサートツアー★２００５★春　トライアングルエナジー」 \| HKBN-50053 \| 4942463830533](billboard-japan-goods-88237.md) |  | B |
-| [Discogs: Hello! Project「Pineapple Paradise」（NMAX-1039）](discogs-release-13423333.md) |  | B |
 | [Discogs: コーラスジャパン「根の歌」（UMCK-5303）](discogs-release-13428417.md) |  | B |
-| [Discogs: Pocky Special Unit CD / Pretz Special Unit CD](discogs-release-13661379.md) |  | B |
 | [Discogs: 松浦亜弥「First Kiss」（UFWT-9013~4）](discogs-release-13818818.md) |  | B |
 | [Discogs: 稲垣潤一「男と女 -Two Hearts Two Voices-」（UICZ-4187）](discogs-release-17208463.md) |  | B |
 | [Discogs: 竹内まりや「Precious Days」（WPCL-13607）](discogs-release-32178135.md) |  | B |
@@ -173,7 +171,6 @@
 | [MusicBrainz: Click you Link me（EPCE-5732）](musicbrainz-release-epce-5732.md) |  | B |
 | [MusicBrainz: 松浦亜弥 10TH ANNIVERSARY BEST（EPCE-5831）](musicbrainz-release-epce-5831.md) |  | B |
 | [MusicBrainz: アメリカンポップス＆スタンダード〜テネシーワルツ〜（FKCX-5041）](musicbrainz-release-f7702bf3.md) |  | B |
-| [MusicBrainz: パイナップルパラダイス（release group）](musicbrainz-release-group-f60fa04f.md) |  | B |
 | [MusicBrainz: あなたに逢いたくて〜Missing You〜（楽曲）](musicbrainz-work-anata-ni-aitakute-missing-you.md) |  | B |
 | [MusicBrainz: ドッキドキ! LOVEメール（楽曲）](musicbrainz-work-dokki-doki-love-mail.md) |  | B |
 | [MusicBrainz: 道化師のソネット（楽曲）](musicbrainz-work-doukeshi-no-sonnet.md) |  | B |
@@ -292,3 +289,4 @@
 | [UP-FRONT WORKS: ファースト KISS（UFWT-9013）](up-front-works-ufwt-9013.md) |  | A |
 | [Wikidata: 松浦亜弥（Q181844）](wikidata-q181844.md) |  | B |
 | [Wikidata: Musical "Sōgen no Hito" Original Cast Ban（Q3328526）](wikidata-q3328526.md) |  | B |
+| [Wikipedia: 松浦亜弥（版 111923750）](wikipedia-matsuura-aya-111923750.md) |  | C |

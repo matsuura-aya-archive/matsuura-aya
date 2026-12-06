@@ -4,9 +4,9 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。`pnpm ay
 
 - 出典: アップフロントワークス公式サイトのリリース一覧（名義に「松浦亜弥」を含むもの。信頼度 A）、MusicBrainz（松浦亜弥の名義を含む release group）、Wikidata（演者 P175 が松浦亜弥 Q181844 の項目）。MusicBrainz と Wikidata は CC0
 - 公式のリリースは、品番で MusicBrainz の盤に結び、その作品の行に並べる
-- Wikipedia の記事「松浦亜弥」の作品の節（[取得した版](https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E6%B5%A6%E4%BA%9C%E5%BC%A5&oldid=111923750)。信頼度 C）は品番がないので、日付と題名で結ぶ。漏れを探すためだけに使い、Wikipedia にしかないものは出典を探してから登録する
+- Wikipedia の記事「松浦亜弥」の作品の節（[取得した版](https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E6%B5%A6%E4%BA%9C%E5%BC%A5&oldid=111923750)。信頼度 C）は品番がないので、日付と題名で結ぶ。漏れを探すために使う。Wikipedia にしかないものは未確認として登録し、A・B の出典を探す（D-047）
 - 取得日: 2026-12-06
-- 件数: 102（公式 75、MusicBrainz 39、Wikidata 33、Wikipedia 83、MusicBrainz と Wikidata の両方 30）。登録済み 94
+- 件数: 102（公式 75、MusicBrainz 39、Wikidata 33、Wikipedia 83、MusicBrainz と Wikidata の両方 30）。登録済み 97
 
 | 題名 | 種類 | 発売日（公式） | 初出（MusicBrainz） | 初出（Wikidata） | 公式 | MusicBrainz | Wikidata | Wikipedia | 登録 | 注記 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。`pnpm ay
 | トロピカ～ル恋して～る | Single | 2001-06-13 | 2001-06-13 | 2001-06-13 | [EPCE-5105](https://up-front-works.jp/release/2724/) | [a75fc9bd](https://musicbrainz.org/release-group/a75fc9bd-b7d9-3be5-b7b4-4bc069e15cb2) | [Q3052453](https://www.wikidata.org/wiki/Q3052453) | シングル | `release-groups/tropical-koishiteru` |  |
 | LOVE涙色 | Single | 2001-09-05 | 2001-09-05 | 2001-09-05 | [EPCE-5117](https://up-front-works.jp/release/2725/) | [49642816](https://musicbrainz.org/release-group/49642816-3dba-3437-a025-ce3b2ec32fba) | [Q3053018](https://www.wikidata.org/wiki/Q3053018) | シングル | `release-groups/love-namida-iro` |  |
 | 100回のKISS | Single | 2001-11-28 | 2001-11-28 | 2001-11-28 | [EPCE-5128](https://up-front-works.jp/release/2726/) | [cfa2522b](https://musicbrainz.org/release-group/cfa2522b-2919-382a-875b-b393de076f3b) | [Q2806653](https://www.wikidata.org/wiki/Q2806653) | シングル | `release-groups/100kai-no-kiss` |  |
-| Pocky Special Unit CD / Pretz Special Unit CD | EP + Audio drama |  | 2002 |  |  | [dbb99fb0](https://musicbrainz.org/release-group/dbb99fb0-4c08-4aa1-ad16-f633b2b3ba4a) |  |  | `release-groups/pocky-pretz-special-unit-cd` |  |
+| Pocky Special Unit CD / Pretz Special Unit CD | EP + Audio drama |  | 2002 |  |  | [dbb99fb0](https://musicbrainz.org/release-group/dbb99fb0-4c08-4aa1-ad16-f633b2b3ba4a) |  |  |  |  |
 | ファーストKISS | Album | 2002-01-01 | 2002-01-01 | 2002-01-01 | [EPCE-5136](https://up-front-works.jp/release/2727/) | [76975b56](https://musicbrainz.org/release-group/76975b56-b5ab-339a-ae07-055e15edaeba) | [Q2714840](https://www.wikidata.org/wiki/Q2714840) | オリジナル・アルバム | `release-groups/first-kiss` |  |
 | ♡桃色片想い♡ | Single | 2002-02-06 | 2002-02-06 | 2002-02-06 | [EPCE-5141](https://up-front-works.jp/release/2728/) | [7d860acb](https://musicbrainz.org/release-group/7d860acb-b8a8-3b7a-86a3-6326bcbacc70) | [Q3052470](https://www.wikidata.org/wiki/Q3052470) | シングル | `release-groups/momoiro-kataomoi` |  |
 | FOLK SONGS 2 | CDアルバム | 2002-05-22 |  |  | [DCH-14037](https://up-front-works.jp/release/3226/) |  |  |  | `release-groups/folk-songs-2` | MusicBrainz の松浦の作品にない（品番で結べない） |
@@ -28,7 +28,7 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。`pnpm ay
 | 松浦亜弥【美・少女日記】Ⅱ | DVD | 2002-12-11 |  |  | [EPBE-5052](https://up-front-works.jp/release/2691/) |  |  |  | `release-groups/epbe-5052` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | 草原の人 | Single | 2002-12-11 | 2002-12-11 | 2002-12-11 | [EPCE-5191](https://up-front-works.jp/release/2731/) | [bb9c0ec9](https://musicbrainz.org/release-group/bb9c0ec9-b14b-3a49-a4a0-fcee28bd94a7) | [Q3053012](https://www.wikidata.org/wiki/Q3053012) | シングル | `release-groups/sogen-no-hito` |  |
 | Q3328526 | アルバム |  |  | 2003 |  |  | [Q3328526](https://www.wikidata.org/wiki/Q3328526) |  | `release-groups/sogen-no-hito-original-cast` | MusicBrainz との対応がない |
-| パイナップルパラダイス | Single |  | 2003 |  |  | [f60fa04f](https://musicbrainz.org/release-group/f60fa04f-7c54-4cac-bd6f-54f26e6c9e76) |  |  | `release-groups/pineapple-paradise` |  |
+| パイナップルパラダイス | Single |  | 2003 |  |  | [f60fa04f](https://musicbrainz.org/release-group/f60fa04f-7c54-4cac-bd6f-54f26e6c9e76) |  |  |  |  |
 | 亜弥のDNA | DVD | 2003-01-16 |  |  | [EPBE-5056](https://up-front-works.jp/release/2692/) |  |  |  | `release-groups/epbe-5056` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | T・W・O | Album | 2003-01-29 | 2003-01-29 | 2003-01-29 | [EPCE-5195](https://up-front-works.jp/release/2733/) | [696214e9](https://musicbrainz.org/release-group/696214e9-0599-364e-858b-2d28f43a63e4) | [Q3052231](https://www.wikidata.org/wiki/Q3052231) | オリジナル・アルバム | `release-groups/t-w-o` |  |
 | Yeah！ めっちゃライブ at 中野サンプラザ | DVD | 2003-02-19 |  |  | [EPBE-5061](https://up-front-works.jp/release/2693/) |  |  | DVD/VHS（コンサート） | `release-groups/epbe-5061` | MusicBrainz の松浦の作品にない（品番で結べない） |
@@ -106,9 +106,9 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。`pnpm ay
 | Addicted | Single |  | 2022-11-25 |  |  | [60f680a8](https://musicbrainz.org/release-group/60f680a8-0323-4593-bfc4-da1c1e480ef6) |  |  | `release-groups/addicted` |  |
 | Addicted | シングル |  |  | 2022-11-25 |  |  | [Q119344663](https://www.wikidata.org/wiki/Q119344663) | デジタル・シングル | `release-groups/addicted` | MusicBrainz との対応がない |
 | Precious Days (竹内まりやのアルバム)（「Subject:さようなら」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/precious-days` |  |
-| 松浦亜弥 ファンクラブイベント VOL 1-2008 | DVD/VHS（コンサート） |  |  |  |  |  |  | DVD/VHS（コンサート） |  | Wikipedia にだけある（漏れの候補） |
-| 松浦亜弥 マニアックライブ VOL 2-2009 | DVD/VHS（コンサート） |  |  |  |  |  |  | DVD/VHS（コンサート） |  | Wikipedia にだけある（漏れの候補） |
-| 松浦亜弥 マニアックライブ VOL 3-2010 | DVD/VHS（コンサート） |  |  |  |  |  |  | DVD/VHS（コンサート） |  | Wikipedia にだけある（漏れの候補） |
-| 松浦亜弥 マニアックライブ VOL 4-2012 | DVD/VHS（コンサート） |  |  |  |  |  |  | DVD/VHS（コンサート） |  | Wikipedia にだけある（漏れの候補） |
-| 松浦亜弥 マニアックライブ VOL.5-2013 | DVD/VHS（コンサート） |  |  |  |  |  |  | DVD/VHS（コンサート） |  | Wikipedia にだけある（漏れの候補） |
+| 松浦亜弥 ファンクラブイベント VOL 1-2008 | DVD/VHS（コンサート） |  |  |  |  |  |  | DVD/VHS（コンサート） | `release-groups/fc-event-vol1-2008` |  |
+| 松浦亜弥 マニアックライブ VOL 2-2009 | DVD/VHS（コンサート） |  |  |  |  |  |  | DVD/VHS（コンサート） | `release-groups/maniac-live-vol2-2009` |  |
+| 松浦亜弥 マニアックライブ VOL 3-2010 | DVD/VHS（コンサート） |  |  |  |  |  |  | DVD/VHS（コンサート） | `release-groups/maniac-live-vol3-2010` |  |
+| 松浦亜弥 マニアックライブ VOL 4-2012 | DVD/VHS（コンサート） |  |  |  |  |  |  | DVD/VHS（コンサート） | `release-groups/maniac-live-vol4-2012` |  |
+| 松浦亜弥 マニアックライブ VOL.5-2013 | DVD/VHS（コンサート） |  |  |  |  |  |  | DVD/VHS（コンサート） | `release-groups/maniac-live-vol5-2013` |  |
 | 渡良瀬橋 | ヴォーカルを伴う楽曲 |  |  |  |  |  | [Q123185432](https://www.wikidata.org/wiki/Q123185432) |  | `release-groups/watarasebashi` | MusicBrainz との対応がない |

@@ -1,0 +1,17 @@
+---
+id: sources/wikipedia-matsuura-aya-111923750
+type: source
+title: "Wikipedia: 松浦亜弥（版 111923750）"
+kind: web
+reliability: C
+d_reason: null
+url: https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E6%B5%A6%E4%BA%9C%E5%BC%A5&oldid=111923750
+wayback: null
+private_copy: false
+publisher: Wikipedia
+published: null
+accessed: 2026-12-06
+item: null
+locator: 作品の節の「DVD/VHS（コンサート）」
+updated: 2026-12-06
+---
