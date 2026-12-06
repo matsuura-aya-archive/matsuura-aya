@@ -5,7 +5,16 @@ name: { ja: Precious Days, kana: null, romaji: Precious Days, en: null }
 release_group: release-groups/precious-days
 edition: null
 format: cd
-release_date: 2024-10-16
+catalog_number: WPCL-13607
+jan: "4943674395675"
+release_date: 2024-10-23
+conflicts:
+  - field: release_date
+    values:
+      - { value: 2024-10-16, sources: [sources/natalie-music-581770] }
+      - { value: 2024-10-23, sources: [sources/discogs-release-32178135] }
+    adopted: 2024-10-23
+    reason: 2024-07 の発表記事の本文は 10 月 16 日とするが、同じ記事の関連商品の欄と Discogs はどちらも 10 月 23 日発売とする
 tracks:
   - { no: 1, title: "Brighten up your day!" }
   - { no: 2, title: "小さな願い（2024 New Remix）" }
@@ -27,5 +36,6 @@ tracks:
   - { no: 18, title: "May Each Day" }
 sources:
   - { ref: sources/natalie-music-581770, supports: [name, release_group, format, release_date, tracks] }
-updated: 2026-12-04
+  - { ref: sources/discogs-release-32178135, supports: [catalog_number, jan, release_date] }
+updated: 2026-12-06
 ---

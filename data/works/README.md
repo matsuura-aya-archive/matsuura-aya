@@ -2,7 +2,7 @@
 
 # 楽曲（works）
 
-146 件。[データの一覧に戻る](../README.md)
+149 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -63,6 +63,7 @@
 | [色っぽい女～SEXY BABY～](iroppoi-onna-sexy-baby.md) | 確認済み |
 | [かもめの水兵さん](kamome-no-suihei-san.md) | 確認済み |
 | [可能性の道](kanosei-no-michi.md) | 確認済み |
+| [飾りじゃないのよ涙は](kazari-ja-nai-no-yo-namida-wa.md) | 確認済み |
 | [風に任せて](kaze-ni-makasete.md) | 確認済み |
 | [結婚しない二人](kekkon-shinai-futari.md) | 確認済み |
 | [気がつけば あなた](ki-ga-tsukeba-anata.md) | 確認済み |
@@ -85,6 +86,7 @@
 | [夏の思い出](natsu-no-omoide.md) | 確認済み |
 | [夏の夜はデインジャー！](natsu-no-yoru-wa-dainja.md) | 確認済み |
 | [ナビが壊れた王子様(LOVE CHANCE)](navi-ga-kowareta-ojisama-love-chance.md) | 確認済み |
+| [根の歌](ne-no-uta.md) | 確認済み |
 | [ね〜え？](nee.md) | 確認済み |
 | [お出かけスカーレット(Jazz Version)](odekake-scarlet-jazz-version.md) | 確認済み |
 | [想いあふれて](omoi-afurete.md) | 確認済み |
@@ -94,6 +96,7 @@
 | [○○-女子校生の主張-](oo-joshi-kosei-no-shucho.md) | 確認済み |
 | [オリジナル人生](original-jinsei.md) | 確認済み |
 | [オシャレ！](oshare.md) | 確認済み |
+| [パイナップルパラダイス](pineapple-paradise.md) | 確認済み |
 | [てんとう虫のサンバ](pkcp-5006-1.md) | 確認済み |
 | [長い間](pkcp-5006-10.md) | 確認済み |
 | [神田川](pkcp-5006-13.md) | 確認済み |

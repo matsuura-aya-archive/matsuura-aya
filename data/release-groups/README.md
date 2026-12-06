@@ -2,7 +2,7 @@
 
 # 作品（release-groups）
 
-86 件。[データの一覧に戻る](../README.md)
+90 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -10,6 +10,7 @@
 | [トロピカ〜ル恋して〜る](tropical-koishiteru.md) | 2001-06-13 | single | 確認済み |
 | [LOVE涙色](love-namida-iro.md) | 2001-09-05 | single | 確認済み |
 | [100回のKISS](100kai-no-kiss.md) | 2001-11-28 | single | 確認済み |
+| [Pocky Special Unit CD / Pretz Special Unit CD](pocky-pretz-special-unit-cd.md) | 2002 | ep | 確認済み |
 | [ファースト KISS](first-kiss.md) | 2002-01-01 | album | 確認済み |
 | [♡桃色片想い♡](momoiro-kataomoi.md) | 2002-02-06 | single | 確認済み |
 | [FOLK SONGS 2](folk-songs-2.md) | 2002-05-22 | album | 確認済み |
@@ -22,6 +23,7 @@
 | [松浦亜弥【美・少女日記】Ⅰ](epbe-5051.md) | 2002-12-11 | video | 確認済み |
 | [松浦亜弥【美・少女日記】Ⅱ](epbe-5052.md) | 2002-12-11 | video | 確認済み |
 | [草原の人](sogen-no-hito.md) | 2002-12-11 | single | 確認済み |
+| [Pineapple Paradise](pineapple-paradise.md) | 2003 | single | 確認済み |
 | [亜弥のDNA](epbe-5056.md) | 2003-01-16 | video | 確認済み |
 | [T・W・O](t-w-o.md) | 2003-01-29 | album | 確認済み |
 | [Yeah！ めっちゃライブ at 中野サンプラザ](epbe-5061.md) | 2003-02-19 | video | 確認済み |
@@ -85,10 +87,12 @@
 | [チョコレート魂](chocolate-damashii.md) | 2009-02-11 | single | 確認済み |
 | [アメリカンポップス＆スタンダード ～テネシーワルツ～](american-pops-and-standard-tennessee-waltz.md) | 2009-02-25 | album | 確認済み |
 | [シングルV「チョコレート魂」](epbe-5320.md) | 2009-02-25 | video | 確認済み |
+| [Many Happy Returns](many-happy-returns.md) | 2009-03-25 | album | 確認済み |
 | [松浦亜弥コンサートツアー2009秋 ～想いあふれて～](epbe-5365.md) | 2009-12-23 | video | 確認済み |
+| [根の歌](ne-no-uta.md) | 2010 | single | 確認済み |
 | [Click you Link me](click-you-link-me.md) | 2010-11-24 | album | 確認済み |
 | [ふたり大阪](futari-osaka-digital.md) | 2011-03-30 | digital-single | 確認済み |
 | [松浦亜弥 10TH ANNIVERSARY BEST](aya-matsuura-10th-anniversary-best.md) | 2011-12-21 | best | 確認済み |
 | [松浦亜弥 ラグジュアリー・クリスマス・ナイト 2013 at COTTON CLUB](epxe-5061.md) | 2015-02-11 | video | 確認済み |
 | [Addicted](addicted.md) | 2022-11-25 | digital-single | 確認済み |
-| [Precious Days](precious-days.md) | 2024-10-16 | album | 確認済み |
+| [Precious Days](precious-days.md) | 2024-10-23 | album | 確認済み |

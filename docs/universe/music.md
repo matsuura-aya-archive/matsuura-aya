@@ -6,7 +6,7 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。`pnpm ay
 - 公式のリリースは、品番で MusicBrainz の盤に結び、その作品の行に並べる
 - Wikipedia の記事「松浦亜弥」の作品の節（[取得した版](https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E6%B5%A6%E4%BA%9C%E5%BC%A5&oldid=111923750)。信頼度 C）は品番がないので、日付と題名で結ぶ。漏れを探すためだけに使い、Wikipedia にしかないものは出典を探してから登録する
 - 取得日: 2026-12-06
-- 件数: 102（公式 75、MusicBrainz 39、Wikidata 33、Wikipedia 83、MusicBrainz と Wikidata の両方 30）。登録済み 89
+- 件数: 102（公式 75、MusicBrainz 39、Wikidata 33、Wikipedia 83、MusicBrainz と Wikidata の両方 30）。登録済み 94
 
 | 題名 | 種類 | 発売日（公式） | 初出（MusicBrainz） | 初出（Wikidata） | 公式 | MusicBrainz | Wikidata | Wikipedia | 登録 | 注記 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。`pnpm ay
 | トロピカ～ル恋して～る | Single | 2001-06-13 | 2001-06-13 | 2001-06-13 | [EPCE-5105](https://up-front-works.jp/release/2724/) | [a75fc9bd](https://musicbrainz.org/release-group/a75fc9bd-b7d9-3be5-b7b4-4bc069e15cb2) | [Q3052453](https://www.wikidata.org/wiki/Q3052453) | シングル | `release-groups/tropical-koishiteru` |  |
 | LOVE涙色 | Single | 2001-09-05 | 2001-09-05 | 2001-09-05 | [EPCE-5117](https://up-front-works.jp/release/2725/) | [49642816](https://musicbrainz.org/release-group/49642816-3dba-3437-a025-ce3b2ec32fba) | [Q3053018](https://www.wikidata.org/wiki/Q3053018) | シングル | `release-groups/love-namida-iro` |  |
 | 100回のKISS | Single | 2001-11-28 | 2001-11-28 | 2001-11-28 | [EPCE-5128](https://up-front-works.jp/release/2726/) | [cfa2522b](https://musicbrainz.org/release-group/cfa2522b-2919-382a-875b-b393de076f3b) | [Q2806653](https://www.wikidata.org/wiki/Q2806653) | シングル | `release-groups/100kai-no-kiss` |  |
-| Pocky Special Unit CD / Pretz Special Unit CD | EP + Audio drama |  | 2002 |  |  | [dbb99fb0](https://musicbrainz.org/release-group/dbb99fb0-4c08-4aa1-ad16-f633b2b3ba4a) |  |  |  |  |
+| Pocky Special Unit CD / Pretz Special Unit CD | EP + Audio drama |  | 2002 |  |  | [dbb99fb0](https://musicbrainz.org/release-group/dbb99fb0-4c08-4aa1-ad16-f633b2b3ba4a) |  |  | `release-groups/pocky-pretz-special-unit-cd` |  |
 | ファーストKISS | Album | 2002-01-01 | 2002-01-01 | 2002-01-01 | [EPCE-5136](https://up-front-works.jp/release/2727/) | [76975b56](https://musicbrainz.org/release-group/76975b56-b5ab-339a-ae07-055e15edaeba) | [Q2714840](https://www.wikidata.org/wiki/Q2714840) | オリジナル・アルバム | `release-groups/first-kiss` |  |
 | ♡桃色片想い♡ | Single | 2002-02-06 | 2002-02-06 | 2002-02-06 | [EPCE-5141](https://up-front-works.jp/release/2728/) | [7d860acb](https://musicbrainz.org/release-group/7d860acb-b8a8-3b7a-86a3-6326bcbacc70) | [Q3052470](https://www.wikidata.org/wiki/Q3052470) | シングル | `release-groups/momoiro-kataomoi` |  |
 | FOLK SONGS 2 | CDアルバム | 2002-05-22 |  |  | [DCH-14037](https://up-front-works.jp/release/3226/) |  |  |  | `release-groups/folk-songs-2` | MusicBrainz の松浦の作品にない（品番で結べない） |
@@ -27,8 +27,8 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。`pnpm ay
 | 松浦亜弥【美・少女日記】Ⅰ | DVD | 2002-12-11 |  |  | [EPBE-5051](https://up-front-works.jp/release/2690/) |  |  |  | `release-groups/epbe-5051` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | 松浦亜弥【美・少女日記】Ⅱ | DVD | 2002-12-11 |  |  | [EPBE-5052](https://up-front-works.jp/release/2691/) |  |  |  | `release-groups/epbe-5052` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | 草原の人 | Single | 2002-12-11 | 2002-12-11 | 2002-12-11 | [EPCE-5191](https://up-front-works.jp/release/2731/) | [bb9c0ec9](https://musicbrainz.org/release-group/bb9c0ec9-b14b-3a49-a4a0-fcee28bd94a7) | [Q3053012](https://www.wikidata.org/wiki/Q3053012) | シングル | `release-groups/sogen-no-hito` |  |
-| Q3328526 | アルバム |  |  | 2003 |  |  | [Q3328526](https://www.wikidata.org/wiki/Q3328526) |  |  | MusicBrainz との対応がない |
-| パイナップルパラダイス | Single |  | 2003 |  |  | [f60fa04f](https://musicbrainz.org/release-group/f60fa04f-7c54-4cac-bd6f-54f26e6c9e76) |  |  |  |  |
+| Q3328526 | アルバム |  |  | 2003 |  |  | [Q3328526](https://www.wikidata.org/wiki/Q3328526) |  | `release-groups/sogen-no-hito-original-cast` | MusicBrainz との対応がない |
+| パイナップルパラダイス | Single |  | 2003 |  |  | [f60fa04f](https://musicbrainz.org/release-group/f60fa04f-7c54-4cac-bd6f-54f26e6c9e76) |  |  | `release-groups/pineapple-paradise` |  |
 | 亜弥のDNA | DVD | 2003-01-16 |  |  | [EPBE-5056](https://up-front-works.jp/release/2692/) |  |  |  | `release-groups/epbe-5056` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | T・W・O | Album | 2003-01-29 | 2003-01-29 | 2003-01-29 | [EPCE-5195](https://up-front-works.jp/release/2733/) | [696214e9](https://musicbrainz.org/release-group/696214e9-0599-364e-858b-2d28f43a63e4) | [Q3052231](https://www.wikidata.org/wiki/Q3052231) | オリジナル・アルバム | `release-groups/t-w-o` |  |
 | Yeah！ めっちゃライブ at 中野サンプラザ | DVD | 2003-02-19 |  |  | [EPBE-5061](https://up-front-works.jp/release/2693/) |  |  | DVD/VHS（コンサート） | `release-groups/epbe-5061` | MusicBrainz の松浦の作品にない（品番で結べない） |
@@ -94,10 +94,10 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。`pnpm ay
 | チョコレート魂 | Single | 2009-02-11 | 2009-02-11 | 2009-02-11 | [EPCE-5617](https://up-front-works.jp/release/2762/) | [9cb4e20c](https://musicbrainz.org/release-group/9cb4e20c-1cf1-37dc-aab2-8b0207f98f36) | [Q2964292](https://www.wikidata.org/wiki/Q2964292) | シングル | `release-groups/chocolate-damashii` |  |
 | アメリカンポップス&スタンダード 〜テネシーワルツ〜（「ヘイ・ポーラ」（原題・Hey! Paula -1962-）） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/american-pops-and-standard-tennessee-waltz` |  |
 | シングルV「チョコレート魂」 | DVDシングルV | 2009-02-25 |  |  | [EPBE-5320](https://up-front-works.jp/release/2721/) |  |  | DVD/VHS（シングル） | `release-groups/epbe-5320` | MusicBrainz の松浦の作品にない（品番で結べない） |
-| Many Happy Returns（「飾りじゃないのよ涙は」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 |  | Wikipedia にだけある（漏れの候補） |
+| Many Happy Returns（「飾りじゃないのよ涙は」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/many-happy-returns` |  |
 | 松浦亜弥コンサートツアー2009秋 ～想いあふれて～ | DVD | 2009-12-23 |  |  | [EPBE-5365](https://up-front-works.jp/release/2722/) |  |  | DVD/VHS（コンサート） | `release-groups/epbe-5365` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | Click you Link me | Album | 2010-11-24 | 2010-11-24 | 2010 | [EPCE-5732](https://up-front-works.jp/release/2763/) | [4d34e403](https://musicbrainz.org/release-group/4d34e403-74cc-4e6a-b919-db2ebc2fddf5) | [Q2979019](https://www.wikidata.org/wiki/Q2979019) | 企画アルバム | `release-groups/click-you-link-me` |  |
-| 根の歌（シングル）（「根の歌」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 |  | Wikipedia にだけある（漏れの候補） |
+| 根の歌（シングル）（「根の歌」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/ne-no-uta` |  |
 | 着うたなどDL販売のみ（「ふたり大阪」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 |  | Wikipedia にだけある（漏れの候補） |
 | ふたり大阪 | Single |  | 2011-03-30 |  |  | [b906823d](https://musicbrainz.org/release-group/b906823d-0de1-4c74-9ce9-e4942edb657f) |  |  | `release-groups/futari-osaka-digital` |  |
 | 松浦亜弥 10TH ANNIVERSARY BEST | Album + Compilation | 2011-12-21 | 2011-12-21 | 2011-12-21 | [EPCE-5831](https://up-front-works.jp/release/2764/) | [6a3a278c](https://musicbrainz.org/release-group/6a3a278c-30ca-442f-a1f4-826064a5be62) | [Q2874833](https://www.wikidata.org/wiki/Q2874833) | ベスト・アルバム | `release-groups/aya-matsuura-10th-anniversary-best` |  |

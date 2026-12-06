@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-270 件。[データの一覧に戻る](../README.md)
+279 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -86,6 +86,12 @@
 | [Billboard JAPAN: （オムニバス）「プッチベスト９」 \| EPCE-5590 \| 4942463559021](billboard-japan-goods-87627.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「チョコレート魂」 \| EPCE-5617 \| 4942463561727](billboard-japan-goods-87643.md) |  | B |
 | [Billboard JAPAN: 後浦なつみ「後浦なつみコンサートツアー★２００５★春　トライアングルエナジー」 \| HKBN-50053 \| 4942463830533](billboard-japan-goods-88237.md) |  | B |
+| [Discogs: Hello! Project「Pineapple Paradise」（NMAX-1039）](discogs-release-13423333.md) |  | B |
+| [Discogs: コーラスジャパン「根の歌」（UMCK-5303）](discogs-release-13428417.md) |  | B |
+| [Discogs: Pocky Special Unit CD / Pretz Special Unit CD](discogs-release-13661379.md) |  | B |
+| [Discogs: 松浦亜弥「First Kiss」（UFWT-9013~4）](discogs-release-13818818.md) |  | B |
+| [Discogs: 稲垣潤一「男と女 -Two Hearts Two Voices-」（UICZ-4187）](discogs-release-17208463.md) |  | B |
+| [Discogs: 竹内まりや「Precious Days」（WPCL-13607）](discogs-release-32178135.md) |  | B |
 | [映画.com: 青の炎](eiga-com-movie-40694.md) |  | B |
 | [Hello! Project biography 2001](helloproject-biography-2001.md) |  | A |
 | [Hello! Project biography 2004](helloproject-biography-2004.md) |  | A |
@@ -165,6 +171,7 @@
 | [MusicBrainz: チョコレート魂（EPCE-5617）](musicbrainz-release-epce-5617.md) |  | B |
 | [MusicBrainz: Click you Link me（EPCE-5732）](musicbrainz-release-epce-5732.md) |  | B |
 | [MusicBrainz: 松浦亜弥 10TH ANNIVERSARY BEST（EPCE-5831）](musicbrainz-release-epce-5831.md) |  | B |
+| [MusicBrainz: パイナップルパラダイス（release group）](musicbrainz-release-group-f60fa04f.md) |  | B |
 | [MusicBrainz: ドッキドキ! LOVEメール（楽曲）](musicbrainz-work-dokki-doki-love-mail.md) |  | B |
 | [MusicBrainz: 待ち合わせ（楽曲）](musicbrainz-work-machiawase.md) |  | B |
 | [NHK紅白歌合戦 紅白の歴史: 第52回（2001年）](nhk-kouhaku-history-52.md) |  | A |
@@ -181,6 +188,7 @@
 | [WEBザテレビジョン: 第55回NHK紅白歌合戦](thetv-kouhaku-55.md) |  | B |
 | [WEBザテレビジョン: 第56回NHK紅白歌合戦](thetv-kouhaku-56.md) |  | B |
 | [WEBザテレビジョン: 第57回NHK紅白歌合戦](thetv-kouhaku-57.md) |  | B |
+| [Many Happy Returns\[CD\] - Chage - UNIVERSAL MUSIC JAPAN](universal-music-chage-umck-1299.md) |  | A |
 | [松浦亜弥 プロフィール \| アップフロントクリエイト](up-front-create-aya-matsuura-profile.md) |  | A |
 | [ディスコグラフィー｜松浦亜弥｜アップフロントクリエイト](up-front-create-matuura-discography-20131005.md) |  | A |
 | [アップフロントクリエイト（トップ）](up-front-create-top-20130921.md) |  | A |
@@ -276,3 +284,4 @@
 | [UP-FRONT WORKS: FS5 卒業（PKCP-5035）](up-front-works-pkcp-5035.md) |  | A |
 | [UP-FRONT WORKS: ファースト KISS（UFWT-9013）](up-front-works-ufwt-9013.md) |  | A |
 | [Wikidata: 松浦亜弥（Q181844）](wikidata-q181844.md) |  | B |
+| [Wikidata: Musical "Sōgen no Hito" Original Cast Ban（Q3328526）](wikidata-q3328526.md) |  | B |

@@ -2,7 +2,7 @@
 
 # 音源（recordings）
 
-166 件。[データの一覧に戻る](../README.md)
+169 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -72,6 +72,7 @@
 | [今はレットイットビー](ima-wa-let-it-be.md) | 確認済み |
 | [可能性の道](kanosei-no-michi.md) | 確認済み |
 | [可能性の道(2005 Version)](kanosei-no-michi-2005-version.md) | 確認済み |
+| [飾りじゃないのよ涙は](kazari-ja-nai-no-yo-namida-wa-chage.md) | 確認済み |
 | [風に任せて](kaze-ni-makasete.md) | 確認済み |
 | [結婚しない二人](kekkon-shinai-futari.md) | 確認済み |
 | [気がつけば あなた](ki-ga-tsukeba-anata.md) | 確認済み |
@@ -95,6 +96,7 @@
 | [涙のわけ](namida-no-wake.md) | 確認済み |
 | [七回歌うといいことがある歌](nanakai-utau-to-ii-koto-ga-aru-uta.md) | 確認済み |
 | [ナビが壊れた王子様(LOVE CHANCE)](navi-ga-kowareta-ojisama-love-chance.md) | 確認済み |
+| [根の歌](ne-no-uta.md) | 確認済み |
 | [ね〜え？](nee.md) | 確認済み |
 | [ね〜え？(Instrumental)](nee-instrumental.md) | 確認済み |
 | [お出かけスカーレット(Jazz Version)](odekake-scarlet-jazz-version.md) | 確認済み |
@@ -106,6 +108,7 @@
 | [オリジナル人生](original-jinsei.md) | 確認済み |
 | [オシャレ！](oshare.md) | 確認済み |
 | [オシャレ！](oshare-naked-songs.md) | 確認済み |
+| [パイナップルパラダイス](pineapple-paradise.md) | 確認済み |
 | [てんとう虫のサンバ](pkcp-5006-1.md) | 確認済み |
 | [長い間](pkcp-5006-10.md) | 確認済み |
 | [神田川](pkcp-5006-13.md) | 確認済み |

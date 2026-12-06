@@ -2,7 +2,7 @@
 
 # 盤（releases）
 
-133 件。[データの一覧に戻る](../README.md)
+138 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 品番 | 状態 |
 |---|---|---|---|
@@ -10,6 +10,7 @@
 | [トロピカ〜ル恋して〜る](epce-5105.md) | 2001-06-13 | EPCE-5105 | 確認済み |
 | [LOVE涙色](epce-5117.md) | 2001-09-05 | EPCE-5117 | 確認済み |
 | [100回のKISS](epce-5128.md) | 2001-11-28 | EPCE-5128 | 確認済み |
+| [Pocky Special Unit CD / Pretz Special Unit CD](pocky-pretz-special-unit-cd.md) | 2002 |  | 確認済み |
 | [ファースト KISS](epce-5136.md) | 2002-01-01 | EPCE-5136 | 確認済み |
 | [♡桃色片想い♡](epce-5141.md) | 2002-02-06 | EPCE-5141 | 確認済み |
 | [FOLK SONGS 2](dch-14037.md) | 2002-05-22 | DCH-14037 | 確認済み |
@@ -24,6 +25,7 @@
 | [松浦亜弥【美・少女日記】Ⅱ](epbe-5052.md) | 2002-12-11 | EPBE-5052 | 確認済み |
 | [草原の人](epce-5191.md) | 2002-12-11 | EPCE-5191 | 確認済み |
 | [草原の人](epce-5192.md) | 2002-12-11 | EPCE-5192 | 確認済み |
+| [Pineapple Paradise](nmax-1039.md) | 2003 | NMAX-1039 | 確認済み |
 | [亜弥のDNA](epbe-5056.md) | 2003-01-16 | EPBE-5056 | 確認済み |
 | [T・W・O](epce-5195.md) | 2003-01-29 | EPCE-5195 | 確認済み |
 | [Yeah！ めっちゃライブ at 中野サンプラザ](epbe-5061.md) | 2003-02-19 | EPBE-5061 | 確認済み |
@@ -98,14 +100,17 @@
 | [チョコレート魂](epce-5617.md) | 2009-02-11 | EPCE-5617 | 確認済み |
 | [シングルV「チョコレート魂」](epbe-5320.md) | 2009-02-25 | EPBE-5320 | 確認済み |
 | [アメリカンポップス＆スタンダード ～テネシーワルツ～](fkcx-5041.md) | 2009-02-25 | FKCX-5041 | 確認済み |
+| [Many Happy Returns](umck-1299.md) | 2009-03-25 | UMCK-1299 | 確認済み |
+| [Many Happy Returns \[初回限定盤\]](umck-9273.md) | 2009-03-25 | UMCK-9273 | 確認済み |
 | [松浦亜弥コンサートツアー2009秋 ～想いあふれて～](epbe-5365.md) | 2009-12-23 | EPBE-5365 | 確認済み |
+| [根の歌](umck-5303.md) | 2010 | UMCK-5303 | 確認済み |
 | [Click you Link me](epce-5732.md) | 2010-11-24 | EPCE-5732 | 確認済み |
 | [ふたり大阪](futari-osaka-digital.md) | 2011-03-30 |  | 確認済み |
 | [松浦亜弥 10TH ANNIVERSARY BEST](epce-5831.md) | 2011-12-21 | EPCE-5831 | 確認済み |
 | [松浦亜弥 ラグジュアリー・クリスマス・ナイト 2013 at COTTON CLUB](epxe-5061.md) | 2015-02-11 | EPXE-5061 | 確認済み |
 | [ファースト KISS](ufwt-9013.md) | 2019-05-01 | UFWT-9013 | 確認済み |
 | [Addicted](addicted-digital.md) | 2022-11-25 |  | 確認済み |
-| [Precious Days](precious-days-cd.md) | 2024-10-16 |  | 確認済み |
+| [Precious Days](precious-days-cd.md) | 2024-10-23 | WPCL-13607 | 確認済み |
 | [100回のKISS](100kai-no-kiss-apple-music.md) |  |  | 確認済み |
 | [松浦亜弥 10TH ANNIVERSARY BEST](aya-matsuura-10th-anniversary-best-apple-music.md) |  |  | 確認済み |
 | [松浦亜弥: ベスト1](best-1-apple-music.md) |  |  | 確認済み |
