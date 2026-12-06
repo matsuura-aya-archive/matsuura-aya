@@ -52,6 +52,29 @@ const ENTITY_STATE_LABEL: Record<EntityStatus["state"], string> = {
 };
 const BANNER = "ファンによる非公式の記録であり、本人・所属事務所とは無関係です。";
 
+// リポジトリ（運営者の表示、履歴、Issue へのリンク。PLAN §9.1）
+const REPO = "https://github.com/matsuura-aya-archive/matsuura-aya";
+const ORG = "matsuura-aya-archive";
+const OPERATOR = "matsuura-aya-archive";
+// Issue のフォーム（.github/ISSUE_TEMPLATE/ の名前と、対象の欄の id。#79 と合わせる）
+const ISSUE_FORM = { info: "info.yml", correction: "correction.yml", targetField: "target" };
+function issueUrl(form: "info" | "correction", target: string, title: string): string {
+  const q = new URLSearchParams({
+    template: ISSUE_FORM[form],
+    title: `${form === "info" ? "情報提供" : "誤りの報告"}: ${title}`,
+    [ISSUE_FORM.targetField]: target,
+  });
+  return `${REPO}/issues/new?${q.toString()}`;
+}
+
+// schema.org の型（PLAN §9.1 の JSON-LD）
+const SCHEMA_TYPE: Record<string, string> = {
+  person: "Person", group: "MusicGroup", organization: "Organization", work: "MusicComposition", recording: "MusicRecording",
+  "release-group": "MusicAlbum", release: "MusicRelease", tour: "EventSeries", performance: "MusicEvent", venue: "Place",
+  production: "CreativeWork", appearance: "Event", publication: "CreativeWork", feature: "Article", award: "Thing",
+  milestone: "Event", quote: "Quotation", "cultural-reference": "CreativeWork", news: "NewsArticle", source: "CreativeWork",
+};
+
 // プレビューでは、ブランチから取り出した data/ を AYA_DATA_ROOT で指す（ops/vm-lab/aya-preview）
 const { entities, errors } = loadDataset(process.env.AYA_DATA_ROOT ?? root);
 const { statuses, dataset, issues } = validateDataset(entities, errors);
@@ -277,6 +300,27 @@ for (const e of entities) {
   }
 }
 
+/** schema.org の JSON-LD を head に入れる、frontmatter の head の項目 */
+function jsonLd(obj: Record<string, unknown>): { head: unknown[] } {
+  return { head: [{ tag: "script", attrs: { type: "application/ld+json" }, content: JSON.stringify({ "@context": "https://schema.org", ...obj }) }] };
+}
+
+function entityJsonLd(e: EntityFile): Record<string, unknown> {
+  const d = e.data;
+  const name = (d.name as Record<string, string | null> | null | undefined) ?? {};
+  const ext = (d.external_ids as Record<string, string | null> | undefined) ?? {};
+  const sameAs = Object.entries(ext)
+    .map(([k, v]) => (v ? EXTERNAL_LINK[k]?.(v, String(d.type)) : null))
+    .filter((u): u is string => !!u);
+  const ld: Record<string, unknown> = { "@type": SCHEMA_TYPE[String(d.type)] ?? "Thing", name: titleOf(e) };
+  const alt = [name.kana, name.romaji, name.en, ...((d.aliases as string[] | undefined) ?? [])].filter(Boolean);
+  if (alt.length) ld.alternateName = alt;
+  if (sameAs.length) ld.sameAs = sameAs;
+  if (d.type === "source" && typeof d.url === "string") ld.url = d.url;
+  if (typeof d.updated === "string") ld.dateModified = d.updated;
+  return ld;
+}
+
 function frontmatter(title: string, extra: Record<string, unknown> = {}): string {
   const fm = { title, banner: { content: BANNER }, ...extra };
   return `---\n${Object.entries(fm)
@@ -407,7 +451,7 @@ function fieldTable(rows: string): string {
 function renderEntity(e: EntityFile): string {
   const d = e.data;
   const id = String(d.id);
-  let out = frontmatter(titleOf(e), { description: `${TYPE_LABEL[String(d.type)]}: ${titleOf(e)}` });
+  let out = frontmatter(titleOf(e), { description: `${TYPE_LABEL[String(d.type)]}: ${titleOf(e)}`, ...jsonLd(entityJsonLd(e)) });
 
   // 名前の読み・別名・外部 ID（出典の要らない項目。STYLE §4）
   const name = (d.name as Record<string, string | null> | null | undefined) ?? {};
@@ -431,7 +475,7 @@ function renderEntity(e: EntityFile): string {
   } else {
     if (status && status.state !== "verified") {
       const which = status.state === "partial" ? "一部の項目" : "項目";
-      out += `:::caution\n${which}が確認済みではありません。「（未確認）」などの印の付いた項目は、信頼度 A・B の出典でまだ確かめられていません。\n:::\n\n`;
+      out += `:::caution\n${which}が確認済みではありません。「（未確認）」などの印の付いた項目は、信頼度 A・B の出典でまだ確かめられていません。確かな出典をご存じでしたら、[情報を提供する](${issueUrl("info", id, titleOf(e))})からお知らせください。\n:::\n\n`;
     } else if (status?.physical) {
       out += `:::tip\n現物で確認済みです。\n:::\n\n`;
     }
@@ -496,7 +540,7 @@ function renderEntity(e: EntityFile): string {
       for (const b of group) out += `- [${cell(listTitle(b))}](${href(String(b.data.id))})\n`;
     }
   }
-  out += `\n---\n\n最終更新: ${str(d.updated)}　データ: \`${e.file}\`\n`;
+  out += `\n---\n\n最終更新: ${str(d.updated)}　[変更の履歴](${REPO}/commits/main/${e.file})　[データ](${REPO}/blob/main/${e.file})　[誤りを報告する](${issueUrl("correction", id, titleOf(e))})\n`;
   return out;
 }
 
@@ -608,9 +652,11 @@ const statusMark = (id: string) => (statuses.get(id)?.state === "verified" || !s
 
 writeFileSync(
   join(outDir, "index.md"),
-  frontmatter("松浦亜弥 非公式情報アーカイブ", { template: "splash" }) +
+  frontmatter("松浦亜弥 非公式情報アーカイブ", {
+    template: "splash",
+    ...jsonLd({ "@type": "WebSite", name: "松浦亜弥 非公式情報アーカイブ", inLanguage: "ja", publisher: { "@type": "Organization", name: ORG, url: `https://github.com/${ORG}` } }),
+  }) +
     `松浦亜弥に関する情報を、出典付きで記録しています。\n\n` +
-    `> ${BANNER}\n\n` +
     `## 収録件数\n\n| 種類 | 件数 | 全項目が確認済み |\n|---|---|---|\n${counts.join("\n")}\n\n` +
     `「確認済み」は、公式や現物など信頼度 A・B の出典で支えられた項目です。それ以外の項目には「未確認」と表示し、出典を示します。\n\n` +
     `[年表](${link("timeline/")})　[ディスコグラフィ](${link("discography/")})　[このサイトについて](${link("about/")})\n`,
@@ -625,6 +671,14 @@ writeFileSync(
     `- 別の AI が、自動で取り込んだ事実を抜き取りで出典と照合します\n` +
     `- 出典が弱いものや、私生活に関わるものなどの例外は、人が確認します\n\n` +
     `## 確認状態\n\n| 表示 | 意味 |\n|---|---|\n| 確認済み | 信頼度 A・B の出典（公式、現物、主要な報道、MusicBrainz など）で支えられている |\n| 未確認 | 信頼度 C の出典（Wikipedia など）しかない |\n| 食い違いあり | 出典同士で値が違い、まだ決めていない |\n\n` +
-    `## ライセンス\n\nデータは CC0 1.0、文章は CC BY 4.0、コードは MIT です。引用した発言は CC0 の対象外です。画像・音声・映像・歌詞は収録しません。\n`,
+    `## 情報の提供と誤りの報告\n\n` +
+    `GitHub の Issue で受け付けています。各ページの下の「誤りを報告する」、未確認の項目のあるページの「情報を提供する」から、対象のページを入れた状態で作成画面を開けます。出典（URL、資料名とページなど）を添えてください。\n\n` +
+    `- [情報を提供する](${REPO}/issues/new?template=${ISSUE_FORM.info})\n` +
+    `- [誤りを報告する](${REPO}/issues/new?template=${ISSUE_FORM.correction})\n\n` +
+    `## 削除・訂正の要請\n\n` +
+    `本人・所属事務所・権利者からの削除や訂正の要請は、Issue ではなく [CONTACT.md](${REPO}/blob/main/CONTACT.md) の窓口で受け付けます。確認のうえ、ただちに非公開にします。\n\n` +
+    `## 運営者\n\n` +
+    `GitHub の Organization [${ORG}](https://github.com/${ORG}) が運営しています。運営しているアカウントは [${OPERATOR}](https://github.com/${OPERATOR}) です。データと作り方はすべて[リポジトリ](${REPO})で公開しています。\n\n` +
+    `## ライセンス\n\nデータは [CC0 1.0](${REPO}/blob/main/LICENSE-DATA)、文章は [CC BY 4.0](${REPO}/blob/main/LICENSE-CONTENT)、コードは [MIT](${REPO}/blob/main/LICENSE) です。引用した発言は CC0 の対象外です。画像・音声・映像・歌詞は収録しません。\n`,
 );
 console.log(`${entities.length} 件の実体からページを作った`);

@@ -1,8 +1,30 @@
 ---
 import Default from "@astrojs/starlight/components/Footer.astro";
+
+// 運営者・窓口・ライセンスへのリンク（PLAN §9.1）。scripts/gen-pages.ts の REPO・ORG・OPERATOR と合わせる
+const REPO = "https://github.com/matsuura-aya-archive/matsuura-aya";
+const ORG = "matsuura-aya-archive";
+const OPERATOR = "matsuura-aya-archive";
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 ---
 <Default />
-<p class="aya-disclaimer">ファンによる非公式の記録であり、本人・所属事務所とは無関係です。</p>
+<div class="aya-footer">
+  <p>ファンによる非公式の記録であり、本人・所属事務所とは無関係です。</p>
+  <p class="aya-links">
+    <a href={`${base}about/`}>このサイトについて</a>
+    <a href={`${REPO}/blob/main/CONTACT.md`}>削除・訂正の要請</a>
+    <a href={REPO}>リポジトリ</a>
+  </p>
+  <p>
+    運営: <a href={`https://github.com/${ORG}`}>{ORG}</a>（<a href={`https://github.com/${OPERATOR}`}>{OPERATOR}</a>）
+  </p>
+  <p>
+    ライセンス: データ <a href={`${REPO}/blob/main/LICENSE-DATA`}>CC0 1.0</a>・文章 <a href={`${REPO}/blob/main/LICENSE-CONTENT`}>CC BY 4.0</a>・コード <a href={`${REPO}/blob/main/LICENSE`}>MIT</a>
+  </p>
+</div>
 <style>
-  .aya-disclaimer { margin-top: 1.5rem; font-size: var(--sl-text-sm); color: var(--sl-color-gray-3); }
+  .aya-footer { margin-top: 1.5rem; font-size: var(--sl-text-sm); color: var(--sl-color-gray-3); }
+  .aya-footer p { margin: 0.25rem 0; }
+  .aya-footer a { color: inherit; }
+  .aya-links a { margin-inline-end: 0.75rem; }
 </style>
