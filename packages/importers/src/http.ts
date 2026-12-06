@@ -5,12 +5,22 @@ import { homedir } from "node:os";
 import { join } from "node:path";
 
 /**
- * User-Agent。MusicBrainz は連絡先を求めるが、窓口のメールが決まるまでは名前だけにする（Issue #17）。
- * 決まったら AYA_CONTACT に URL かメールを入れる。個人のアドレスは入れない
+ * User-Agent。MusicBrainz は連絡先を求める（D-042）。連絡先は AYA_CONTACT か、
+ * リポジトリの外のファイル ~/.config/matsuura-aya/contact（運営者が置く。作業ユーザーだけが読める）から読む。
+ * 連絡先はリポジトリ・ログ・出力に書かない
  */
 export function userAgent(): string {
-  const contact = process.env.AYA_CONTACT;
+  const contact = process.env.AYA_CONTACT ?? readContact();
   return `matsuura-aya-archive/0.1 (unofficial non-commercial fan archive${contact ? `; ${contact}` : ""})`;
+}
+
+function readContact(): string | undefined {
+  try {
+    const text = readFileSync(join(homedir(), ".config", "matsuura-aya", "contact"), "utf8").trim();
+    return text || undefined;
+  } catch {
+    return undefined;
+  }
 }
 
 export interface FetchOptions {
