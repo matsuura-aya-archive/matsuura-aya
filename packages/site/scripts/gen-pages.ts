@@ -1,4 +1,5 @@
 // data/ から Starlight のページを作る（生成物。src/content/docs/ は手で編集しない）
+import { execFileSync } from "node:child_process";
 import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import {
@@ -65,6 +66,59 @@ function issueUrl(form: "info" | "correction", target: string, title: string): s
     [ISSUE_FORM.targetField]: target,
   });
   return `${REPO}/issues/new?${q.toString()}`;
+}
+
+// ---- 変更の履歴（PLAN §9.1、§10.11。#87） ----
+// main へのマージのコミット（PR のタイトルと本文）の末尾に review-gate が書く `Review: auto | human` を読む。
+// プレビューでは、データを取り出したブランチのコミットを AYA_DATA_REF で指す（ops/vm-lab/aya-preview）
+
+type Change = { sha: string; date: string; subject: string; pr: string | null; review: "auto" | "human" | null };
+const REVIEW_LABEL = { auto: "AI が作成（自動確認）", human: "人が確認済み" } as const;
+const HISTORY_LIMIT = 20;
+
+function loadHistory(): Map<string, Change[]> | null {
+  const git = (args: string[]) => execFileSync("git", ["-C", root, ...args], { maxBuffer: 256 * 1024 * 1024, stdio: ["ignore", "pipe", "ignore"] }).toString();
+  try {
+    if (git(["rev-parse", "--is-shallow-repository"]).trim() === "true") {
+      console.warn("注意: 浅い clone なので、変更の履歴を出さない");
+      return null;
+    }
+    const out = git(["log", "--format=%x1e%H%x1f%cs%x1f%s%x1f%b%x1f", "--name-only", process.env.AYA_DATA_REF ?? "HEAD", "--", "data/"]);
+    const byFile = new Map<string, Change[]>();
+    for (const rec of out.split("\x1e").slice(1)) {
+      const [sha, date, subject, body, files] = rec.split("\x1f") as [string, string, string, string, string];
+      const review = /^Review:\s*(auto|human)\s*$/m.exec(body)?.[1] as Change["review"] | undefined;
+      const pr = / \(#(\d+)\)$/.exec(subject)?.[1] ?? null;
+      const change: Change = {
+        sha,
+        date,
+        subject: subject.replace(/ \(#\d+\)$/, "").replace(/^\w+(\([^)]*\))?!?:\s*/, ""),
+        pr,
+        review: review ?? null,
+      };
+      for (const f of files.split("\n").map((x) => x.trim()).filter(Boolean)) {
+        if (!byFile.has(f)) byFile.set(f, []);
+        byFile.get(f)!.push(change);
+      }
+    }
+    return byFile;
+  } catch {
+    console.warn("注意: git の履歴を読めないので、変更の履歴を出さない");
+    return null;
+  }
+}
+const history = loadHistory();
+
+function renderHistory(file: string): string {
+  const changes = history?.get(file) ?? [];
+  if (changes.length === 0) return "";
+  let out = `\n<details>\n<summary>変更の履歴（${changes.length} 件）</summary>\n\n| 日付 | 変更 | 確認 |\n|---|---|---|\n`;
+  for (const c of changes.slice(0, HISTORY_LIMIT)) {
+    const what = c.pr ? `[${cell(c.subject)}](${REPO}/pull/${c.pr})` : `[${cell(c.subject)}](${REPO}/commit/${c.sha})`;
+    out += `| ${c.date} | ${what} | ${c.review ? REVIEW_LABEL[c.review] : "記録なし"} |\n`;
+  }
+  if (changes.length > HISTORY_LIMIT) out += `\n古い変更は [GitHub の履歴](${REPO}/commits/main/${file})にあります。\n`;
+  return `${out}\n</details>\n`;
 }
 
 // schema.org の型（PLAN §9.1 の JSON-LD）
@@ -540,6 +594,7 @@ function renderEntity(e: EntityFile): string {
       for (const b of group) out += `- [${cell(listTitle(b))}](${href(String(b.data.id))})\n`;
     }
   }
+  out += renderHistory(e.file);
   out += `\n---\n\n最終更新: ${str(d.updated)}　[変更の履歴](${REPO}/commits/main/${e.file})　[データ](${REPO}/blob/main/${e.file})　[誤りを報告する](${issueUrl("correction", id, titleOf(e))})\n`;
   return out;
 }
@@ -671,6 +726,9 @@ writeFileSync(
     `- 別の AI が、自動で取り込んだ事実を抜き取りで出典と照合します\n` +
     `- 出典が弱いものや、私生活に関わるものなどの例外は、人が確認します\n\n` +
     `## 確認状態\n\n| 表示 | 意味 |\n|---|---|\n| 確認済み | 信頼度 A・B の出典（公式、現物、主要な報道、MusicBrainz など）で支えられている |\n| 未確認 | 信頼度 C の出典（Wikipedia など）しかない |\n| 食い違いあり | 出典同士で値が違い、まだ決めていない |\n\n` +
+    `## 変更の履歴\n\n` +
+    `各ページの下の「変更の履歴」に、そのページのデータを変えた変更（GitHub の Pull Request）を新しい順に並べています。「確認」の欄の意味は次のとおりです。\n\n` +
+    `| 表示 | 意味 |\n|---|---|\n| AI が作成（自動確認） | AI が作り、自動の検査と判定だけで反映した |\n| 人が確認済み | 私生活に関わるもの、出典の弱いものなどの例外として、人が確認してから反映した |\n| 記録なし | 判定を記録する仕組みを入れる前の変更 |\n\n` +
     `## 情報の提供と誤りの報告\n\n` +
     `GitHub の Issue で受け付けています。各ページの下の「誤りを報告する」、未確認の項目のあるページの「情報を提供する」から、対象のページを入れた状態で作成画面を開けます。出典（URL、資料名とページなど）を添えてください。\n\n` +
     `- [情報を提供する](${REPO}/issues/new?template=${ISSUE_FORM.info})\n` +
