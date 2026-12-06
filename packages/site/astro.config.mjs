@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
+import { existsSync } from "node:fs";
 
 const groups = [
   ["人物", "people"], ["グループ", "groups"], ["組織", "organizations"],
@@ -23,11 +24,17 @@ export default defineConfig({
       defaultLocale: "root",
       locales: { root: { label: "日本語", lang: "ja" } },
       components: { Footer: "./src/components/Footer.astro" },
+      customCss: ["./src/styles/custom.css"],
+      // 名前順の隣の項目への「前へ」「次へ」は意味がないので出さない（#83）
+      pagination: false,
       sidebar: [
         { label: "このサイトについて", link: "/about/" },
         { label: "年表", link: "/timeline/" },
         { label: "ディスコグラフィ", link: "/discography/" },
-        ...groups.map(([label, dir]) => ({ label, collapsed: true, items: [{ autogenerate: { directory: dir } }] })),
+        // 種類の一覧ページへのリンクだけを置く（D-050）。scripts/gen-pages.ts が作った種類だけ
+        ...groups
+          .filter(([, dir]) => existsSync(new URL(`./src/content/docs/${dir}/index.md`, import.meta.url)))
+          .map(([label, dir]) => ({ label, link: `/${dir}/` })),
       ],
     }),
   ],

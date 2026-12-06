@@ -62,6 +62,19 @@ function str(v: unknown): string {
   return v === null || v === undefined ? "" : String(v);
 }
 
+/** 題名に使う短い文。最初の文だけにし、長ければ切って「…」を付ける */
+function shortText(v: unknown, max = 60): string {
+  const first = str(v).split("。")[0]!;
+  return first.length > max ? `${first.slice(0, max - 1)}…` : first;
+}
+
+/** 一覧や参照元で、同じ題名の盤を見分けられるようにする */
+function listTitle(e: EntityFile): string {
+  if (e.data.type !== "release") return titleOf(e);
+  const tag = str(e.data.catalog_number) || valueLabel("format", e.data.format);
+  return tag ? `${titleOf(e)}（${tag}）` : titleOf(e);
+}
+
 /** ページの題名 */
 function titleOf(e: EntityFile): string {
   const d = e.data;
@@ -78,9 +91,9 @@ function titleOf(e: EntityFile): string {
       return `${refTitle(d.publication)} ${str(d.kind)}`;
     case "quote":
     case "news":
-      return `${fmtDate(d.date)} ${str(d.summary).slice(0, 30)}`.trim();
+      return `${fmtDate(d.date)} ${shortText(d.summary)}`.trim();
     case "milestone":
-      return `${fmtDate(d.date)} ${str(d.description).slice(0, 30)}`;
+      return `${fmtDate(d.date)} ${shortText(d.description)}`;
     default:
       return String(d.id);
   }
@@ -113,7 +126,16 @@ const FIELD_LABEL: Record<string, string> = {
   prefecture: "都道府県", address: "所在地", capacity: "収容人数", coordinates: "座標", episode: "回",
   recorded: "収録日", role: "役", billing: "扱い", jasrac_code: "JASRAC 作品コード", lyrics_url: "歌詞",
   cover_of: "原曲", chart: "チャート", tie_ups: "タイアップ", tracks: "トラック", chapters: "章", setlist: "曲順",
-  body: "本文",
+  body: "本文", note: "備考", apple_music: "Apple Music", peak: "最高位", weeks: "登場週数",
+};
+
+// 出典のページで見せる項目と順（D-051。private_copy は出さない）
+const SOURCE_FIELDS: [string, string][] = [
+  ["kind", "種類"], ["reliability", "信頼度"], ["d_reason", "信頼度 D の理由"], ["url", "URL"], ["wayback", "Wayback"],
+  ["publisher", "発行元"], ["published", "日付"], ["accessed", "取得日"], ["item", "資料"], ["locator", "箇所"],
+];
+const SOURCE_KIND_LABEL: Record<string, string> = {
+  web: "Web", x: "X", physical: "現物", library: "図書館の資料", streaming: "配信", import: "データベースからの取り込み",
 };
 const VALUE_LABEL: Record<string, Record<string, string>> = {
   kind: {
@@ -142,12 +164,21 @@ const valueLabel = (field: string, v: unknown) => VALUE_LABEL[field]?.[str(v)] ?
 function fmtDate(v: unknown): string {
   const s = str(v);
   const one = /^\[(.+)\.\.(.+)\]$/.exec(s);
-  if (one) return `${one[1]}〜${one[2]} のうちの 1 日`;
+  if (one) return `${one[1]} から ${one[2]} の間`;
   const range = s.split("/");
   if (range.length === 2) return `${range[0] === ".." ? "" : range[0]}〜${range[1] === ".." ? "" : range[1]}`;
   return s.endsWith("?") ? `${s.slice(0, -1)}（不確実）` : s;
 }
-const DATE_FIELDS = new Set(["birth_date", "first_release_date", "release_date", "date", "recorded", "from", "to", "as_of"]);
+const DATE_FIELDS = new Set(["birth_date", "first_release_date", "release_date", "date", "recorded", "from", "to", "as_of", "published", "accessed"]);
+
+/** 期間。端が「A から B の間」のときは「〜」を重ねず、文で書く */
+function fmtSpan(from: unknown, to: unknown): string {
+  const isOne = (v: unknown) => /^\[.+\.\..+\]$/.test(str(v));
+  const f = from ? fmtDate(from) : "";
+  const t = to ? fmtDate(to) : "";
+  if (!isOne(from) && !isOne(to)) return `${f}〜${t}`;
+  return [f ? `${f}に始まり` : "", t ? `${t}に終わる` : "終わりは不明"].filter(Boolean).join("、");
+}
 
 function refLink(id: string): string {
   const [base, anchor] = id.split("#");
@@ -178,13 +209,20 @@ function renderValue(v: unknown, field = ""): string {
         return `${Number(o.yen).toLocaleString("ja-JP")} 円（${valueLabel("tax", o.tax)}）`;
       case "period":
       case "periods": {
-        const span = `${o.from ? fmtDate(o.from) : ""}〜${o.to ? fmtDate(o.to) : ""}`;
+        const span = fmtSpan(o.from, o.to);
         return o.note ? `${span}（${cell(str(o.note))}）` : span;
       }
       case "affiliations": {
-        const span = o.from || o.to ? `、${o.from ? fmtDate(o.from) : ""}〜${o.to ? fmtDate(o.to) : ""}` : "";
+        const span = o.from || o.to ? `、${fmtSpan(o.from, o.to)}` : "";
         return `${refLink(str(o.organization))}（${valueLabel("role", o.role)}${span}）`;
       }
+      case "chart":
+        return `${cell(str(o.chart))} 最高 ${str(o.peak)} 位${o.weeks ? `、登場 ${str(o.weeks)} 週` : ""}${o.note ? `（${cell(str(o.note))}）` : ""}`;
+      case "streaming":
+        return Object.entries(o)
+          .filter(([, u]) => u)
+          .map(([k, u]) => `[${FIELD_LABEL[k] ?? k}](${str(u)})`)
+          .join("、");
       case "credits":
         return `${valueLabel("role", o.role)}: ${o.ref ? `[${cell(str(o.as))}](${href(str(o.ref))})` : cell(str(o.as))}`;
       case "artist_credit":
@@ -196,7 +234,7 @@ function renderValue(v: unknown, field = ""): string {
       case "name":
         return cell(str(o.ja));
       case "members":
-        return `${refLink(str(o.person))}${o.from || o.to ? `（${o.from ? fmtDate(o.from) : ""}〜${o.to ? fmtDate(o.to) : ""}）` : ""}`;
+        return `${refLink(str(o.person))}${o.from || o.to ? `（${fmtSpan(o.from, o.to)}）` : ""}`;
       default:
         return Object.entries(o)
           .filter(([, x]) => x !== null && x !== undefined && x !== "")
@@ -361,6 +399,11 @@ const EXTERNAL_LINK: Record<string, (v: string, type: string) => string | null> 
   musicbrainz: (v, type) => (MB_TYPE[type] ? `https://musicbrainz.org/${MB_TYPE[type]}/${v}` : null),
 };
 
+/** 項目と内容の表。項目の列を折り返さないよう、クラスを付けた div で囲む（CommonMark の HTML ブロック） */
+function fieldTable(rows: string): string {
+  return rows ? `<div class="aya-fields">\n\n| 項目 | 内容 |\n|---|---|\n${rows}\n</div>\n` : "";
+}
+
 function renderEntity(e: EntityFile): string {
   const d = e.data;
   const id = String(d.id);
@@ -369,26 +412,30 @@ function renderEntity(e: EntityFile): string {
   // 名前の読み・別名・外部 ID（出典の要らない項目。STYLE §4）
   const name = (d.name as Record<string, string | null> | null | undefined) ?? {};
   const head = [TYPE_LABEL[String(d.type)]!, name.kana, name.romaji, name.en].filter(Boolean).join("　");
-  out += `${cell(head)}\n\n`;
+  const status = d.type === "source" ? undefined : statuses.get(id);
+  const notes = new Notes(status?.fields ?? []);
+  // 名前は題名に出るので表には入れず、確認状態の印だけを読みの行に付ける
+  out += `${cell(head)}${d.name && name.ja ? notes.mark("name") : ""}\n\n`;
   const aliases = (d.aliases as string[] | undefined) ?? [];
   if (aliases.length) out += `別名: ${aliases.map(cell).join("、")}\n\n`;
 
   if (d.type === "source") {
-    out += "| 項目 | 値 |\n|---|---|\n";
-    for (const leaf of leaves(d)) {
-      if (["id", "type", "updated", "body"].includes(leaf.text)) continue;
-      out += `| ${leaf.text} | ${renderValue(leaf.value, leaf.text)} |\n`;
+    let rows = "";
+    for (const [k, label] of SOURCE_FIELDS) {
+      const v = d[k];
+      if (v === null || v === undefined || v === "") continue;
+      const shown = k === "kind" ? SOURCE_KIND_LABEL[str(v)] ?? str(v) : renderValue(v, k);
+      rows += `| ${label} | ${shown} |\n`;
     }
+    out += fieldTable(rows);
   } else {
-    const status = statuses.get(id);
-    const notes = new Notes(status?.fields ?? []);
     if (status && status.state !== "verified") {
-      out += `:::caution\n${ENTITY_STATE_LABEL[status.state]}の項目がある。印の付いた項目を見てほしい。\n:::\n\n`;
+      const which = status.state === "partial" ? "一部の項目" : "項目";
+      out += `:::caution\n${which}が確認済みではありません。「（未確認）」などの印の付いた項目は、信頼度 A・B の出典でまだ確かめられていません。\n:::\n\n`;
     } else if (status?.physical) {
-      out += `:::tip\n現物で確認済み\n:::\n\n`;
+      out += `:::tip\n現物で確認済みです。\n:::\n\n`;
     }
     let rows = "";
-    if (d.name && (d.name as Record<string, unknown>).ja) rows += `| 名前 | ${cell(str(name.ja))}${notes.mark("name")} |\n`;
     for (const [k, v] of Object.entries(d)) {
       if (SKIP_FIELDS.has(k) || TABLE_FIELDS.has(k)) continue;
       if (v === null || v === undefined || v === "" || (Array.isArray(v) && v.length === 0)) continue;
@@ -411,7 +458,7 @@ function renderEntity(e: EntityFile): string {
       }
       rows += `| ${FIELD_LABEL[k] ?? k} | ${renderValue(v, k)}${notes.mark(k)} |\n`;
     }
-    if (rows) out += `| 項目 | 内容 |\n|---|---|\n${rows}`;
+    out += fieldTable(rows);
 
     const ext = (d.external_ids as Record<string, string | null> | undefined) ?? {};
     const extLinks = Object.entries(ext)
@@ -425,7 +472,8 @@ function renderEntity(e: EntityFile): string {
     if (d.tracks) out += renderTracks(d, notes);
     if (d.setlist) out += renderSetlist(d, notes);
     if (d.chapters) out += renderChapters(d, notes);
-    if (typeof d.body === "string") out += `\n## 本文${notes.mark("body")}\n\n${d.body}\n`;
+    // 脚注の印は見出し（と目次）に付けず、本文の終わりに付ける
+    if (typeof d.body === "string") out += `\n## 本文\n\n${d.body.trimEnd()}${notes.mark("body")}\n`;
     out += notes.render();
 
     if (status) {
@@ -442,10 +490,10 @@ function renderEntity(e: EntityFile): string {
   if (back.length > 0) {
     out += `\n## ${d.type === "source" ? "この出典を使う記録" : "参照元"}\n`;
     for (const type of ENTITY_TYPES) {
-      const group = back.filter((b) => b.data.type === type).sort((a, b) => titleOf(a).localeCompare(titleOf(b), "ja"));
+      const group = back.filter((b) => b.data.type === type).sort((a, b) => listTitle(a).localeCompare(listTitle(b), "ja"));
       if (group.length === 0) continue;
-      out += `\n### ${TYPE_LABEL[type]}\n\n`;
-      for (const b of group) out += `- [${cell(titleOf(b))}](${href(String(b.data.id))})\n`;
+      out += `\n**${TYPE_LABEL[type]}**\n\n`;
+      for (const b of group) out += `- [${cell(listTitle(b))}](${href(String(b.data.id))})\n`;
     }
   }
   out += `\n---\n\n最終更新: ${str(d.updated)}　データ: \`${e.file}\`\n`;
@@ -458,18 +506,18 @@ mkdirSync(outDir, { recursive: true });
 const counts: string[] = [];
 for (const type of ENTITY_TYPES) {
   const dir = TYPE_DIRS[type];
-  const list = entities.filter((e) => e.data.type === type).sort((a, b) => titleOf(a).localeCompare(titleOf(b), "ja"));
+  const list = entities.filter((e) => e.data.type === type).sort((a, b) => listTitle(a).localeCompare(listTitle(b), "ja"));
   if (list.length === 0) continue;
   mkdirSync(join(outDir, dir), { recursive: true });
   for (const e of list) {
     const slug = String(e.data.id).split("/")[1];
     writeFileSync(join(outDir, dir, `${slug}.md`), renderEntity(e));
   }
-  let index = frontmatter(TYPE_LABEL[type]!, { sidebar: { order: 0 } });
+  let index = frontmatter(TYPE_LABEL[type]!);
   index += "| 名前 | 確認状態 |\n|---|---|\n";
   for (const e of list) {
     const s = statuses.get(String(e.data.id));
-    index += `| [${cell(titleOf(e))}](${href(String(e.data.id))}) | ${s ? ENTITY_STATE_LABEL[s.state] : ""} |\n`;
+    index += `| [${cell(listTitle(e))}](${href(String(e.data.id))}) | ${s ? ENTITY_STATE_LABEL[s.state] : ""} |\n`;
   }
   writeFileSync(join(outDir, dir, "index.md"), index);
   const verified = list.filter((e) => statuses.get(String(e.data.id))?.state === "verified").length;
