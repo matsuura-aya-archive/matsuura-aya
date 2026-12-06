@@ -10,8 +10,11 @@ artist_credit:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 first_release_date: 2001-06-13
 series_number: 2
+chart:
+  - { chart: オリコン週間シングル, peak: 7, weeks: 6 }
 sources:
+  - { ref: sources/oricon-prof-266867-products, supports: [chart] }
   - { ref: sources/helloproject-matsuuraaya-united-d, supports: [name, kind, first_release_date, series_number] }
   - { ref: sources/up-front-works-epce-5105, supports: [ name, kind, artist_credit, first_release_date ] }
-updated: 2026-12-05
+updated: 2026-12-06
 ---

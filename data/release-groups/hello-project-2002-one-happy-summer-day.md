@@ -9,7 +9,10 @@ artist_credit:
   parts:
     - { as: V.A. }
 first_release_date: 2002-10-17
+chart:
+  - { chart: オリコン週間DVD, peak: 4, weeks: 5, note: "DVD のどのランキングかは書かれていない" }
 sources:
+  - { ref: sources/oricon-prof-266867-products, supports: [chart] }
   - { ref: sources/up-front-works-hkbn-50021, supports: [name, kind, artist_credit, first_release_date] }
-updated: 2026-12-04
+updated: 2026-12-06
 ---

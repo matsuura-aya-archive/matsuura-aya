@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-261 件。[データの一覧に戻る](../README.md)
+262 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -165,6 +165,7 @@
 | [NHK紅白歌合戦 紅白の歴史: 第55回（2004年）](nhk-kouhaku-history-55.md) |  | A |
 | [NHK紅白歌合戦 紅白の歴史: 第56回（2005年）](nhk-kouhaku-history-56.md) |  | A |
 | [NHK紅白歌合戦 紅白の歴史: 第57回（2006年）](nhk-kouhaku-history-57.md) |  | A |
+| [ORICON NEWS: 松浦亜弥の作品一覧](oricon-prof-266867-products.md) |  | A |
 | [第18回高崎映画祭　受賞者・受賞作品](takasakifilmfes-awards-18.md) |  | A |
 | [WEBザテレビジョン: 第52回NHK紅白歌合戦](thetv-kouhaku-52.md) |  | B |
 | [WEBザテレビジョン: 第53回NHK紅白歌合戦](thetv-kouhaku-53.md) |  | B |

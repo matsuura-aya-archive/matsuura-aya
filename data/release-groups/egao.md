@@ -10,8 +10,11 @@ artist_credit:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 first_release_date: 2007-08-29
 series_number: 19
+chart:
+  - { chart: オリコン週間シングル, peak: 16, weeks: 5 }
 sources:
+  - { ref: sources/oricon-prof-266867-products, supports: [chart] }
   - { ref: sources/billboard-japan-goods-87567, supports: [series_number] }
   - { ref: sources/up-front-works-epce-5495, supports: [ name, kind, artist_credit, first_release_date ] }
-updated: 2026-12-05
+updated: 2026-12-06
 ---
