@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-263 件。[データの一覧に戻る](../README.md)
+270 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -61,6 +61,8 @@
 | [Wikipedia: ハロー!プロジェクトの作品・出演一覧（版 111750780）](wikipedia-hello-project-works-list.md) | 2026-11-13 | C |
 | [Apple Music: Addicted - Single - 松浦亜弥](apple-music-album-1653968840.md) |  | A |
 | [Apple Music: ふたり大阪 - Single - 松浦亜弥](apple-music-album-428879804.md) |  | A |
+| [Billboard JAPAN: （オムニバス）「ＦＳ５　卒業」 \| PKCP-5035 \| 4571114631856](billboard-japan-goods-60306.md) |  | B |
+| [Billboard JAPAN: （オムニバス）「さだまさしトリビュート　さだのうた」 \| FRCA-1198 \| 4511760002365](billboard-japan-goods-844.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「ファーストコンサートツアー　２００２春“ファーストデート”」 \| EPBE-5039 \| 4942463503994](billboard-japan-goods-86968.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「Ｙｅａｈ！めっちゃライブ　ａｔ　中野サンプラザ」 \| EPBE-5061 \| 4942463506193](billboard-japan-goods-86997.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「コンサートツアー２００３春　松リングＰＩＮＫ」 \| EPBE-5089 \| 4942463508999](billboard-japan-goods-87038.md) |  | B |
@@ -77,9 +79,13 @@
 | [Billboard JAPAN: 松浦亜弥「松浦亜弥コンサートツアー２００９秋　～想いあふれて～」 \| EPBE-5365 \| 4942463536596](billboard-japan-goods-87447.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「気がつけば　あなた」 \| EPCE-5378 \| 4942463537821](billboard-japan-goods-87462.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「砂を噛むように…ＮＡＭＩＤＡ」 \| EPCE-5385 \| 4942463538521](billboard-japan-goods-87472.md) |  | B |
+| [Billboard JAPAN: （オムニバス）「「リボンの騎士　ザ・ミュージカル」ソング・セレクション」 \| EPCE-5415 \| 4942463541521](billboard-japan-goods-87503.md) |  | B |
+| [Billboard JAPAN: （オムニバス）「「リボンの騎士　ザ・ミュージカル」ソング・セレクション」 \| EPCE-5416 \| 4942463541620](billboard-japan-goods-87504.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「笑顔」 \| EPCE-5495 \| 4942463549527](billboard-japan-goods-87567.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「きずな」 \| EPCE-5558 \| 4942463555825](billboard-japan-goods-87604.md) |  | B |
+| [Billboard JAPAN: （オムニバス）「プッチベスト９」 \| EPCE-5590 \| 4942463559021](billboard-japan-goods-87627.md) |  | B |
 | [Billboard JAPAN: 松浦亜弥「チョコレート魂」 \| EPCE-5617 \| 4942463561727](billboard-japan-goods-87643.md) |  | B |
+| [Billboard JAPAN: 後浦なつみ「後浦なつみコンサートツアー★２００５★春　トライアングルエナジー」 \| HKBN-50053 \| 4942463830533](billboard-japan-goods-88237.md) |  | B |
 | [映画.com: 青の炎](eiga-com-movie-40694.md) |  | B |
 | [Hello! Project biography 2001](helloproject-biography-2001.md) |  | A |
 | [Hello! Project biography 2004](helloproject-biography-2004.md) |  | A |
@@ -115,6 +121,7 @@
 | [MusicBrainz: ドッキドキ! LOVEメール（録音）](musicbrainz-recording-dokki-doki-love-mail.md) |  | B |
 | [MusicBrainz: ドッキドキ! LOVEメール (instrumental)（録音）](musicbrainz-recording-dokki-doki-love-mail-instrumental.md) |  | B |
 | [MusicBrainz: 待ち合わせ（録音）](musicbrainz-recording-machiawase.md) |  | B |
+| [MusicBrainz: 天才!LET'S GO あややム（EPCE-5331）](musicbrainz-release-1e1eff71.md) |  | B |
 | [MusicBrainz: シングルV「きずな」（EPBE-5293）](musicbrainz-release-epbe-5293.md) |  | B |
 | [MusicBrainz: AYA The Witch（EPBE-5303）](musicbrainz-release-epbe-5303.md) |  | B |
 | [MusicBrainz: ドッキドキ! LOVEメール（EPCE-5096）](musicbrainz-release-epce-5096.md) |  | B |

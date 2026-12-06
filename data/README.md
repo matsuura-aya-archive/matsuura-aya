@@ -17,4 +17,4 @@
 | [productions](productions/README.md) | 番組・作品 | 2 |
 | [milestones](milestones/README.md) | 年表 | 78 |
 | [quotes](quotes/README.md) | 発言 | 1 |
-| [sources](sources/README.md) | 出典 | 263 |
+| [sources](sources/README.md) | 出典 | 270 |
