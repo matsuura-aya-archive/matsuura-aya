@@ -13,8 +13,10 @@ artist_credit:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
   - { role: arranger, ref: people/garamonn, as: garamonn }
+streaming: { apple_music: "https://music.apple.com/jp/album/dearest/205711283?i=205713106" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5440, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5440, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-06
 ---

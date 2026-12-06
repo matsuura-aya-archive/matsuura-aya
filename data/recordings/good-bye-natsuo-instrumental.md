@@ -20,8 +20,10 @@ conflicts:
       - { value: "4:17", sources: [ sources/musicbrainz-release-epce-5216 ] }
     adopted: "4:18"
     reason: 公式（信頼度 A）の表記を採る
+streaming: { apple_music: "https://music.apple.com/jp/album/good-bye-%E5%A4%8F%E7%94%B7-instrumental/206239361?i=206239870" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5216, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5216, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-06
 ---

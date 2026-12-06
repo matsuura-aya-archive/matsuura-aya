@@ -20,8 +20,10 @@ conflicts:
       - { value: "4:19", sources: [ sources/musicbrainz-release-epce-5117 ] }
     adopted: "4:15"
     reason: 公式（信頼度 A）の表記を採る
+streaming: { apple_music: "https://music.apple.com/jp/album/love%E6%B6%99%E8%89%B2/187177226?i=187177313" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5117, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5117, supports: [ duration ] }
-updated: 2026-12-05
+updated: 2026-12-06
 ---

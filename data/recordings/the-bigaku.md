@@ -20,8 +20,10 @@ conflicts:
       - { value: "4:06", sources: [ sources/musicbrainz-release-epce-5176 ] }
     adopted: "4:04"
     reason: 公式（信頼度 A）の表記を採る
+streaming: { apple_music: "https://music.apple.com/jp/album/the-%E7%BE%8E%E5%AD%A6/205711259?i=205711265" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5176, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5176, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-06
 ---

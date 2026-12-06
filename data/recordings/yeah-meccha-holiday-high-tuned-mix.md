@@ -20,8 +20,10 @@ conflicts:
       - { value: "4:09", sources: [ sources/musicbrainz-release-epce-5259 ] }
     adopted: "4:08"
     reason: 公式（信頼度 A）の表記を採る
+streaming: { apple_music: "https://music.apple.com/jp/album/yeah-%E3%82%81%E3%81%A3%E3%81%A1%E3%82%83%E3%83%9B%E3%83%AA%E3%83%87%E3%82%A3-high-tuned-mix/195403942?i=195413522" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5259, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5259, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-06
 ---

@@ -20,8 +20,10 @@ conflicts:
       - { value: "3:29", sources: [ sources/musicbrainz-release-epce-5495 ] }
     adopted: "3:25"
     reason: 公式（信頼度 A）の表記を採る
+streaming: { apple_music: "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AB%E5%87%BA%E9%80%A2%E3%81%88%E3%81%A6/261040608?i=261040733" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5495, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5495, supports: [ duration ] }
-updated: 2026-12-05
+updated: 2026-12-06
 ---

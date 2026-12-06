@@ -20,8 +20,10 @@ conflicts:
       - { value: "5:10", sources: [ sources/musicbrainz-release-epce-5362 ] }
     adopted: "5:08"
     reason: 公式（信頼度 A）の表記を採る
+streaming: { apple_music: "https://music.apple.com/jp/album/%E8%8D%89%E5%8E%9F%E3%81%AE%E4%BA%BA-tsunku-mix/80269673?i=80269668" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5362, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5362, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-06
 ---

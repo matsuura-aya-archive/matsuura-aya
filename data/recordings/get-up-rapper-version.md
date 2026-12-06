@@ -20,8 +20,10 @@ conflicts:
       - { value: "3:44", sources: [ sources/musicbrainz-release-epce-5259 ] }
     adopted: "3:41"
     reason: 公式（信頼度 A）の表記を採る
+streaming: { apple_music: "https://music.apple.com/jp/album/get-up-%E3%83%A9%E3%83%83%E3%83%91%E3%83%BC-%E6%9D%BE%E6%B5%A6-version/195403942?i=195405465" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5259, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5259, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-06
 ---

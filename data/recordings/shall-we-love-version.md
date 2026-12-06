@@ -20,8 +20,10 @@ conflicts:
       - { value: "4:47", sources: [ sources/musicbrainz-release-epce-5195 ] }
     adopted: "4:44"
     reason: 公式（信頼度 A）の表記を採る
+streaming: { apple_music: "https://music.apple.com/jp/album/shall-we-love-%E6%9D%BE%E6%B5%A6version/193327549?i=193329108" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5195, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5195, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-06
 ---

@@ -13,8 +13,10 @@ artist_credit:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
   - { role: arranger, as: 渡部チェル/ストリングスアレンジ:村山達哉 }
+streaming: { apple_music: "https://music.apple.com/jp/album/%E5%88%9D%E3%82%81%E3%81%A6%E5%94%87%E3%82%92%E9%87%8D%E3%81%AD%E3%81%9F%E5%A4%9C/193327116?i=193329445" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5136, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5136, supports: [ duration ] }
-updated: 2026-12-05
+updated: 2026-12-06
 ---

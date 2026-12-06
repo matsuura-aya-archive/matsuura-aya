@@ -20,8 +20,10 @@ conflicts:
       - { value: "4:38", sources: [ sources/musicbrainz-release-epce-5128 ] }
     adopted: "4:35"
     reason: 公式（信頼度 A）の表記を採る
+streaming: { apple_music: "https://music.apple.com/jp/album/100%E5%9B%9E%E3%81%AEkiss/187178859?i=187178880" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5128, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5128, supports: [ duration ] }
-updated: 2026-12-05
+updated: 2026-12-06
 ---

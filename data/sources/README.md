@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-262 件。[データの一覧に戻る](../README.md)
+263 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -97,6 +97,7 @@
 | [松浦亜弥×藤本美貴　新ユニット『GAM(ギャム)』　結成](helloproject-newslist-gam-0606152600.md) |  | A |
 | [ニッポン放送podcast「松浦亜弥のオールナイトニッポン　水深25時」スタート!](helloproject-newslist-matsuura-0609292035.md) |  | A |
 | [WOWOW「コラボ☆ラボ」に松浦亜弥がレギュラー出演決定！](helloproject-newslist-matsuura-0804011330.md) |  | A |
+| [iTunes Search API: 松浦亜弥（artistId 80269133）の作品と曲](itunes-lookup-80269133.md) |  | A |
 | [稲垣潤一 Official Site: 男と女 -TWO HEARTS TWO VOICES-](j-inagaki-discography-308.md) |  | A |
 | [安倍総理の動き: 薬物乱用防止キャンペーン](kantei-abephoto-20070615-yakubutu.md) |  | A |
 | [小泉総理の動き: 薬物乱用防止キャンペーン](kantei-koizumiphoto-20060616-yakubutu.md) |  | A |

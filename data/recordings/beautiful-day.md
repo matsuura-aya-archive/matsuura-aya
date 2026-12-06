@@ -20,8 +20,10 @@ conflicts:
       - { value: "3:40", sources: [ sources/musicbrainz-release-epce-5611 ] }
     adopted: "3:32"
     reason: 公式（信頼度 A）の表記を採る
+streaming: { apple_music: "https://music.apple.com/jp/album/beautiful-day/301603301?i=301603309" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5611, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5611, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-06
 ---

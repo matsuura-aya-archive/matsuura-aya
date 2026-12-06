@@ -10,11 +10,11 @@
 | [works](works/README.md) | 楽曲 | 146 |
 | [recordings](recordings/README.md) | 音源 | 166 |
 | [release-groups](release-groups/README.md) | 作品 | 86 |
-| [releases](releases/README.md) | 盤 | 100 |
+| [releases](releases/README.md) | 盤 | 133 |
 | [tours](tours/README.md) | ツアー | 4 |
 | [performances](performances/README.md) | 公演・出演 | 21 |
 | [venues](venues/README.md) | 会場 | 7 |
 | [productions](productions/README.md) | 番組・作品 | 2 |
 | [milestones](milestones/README.md) | 年表 | 78 |
 | [quotes](quotes/README.md) | 発言 | 1 |
-| [sources](sources/README.md) | 出典 | 262 |
+| [sources](sources/README.md) | 出典 | 263 |

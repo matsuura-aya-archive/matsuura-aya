@@ -20,8 +20,10 @@ conflicts:
       - { value: "4:48", sources: [ sources/musicbrainz-release-epce-5136 ] }
     adopted: "4:46"
     reason: 公式（信頼度 A）の表記を採る
+streaming: { apple_music: "https://music.apple.com/jp/album/%E7%AC%91%E9%A1%94%E3%81%AB%E6%B6%99-thank-you-dear-my-friends/193327116?i=193328311" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5136, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5136, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-06
 ---

@@ -13,8 +13,10 @@ artist_credit:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
   - { role: arranger, ref: people/suzuki-shunsuke, as: 鈴木俊介 }
+streaming: { apple_music: "https://music.apple.com/jp/album/subject-%E3%81%95%E3%82%88%E3%81%86%E3%81%AA%E3%82%89/487503584?i=487503743" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5831, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5831, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-06
 ---

@@ -20,8 +20,10 @@ conflicts:
       - { value: "4:12", sources: [ sources/musicbrainz-release-epce-5385 ] }
     adopted: "4:11"
     reason: 公式（信頼度 A）の表記を採る
+streaming: { apple_music: "https://music.apple.com/jp/album/%E7%A0%82%E3%82%92%E5%99%9B%E3%82%80%E3%82%88%E3%81%86%E3%81%AB-namida/193178767?i=193178818" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5385, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5385, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-06
 ---

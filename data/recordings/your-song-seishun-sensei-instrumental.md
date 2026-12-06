@@ -13,8 +13,10 @@ artist_credit:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
   - { role: arranger, as: 湯浅公一/鈴木俊介 }
+streaming: { apple_music: "https://music.apple.com/jp/album/your-song-%E9%9D%92%E6%98%A5%E5%AE%A3%E8%AA%93-instrumental/1704597338?i=1704597341" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5292, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5292, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-06
 ---

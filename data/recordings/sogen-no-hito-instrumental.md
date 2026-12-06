@@ -13,8 +13,10 @@ artist_credit:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
   - { role: arranger, as: 鈴木Daichi秀行/ストリングスアレンジ:弦一徹 }
+streaming: { apple_music: "https://music.apple.com/jp/album/%E8%8D%89%E5%8E%9F%E3%81%AE%E4%BA%BA-instrumental/205880242?i=205880347" }
 sources:
+  - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5191, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5191, supports: [ duration ] }
-updated: 2026-12-04
+updated: 2026-12-06
 ---

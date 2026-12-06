@@ -2,7 +2,7 @@
 
 # 盤（releases）
 
-100 件。[データの一覧に戻る](../README.md)
+133 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 品番 | 状態 |
 |---|---|---|---|
@@ -106,3 +106,36 @@
 | [ファースト KISS](ufwt-9013.md) | 2019-05-01 | UFWT-9013 | 確認済み |
 | [Addicted](addicted-digital.md) | 2022-11-25 |  | 確認済み |
 | [Precious Days](precious-days-cd.md) | 2024-10-16 |  | 確認済み |
+| [100回のKISS](100kai-no-kiss-apple-music.md) |  |  | 確認済み |
+| [松浦亜弥 10TH ANNIVERSARY BEST](aya-matsuura-10th-anniversary-best-apple-music.md) |  |  | 確認済み |
+| [松浦亜弥: ベスト1](best-1-apple-music.md) |  |  | 確認済み |
+| [チョコレート魂](chocolate-damashii-apple-music.md) |  |  | 確認済み |
+| [Click You Link Me](click-you-link-me-apple-music.md) |  |  | 確認済み |
+| [ドッキドキ! LOVE メール](dokki-doki-love-mail-apple-music.md) |  |  | 確認済み |
+| [Double Rainbow](double-rainbow-apple-music.md) |  |  | 確認済み |
+| [笑顔](egao-apple-music.md) |  |  | 確認済み |
+| [天才!LET'S GO](epce-5331-apple-music.md) |  |  | 確認済み |
+| [ファーストKISS](first-kiss-apple-music.md) |  |  | 確認済み |
+| [FOLK SONGS 2](folk-songs-2-apple-music.md) |  |  | 確認済み |
+| [GOOD BYE 夏男](good-bye-natsuo-apple-music.md) |  |  | 確認済み |
+| [風信子(ヒヤシンス)](hyacinth-apple-music.md) |  |  | 確認済み |
+| [気がつけば あなた](ki-ga-tsukeba-anata-apple-music.md) |  |  | 確認済み |
+| [奇跡の香りダンス。- EP](kiseki-no-kaori-dance-apple-music.md) |  |  | 確認済み |
+| [きずな](kizuna-apple-music.md) |  |  | 確認済み |
+| [LOVE涙色](love-namida-iro-apple-music.md) |  |  | 確認済み |
+| [♡桃色片想い♡](momoiro-kataomoi-apple-music.md) |  |  | 確認済み |
+| [Naked Songs](naked-songs-apple-music.md) |  |  | 確認済み |
+| [ね〜え?](ne-e-apple-music.md) |  |  | 確認済み |
+| [Omoi Ahurete](omoi-afurete-apple-music.md) |  |  | 確認済み |
+| [草原の人](sogen-no-hito-apple-music.md) |  |  | 確認済み |
+| [ミュージカル「草原の人」オリジナルキャスト盤](sogen-no-hito-original-cast-apple-music.md) |  |  | 確認済み |
+| [砂を噛むように・・・NAMIDA](suna-wo-kamu-yo-ni-namida-apple-music.md) |  |  | 確認済み |
+| [T.w.o](t-w-o-apple-music.md) |  |  | 確認済み |
+| [The 美学](the-bigaku-apple-music.md) |  |  | 確認済み |
+| [The Last Night](the-last-night-apple-music.md) |  |  | 確認済み |
+| [トロピカ〜ル恋して〜る](tropical-koishiteru-apple-music.md) |  |  | 確認済み |
+| [渡良瀬橋](watarasebashi-apple-music.md) |  |  | 確認済み |
+| [X3](x3-apple-music.md) |  |  | 確認済み |
+| [Yeah!めっちゃホリディ](yeah-meccha-holiday-apple-music.md) |  |  | 確認済み |
+| [YOUR SONG ~青春宣誓~](your-song-seishun-sensei-apple-music.md) |  |  | 確認済み |
+| [ずっと 好きでいいですか](zutto-suki-de-ii-desu-ka-apple-music.md) |  |  | 確認済み |
