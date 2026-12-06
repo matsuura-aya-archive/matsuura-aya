@@ -20,10 +20,18 @@ jobs:
             const { owner, repo } = context.repo;
             // ブランチを作った push（リモートへの最初の push）は、それまでの履歴を数えない
             if (context.payload.created) return;
+            // マージの直後は、コミットと PR の結び付きが API にまだ出ないことがある。見つからなければ待って確かめ直す
+            const viaPr = async (sha) => {
+              for (const wait of [0, 30, 90]) {
+                if (wait) await new Promise((r) => setTimeout(r, wait * 1000));
+                const prs = (await github.rest.repos.listPullRequestsAssociatedWithCommit({ owner, repo, commit_sha: sha })).data;
+                if (prs.some((p) => p.merged_at)) return true;
+              }
+              return false;
+            };
             const direct = [];
             for (const c of context.payload.commits ?? []) {
-              const prs = (await github.rest.repos.listPullRequestsAssociatedWithCommit({ owner, repo, commit_sha: c.id })).data;
-              if (!prs.some((p) => p.merged_at)) direct.push(c);
+              if (!(await viaPr(c.id))) direct.push(c);
             }
             if (direct.length === 0) return;
             const list = direct.map((c) => `- ${c.id.slice(0, 7)} ${c.message.split("\n")[0]}（${c.author?.name ?? "?"}）`).join("\n");
