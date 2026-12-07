@@ -2,14 +2,18 @@
 
 # 作品（release-groups）
 
-93 件。[データの一覧に戻る](../README.md)
+97 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
 | [ドッキドキ！LOVEメール](dokki-doki-love-mail.md) | 2001-04-11 | single | 確認済み |
+| [美･少女日記 Part1](epve-5017.md) | 2001-04-25 | video | 確認済み |
 | [トロピカ〜ル恋して〜る](tropical-koishiteru.md) | 2001-06-13 | single | 確認済み |
+| [松浦亜弥 美・少女日記Part2](epve-5020.md) | 2001-06-27 | video | 確認済み |
 | [LOVE涙色](love-namida-iro.md) | 2001-09-05 | single | 確認済み |
+| [松浦亜弥 美・少女日記 Part 3(ドラマ編)](epve-5029.md) | 2001-09-27 | video | 確認済み |
 | [100回のKISS](100kai-no-kiss.md) | 2001-11-28 | single | 確認済み |
+| [松浦亜弥 美・少女日記 Part 4(ドラマ編)](epve-5030.md) | 2001-12-12 | video | 確認済み |
 | [ファースト KISS](first-kiss.md) | 2002-01-01 | album | 確認済み |
 | [♡桃色片想い♡](momoiro-kataomoi.md) | 2002-02-06 | single | 確認済み |
 | [FOLK SONGS 2](folk-songs-2.md) | 2002-05-22 | album | 確認済み |
