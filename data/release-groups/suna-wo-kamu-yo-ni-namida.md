@@ -2,7 +2,7 @@
 id: release-groups/suna-wo-kamu-yo-ni-namida
 type: release-group
 name: { ja: 砂を噛むように…NAMIDA, kana: null, romaji: Suna wo Kamu Yo ni... Namida, en: null }
-external_ids: { musicbrainz: 3fc33f5c-8693-399b-bffa-5d355f6cd629 }
+external_ids: { musicbrainz: 3fc33f5c-8693-399b-bffa-5d355f6cd629, wikidata: Q3053061 }
 kind: single
 artist_credit:
   text: 松浦亜弥

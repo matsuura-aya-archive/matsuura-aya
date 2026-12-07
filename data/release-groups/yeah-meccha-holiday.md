@@ -2,7 +2,7 @@
 id: release-groups/yeah-meccha-holiday
 type: release-group
 name: { ja: Yeah！めっちゃホリディ, kana: null, romaji: Yeah! Meccha Holiday, en: null }
-external_ids: { musicbrainz: 59acfdaf-6cd5-35ac-b946-6fd483f28a42 }
+external_ids: { musicbrainz: 59acfdaf-6cd5-35ac-b946-6fd483f28a42, wikidata: Q642431 }
 kind: single
 artist_credit:
   text: 松浦亜弥

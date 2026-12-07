@@ -2,7 +2,7 @@
 id: release-groups/double-rainbow
 type: release-group
 name: { ja: ダブル レインボウ, kana: だぶるれいんぼう, romaji: Double Rainbow, en: null }
-external_ids: { musicbrainz: c006d512-b7c1-3fe3-b93b-8165b64a393c }
+external_ids: { musicbrainz: c006d512-b7c1-3fe3-b93b-8165b64a393c, wikidata: Q3037485 }
 kind: album
 artist_credit:
   text: 松浦亜弥

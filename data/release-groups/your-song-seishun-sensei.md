@@ -2,7 +2,7 @@
 id: release-groups/your-song-seishun-sensei
 type: release-group
 name: { ja: YOUR SONG ～青春宣誓～, kana: null, romaji: Your Song ~Seishun Sensei~, en: null }
-external_ids: { musicbrainz: 1e682f7f-7b4f-37f3-9d31-a6a8eb0a27e3 }
+external_ids: { musicbrainz: 1e682f7f-7b4f-37f3-9d31-a6a8eb0a27e3, wikidata: Q3052149 }
 kind: single
 artist_credit:
   text: 松浦亜弥

@@ -5,7 +5,7 @@ title: "放送文化基金賞 受賞一覧 The HBF Prize Awards 1975—2009"
 kind: web
 reliability: A
 url: https://www.hbf.or.jp/oldweb/awards/pdf/2009_hbfawards.pdf
-wayback: null
+wayback: https://web.archive.org/web/20261207043709/https://www.hbf.or.jp/oldweb/awards/pdf/2009_hbfawards.pdf
 private_copy: true
 publisher: 財団法人 放送文化基金
 published: 2009-06

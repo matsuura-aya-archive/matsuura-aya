@@ -2,7 +2,7 @@
 id: release-groups/hyacinth
 type: release-group
 name: { ja: 風信子, kana: ひやしんす, romaji: Hyacinth, en: null }
-external_ids: { musicbrainz: b40d9885-b35e-3857-8607-7e73cedd8155 }
+external_ids: { musicbrainz: b40d9885-b35e-3857-8607-7e73cedd8155, wikidata: Q3053052 }
 kind: single
 artist_credit:
   text: 松浦亜弥

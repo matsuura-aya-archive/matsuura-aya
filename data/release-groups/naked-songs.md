@@ -2,7 +2,7 @@
 id: release-groups/naked-songs
 type: release-group
 name: { ja: Naked Songs, kana: null, romaji: Naked Songs, en: null }
-external_ids: { musicbrainz: 8d64353c-851c-3fe7-8f7f-c400247146ac }
+external_ids: { musicbrainz: 8d64353c-851c-3fe7-8f7f-c400247146ac, wikidata: Q3052550 }
 kind: album
 artist_credit:
   text: 松浦亜弥

@@ -5,7 +5,7 @@ title: "Billboard JAPAN: 後浦なつみ「後浦なつみコンサートツア�
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/goods/detail/88237
-wayback: null
+wayback: https://web.archive.org/web/20261207043100/https://www.billboard-japan.com/goods/detail/88237
 private_copy: true
 publisher: Billboard JAPAN
 published: null

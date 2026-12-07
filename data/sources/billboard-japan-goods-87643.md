@@ -5,7 +5,7 @@ title: "Billboard JAPAN: 松浦亜弥「チョコレート魂」 | EPCE-5617 | 4
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/goods/detail/87643
-wayback: null
+wayback: https://web.archive.org/web/20261207043013/https://www.billboard-japan.com/goods/detail/87643
 private_copy: true
 publisher: Billboard JAPAN
 published: null

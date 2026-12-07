@@ -2,6 +2,7 @@
 id: works/get-up-rapper
 type: work
 name: { ja: "GET UP!ラッパー" }
+external_ids: { musicbrainz: 23e55460-00a4-3a93-9ba6-6cda50e83df7 }
 aliases: []
 credits:
   - { role: lyricist, ref: people/tsunku, as: つんく }

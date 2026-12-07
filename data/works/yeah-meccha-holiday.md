@@ -2,6 +2,7 @@
 id: works/yeah-meccha-holiday
 type: work
 name: { ja: "Yeah!めっちゃホリディ" }
+external_ids: { musicbrainz: fafd5576-7850-3539-9e15-4cc8079017b1 }
 aliases: [Yeah!めっちゃホリデイ]
 credits:
   - { role: lyricist, ref: people/tsunku, as: つんく }

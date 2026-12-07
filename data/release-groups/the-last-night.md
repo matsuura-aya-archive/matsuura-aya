@@ -2,7 +2,7 @@
 id: release-groups/the-last-night
 type: release-group
 name: { ja: THE LAST NIGHT, kana: null, romaji: THE LAST NIGHT, en: null }
-external_ids: { musicbrainz: 3984fa81-9687-3bac-8e20-02c0fa69b340 }
+external_ids: { musicbrainz: 3984fa81-9687-3bac-8e20-02c0fa69b340, wikidata: Q3053004 }
 kind: single
 artist_credit:
   text: 松浦亜弥

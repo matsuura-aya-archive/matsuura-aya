@@ -5,7 +5,7 @@ title: "Billboard JAPAN: （オムニバス）「プッチベスト９」 | EPCE
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/goods/detail/87627
-wayback: null
+wayback: https://web.archive.org/web/20261207042926/https://www.billboard-japan.com/goods/detail/87627
 private_copy: true
 publisher: Billboard JAPAN
 published: null

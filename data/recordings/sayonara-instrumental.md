@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 湯浅公一 }
+  - { role: arranger, ref: people/yuasa-koichi, as: 湯浅公一 }
 sources:
   - { ref: sources/up-front-works-epce-5202, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5202, supports: [ duration ] }

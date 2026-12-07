@@ -5,7 +5,7 @@ title: "iTunes Search API: 松浦亜弥（artistId 80269133）の作品と曲"
 kind: streaming
 reliability: A
 url: https://itunes.apple.com/lookup?id=80269133&entity=album&country=jp
-wayback: null
+wayback: https://web.archive.org/web/20261207043722/https://itunes.apple.com/lookup?id=80269133&entity=album&country=jp
 private_copy: true
 publisher: Apple
 published: null

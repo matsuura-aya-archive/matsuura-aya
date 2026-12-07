@@ -2,7 +2,7 @@
 id: release-groups/kiseki-no-kaori-dance
 type: release-group
 name: { ja: 奇跡の香りダンス。, kana: きせきのかおりだんす, romaji: Kiseki no Kaori Dance, en: null }
-external_ids: { musicbrainz: 11f39387-f1a4-3776-8056-7aa6a219e5ad }
+external_ids: { musicbrainz: 11f39387-f1a4-3776-8056-7aa6a219e5ad, wikidata: Q3052373 }
 kind: single
 artist_credit:
   text: 松浦亜弥

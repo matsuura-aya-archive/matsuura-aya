@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 柳沢英樹 }
+  - { role: arranger, ref: people/yanagisawa-hideki, as: 柳沢英樹 }
 conflicts:
   - field: duration
     values:

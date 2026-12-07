@@ -2,7 +2,7 @@
 id: release-groups/100kai-no-kiss
 type: release-group
 name: { ja: 100回のKISS, kana: ひゃっかいのきす, romaji: 100kai no Kiss, en: null }
-external_ids: { musicbrainz: cfa2522b-2919-382a-875b-b393de076f3b }
+external_ids: { musicbrainz: cfa2522b-2919-382a-875b-b393de076f3b, wikidata: Q2806653 }
 kind: single
 artist_credit:
   text: 松浦亜弥

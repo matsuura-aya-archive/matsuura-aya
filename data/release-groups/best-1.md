@@ -2,7 +2,7 @@
 id: release-groups/best-1
 type: release-group
 name: { ja: 松浦亜弥ベスト1, kana: null, romaji: Best 1, en: null }
-external_ids: { musicbrainz: e39bd078-8402-353a-97fe-1bbc0bc59a1e }
+external_ids: { musicbrainz: e39bd078-8402-353a-97fe-1bbc0bc59a1e, wikidata: Q3052559 }
 kind: best
 artist_credit:
   text: 松浦亜弥

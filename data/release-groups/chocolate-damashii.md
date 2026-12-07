@@ -2,7 +2,7 @@
 id: release-groups/chocolate-damashii
 type: release-group
 name: { ja: チョコレート魂, kana: null, romaji: Chocolate Damashii, en: null }
-external_ids: { musicbrainz: 9cb4e20c-1cf1-37dc-aab2-8b0207f98f36 }
+external_ids: { musicbrainz: 9cb4e20c-1cf1-37dc-aab2-8b0207f98f36, wikidata: Q2964292 }
 kind: single
 artist_credit:
   text: 松浦亜弥

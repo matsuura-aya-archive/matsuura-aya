@@ -2,7 +2,7 @@
 id: release-groups/watarasebashi
 type: release-group
 name: { ja: 渡良瀬橋, kana: わたらせばし, romaji: Watarasebashi, en: null }
-external_ids: { musicbrainz: af35d5e3-af4a-39c1-87fc-0f6dabeaac46 }
+external_ids: { musicbrainz: af35d5e3-af4a-39c1-87fc-0f6dabeaac46, wikidata: Q3052448 }
 kind: single
 artist_credit:
   text: 松浦亜弥

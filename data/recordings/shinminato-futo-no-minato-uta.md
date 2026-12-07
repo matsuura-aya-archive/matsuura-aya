@@ -14,7 +14,7 @@ artist_credit:
     - { as: 加藤紀子, join: "・" }
     - { as: アンサンブル }
 credits:
-  - { role: arranger, as: 湯浅公一 }
+  - { role: arranger, ref: people/yuasa-koichi, as: 湯浅公一 }
 conflicts:
   - field: duration
     values:

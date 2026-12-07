@@ -6,7 +6,7 @@ kind: web
 reliability: A
 url: https://up-front-works.jp/release/2726/
 wayback: null
-private_copy: false
+private_copy: true
 publisher: アップフロントワークス
 published: null
 accessed: 2026-12-04

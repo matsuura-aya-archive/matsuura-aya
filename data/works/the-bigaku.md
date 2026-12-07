@@ -2,6 +2,7 @@
 id: works/the-bigaku
 type: work
 name: { ja: "The 美学" }
+external_ids: { musicbrainz: 1f573cd4-98d0-32e7-a231-f488eaf66780 }
 aliases: []
 credits:
   - { role: lyricist, ref: people/tsunku, as: つんく }

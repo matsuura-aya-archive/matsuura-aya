@@ -2,7 +2,7 @@
 id: release-groups/sogen-no-hito
 type: release-group
 name: { ja: 草原の人, kana: そうげんのひと, romaji: Sogen no Hito, en: null }
-external_ids: { musicbrainz: bb9c0ec9-b14b-3a49-a4a0-fcee28bd94a7 }
+external_ids: { musicbrainz: bb9c0ec9-b14b-3a49-a4a0-fcee28bd94a7, wikidata: Q3053012 }
 kind: single
 artist_credit:
   text: 松浦亜弥

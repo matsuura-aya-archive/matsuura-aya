@@ -2,7 +2,7 @@
 id: release-groups/love-namida-iro
 type: release-group
 name: { ja: LOVE涙色, kana: らぶなみだいろ, romaji: LOVE Namida Iro, en: null }
-external_ids: { musicbrainz: 49642816-3dba-3437-a025-ce3b2ec32fba }
+external_ids: { musicbrainz: 49642816-3dba-3437-a025-ce3b2ec32fba, wikidata: Q3053018 }
 kind: single
 artist_credit:
   text: 松浦亜弥

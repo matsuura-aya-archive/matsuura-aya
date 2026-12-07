@@ -5,7 +5,7 @@ title: "クランクイン！: 松浦亜弥＆橘慶太、第2子誕生を報告
 kind: web
 reliability: B
 url: https://www.crank-in.net/news/57887
-wayback: null
+wayback: https://web.archive.org/web/20261207043205/https://www.crank-in.net/news/57887
 private_copy: true
 publisher: クランクイン！
 published: 2018-08-01

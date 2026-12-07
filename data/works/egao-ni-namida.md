@@ -2,6 +2,7 @@
 id: works/egao-ni-namida
 type: work
 name: { ja: "笑顔に涙 〜THANK YOU! DEAR MY FRIENDS〜" }
+external_ids: { musicbrainz: 1c15b056-9e6a-35d0-b599-bed53bbe6c7d }
 aliases: []
 credits:
   - { role: lyricist, ref: people/tsunku, as: つんく }

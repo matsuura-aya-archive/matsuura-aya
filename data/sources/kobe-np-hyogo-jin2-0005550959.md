@@ -5,7 +5,7 @@ title: "神戸新聞NEXT: 新兵庫人 第6部 音魂を伝える（1-1）スタ
 kind: web
 reliability: B
 url: https://www.kobe-np.co.jp/rentoku/hyogo_jin2/200909/0005550959.shtml
-wayback: null
+wayback: https://web.archive.org/web/20261207043823/https://www.kobe-np.co.jp/rentoku/hyogo_jin2/200909/0005550959.shtml
 private_copy: true
 publisher: 神戸新聞
 published: 2009-09-06

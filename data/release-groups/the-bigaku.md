@@ -2,7 +2,7 @@
 id: release-groups/the-bigaku
 type: release-group
 name: { ja: The 美学, kana: null, romaji: The Bigaku, en: null }
-external_ids: { musicbrainz: 3defc42d-267a-3a4b-8da4-055dbebab979 }
+external_ids: { musicbrainz: 3defc42d-267a-3a4b-8da4-055dbebab979, wikidata: Q3052977 }
 kind: single
 artist_credit:
   text: 松浦亜弥

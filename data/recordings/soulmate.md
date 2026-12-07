@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 安岡洋一郎 }
+  - { role: arranger, ref: people/yasuoka-yoichiro, as: 安岡洋一郎 }
 conflicts:
   - field: duration
     values:

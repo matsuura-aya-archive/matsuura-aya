@@ -2,6 +2,7 @@
 id: works/sogen-no-hito
 type: work
 name: { ja: "草原の人" }
+external_ids: { musicbrainz: ef1f2243-a8a4-36e1-9f3e-528b42cb55f6 }
 aliases: []
 credits:
   - { role: lyricist, ref: people/kato-kazue, as: 加藤和枝 }

@@ -5,7 +5,7 @@ title: "さだまさし オフィシャルサイト: さだまさしトリビュ
 kind: web
 reliability: A
 url: https://masasingtown.com/discography/4489/
-wayback: null
+wayback: https://web.archive.org/web/20261207043929/https://masasingtown.com/discography/4489/
 private_copy: true
 publisher: さだまさし オフィシャルサイト
 published: null

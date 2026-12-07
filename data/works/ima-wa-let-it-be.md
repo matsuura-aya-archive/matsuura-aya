@@ -4,7 +4,7 @@ type: work
 name: { ja: 今はレットイットビー, kana: いまはれっといっとびー, romaji: Ima wa Let it Be, en: null }
 external_ids: null
 credits:
-  - { role: lyricist, as: 久保田洋司 }
+  - { role: lyricist, ref: people/kubota-yoji, as: 久保田洋司 }
   - { role: composer, as: BULGE }
 sources:
   - { ref: sources/up-front-works-epce-5501, supports: [ name, credits ] }

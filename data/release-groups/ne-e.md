@@ -2,7 +2,7 @@
 id: release-groups/ne-e
 type: release-group
 name: { ja: ね〜え？, kana: ねーえ, romaji: Ne~e?, en: null }
-external_ids: { musicbrainz: 321d0f15-26db-3f38-8bce-0f879c2db2a5 }
+external_ids: { musicbrainz: 321d0f15-26db-3f38-8bce-0f879c2db2a5, wikidata: Q3052383 }
 kind: single
 artist_credit:
   text: 松浦亜弥

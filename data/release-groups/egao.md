@@ -2,7 +2,7 @@
 id: release-groups/egao
 type: release-group
 name: { ja: 笑顔, kana: えがお, romaji: Egao, en: null }
-external_ids: { musicbrainz: 5b920762-8d67-367f-bb69-062522f59fc6 }
+external_ids: { musicbrainz: 5b920762-8d67-367f-bb69-062522f59fc6, wikidata: Q3049120 }
 kind: single
 artist_credit:
   text: 松浦亜弥

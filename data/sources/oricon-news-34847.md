@@ -5,7 +5,7 @@ title: "ORICON NEWS: 桜塚やっくん、あややに“ガッカリだよ！�
 kind: web
 reliability: B
 url: https://www.oricon.co.jp/news/34847/full/
-wayback: null
+wayback: https://web.archive.org/web/20261207053915/https://www.oricon.co.jp/news/34847/full/
 private_copy: true
 publisher: オリコン
 published: 2006-09-15

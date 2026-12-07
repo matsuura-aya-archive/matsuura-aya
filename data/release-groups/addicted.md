@@ -2,6 +2,7 @@
 id: release-groups/addicted
 type: release-group
 name: { ja: Addicted, kana: null, romaji: Addicted, en: null }
+external_ids: { wikidata: Q119344663 }
 kind: digital-single
 artist_credit:
   text: 松浦亜弥

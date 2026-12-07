@@ -2,7 +2,7 @@
 id: release-groups/t-w-o
 type: release-group
 name: { ja: T・W・O, kana: null, romaji: T.W.O, en: null }
-external_ids: { musicbrainz: 696214e9-0599-364e-858b-2d28f43a63e4 }
+external_ids: { musicbrainz: 696214e9-0599-364e-858b-2d28f43a63e4, wikidata: Q3052231 }
 kind: album
 artist_credit:
   text: 松浦亜弥

@@ -3,7 +3,7 @@ id: release-groups/dokki-doki-love-mail
 type: release-group
 name: { ja: ドッキドキ！LOVEメール, kana: どっきどきらぶめーる, romaji: Dokki Doki! LOVE Mail, en: null }
 aliases: [ドッキドキ! LOVEメール]
-external_ids: { musicbrainz: 4c6076bd-7174-369e-a7e6-deb5e78c5c71 }
+external_ids: { musicbrainz: 4c6076bd-7174-369e-a7e6-deb5e78c5c71, wikidata: Q3033830 }
 kind: single
 artist_credit:
   text: 松浦亜弥

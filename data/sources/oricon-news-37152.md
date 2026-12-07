@@ -5,7 +5,7 @@ title: "ORICON NEWS: あやや、番組制作会見でコンサート中止を�
 kind: web
 reliability: B
 url: https://www.oricon.co.jp/news/37152/full/
-wayback: null
+wayback: https://web.archive.org/web/20261207054003/https://www.oricon.co.jp/news/37152/full/
 private_copy: true
 publisher: オリコン
 published: 2006-10-10

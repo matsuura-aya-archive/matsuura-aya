@@ -2,7 +2,7 @@
 id: release-groups/zutto-suki-de-ii-desu-ka
 type: release-group
 name: { ja: ずっと 好きでいいですか, kana: ずっとすきでいいですか, romaji: Zutto Suki De Ii Desu Ka, en: null }
-external_ids: { musicbrainz: a2534429-c439-3942-8b13-6a49a5263835 }
+external_ids: { musicbrainz: a2534429-c439-3942-8b13-6a49a5263835, wikidata: Q3053024 }
 kind: single
 artist_credit:
   text: 松浦亜弥

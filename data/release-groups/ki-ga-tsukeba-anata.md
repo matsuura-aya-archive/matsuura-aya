@@ -2,7 +2,7 @@
 id: release-groups/ki-ga-tsukeba-anata
 type: release-group
 name: { ja: 気がつけば あなた, kana: きがつけばあなた, romaji: Ki ga Tsukeba Anata, en: null }
-external_ids: { musicbrainz: 3cc4adad-5647-3dff-8bda-68d9939f1f4f }
+external_ids: { musicbrainz: 3cc4adad-5647-3dff-8bda-68d9939f1f4f, wikidata: Q3129441 }
 kind: single
 artist_credit:
   text: 松浦亜弥

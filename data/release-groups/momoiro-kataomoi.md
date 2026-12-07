@@ -2,7 +2,7 @@
 id: release-groups/momoiro-kataomoi
 type: release-group
 name: { ja: ♡桃色片想い♡, kana: ももいろかたおもい, romaji: Momoiro Kataomoi, en: null }
-external_ids: { musicbrainz: 7d860acb-b8a8-3b7a-86a3-6326bcbacc70 }
+external_ids: { musicbrainz: 7d860acb-b8a8-3b7a-86a3-6326bcbacc70, wikidata: Q3052470 }
 kind: single
 artist_credit:
   text: 松浦亜弥

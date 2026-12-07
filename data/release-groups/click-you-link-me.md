@@ -2,7 +2,7 @@
 id: release-groups/click-you-link-me
 type: release-group
 name: { ja: Click you Link me, kana: null, romaji: Click you Link me, en: null }
-external_ids: { musicbrainz: 4d34e403-74cc-4e6a-b919-db2ebc2fddf5 }
+external_ids: { musicbrainz: 4d34e403-74cc-4e6a-b919-db2ebc2fddf5, wikidata: Q2979019 }
 kind: album
 artist_credit:
   text: 松浦亜弥

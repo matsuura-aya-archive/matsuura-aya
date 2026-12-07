@@ -2,7 +2,7 @@
 id: release-groups/first-kiss
 type: release-group
 name: { ja: ファースト KISS, kana: ふぁーすときす, romaji: First Kiss, en: null }
-external_ids: { musicbrainz: 76975b56-b5ab-339a-ae07-055e15edaeba }
+external_ids: { musicbrainz: 76975b56-b5ab-339a-ae07-055e15edaeba, wikidata: Q2714840 }
 kind: album
 artist_credit:
   text: 松浦亜弥

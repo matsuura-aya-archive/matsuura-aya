@@ -2,7 +2,7 @@
 id: release-groups/kizuna
 type: release-group
 name: { ja: きずな, kana: きずな, romaji: Kizuna, en: null }
-external_ids: { musicbrainz: 7c2887f9-5855-398c-8378-caa62c17c09d }
+external_ids: { musicbrainz: 7c2887f9-5855-398c-8378-caa62c17c09d, wikidata: Q2705817 }
 kind: single
 artist_credit:
   text: 松浦亜弥

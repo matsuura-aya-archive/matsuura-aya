@@ -2,6 +2,7 @@
 id: works/nee
 type: work
 name: { ja: "ね〜え？" }
+external_ids: { musicbrainz: aeff67f9-14ec-372a-88a7-c62428f870ed }
 aliases: [ね～え？]
 credits:
   - { role: lyricist, ref: people/tsunku, as: つんく }

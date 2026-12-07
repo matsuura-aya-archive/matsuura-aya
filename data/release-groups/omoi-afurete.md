@@ -2,7 +2,7 @@
 id: release-groups/omoi-afurete
 type: release-group
 name: { ja: 想いあふれて, kana: おもいあふれて, romaji: Omoi Afurete, en: null }
-external_ids: { musicbrainz: fcb03424-7176-312e-b0af-059428661171 }
+external_ids: { musicbrainz: fcb03424-7176-312e-b0af-059428661171, wikidata: Q3352105 }
 kind: album
 artist_credit:
   text: 松浦亜弥

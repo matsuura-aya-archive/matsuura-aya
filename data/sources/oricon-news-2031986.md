@@ -5,7 +5,7 @@ title: "ORICON NEWS: あやや、4年ぶり「ハロプロ」イベント出演�
 kind: web
 reliability: B
 url: https://www.oricon.co.jp/news/2031986/full/
-wayback: null
+wayback: https://web.archive.org/web/20261207053645/https://www.oricon.co.jp/news/2031986/full/
 private_copy: true
 publisher: オリコン
 published: 2013-12-13
