@@ -211,6 +211,8 @@ export class Existing {
   private readonly byMb = new Map<string, string>();
   private readonly byName = new Map<string, string[]>();
   private readonly byCatalog = new Map<string, string>();
+  /** 松浦がメンバーにいるユニット（data/groups の members）の名前 */
+  private readonly unitNames: string[] = [];
 
   constructor(entities: EntityFile[]) {
     for (const e of entities) this.add(String(e.data.id), e.data);
@@ -228,6 +230,12 @@ export class Existing {
       if (!ids.includes(id)) this.byName.set(key, [...ids, id]);
     }
     if (typeof data.catalog_number === "string") this.byCatalog.set(data.catalog_number.toUpperCase(), id);
+    if (dir === "groups" && ((data.members as { person?: string }[] | undefined) ?? []).some((m) => m.person === MATSUURA_ID)) this.unitNames.push(...names);
+  }
+
+  /** 歌唱の名義に松浦か、松浦がメンバーにいるユニットが入っているか（D-053） */
+  singsWithMatsuura(singer: string): boolean {
+    return singer.includes("松浦亜弥") || this.unitNames.some((n) => singer.includes(n));
   }
 
   findByMb(dir: string, mbid: string | null | undefined): string | null {
@@ -558,10 +566,10 @@ export function planRelease(input: ImportInput): ImportPlan {
           let mbTrack = mbMedium?.tracks.find((x) => x.position === t.no) ?? null;
           if (mbTrack && !mbTrack.works.length && normTitle(mbTrack.title) !== normTitle(t.title)) mbTrack = null;
           const latinTitle = latinMedium?.tracks.find((x) => x.position === t.no)?.title ?? null;
-          // 松浦が歌っていない曲は、トラックの曲名だけにする（docs/PLAN.md §5.3）
+          // 松浦が歌っていない曲は、トラックの曲名だけにする（docs/PLAN.md §5.3）。松浦がいるユニットの曲は松浦の曲と同じに扱う（D-053）
           const sing = singer(t);
           const fallbackSlug = `${catalog.toLowerCase()}-${multiDisc ? `${discNo}-` : ""}${t.no}`;
-          const rec = sing && !sing.includes("松浦亜弥") ? null : recordingFor(t, mbTrack, latinTitle, mbSource, fallbackSlug);
+          const rec = sing && !existing.singsWithMatsuura(sing) ? null : recordingFor(t, mbTrack, latinTitle, mbSource, fallbackSlug);
           const base = multiDisc ? { disc: discNo, no: t.no } : { no: t.no };
           tracks.push(rec ? { ...base, recording: rec } : { ...base, title: t.title });
         }

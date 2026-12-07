@@ -22,6 +22,8 @@ import {
   parseUfw,
   parseWorks,
   renderUniverse,
+  renderUnits,
+  Existing,
   sameDate,
 } from "../src/index.ts";
 
@@ -142,6 +144,14 @@ describe("Wikipedia", () => {
     expect(byTitle["作品集 2（「歌」）"]![1]).toBe("Wikipedia にだけある（漏れの候補）");
   });
 
+  it("ユニットの一覧をユニットごとの節にする", () => {
+    const rows = mergeUniverse([rg("mb1", "Thanks!", "2006-09-13")], [], [{ id: "release-groups/thanks", musicbrainz: "mb1" }], { releases: [], mbReleases: [] });
+    const md = renderUnits([{ id: "groups/gam", name: "GAM", rows }], "2026-12-07");
+    expect(md).toContain("## GAM（`groups/gam`）");
+    expect(md).toContain("件数: 1（登録済み 1）");
+    expect(md).toContain("`release-groups/thanks`");
+  });
+
   it("題名の欄が媒体の説明の項目は、曲名が同じ行に結ぶ", () => {
     const rows = mergeUniverse([rg("mb1", "ふたり大阪", "2011-03-30")], [], [], { releases: [], mbReleases: [] });
     const items = [
@@ -217,6 +227,18 @@ describe("公式の個別のページ", () => {
 
   it("作りの違うページは読めないと知らせる", () => {
     expect(() => parseDetailPage("<html></html>", "x")).toThrow();
+  });
+});
+
+describe("ユニットの曲（D-053）", () => {
+  it("松浦がメンバーにいるユニットの歌唱は、松浦の曲と同じに扱う", () => {
+    const ex = new Existing([
+      { file: "data/groups/gam.md", data: { id: "groups/gam", name: { ja: "GAM" }, members: [{ person: "people/matsuura-aya" }] } },
+      { file: "data/groups/melon.md", data: { id: "groups/melon", name: { ja: "メロン記念日" }, members: [{ person: "people/someone" }] } },
+    ]);
+    expect(ex.singsWithMatsuura("GAM")).toBe(true);
+    expect(ex.singsWithMatsuura("松浦亜弥・石井リカ")).toBe(true);
+    expect(ex.singsWithMatsuura("メロン記念日")).toBe(false);
   });
 });
 

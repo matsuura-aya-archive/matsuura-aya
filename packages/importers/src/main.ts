@@ -9,7 +9,7 @@ import { writeEntity } from "./write.ts";
 import { archiveSources } from "./archive-run.ts";
 import { MATSUURA_MBID, artistReleaseGroups, releaseGroupReleases } from "./musicbrainz.ts";
 import { upfrontDetail, upfrontReleases } from "./upfront.ts";
-import { attachRegistered, attachWikipedia, mergeUniverse, renderUniverse, type Registered } from "./universe.ts";
+import { attachRegistered, attachWikipedia, mergeUniverse, renderUniverse, renderUnits, type Registered, type UnitUniverse } from "./universe.ts";
 import { MATSUURA_QID, performerWorks } from "./wikidata.ts";
 import { fetchWikitext, parseWorksList, wpUrl } from "./wikipedia.ts";
 import { cdxList, fetchSnapshot, groupPages, renderWaybackList, snapshotUrl, sourcePageKeys } from "./wayback.ts";
@@ -34,6 +34,9 @@ const WP_SECTIONS = [
 const USAGE = `使い方: pnpm aya-import <コマンド> [--refresh]
 
   universe-music   公式・MusicBrainz・Wikidata・Wikipedia から松浦の作品の全件の一覧を作り、docs/universe/music.md に書く
+
+  universe-units   松浦が加わったユニット（data/groups の members）の作品の全件の一覧を、公式と MusicBrainz から作り、
+                   docs/universe/units.md に書く（D-053）
 
   release-all [--dry-run] [--only <題名の一部|品番>]
                    公式の松浦のリリースをすべて（または --only で絞って）発売日の順に取り込む
@@ -74,6 +77,17 @@ async function universeMusic(refresh: boolean): Promise<number> {
   const wp = await fetchWikitext(WP_PAGE, { refresh });
   const wpItems = parseWorksList(wp.wikitext, WP_SECTIONS);
   if (wpItems.length === 0) throw new Error("Wikipedia の作品の節を読めなかった（節の名前が変わった可能性）");
+  const registered = registeredReleaseGroups();
+  const rows = attachRegistered(attachWikipedia(mergeUniverse(mb, wd, registered, { releases: official, mbReleases }), wpItems), registered);
+  const dir = join(root, "docs/universe");
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, "music.md"), renderUniverse(rows, today(), wpUrl(WP_PAGE, wp.revid)));
+  console.log(`docs/universe/music.md: ${rows.length} 件（公式 ${official.length}、MusicBrainz ${mb.length}（盤 ${mbReleases.length}）、Wikidata ${wd.length}、Wikipedia ${wpItems.length}）`);
+  return 0;
+}
+
+/** 登録済みの作品（全件の一覧の「登録」の列に使う） */
+function registeredReleaseGroups(): Registered[] {
   const { entities } = loadDataset(root);
   const catalogsOf = new Map<string, string[]>();
   for (const e of entities) {
@@ -81,7 +95,7 @@ async function universeMusic(refresh: boolean): Promise<number> {
     const g = String(e.data.release_group);
     catalogsOf.set(g, [...(catalogsOf.get(g) ?? []), e.data.catalog_number]);
   }
-  const registered: Registered[] = entities
+  return entities
     .filter((e) => e.data.type === "release-group")
     .map((e) => {
       const ext = (e.data.external_ids ?? {}) as { musicbrainz?: string | null; wikidata?: string | null };
@@ -89,11 +103,31 @@ async function universeMusic(refresh: boolean): Promise<number> {
       const date = typeof e.data.first_release_date === "string" ? e.data.first_release_date : null;
       return { id: String(e.data.id), musicbrainz: ext.musicbrainz, wikidata: ext.wikidata, catalogs: catalogsOf.get(String(e.data.id)) ?? [], name, date };
     });
-  const rows = attachRegistered(attachWikipedia(mergeUniverse(mb, wd, registered, { releases: official, mbReleases }), wpItems), registered);
+}
+
+/** 松浦が加わったユニットの作品の全件の一覧（D-053） */
+async function universeUnits(refresh: boolean): Promise<number> {
+  const groups = loadDataset(root).entities.filter(
+    (e) => e.data.type === "group" && ((e.data.members ?? []) as { person?: string }[]).some((m) => m.person === "people/matsuura-aya"),
+  );
+  const registered = registeredReleaseGroups();
+  const units: UnitUniverse[] = [];
+  for (const g of groups) {
+    const name = (g.data.name as { ja: string }).ja;
+    const mbid = (g.data.external_ids as { musicbrainz?: string | null } | null | undefined)?.musicbrainz;
+    const mb = mbid ? await artistReleaseGroups(mbid, { refresh }) : [];
+    const mbReleases = [];
+    for (const rg of mb) mbReleases.push(...(await releaseGroupReleases(rg.mbid, { refresh })));
+    const official = await upfrontReleases(name, 2000, 2100, { refresh });
+    units.push({ id: String(g.data.id), name, rows: attachRegistered(mergeUniverse(mb, [], registered, { releases: official, mbReleases }), registered) });
+    console.log(`${name}: 公式 ${official.length}、MusicBrainz ${mb.length}`);
+  }
+  units.sort((a, b) => a.name.localeCompare(b.name, "ja"));
   const dir = join(root, "docs/universe");
   mkdirSync(dir, { recursive: true });
-  writeFileSync(join(dir, "music.md"), renderUniverse(rows, today(), wpUrl(WP_PAGE, wp.revid)));
-  console.log(`docs/universe/music.md: ${rows.length} 件（公式 ${official.length}、MusicBrainz ${mb.length}（盤 ${mbReleases.length}）、Wikidata ${wd.length}、Wikipedia ${wpItems.length}）`);
+  writeFileSync(join(dir, "units.md"), renderUnits(units, today()));
+  const n = units.flatMap((u) => u.rows);
+  console.log(`docs/universe/units.md: ${units.length} ユニット、${n.length} 件（登録済み ${n.filter((r) => r.registered).length}）`);
   return 0;
 }
 
@@ -266,6 +300,9 @@ if (values.help || !cmd) {
 switch (cmd) {
   case "universe-music":
     process.exitCode = await universeMusic(values.refresh ?? false);
+    break;
+  case "universe-units":
+    process.exitCode = await universeUnits(values.refresh ?? false);
     break;
   case "release":
     process.exitCode = await importRelease(positionals[1], values.refresh ?? false, values["dry-run"] ?? false);

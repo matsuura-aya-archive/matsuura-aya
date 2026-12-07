@@ -230,6 +230,12 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。\`pnpm a
 | 題名 | 種類 | 発売日（公式） | 初出（MusicBrainz） | 初出（Wikidata） | 公式 | MusicBrainz | Wikidata | Wikipedia | 登録 | 注記 |
 |---|---|---|---|---|---|---|---|---|---|---|
 `;
+  return out + renderRows(rows);
+}
+
+/** 表の行（renderUniverse と renderUnits で共通） */
+function renderRows(rows: UniverseRow[]): string {
+  let out = "";
   for (const r of rows) {
     const off = [...r.official].sort((a, b) => (a.date ?? "").localeCompare(b.date ?? ""));
     out += `| ${cell(r.title)} | ${cell(r.kind)} | ${off[0]?.date ?? ""} | ${r.mb?.firstReleaseDate ?? ""} | ${r.wd?.date ?? ""} | ${off.map((o) => `[${o.catalogNos[0] ?? o.id}](${o.url})`).join("、")} | ${
@@ -262,4 +268,31 @@ export function attachRegistered(rows: UniverseRow[], registered: Registered[]):
     }
     return best ? { ...row, registered: best.id, notes: row.notes.filter((n) => !n.startsWith("Wikipedia にだけある")) } : row;
   });
+}
+
+export interface UnitUniverse {
+  /** data/groups の ID */
+  id: string;
+  name: string;
+  rows: UniverseRow[];
+}
+
+/** 松浦が加わったユニットの作品の全件の一覧（D-053）。ユニットごとの節に分ける */
+export function renderUnits(units: UnitUniverse[], accessed: string): string {
+  const all = units.flatMap((u) => u.rows);
+  let out = `# 全件の一覧: 松浦が加わったユニットの作品
+
+PLAN §5.8 の「全件」のうち、松浦がメンバーに入っているユニット（\`data/groups\` の \`members\`）の作品の分（D-053）。\`pnpm aya-import universe-units\` で作る生成物なので、手で直さない。列は [music.md](music.md) と同じ。
+
+- 出典: アップフロントワークス公式サイトのリリース一覧（名義にユニットの名前を含むもの。信頼度 A）、MusicBrainz（ユニットの release group。ユニットに MusicBrainz の ID があるときだけ）
+- 取得日: ${accessed}
+- 件数: ${all.length}（登録済み ${all.filter((r) => r.registered).length}）
+
+`;
+  for (const u of units) {
+    out += `## ${u.name}（\`${u.id}\`）\n\n件数: ${u.rows.length}（登録済み ${u.rows.filter((r) => r.registered).length}）\n\n`;
+    out += `| 題名 | 種類 | 発売日（公式） | 初出（MusicBrainz） | 初出（Wikidata） | 公式 | MusicBrainz | Wikidata | Wikipedia | 登録 | 注記 |\n|---|---|---|---|---|---|---|---|---|---|---|\n`;
+    out += renderRows(u.rows) + "\n";
+  }
+  return out;
 }
