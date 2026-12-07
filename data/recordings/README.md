@@ -2,7 +2,7 @@
 
 # 音源（recordings）
 
-208 件。[データの一覧に戻る](../README.md)
+228 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -39,6 +39,7 @@
 | [笑顔(Instrumental)](egao-instrumental.md) | 確認済み |
 | [笑顔に涙～THANK YOU! DEAR MY FRIENDS～](egao-ni-namida.md) | 確認済み |
 | [映画館があるからさ！](eigakan-ga-arukaresa.md) | 確認済み |
+| [エコのワルツ](eko-no-warutsu.md) | 確認済み |
 | [遠距離の恋愛](enkyori-no-renai.md) | 確認済み |
 | [チュッ！夏パ〜ティ](epce-5111-1.md) | 確認済み |
 | [チュッ！夏パ〜ティ(Instrumental)](epce-5111-1-instrumental.md) | 確認済み |
@@ -98,8 +99,11 @@
 | [I know](i-know-naked-songs.md) | 確認済み |
 | [I LOVE YOUの続き](i-love-yo-no-tsuzuki.md) | 確認済み |
 | [今はレットイットビー](ima-wa-let-it-be.md) | 確認済み |
+| [いやよ、スカパー！なしじゃ。](iyayo-sukapa-nashija.md) | 確認済み |
 | [可能性の道](kanosei-no-michi.md) | 確認済み |
 | [可能性の道(2005 Version)](kanosei-no-michi-2005-version.md) | 確認済み |
+| [神崎ひかるのテーマ](kanzaki-hikaru-no-theme.md) | 確認済み |
+| [神崎ひかるのテーマ（バラードVer）](kanzaki-hikaru-no-theme-ballad.md) | 確認済み |
 | [飾りじゃないのよ涙は](kazari-ja-nai-no-yo-namida-wa-chage.md) | 確認済み |
 | [風に任せて](kaze-ni-makasete.md) | 確認済み |
 | [結婚しない二人](kekkon-shinai-futari.md) | 確認済み |
@@ -110,6 +114,7 @@
 | [きずな](kizuna.md) | 確認済み |
 | [きずな(Instrumental)](kizuna-instrumental.md) | 確認済み |
 | [恋してごめんね](koishite-gomen-ne.md) | 確認済み |
+| [鎖鎌戦士ザクザクムーンのテーマ](kusarigama-senshi-zakuzaku-moon-no-theme.md) | 確認済み |
 | [LOVE LIKE CRAZY](love-like-crazy.md) | 確認済み |
 | [LOVE涙色](love-namidairo.md) | 確認済み |
 | [LOVE涙色(Instrumental)](love-namidairo-instrumental.md) | 確認済み |
@@ -140,12 +145,23 @@
 | [オリジナル人生](original-jinsei.md) | 確認済み |
 | [オシャレ！](oshare.md) | 確認済み |
 | [オシャレ！](oshare-naked-songs.md) | 確認済み |
+| [ジングルベル](pkcp-5001-1.md) | 確認済み |
+| [たこの歌](pkcp-5001-14.md) | 確認済み |
+| [サンタが街にやってくる](pkcp-5001-6.md) | 確認済み |
+| [うれしいひなまつり](pkcp-5003-4.md) | 確認済み |
+| [花](pkcp-5003-8.md) | 確認済み |
+| [花火](pkcp-5005-14.md) | 確認済み |
 | [てんとう虫のサンバ](pkcp-5006-1.md) | 確認済み |
 | [長い間](pkcp-5006-10.md) | 確認済み |
 | [神田川](pkcp-5006-13.md) | 確認済み |
 | [さとうきび畑](pkcp-5006-16.md) | 確認済み |
 | [冬が来る前に](pkcp-5006-3.md) | 確認済み |
 | [ひこうき雲](pkcp-5006-7.md) | 確認済み |
+| [おもちゃのチャチャチャ](pkcp-5008-1.md) | 確認済み |
+| [旅愁](pkcp-5008-15.md) | 確認済み |
+| [故郷](pkcp-5008-16.md) | 確認済み |
+| [パイナップルパラダイス](pkcp-5013-1.md) | 確認済み |
+| [ハッピーハッピプリンセス](pkcp-5013-14.md) | 確認済み |
 | [なごり雪](pkcp-5035-4.md) | 確認済み |
 | [スカボロー・フェア](pkcp-5035-8.md) | 確認済み |
 | [ラッパと娘](rappa-to-musume.md) | 確認済み |
@@ -177,10 +193,14 @@
 | [ソウルメイト](soulmate.md) | 確認済み |
 | [Subject:さようなら](subject-sayonara.md) | 確認済み |
 | [Subject：さようなら](subject-sayonara-takeuchi-mariya.md) | 確認済み |
+| [すけだち テーマ（１幕Ver.）](sukedachi-theme-1.md) | 確認済み |
+| [すけだち テーマ（2幕Ver.）](sukedachi-theme-2.md) | 確認済み |
 | [砂を噛むように…NAMIDA](suna-wo-kamu-yo-ni-namida.md) | 確認済み |
 | [砂を噛むように…NAMIDA](suna-wo-kamu-yo-ni-namida-click-you-link-me.md) | 確認済み |
 | [砂を噛むように…NAMIDA(Instrumental)](suna-wo-kamu-yo-ni-namida-instrumental.md) | 確認済み |
 | [砂を噛むように…NAMIDA](suna-wo-kamu-yo-ni-namida-naked-songs.md) | 確認済み |
+| [天才！LET'S GO あややム](tensai-lets-go-ayayamu.md) | 確認済み |
+| [天才! Let's Go あややム (オリジナル・カラオケ)](tensai-lets-go-ayayamu-instrumental.md) | 確認済み |
 | [Thanks!](thanks.md) | 確認済み |
 | [Thanks!(Instrumental)](thanks-instrumental.md) | 確認済み |
 | [The 美学](the-bigaku.md) | 確認済み |

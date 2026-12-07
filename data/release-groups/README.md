@@ -2,7 +2,7 @@
 
 # 作品（release-groups）
 
-119 件。[データの一覧に戻る](../README.md)
+125 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -15,19 +15,24 @@
 | [LOVE涙色](love-namida-iro.md) | 2001-09-05 | single | 確認済み |
 | [松浦亜弥 美・少女日記 Part 3(ドラマ編)](epve-5029.md) | 2001-09-27 | video | 確認済み |
 | [100回のKISS](100kai-no-kiss.md) | 2001-11-28 | single | 確認済み |
+| [ザ・童謡ポップス①クリスマスと冬のうた集](pkcp-5001.md) | 2001-11-29 | album | 確認済み |
 | [松浦亜弥 美・少女日記 Part 4(ドラマ編)](epve-5030.md) | 2001-12-12 | video | 確認済み |
 | [ファースト KISS](first-kiss.md) | 2002-01-01 | album | 確認済み |
 | [♡桃色片想い♡](momoiro-kataomoi.md) | 2002-02-06 | single | 確認済み |
+| [ザ・童謡ポップス②春のうた集](pkcp-5003.md) | 2002-02-20 | album | 確認済み |
 | [FOLK SONGS 2](folk-songs-2.md) | 2002-05-22 | album | 確認済み |
 | [Yeah！めっちゃホリディ](yeah-meccha-holiday.md) | 2002-05-29 | single | 確認済み |
+| [ザ・童謡ポップス③夏のうた集](pkcp-5005.md) | 2002-06-05 | album | 確認済み |
 | [幸せきょうりゅう音頭](epce-5163.md) | 2002-07-03 | single | 確認済み |
 | [松浦亜弥 ファーストコンサートツアー2002 春 “ファーストデート”2002.6.02 at 東京国際フォーラム](epbe-5039.md) | 2002-08-07 | video | 確認済み |
 | [シングルV「幸せビーム！好き好きビーム！」「幸せですか？」「幸せきょうりゅう音頭」](epbe-5041.md) | 2002-08-21 | video | 確認済み |
+| [ザ・童謡ポップス④秋のうた集](pkcp-5008.md) | 2002-09-04 | album | 確認済み |
 | [The 美学](the-bigaku.md) | 2002-09-19 | single | 確認済み |
 | [松浦シングルMクリップス①](epbe-5044.md) | 2002-10-09 | video | 確認済み |
 | [Hello! Project 2002 -ONE HAPPY SUMMER DAY-](hello-project-2002-one-happy-summer-day.md) | 2002-10-17 | video | 確認済み |
 | [SHALL WE LOVE?](shall-we-love.md) | 2002-11-20 | single | 確認済み |
 | [シングルV「SHALL WE LOVE?」](pkbp-5002.md) | 2002-12-04 | video | 確認済み |
+| [新作童謡ポップス一](pkcp-5013.md) | 2002-12-04 | single | 確認済み |
 | [シングルV「草原の人」](epbe-5048.md) | 2002-12-11 | video | 確認済み |
 | [松浦亜弥【美・少女日記】Ⅰ](epbe-5051.md) | 2002-12-11 | video | 確認済み |
 | [松浦亜弥【美・少女日記】Ⅱ](epbe-5052.md) | 2002-12-11 | video | 確認済み |
@@ -100,6 +105,7 @@
 | [シングルV「笑顔」](epbe-5261.md) | 2007-09-12 | video | 確認済み |
 | [ダブル レインボウ](double-rainbow.md) | 2007-10-10 | album | 確認済み |
 | [服部良一～生誕100周年記念トリビュート・アルバム～](hattori-ryoichi-tribute.md) | 2007-10-17 | compilation | 確認済み |
+| [舞台「すけだち」](qwbt-50006.md) | 2007-12-05 | video | 確認済み |
 | [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～](epbe-5279.md) | 2008-01-23 | video | 確認済み |
 | [きずな](kizuna.md) | 2008-05-21 | single | 確認済み |
 | [松浦亜弥コンサートツアー2008春 『AYA The Witch』](epbe-5303.md) | 2008-09-24 | video | 確認済み |
