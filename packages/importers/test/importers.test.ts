@@ -136,6 +136,19 @@ describe("Wikipedia", () => {
     expect(byTitle["作品集 2（「歌」）"]![1]).toBe("Wikipedia にだけある（漏れの候補）");
   });
 
+  it("題名の欄が媒体の説明の項目は、曲名が同じ行に結ぶ", () => {
+    const rows = mergeUniverse([rg("mb1", "ふたり大阪", "2011-03-30")], [], [], { releases: [], mbReleases: [] });
+    const items = [
+      { section: "その他参加作品", title: "着うたなどDL販売のみ", date: "2011-03-18", songs: "「ふたり大阪」" },
+      { section: "その他参加作品", title: "作品集", date: "2011-03-18", songs: "「ふたり大阪」、「別の歌」" },
+    ];
+    const out = attachWikipedia(rows, items);
+    expect(out.map((r) => [r.title, (r.wikipedia ?? []).map((w) => w.title), r.notes])).toEqual([
+      ["作品集（「ふたり大阪」、「別の歌」）", ["作品集"], ["Wikipedia にだけある（漏れの候補）"]],
+      ["ふたり大阪", ["着うたなどDL販売のみ"], ["Wikipedia の日付（2011-03-18）が違う"]],
+    ]);
+  });
+
   it("外部の ID で結べない行を、登録済みの作品に題名と日付で結ぶ", () => {
     const row = (title: string, date: string | null, songs?: string) => ({
       title,

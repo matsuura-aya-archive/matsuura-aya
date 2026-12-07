@@ -6,7 +6,7 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。`pnpm ay
 - 公式のリリースは、品番で MusicBrainz の盤に結び、その作品の行に並べる
 - Wikipedia の記事「松浦亜弥」の作品の節（[取得した版](https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E6%B5%A6%E4%BA%9C%E5%BC%A5&oldid=111923750)。信頼度 C）は品番がないので、日付と題名で結ぶ。漏れを探すために使う。Wikipedia にしかないものは未確認として登録し、A・B の出典を探す（D-047）
 - 取得日: 2026-12-06
-- 件数: 102（公式 75、MusicBrainz 39、Wikidata 33、Wikipedia 83、MusicBrainz と Wikidata の両方 30）。登録済み 97
+- 件数: 101（公式 75、MusicBrainz 39、Wikidata 33、Wikipedia 83、MusicBrainz と Wikidata の両方 30）。登録済み 97
 
 | 題名 | 種類 | 発売日（公式） | 初出（MusicBrainz） | 初出（Wikidata） | 公式 | MusicBrainz | Wikidata | Wikipedia | 登録 | 注記 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -98,8 +98,7 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。`pnpm ay
 | 松浦亜弥コンサートツアー2009秋 ～想いあふれて～ | DVD | 2009-12-23 |  |  | [EPBE-5365](https://up-front-works.jp/release/2722/) |  |  | DVD/VHS（コンサート） | `release-groups/epbe-5365` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | Click you Link me | Album | 2010-11-24 | 2010-11-24 | 2010 | [EPCE-5732](https://up-front-works.jp/release/2763/) | [4d34e403](https://musicbrainz.org/release-group/4d34e403-74cc-4e6a-b919-db2ebc2fddf5) | [Q2979019](https://www.wikidata.org/wiki/Q2979019) | 企画アルバム | `release-groups/click-you-link-me` |  |
 | 根の歌（シングル）（「根の歌」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/ne-no-uta` |  |
-| 着うたなどDL販売のみ（「ふたり大阪」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 |  | Wikipedia にだけある（漏れの候補） |
-| ふたり大阪 | Single |  | 2011-03-30 |  |  | [b906823d](https://musicbrainz.org/release-group/b906823d-0de1-4c74-9ce9-e4942edb657f) |  |  | `release-groups/futari-osaka-digital` |  |
+| ふたり大阪 | Single |  | 2011-03-30 |  |  | [b906823d](https://musicbrainz.org/release-group/b906823d-0de1-4c74-9ce9-e4942edb657f) |  | その他参加作品 | `release-groups/futari-osaka-digital` | Wikipedia の日付（2011-03-18）が違う |
 | 松浦亜弥 10TH ANNIVERSARY BEST | Album + Compilation | 2011-12-21 | 2011-12-21 | 2011-12-21 | [EPCE-5831](https://up-front-works.jp/release/2764/) | [6a3a278c](https://musicbrainz.org/release-group/6a3a278c-30ca-442f-a1f4-826064a5be62) | [Q2874833](https://www.wikidata.org/wiki/Q2874833) | ベスト・アルバム | `release-groups/aya-matsuura-10th-anniversary-best` |  |
 | 松浦亜弥 ラグジュアリー・クリスマス・ナイト 2013 at COTTON CLUB | BD | 2015-02-11 |  |  | [EPXE-5061](https://up-front-works.jp/release/4056/) |  |  | Blu-ray（コンサート） | `release-groups/epxe-5061` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | ファースト KISS | アナログアルバム | 2019-05-01 |  |  | [UFWT-9013](https://up-front-works.jp/release/6021/) |  |  |  | `release-groups/first-kiss` | MusicBrainz の松浦の作品にない（品番で結べない） |

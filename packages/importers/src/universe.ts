@@ -159,7 +159,7 @@ function medium(r: UniverseRow): "video" | "audio" | null {
 
 /**
  * Wikipedia の項目を行に結ぶ。媒体（映像・音源）が食い違う行には結ばない。同じ日付の行のうち題名が最も近いもの（Dice 0.3 以上）、
- * なければ題名が同じ行、それもなければ同じ日の唯一の行（0.1 以上）。どれにも結べない項目は、漏れの候補として行を足す
+ * なければ題名が同じ行、それもなければ同じ日の唯一の行（0.1 以上）、それもなければ曲名（1 曲だけのとき）が題名と同じ行。どれにも結べない項目は、漏れの候補として行を足す
  */
 export function attachWikipedia(rows: UniverseRow[], items: WpItem[]): UniverseRow[] {
   const out = rows.map((r) => ({ ...r, wikipedia: [...(r.wikipedia ?? [])], notes: [...r.notes] }));
@@ -188,6 +188,14 @@ export function attachWikipedia(rows: UniverseRow[], items: WpItem[]): UniverseR
     }
     // 同じ日の行が 1 つだけなら、題名の書き方が大きく違っても（「Live in 上海」と「上海ライブ」）結ぶ
     if (!row && sameDay.length === 1) row = best(sameDay, item.title, 0.1);
+    // 題名の欄が媒体の説明（「着うたなどDL販売のみ」）で曲名が 1 つだけのときは、曲名と同じ題名の行に結ぶ
+    const songs = item.songs ? item.songs.split(/[、,]/).map((t) => t.replace(/[「」『』]/g, "").trim()).filter(Boolean) : [];
+    if (!row && songs.length === 1) {
+      row = best(fits, songs[0]!, 1);
+      if (row && item.date && rowDates(row).length > 0 && !rowDates(row).some((d) => sameDate(d, item.date!))) {
+        row.notes.push(`Wikipedia の日付（${item.date}）が違う`);
+      }
+    }
     if (row) row.wikipedia!.push(item);
     else
       out.push({
