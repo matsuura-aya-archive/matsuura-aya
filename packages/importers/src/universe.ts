@@ -113,6 +113,20 @@ export function mergeUniverse(
 }
 
 /** 題名を比べるための形（全角・半角、記号、空白の違いを除く） */
+/** 名義（「三人祭･7人祭･10人祭」「A featuring B」など）を、区切りで名前ごとに分ける */
+export function creditNames(text: string): string[] {
+  return text
+    .split(/\s*(?:･|・|\/|、|,|＆|&|\swith\s|\sfeaturing\s|\sfeat\.\s?)\s*/i)
+    .map((t) => t.trim())
+    .filter(Boolean);
+}
+
+/** 名義に、区切った名前のどれかとして `name` があるか（「ハロー！プロジェクト モベキマス」は「ハロー！プロジェクト」を含まない） */
+export function creditHasName(text: string, name: string): boolean {
+  const n = normTitle(name);
+  return creditNames(text).some((t) => normTitle(t) === n);
+}
+
 export function normTitle(s: string): string {
   return s
     .normalize("NFKC")

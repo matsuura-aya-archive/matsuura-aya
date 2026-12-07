@@ -4,7 +4,7 @@
 import { MATSUURA_ID, SLUG_RE, type EntityFile } from "@aya/schema";
 import { fetchJson, type FetchOptions } from "./http.ts";
 import { MB_API, mbUrl, releaseGroupReleases, type MbReleaseGroup } from "./musicbrainz.ts";
-import { normTitle } from "./universe.ts";
+import { creditHasName, normTitle } from "./universe.ts";
 import type { UfwDetail, UfwDisc, UfwTrack } from "./upfront.ts";
 
 // ---- MusicBrainz の盤の詳細
@@ -168,7 +168,7 @@ export function splitVersion(title: string, workTitle?: string | null): { base: 
     const label = m[2]!.trim();
     const version: RecordingVersion = /instrumental|カラオケ|karaoke/i.test(label)
       ? "instrumental"
-      : /remix|mix/i.test(label)
+      : /remix|mix|リミックス/i.test(label)
         ? "remix"
         : /live|ライブ/i.test(label)
           ? "live"
@@ -235,7 +235,7 @@ export class Existing {
 
   /** 歌唱の名義に松浦か、松浦がメンバーにいるユニットが入っているか（D-053） */
   singsWithMatsuura(singer: string): boolean {
-    return singer.includes("松浦亜弥") || this.unitNames.some((n) => singer.includes(n));
+    return singer.includes("松浦亜弥") || this.unitNames.some((n) => creditHasName(singer, n));
   }
 
   findByMb(dir: string, mbid: string | null | undefined): string | null {
@@ -440,7 +440,10 @@ export function planRelease(input: ImportInput): ImportPlan {
   // 音源と楽曲（盤ごとに作るが、同じ音源・楽曲は 1 つにまとめる）
   const recordingFor = (track: UfwTrack, mbTrack: MbTrack | null, latinTitle0: string | null, mbSource: string | null, fallbackSlug: string): string | null => {
     const work = mbTrack?.works[0] ?? null;
-    const { base, version, label } = splitVersion(track.title, work?.title);
+    // MusicBrainz に楽曲がなくても、括弧の前が登録済み（この取り込みで作ったものを含む）の楽曲の題名なら、その版とみなす
+    const head = VERSION_RE.exec(track.title)?.[1]?.trim();
+    const knownTitle = work?.title ?? (head && existing.findByName("works", head) ? head : null);
+    const { base, version, label } = splitVersion(track.title, knownTitle);
     const latinTitle = latinTitle0 ?? latinOf(track.title);
     const latinBase = latinTitle ? dropLongVowels(splitVersion(latinTitle).base) : null;
 

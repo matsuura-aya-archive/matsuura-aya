@@ -23,6 +23,7 @@ import {
   parseWorks,
   renderUniverse,
   renderUnits,
+  creditHasName,
   Existing,
   sameDate,
 } from "../src/index.ts";
@@ -239,6 +240,14 @@ describe("ユニットの曲（D-053）", () => {
     expect(ex.singsWithMatsuura("GAM")).toBe(true);
     expect(ex.singsWithMatsuura("松浦亜弥・石井リカ")).toBe(true);
     expect(ex.singsWithMatsuura("メロン記念日")).toBe(false);
+    expect(ex.singsWithMatsuura("三人祭･7人祭･10人祭")).toBe(false);
+  });
+
+  it("名義を区切った名前で照らし、名前の一部だけの一致は採らない", () => {
+    expect(creditHasName("三人祭･7人祭･10人祭", "三人祭")).toBe(true);
+    expect(creditHasName("ハロー！プロジェクト モベキマス", "ハロー！プロジェクト")).toBe(false);
+    expect(creditHasName("ハロー！プロジェクト モベキマス featuring モーニング娘。", "モーニング娘。")).toBe(true);
+    expect(creditHasName("GAM", "GAM")).toBe(true);
   });
 });
 

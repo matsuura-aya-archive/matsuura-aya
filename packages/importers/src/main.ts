@@ -9,7 +9,7 @@ import { writeEntity } from "./write.ts";
 import { archiveSources } from "./archive-run.ts";
 import { MATSUURA_MBID, artistReleaseGroups, releaseGroupReleases } from "./musicbrainz.ts";
 import { upfrontDetail, upfrontReleases } from "./upfront.ts";
-import { attachRegistered, attachWikipedia, mergeUniverse, renderUniverse, renderUnits, type Registered, type UnitUniverse } from "./universe.ts";
+import { attachRegistered, attachWikipedia, creditHasName, mergeUniverse, renderUniverse, renderUnits, type Registered, type UnitUniverse } from "./universe.ts";
 import { MATSUURA_QID, performerWorks } from "./wikidata.ts";
 import { fetchWikitext, parseWorksList, wpUrl } from "./wikipedia.ts";
 import { cdxList, fetchSnapshot, groupPages, renderWaybackList, snapshotUrl, sourcePageKeys } from "./wayback.ts";
@@ -121,7 +121,8 @@ async function universeUnits(refresh: boolean): Promise<number> {
     const mb = mbid ? await artistReleaseGroups(mbid, { refresh }) : [];
     const mbReleases = [];
     for (const rg of mb) mbReleases.push(...(await releaseGroupReleases(rg.mbid, { refresh })));
-    const official = await upfrontReleases(name, 2000, 2100, { refresh });
+    // 一覧の絞り込みは部分一致なので、名義を区切った名前で確かめる（「ハロー！プロジェクト モベキマス」を除く）
+    const official = (await upfrontReleases(name, 2000, 2100, { refresh })).filter((r) => creditHasName(r.releaseName, name));
     units.push({ id: String(g.data.id), name, rows: attachRegistered(mergeUniverse(mb, [], registered, { releases: official, mbReleases }), registered) });
     console.log(`${name}: 公式 ${official.length}、MusicBrainz ${mb.length}`);
   }

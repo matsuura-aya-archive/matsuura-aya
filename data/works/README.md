@@ -2,7 +2,7 @@
 
 # 楽曲（works）
 
-148 件。[データの一覧に戻る](../README.md)
+169 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -11,6 +11,7 @@
 | [愛子とのぼるのバラード](aiko-to-noboru-no-ballad.md) | 確認済み |
 | [アイ〜ン！ダンスの唄](ain-dance-no-uta.md) | 確認済み |
 | [逢いたくて](aitakute.md) | 確認済み |
+| [ALL FOR ONE & ONE FOR ALL!](all-for-one-one-for-all.md) | 確認済み |
 | [あなたに逢いたくて～Missing You～](anata-ni-aitakute-missing-you.md) | 確認済み |
 | [あなたに出逢えて](anata-ni-deaete.md) | 確認済み |
 | [あなたの彼女](anata-no-kanojo.md) | 確認済み |
@@ -34,6 +35,12 @@
 | [笑顔に涙 〜THANK YOU! DEAR MY FRIENDS〜](egao-ni-namida.md) | 確認済み |
 | [映画館があるからさ！](eigakan-ga-arukaresa.md) | 確認済み |
 | [遠距離の恋愛](enkyori-no-renai.md) | 確認済み |
+| [チュッ！夏パ〜ティ](epce-5111-1.md) | 確認済み |
+| [HELLO!また会おうね](epce-5111-2.md) | 確認済み |
+| [よくある親子のセレナーデ](epce-5163-2.md) | 確認済み |
+| [恋愛戦隊シツレンジャー](epce-5337-1.md) | 確認済み |
+| [三角関係](epce-5343-2.md) | 確認済み |
+| [好きすぎて バカみたい](epce-5381-1.md) | 確認済み |
 | [あなたに会いたい](epce-5415-13.md) | 確認済み |
 | [みんなひとり](epce-5732-13.md) | 確認済み |
 | [横浜ロンド](epce-5732-4.md) | 確認済み |
@@ -41,12 +48,14 @@
 | [語り継ぐこと](epce-5732-7.md) | 確認済み |
 | [interlude〜Okay〜](epce-5732-8.md) | 確認済み |
 | [Fallin'](fallin.md) | 確認済み |
+| [FAMILY](family.md) | 確認済み |
 | [Feel Your Groove](feel-your-groove.md) | 確認済み |
 | [From That Sky～替え玉は硬メンで～](from-that-sky-kaedama-ha-katamende.md) | 確認済み |
 | [ふたり大阪](futari-osaka.md) | 確認済み |
 | [ガツン](gatsun.md) | 確認済み |
 | [GET UP!ラッパー](get-up-rapper.md) | 確認済み |
 | [GOOD BYE 夏男](good-bye-natsuo.md) | 確認済み |
+| […H](h.md) | 確認済み |
 | [初めて唇を重ねた夜](hajimete-kuchibiru-wo-kasaneta-yoru.md) | 確認済み |
 | [花いちもんめ](hana-ichi-monme.md) | 確認済み |
 | [ハピネス](happiness.md) | 確認済み |
@@ -55,6 +64,14 @@
 | [ヘイ・ポーラ](hey-paula.md) | 確認済み |
 | [引越せない気持](hikkosenai-kimochi.md) | 確認済み |
 | [ひとり](hitori.md) | 確認済み |
+| [蜃気楼ロマンス](hkcn-50037-2.md) | 確認済み |
+| [メロディーズ](hkcn-50040-1-1.md) | 確認済み |
+| [甘い誘惑](hkcn-50053-1-10.md) | 確認済み |
+| [純潔～Only～](hkcn-50053-1-2.md) | 確認済み |
+| [愛の船](hkcn-50053-1-4.md) | 確認済み |
+| [ここで キスして](hkcn-50053-1-5.md) | 確認済み |
+| [イチャイチャ♡Summer](hkcn-50053-1-7.md) | 確認済み |
+| [愛情オアシス](hkcn-50053-1-8.md) | 確認済み |
 | [風信子](hyacinth.md) | 確認済み |
 | [I know](i-know.md) | 確認済み |
 | [I LOVE YOUの続き](i-love-yo-no-tsuzuki.md) | 確認済み |
@@ -70,8 +87,10 @@
 | [奇跡の香りダンス。](kiseki-no-kaori-dance.md) | 確認済み |
 | [きずな](kizuna.md) | 確認済み |
 | [恋してごめんね](koishite-gomen-ne.md) | 確認済み |
+| [LOVE LIKE CRAZY](love-like-crazy.md) | 確認済み |
 | [LOVE涙色](love-namidairo.md) | 確認済み |
 | [LOVE TRAIN](love-train.md) | 確認済み |
+| [LU LU LU](lu-lu-lu.md) | 確認済み |
 | [待ち合わせ](machiawase.md) | 確認済み |
 | [真夏の光線](manatsu-no-kosen.md) | 確認済み |
 | [MERRY X'MAS FOR YOU](merry-xmas-for-you.md) | 確認済み |
@@ -89,6 +108,7 @@
 | [根の歌](ne-no-uta.md) | 確認済み |
 | [ね〜え？](nee.md) | 確認済み |
 | [お出かけスカーレット(Jazz Version)](odekake-scarlet-jazz-version.md) | 確認済み |
+| [OH! BE MY FRIEND](oh-be-my-friend.md) | 確認済み |
 | [想いあふれて](omoi-afurete.md) | 確認済み |
 | [only one](only-one.md) | 確認済み |
 | [女 Day by Day](onna-day-by-day.md) | 確認済み |
@@ -130,6 +150,7 @@
 | [ソウルメイト](soulmate.md) | 確認済み |
 | [Subject:さようなら](subject-sayonara.md) | 確認済み |
 | [砂を噛むように…NAMIDA](suna-wo-kamu-yo-ni-namida.md) | 確認済み |
+| [Thanks!](thanks.md) | 確認済み |
 | [The 美学](the-bigaku.md) | 確認済み |
 | [The Difference](the-difference.md) | 確認済み |
 | [THE LAST NIGHT](the-last-night.md) | 確認済み |

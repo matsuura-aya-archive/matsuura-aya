@@ -4,7 +4,7 @@ PLAN §5.8 の「全件」のうち、松浦がメンバーに入っているユ
 
 - 出典: アップフロントワークス公式サイトのリリース一覧（名義にユニットの名前を含むもの。信頼度 A）、MusicBrainz（ユニットの release group。ユニットに MusicBrainz の ID があるときだけ）
 - 取得日: 2026-12-07
-- 件数: 26（登録済み 1）
+- 件数: 24（登録済み 1）
 
 ## DEF.DIVA（`groups/def-diva`）
 
@@ -83,12 +83,10 @@ PLAN §5.8 の「全件」のうち、松浦がメンバーに入っているユ
 
 ## ハロー！プロジェクト（`groups/hello-project`）
 
-件数: 2（登録済み 0）
+件数: 0（登録済み 0）
 
 | 題名 | 種類 | 発売日（公式） | 初出（MusicBrainz） | 初出（Wikidata） | 公式 | MusicBrainz | Wikidata | Wikipedia | 登録 | 注記 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| ブスにならない哲学 | CDシングル | 2011-11-16 |  |  | [EPCE-5821](https://up-front-works.jp/release/870/) |  |  |  |  | MusicBrainz の松浦の作品にない（品番で結べない） |
-| ハロー!プロジェクト☆フェスティバル2011 | DVD | 2012-03-09 |  |  | [UFBW-1159](https://up-front-works.jp/release/2070/) |  |  |  |  | MusicBrainz の松浦の作品にない（品番で結べない） |
 
 ## 後浦なつみ（`groups/nochiura-natsumi`）
 
