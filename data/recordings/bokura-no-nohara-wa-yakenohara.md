@@ -13,7 +13,7 @@ artist_credit:
     - { ref: people/matsuura-aya, as: 松浦亜弥, join: "・" }
     - { as: 加藤紀子 }
 credits:
-  - { role: arranger, as: 米光亮 }
+  - { role: arranger, ref: people/yonemitsu-ryo, as: 米光亮 }
 conflicts:
   - field: duration
     values:

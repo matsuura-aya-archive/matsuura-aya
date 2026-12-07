@@ -12,7 +12,8 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 鈴木俊介/ｽﾄﾘﾝｸﾞｽｱﾚﾝｼﾞ:村山達哉 }
+  - { role: arranger, ref: people/suzuki-shunsuke, as: 鈴木俊介 }
+  - { role: arranger, ref: people/murayama-tatsuya, as: 村山達哉, note: ストリングスアレンジ }
 streaming: { apple_music: "https://music.apple.com/jp/album/the-last-night-instrumental/206239375?i=206239851" }
 sources:
   - { ref: sources/itunes-lookup-80269133, supports: [streaming] }

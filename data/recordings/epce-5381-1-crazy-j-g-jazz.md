@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: groups/def-diva, as: DEF.DIVA }
 credits:
-  - { role: arranger, as: 田中直 }
+  - { role: arranger, ref: people/tanaka-nao, as: 田中直 }
 sources:
   - { ref: sources/up-front-works-epce-5381, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
 updated: 2026-12-07

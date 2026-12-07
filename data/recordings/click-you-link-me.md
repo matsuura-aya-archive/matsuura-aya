@@ -12,7 +12,8 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 高橋諭一/ホーンアレンジ:竹上良成 }
+  - { role: arranger, ref: people/takahashi-yuichi, as: 高橋諭一 }
+  - { role: arranger, ref: people/takegami-yoshinari, as: 竹上良成, note: ホーンアレンジ }
 conflicts:
   - field: duration
     values:

@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 馬飼野康二 }
+  - { role: arranger, ref: people/makaino-koji, as: 馬飼野康二 }
 sources:
   - { ref: sources/up-front-works-epce-5332, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5332, supports: [ duration ] }

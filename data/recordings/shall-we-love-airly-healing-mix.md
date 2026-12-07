@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: groups/gomattou, as: ごまっとう }
 credits:
-  - { role: arranger, as: 山村哲也 }
+  - { role: arranger, ref: people/yamamura-tetsuya, as: 山村哲也 }
 sources:
   - { ref: sources/up-front-works-pkcp-5012, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
 updated: 2026-12-07

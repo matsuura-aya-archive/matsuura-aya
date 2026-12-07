@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 佐久間誠 }
+  - { role: arranger, ref: people/sakuma-makoto, as: 佐久間誠 }
 conflicts:
   - field: duration
     values:

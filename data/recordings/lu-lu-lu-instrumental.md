@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: groups/gam, as: GAM }
 credits:
-  - { role: arranger, as: 大久保薫 }
+  - { role: arranger, ref: people/okubo-kaoru, as: 大久保薫 }
 sources:
   - { ref: sources/up-front-works-hkcn-50046, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
 updated: 2026-12-07

@@ -12,7 +12,8 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 湯浅公一/鈴木俊介 }
+  - { role: arranger, ref: people/yuasa-koichi, as: 湯浅公一 }
+  - { role: arranger, ref: people/suzuki-shunsuke, as: 鈴木俊介 }
 conflicts:
   - field: duration
     values:

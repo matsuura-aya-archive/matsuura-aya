@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 小西康陽 }
+  - { role: arranger, ref: people/konishi-yasuharu, as: 小西康陽 }
 streaming: { apple_music: "https://music.apple.com/jp/album/%E3%81%AD-%E3%81%88-instrumental/206239197?i=206239591" }
 sources:
   - { ref: sources/itunes-lookup-80269133, supports: [streaming] }

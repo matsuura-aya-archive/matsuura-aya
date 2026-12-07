@@ -308,6 +308,29 @@ const CREDIT_ROLE: Record<string, string> = { 作詞: "lyricist", 作曲: "compo
 /** MusicBrainz の関係の種類と、クレジットの役割 */
 const MB_ROLE: Record<string, string[]> = { lyricist: ["lyricist", "writer"], composer: ["composer", "writer"], arranger: ["arranger", "instrument arranger", "vocal arranger"] };
 
+/** 区切りの後ろの「ラベル:名前」のラベルと、その役割。ラベルは note に残す */
+const SUB_ROLE: [RegExp, string][] = [
+  [/(ストリングス|ホーン|ブラス|弦|管)アレンジ/, "arranger"],
+  [/^日本語詞$|^訳詞$/, "lyricist"],
+];
+
+/**
+ * 公式の 1 つのクレジットの値（「斎藤悠弥/ホーンアレンジ:竹上良成」「B.Sidran,L.Sidran/日本語詞:音羽志保」）を、
+ * 名前ごとに分ける。「ラベル:名前」は、ラベルに合う役割にして note にラベルを残す。分からないラベルは other にする。
+ * 「&」は組の名前のことがあるので分けない
+ */
+export function splitCreditValue(role: string, value: string): { role: string; as: string; note?: string }[] {
+  const out: { role: string; as: string; note?: string }[] = [];
+  for (const seg of value.split(/\s*[\/／]\s*/)) {
+    const m = /^([^:：]+)[:：]\s*(.*)$/.exec(seg);
+    const label = m ? m[1]!.normalize("NFKC").trim() : null;
+    const names = (m ? m[2]! : seg).split(/\s*[,、]\s*/).map((n) => n.trim()).filter(Boolean);
+    const sub = label ? (SUB_ROLE.find(([re]) => re.test(label))?.[1] ?? "other") : role;
+    for (const as of names) out.push(label ? { role: sub, as, note: label } : { role, as });
+  }
+  return out;
+}
+
 /** 人物のローマ字。名前がラテン文字ならそのまま（外国の人物など）、そうでなければ並び名（Family, Given）を日本語の順にする */
 export function romajiOfArtist(name: string, sortName: string): string {
   return latinOf(name) ?? romajiFromSortName(sortName);
@@ -387,10 +410,18 @@ export function planRelease(input: ImportInput): ImportPlan {
   const credits = (track: UfwTrack, mbTrack: MbTrack | null, roles: string[]) => {
     const out: Record<string, unknown>[] = [];
     for (const c of track.credits) {
-      const role = CREDIT_ROLE[c.label];
-      if (!role || !roles.includes(role)) continue;
+      const baseRole = CREDIT_ROLE[c.label];
+      if (!baseRole || !roles.includes(baseRole)) continue;
+      for (const part of splitCreditValue(baseRole, c.value)) out.push(creditOf(part, mbTrack));
+    }
+    return out;
+  };
+  const creditOf = (part: { role: string; as: string; note?: string }, mbTrack: MbTrack | null): Record<string, unknown> => {
+    {
+      const role = part.role;
+      const c = { value: part.as };
       const mbArtist =
-        mbTrack?.artists.find((a) => MB_ROLE[role]!.includes(a.role) && a.type !== "Group" && normTitle(a.name) === normTitle(c.value)) ?? null;
+        mbTrack?.artists.find((a) => (MB_ROLE[role] ?? []).includes(a.role) && a.type !== "Group" && normTitle(a.name) === normTitle(c.value)) ?? null;
       let ref = existing.findByMb("people", mbArtist?.mbid) ?? existing.findByName("people", c.value);
       if (!ref && mbArtist) {
         const romaji = romajiOfArtist(mbArtist.name, mbArtist.sortName);
@@ -407,9 +438,8 @@ export function planRelease(input: ImportInput): ImportPlan {
           ref = id;
         } else if (id) plan.warnings.push(`人物の ID が別の人物と重なる: ${id}（${c.value}）`);
       }
-      out.push(ref ? { role, ref, as: c.value } : { role, as: c.value });
+      return { role, ...(ref ? { ref } : {}), as: c.value, ...(part.note ? { note: part.note } : {}) };
     }
-    return out;
   };
 
   // 作品

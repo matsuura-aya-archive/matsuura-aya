@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: Remix:平田祥一郎 }
+  - { role: other, ref: people/hirata-shoichiro, as: 平田祥一郎, note: Remix }
 conflicts:
   - field: duration
     values:

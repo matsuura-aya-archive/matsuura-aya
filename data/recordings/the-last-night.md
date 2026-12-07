@@ -12,7 +12,8 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 鈴木俊介/ｽﾄﾘﾝｸﾞｽｱﾚﾝｼﾞ:村山達哉 }
+  - { role: arranger, ref: people/suzuki-shunsuke, as: 鈴木俊介 }
+  - { role: arranger, ref: people/murayama-tatsuya, as: 村山達哉, note: ストリングスアレンジ }
 conflicts:
   - field: duration
     values:

@@ -12,7 +12,8 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: cosma/ﾌﾞﾗｽｱﾚﾝｼﾞ:竹上良成 }
+  - { role: arranger, as: cosma }
+  - { role: arranger, ref: people/takegami-yoshinari, as: 竹上良成, note: ブラスアレンジ }
 conflicts:
   - field: duration
     values:

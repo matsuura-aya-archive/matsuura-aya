@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: groups/hello-project, as: ハロー！プロジェクト }
 credits:
-  - { role: arranger, as: 守尾崇 }
+  - { role: arranger, ref: people/morio-takashi, as: 守尾崇 }
 sources:
   - { ref: sources/up-front-works-epce-5221, supports: [ name, work, version, duration, artist_credit, credits ] }
 updated: 2026-12-07

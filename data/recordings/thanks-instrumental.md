@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: groups/gam, as: GAM }
 credits:
-  - { role: arranger, as: 西田昌史 }
+  - { role: arranger, ref: people/nishida-masafumi, as: 西田昌史 }
 sources:
   - { ref: sources/up-front-works-hkcn-50037, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
 updated: 2026-12-07

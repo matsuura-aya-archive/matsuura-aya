@@ -12,7 +12,8 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 鈴木Daichi秀行/小西貴雄 }
+  - { role: arranger, ref: people/suzuki-hideyuki-daichi, as: 鈴木Daichi秀行 }
+  - { role: arranger, ref: people/konishi-takao, as: 小西貴雄 }
 streaming: { apple_music: "https://music.apple.com/jp/album/%E3%81%99-%E3%81%A3%E3%81%A8-%E5%A5%BD%E3%81%8D%E3%81%A6-%E3%81%84%E3%81%84%E3%81%A6-%E3%81%99%E3%81%8B-instrumental/1704758227?i=1704758230" }
 sources:
   - { ref: sources/itunes-lookup-80269133, supports: [streaming] }

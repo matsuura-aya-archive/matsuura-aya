@@ -12,7 +12,8 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 鈴木Daichi秀行/ストリングスアレンジ:弦一徹 }
+  - { role: arranger, ref: people/suzuki-hideyuki-daichi, as: 鈴木Daichi秀行 }
+  - { role: arranger, ref: people/gen-ittetsu, as: 弦一徹, note: ストリングスアレンジ }
 conflicts:
   - field: duration
     values:

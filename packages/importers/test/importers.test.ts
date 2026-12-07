@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   attachRegistered,
+  splitCreditValue,
   attachWikipedia,
   decodeHtml,
   groupPages,
@@ -287,5 +288,24 @@ describe("Wayback の保存ページ", () => {
     expect(decodeHtml(sjis)).toBe("松浦");
     expect(decodeHtml(new TextEncoder().encode('<meta charset="utf-8">松浦'))).toBe('<meta charset="utf-8">松浦');
     expect(snapshotUrl("20040810232336", "http://tsunku.net/a.htm", true)).toBe("https://web.archive.org/web/20040810232336id_/http://tsunku.net/a.htm");
+  });
+});
+
+describe("クレジットの値を名前ごとに分ける", () => {
+  it("「ラベル:名前」を役割と note にし、区切りで名前を分ける", () => {
+    expect(splitCreditValue("arranger", "斎藤悠弥/ホーンアレンジ:竹上良成")).toEqual([
+      { role: "arranger", as: "斎藤悠弥" },
+      { role: "arranger", as: "竹上良成", note: "ホーンアレンジ" },
+    ]);
+    expect(splitCreditValue("arranger", "鈴木俊介/ｽﾄﾘﾝｸﾞｽｱﾚﾝｼﾞ:村山達哉")[1]).toEqual({ role: "arranger", as: "村山達哉", note: "ストリングスアレンジ" });
+    expect(splitCreditValue("lyricist", "B.Sidran,L.Sidran/日本語詞:音羽志保")).toEqual([
+      { role: "lyricist", as: "B.Sidran" },
+      { role: "lyricist", as: "L.Sidran" },
+      { role: "lyricist", as: "音羽志保", note: "日本語詞" },
+    ]);
+    expect(splitCreditValue("arranger", "Remix:平田祥一郎")).toEqual([{ role: "other", as: "平田祥一郎", note: "Remix" }]);
+    expect(splitCreditValue("arranger", "Leo.Sidran/ホーンアレンジ:")).toEqual([{ role: "arranger", as: "Leo.Sidran" }]);
+    expect(splitCreditValue("arranger", "たいせー&小西貴雄")).toEqual([{ role: "arranger", as: "たいせー&小西貴雄" }]);
+    expect(splitCreditValue("composer", "つんく")).toEqual([{ role: "composer", as: "つんく" }]);
   });
 });

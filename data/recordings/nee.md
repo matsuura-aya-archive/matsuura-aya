@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 小西康陽 }
+  - { role: arranger, ref: people/konishi-yasuharu, as: 小西康陽 }
 conflicts:
   - field: duration
     values:

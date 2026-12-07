@@ -12,7 +12,8 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 鈴木Daichi秀行/名越由貴夫 }
+  - { role: arranger, ref: people/suzuki-hideyuki-daichi, as: 鈴木Daichi秀行 }
+  - { role: arranger, ref: people/nagoshi-yukio, as: 名越由貴夫 }
 conflicts:
   - field: duration
     values:

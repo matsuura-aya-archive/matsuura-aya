@@ -12,7 +12,8 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: たいせー&小西貴雄/ｽﾄﾘﾝｸﾞｽｱﾚﾝｼﾞ:服部隆之 }
+  - { role: arranger, as: "たいせー&小西貴雄" }
+  - { role: arranger, ref: people/hattori-takayuki, as: 服部隆之, note: ストリングスアレンジ }
 conflicts:
   - field: duration
     values:

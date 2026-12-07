@@ -12,7 +12,8 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: たいせー&小西貴雄/ｽﾄﾘﾝｸﾞｽｱﾚﾝｼﾞ:服部隆之 }
+  - { role: arranger, as: "たいせー&小西貴雄" }
+  - { role: arranger, ref: people/hattori-takayuki, as: 服部隆之, note: ストリングスアレンジ }
 streaming: { apple_music: "https://music.apple.com/jp/album/%E7%A0%82%E3%82%92%E5%99%9B%E3%82%80%E3%82%88%E3%81%86%E3%81%AB-namida-instrumental/193178767?i=193178941" }
 sources:
   - { ref: sources/itunes-lookup-80269133, supports: [streaming] }

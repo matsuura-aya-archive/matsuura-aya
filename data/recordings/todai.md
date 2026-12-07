@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 小林建樹 }
+  - { role: arranger, ref: people/kobayashi-tateki, as: 小林建樹 }
 conflicts:
   - field: duration
     values:

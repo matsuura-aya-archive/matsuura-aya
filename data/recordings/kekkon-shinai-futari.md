@@ -12,7 +12,8 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 荒木啓六/ﾌﾞﾗｽｱﾚﾝｼﾞ:竹上良成 }
+  - { role: arranger, ref: people/araki-keiroku, as: 荒木啓六 }
+  - { role: arranger, ref: people/takegami-yoshinari, as: 竹上良成, note: ブラスアレンジ }
 conflicts:
   - field: duration
     values:

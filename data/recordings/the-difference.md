@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: "Leo.Sidran/ホーンアレンジ:" }
+  - { role: arranger, as: Leo.Sidran }
 conflicts:
   - field: duration
     values:
