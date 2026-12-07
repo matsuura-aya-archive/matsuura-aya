@@ -70,3 +70,56 @@ export function extensionFor(contentType: string | null): string {
   if (t.includes("xml")) return "xml";
   return "txt";
 }
+
+/** 1 回の CDX の前方一致で調べる単位（ホストと最初のパスの段）。例: up-front-works.jp/release/ */
+export function cdxPrefix(url: string): string {
+  const u = new URL(url);
+  const first = u.pathname.split("/")[1] ?? "";
+  return `${u.host.replace(/^www\./, "")}/${first ? `${first}/` : ""}`;
+}
+
+/** 出典をまとめて調べる単位に分ける */
+export function groupByCdxPrefix(sources: ArchiveSource[]): Map<string, ArchiveSource[]> {
+  const out = new Map<string, ArchiveSource[]>();
+  for (const s of sources) {
+    if (!s.url) continue;
+    const p = cdxPrefix(s.url);
+    out.set(p, [...(out.get(p) ?? []), s]);
+  }
+  return out;
+}
+
+/** 取得日の前後 days 日の範囲（CDX の from と to、YYYYMMDD） */
+export function cdxWindow(sources: ArchiveSource[], today: string, days = 30): { from: string; to: string } {
+  const dates = sources.map((s) => s.accessed ?? today).sort();
+  const shift = (d: string, n: number) => new Date(Date.parse(`${d}T00:00:00Z`) + n * 86400_000).toISOString().slice(0, 10).replaceAll("-", "");
+  return { from: shift(dates[0]!, -days), to: shift(dates.at(-1)!, days) };
+}
+
+/**
+ * CDX の行（状態 200 の保存）から、出典ごとに取得日にいちばん近い保存を選ぶ。
+ * URL は normalize（http と https、www の有無などをまとめる形）で比べる。取得日の前後 days 日に入らないものは使わない
+ */
+export function pickExisting(
+  sources: ArchiveSource[],
+  rows: { timestamp: string; original: string }[],
+  normalize: (url: string) => string,
+  days = 30,
+): Map<string, string> {
+  const byKey = new Map<string, { timestamp: string; original: string }[]>();
+  for (const r of rows) {
+    const k = normalize(r.original);
+    byKey.set(k, [...(byKey.get(k) ?? []), r]);
+  }
+  const out = new Map<string, string>();
+  for (const s of sources) {
+    if (!s.url) continue;
+    const near = (byKey.get(normalize(s.url)) ?? []).filter((r) => nearAccessed(r.timestamp, s.accessed, days));
+    if (near.length === 0) continue;
+    const at = s.accessed ? Date.parse(`${s.accessed}T00:00:00Z`) : Date.now();
+    const dist = (ts: string) => Math.abs(Date.UTC(+ts.slice(0, 4), +ts.slice(4, 6) - 1, +ts.slice(6, 8), +ts.slice(8, 10), +ts.slice(10, 12)) - at);
+    const best = near.reduce((a, b) => (dist(b.timestamp) < dist(a.timestamp) ? b : a));
+    out.set(s.id, `https://web.archive.org/web/${best.timestamp}/${best.original}`);
+  }
+  return out;
+}

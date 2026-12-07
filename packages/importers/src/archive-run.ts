@@ -1,11 +1,13 @@
 // archive-sources の実行（取得と書き込み）。判断の部分は archive.ts
-import { appendFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { appendFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parse } from "yaml";
-import { extensionFor, hasPrivateCopy, nearAccessed, planArchive, setField, snapshotTimestamp, type ArchiveSource } from "./archive.ts";
+import { cdxWindow, extensionFor, groupByCdxPrefix, hasPrivateCopy, pickExisting, planArchive, setField, type ArchiveSource } from "./archive.ts";
+import { httpSpn2Client, readSpn2Key, runSaves, type SaveTask } from "./spn2.ts";
+import { normalizeUrl, parseCdx, WAYBACK_INTERVAL_MS, type CdxRow } from "./wayback.ts";
 import { PRIVATE_ROOT, userAgent } from "./http.ts";
 
-const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+const sleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 
 function readSources(root: string): ArchiveSource[] {
   const dir = join(root, "data", "sources");
@@ -39,31 +41,107 @@ async function wbFetch(url: string, init: RequestInit = {}): Promise<Response | 
   return null;
 }
 
-async function findOrSaveSnapshot(s: ArchiveSource): Promise<{ url: string | null; how: string }> {
-  const ts = (s.accessed ?? "").replaceAll("-", "");
-  const avail = await wbFetch(`https://archive.org/wayback/available?url=${encodeURIComponent(s.url!)}${ts ? `&timestamp=${ts}` : ""}`);
-  if (avail?.ok) {
-    const closest = ((await avail.json()) as { archived_snapshots?: { closest?: { available?: boolean; url?: string; timestamp?: string } } }).archived_snapshots?.closest;
-    if (closest?.available && closest.url && closest.timestamp && nearAccessed(closest.timestamp, s.accessed)) {
-      return { url: closest.url.replace(/^http:/, "https:"), how: "existing" };
-    }
+/**
+ * CDX で、取得日の前後の保存（状態 200）を取る。`url` は「up-front-works.jp/release/*」のような前方一致か、1 件の URL。
+ * 取れなければ null
+ */
+async function cdxRows(url: string, window: { from: string; to: string }, timeoutMs: number): Promise<CdxRow[] | null> {
+  const q = new URLSearchParams({ url, output: "json", fl: "timestamp,original", from: window.from, to: window.to, limit: String(CDX_LIMIT) });
+  q.append("filter", "statuscode:200");
+  try {
+    const res = await fetch(`https://web.archive.org/cdx/search/cdx?${q}`, { headers: { "User-Agent": userAgent() }, signal: AbortSignal.timeout(timeoutMs) });
+    if (!res.ok) return null;
+    const text = await res.text();
+    return parseCdx(text.trim() ? JSON.parse(text) : []);
+  } catch {
+    return null;
   }
-  const saved = await wbFetch(`https://web.archive.org/save/${s.url}`);
-  if (saved && saved.ok && snapshotTimestamp(saved.url)) return { url: saved.url.replace(/^http:/, "https:"), how: "saved" };
-  return { url: null, how: saved ? `save-failed:${saved.status}` : "save-failed:unreachable" };
 }
 
-export async function archiveSources(root: string, limit: number, write: boolean, today: string): Promise<number> {
+/**
+ * 出典のまとまりの既存の保存を探す。5 件以上なら前方一致で 1 回に調べ、応答がなければ（大きいサイトでは 504 になる）
+ * 1 件ずつ調べる。1 件ずつでも 2 回続けて応答がなければ、そのまとまりはあきらめる。`until` を過ぎたら調べない。
+ * 調べなかった分は SPN2 の if_not_archived_within に任せる（取得日の前後の保存があれば、保存し直さずに返る）
+ */
+export async function findExisting(prefix: string, group: ArchiveSource[], today: string, until = Infinity): Promise<{ found: Map<string, string>; queries: number; skipped: number }> {
+  const found = new Map<string, string>();
+  let queries = 0;
+  if (group.length >= 5 && Date.now() < until) {
+    queries++;
+    const rows = await cdxRows(`${prefix}*`, cdxWindow(group, today), 60_000);
+    // 上限まで返ったら一部しか見えていないので、1 件ずつに切り替える
+    if (rows && rows.length < CDX_LIMIT) return { found: pickExisting(group, rows, normalizeUrl), queries, skipped: 0 };
+    await sleep(WAYBACK_INTERVAL_MS);
+  }
+  let misses = 0;
+  let done = 0;
+  for (const s of group) {
+    if (misses >= 2 || Date.now() >= until) break;
+    queries++;
+    const rows = await cdxRows(s.url!, cdxWindow([s], today), 30_000);
+    done++;
+    if (rows) {
+      misses = 0;
+      for (const [id, url] of pickExisting([s], rows, normalizeUrl)) found.set(id, url);
+    } else misses++;
+    await sleep(WAYBACK_INTERVAL_MS);
+  }
+  return { found, queries, skipped: group.length - done };
+}
+
+const CDX_LIMIT = 20_000;
+
+/** 同時に archive-sources を走らせない（同じ出典に二重に頼まない） */
+function takeLock(file: string): (() => void) | null {
+  try {
+    writeFileSync(file, String(process.pid), { flag: "wx" });
+  } catch {
+    const pid = Number(readFileSync(file, "utf8"));
+    let alive = false;
+    try {
+      process.kill(pid, 0);
+      alive = true;
+    } catch {
+      alive = false;
+    }
+    if (alive) return null;
+    writeFileSync(file, String(process.pid));
+  }
+  return () => rmSync(file, { force: true });
+}
+
+export interface ArchiveOptions {
+  limit: number;
+  write: boolean;
+  today: string;
+  /** Wayback への依頼を出す時間の上限（分）。過ぎたら新しい依頼を出さず、待っているものだけを待つ */
+  maxMinutes: number;
+}
+
+export async function archiveSources(root: string, { limit, write, today, maxMinutes }: ArchiveOptions): Promise<number> {
   if (!existsSync(join(PRIVATE_ROOT, "sources"))) {
     console.error(`非公開領域がない: ${PRIVATE_ROOT}/sources`);
     return 1;
   }
+  mkdirSync(join(PRIVATE_ROOT, "queue"), { recursive: true });
+  const unlock = takeLock(join(PRIVATE_ROOT, "queue", "archive.lock"));
+  if (!unlock) {
+    console.error("別の archive-sources が動いている（queue/archive.lock）");
+    return 1;
+  }
+  try {
+    return await run(root, { limit, write, today, maxMinutes });
+  } finally {
+    unlock();
+  }
+}
+
+async function run(root: string, { limit, write, today, maxMinutes }: ArchiveOptions): Promise<number> {
   const sources = readSources(root);
   const plan = planArchive(sources, (id) => hasPrivateCopy(PRIVATE_ROOT, id));
   const log = join(PRIVATE_ROOT, "queue", "archive-log.jsonl");
-  mkdirSync(join(PRIVATE_ROOT, "queue"), { recursive: true });
   const record = (entry: Record<string, unknown>) => appendFileSync(log, `${JSON.stringify({ date: today, ...entry })}\n`);
-  const summary = { waiting_copy: plan.copy.length, waiting_wayback: plan.wayback.length, copied: 0, wayback_found: 0, wayback_saved: 0, failed: 0, changed_files: [] as string[] };
+  const summary = { waiting_copy: plan.copy.length, waiting_wayback: plan.wayback.length, copied: 0, wayback_found: 0, wayback_saved: 0, wayback_left: 0, failed: 0, daily_limit: false, changed_files: [] as string[] };
   const touch = (s: ArchiveSource, key: "wayback" | "private_copy", value: string) => {
     if (!write) return;
     const text = readFileSync(s.file, "utf8");
@@ -101,17 +179,56 @@ export async function archiveSources(root: string, limit: number, write: boolean
     await sleep(1_000);
   }
 
-  // Wayback（取得日の前後の保存があれば使い、なければ保存を頼む）
-  for (const s of plan.wayback.slice(0, limit)) {
-    const { url, how } = await findOrSaveSnapshot(s);
-    record({ id: s.id, step: "wayback", result: how, snapshot: url });
-    if (url) {
-      if (how === "existing") summary.wayback_found++;
-      else summary.wayback_saved++;
-      touch(s, "wayback", url);
-    } else summary.failed++;
-    await sleep(10_000);
+  // Wayback: まず CDX で取得日の前後の保存をまとめて探し、なければ SPN2 に頼む（依頼と確認を分け、完了を待たずに次を頼む）
+  const targets = plan.wayback.slice(0, limit);
+  const progress = (line: string) => console.error(`[archive] ${line}`);
+  const toSave: SaveTask[] = [];
+  // CDX が混んでいる日に、ここで時間を使い切らない（調べ残しは SPN2 の側で既存の保存が返る）
+  const cdxUntil = Date.now() + Math.min(15, maxMinutes / 4) * 60_000;
+  for (const [prefix, group] of groupByCdxPrefix(targets)) {
+    const { found, queries, skipped } = await findExisting(prefix, group, today, cdxUntil);
+    progress(`CDX ${prefix}: ${group.length} 件中 ${found.size} 件に保存がある（問い合わせ ${queries} 回${skipped ? `、調べなかった ${skipped} 件` : ""}）`);
+    for (const s of group) {
+      const url = found.get(s.id);
+      if (url) {
+        summary.wayback_found++;
+        record({ id: s.id, step: "wayback", result: "existing", snapshot: url });
+        touch(s, "wayback", url);
+      } else toSave.push({ id: s.id, url: s.url!, accessed: s.accessed });
+    }
   }
+
+  const key = readSpn2Key();
+  const client = httpSpn2Client(key, userAgent());
+  const capacity = (await client.capacity()) ?? (key ? 3 : 1);
+  progress(`SPN2 に ${toSave.length} 件を頼む（${key ? "認証あり" : "認証なし"}、同時 ${capacity} 件）`);
+  const byId = new Map(targets.map((s) => [s.id, s]));
+  const { unsent, dailyLimit } = await runSaves(client, toSave, {
+    concurrency: capacity,
+    jobTimeoutMs: 10 * 60_000,
+    deadline: Date.now() + maxMinutes * 60_000,
+    retries: 2,
+    pollMs: 10_000,
+    now: Date.now,
+    sleep,
+    log: progress,
+    onResult: (r) => {
+      const s = byId.get(r.task.id)!;
+      if ("snapshot" in r) {
+        // 新しく保存したものと、if_not_archived_within で既存の保存が返ったものは区別できない
+        summary.wayback_saved++;
+        record({ id: s.id, step: "wayback", result: "saved", snapshot: r.snapshot, job_id: r.jobId });
+        touch(s, "wayback", r.snapshot);
+        progress(`保存 ${s.id} ${r.snapshot}`);
+      } else {
+        summary.failed++;
+        record({ id: s.id, step: "wayback", result: `save-failed:${r.error}`, snapshot: null });
+        progress(`失敗 ${s.id}: ${r.error}`);
+      }
+    },
+  });
+  summary.wayback_left = unsent.length;
+  summary.daily_limit = dailyLimit;
   summary.changed_files = summary.changed_files.map((f) => f.slice(root.length + 1));
   console.log(JSON.stringify(summary));
   return 0;

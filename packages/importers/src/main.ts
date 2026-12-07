@@ -48,9 +48,12 @@ const USAGE = `使い方: pnpm aya-import <コマンド> [--refresh]
                    公式の個別のページ（https://up-front-works.jp/release/<番号>/）から、作品・盤・音源・楽曲・出典を
                    data/ に作る。既にある実体は上書きせず参照する。書いた後に aya validate と同じ検査をする
 
-  archive-sources [--limit 件数] [--write]
+  archive-sources [--limit 件数] [--write] [--max-minutes 分]
                    出典の非公開の写しと Wayback の保存を作る（PLAN §6.2）。--write で data/sources/ の
-                   wayback と private_copy を書き換える。結果の要約を JSON で出す
+                   wayback と private_copy を、1 件の結果が出るたびに書き換える（止めても次の実行で続きから）。
+                   Wayback は CDX で取得日の前後の保存をまとめて探し、なければ SPN2 に頼む（依頼は完了を待たずに出す）。
+                   --max-minutes（既定 60）を過ぎたら新しい依頼を出さない。結果の要約を JSON で出す。
+                   SPN2 のキーは ~/.config/matsuura-aya/archive-org-s3（1 行で <access>:<secret>、mode 600）。なければ認証なし
 
   wayback-list <名前> <前方一致> [--match 正規表現]
                    Wayback の保存ページを CDX で一覧にし、出典で処理済みかを付けて docs/universe/wayback/<名前>.md に書く
@@ -290,7 +293,7 @@ async function waybackFetch(prefix: string | undefined, match: string | undefine
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
-  options: { refresh: { type: "boolean" }, json: { type: "boolean" }, "dry-run": { type: "boolean" }, only: { type: "string" }, help: { type: "boolean" }, limit: { type: "string", default: "10" }, write: { type: "boolean" }, match: { type: "string" }, grep: { type: "string" }, versions: { type: "boolean" } },
+  options: { refresh: { type: "boolean" }, json: { type: "boolean" }, "dry-run": { type: "boolean" }, only: { type: "string" }, help: { type: "boolean" }, limit: { type: "string", default: "10" }, write: { type: "boolean" }, match: { type: "string" }, grep: { type: "string" }, versions: { type: "boolean" }, "max-minutes": { type: "string" } },
 });
 const [cmd] = positionals;
 if (values.help || !cmd) {
@@ -315,7 +318,7 @@ switch (cmd) {
     process.exitCode = await upfrontDetails(values.refresh ?? false, values.json ?? false);
     break;
   case "archive-sources":
-    process.exitCode = await archiveSources(root, Number(values.limit), values.write ?? false, today());
+    process.exitCode = await archiveSources(root, { limit: Number(values.limit), write: values.write ?? false, today: today(), maxMinutes: Number(values["max-minutes"] ?? 60) });
     break;
   case "wayback-list":
     process.exitCode = await waybackList(positionals[1], positionals[2], values.match, values.refresh ?? false);
