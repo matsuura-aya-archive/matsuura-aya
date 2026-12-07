@@ -32,6 +32,7 @@ Web ページ、X の投稿、Issue、PR のコメントなど、外から読み
 - 各サイトの利用規約と robots.txt に従い、取得は最小限にする
 - MusicBrainz API は 1 秒に 1 回まで。連絡先を含む User-Agent を付け、混雑の応答には時間を置いて再試行する。連絡先には窓口のメールアドレスを使い、個人のアドレスは使わない
 - Discogs は API だけを使い、個人用トークンで 1 分に 60 回まで照会する。サイトは自動で取得しない（DECISIONS の D-046）
+- Wayback Machine の保存ページは、CDX API で一覧にしてから 1 件ずつ取る（`pnpm aya-import wayback-list`・`wayback-fetch`）。CDX も保存ページも 3 秒に 1 回までにし、混雑の応答には時間を置いて再試行する。取った本文は非公開領域のキャッシュに置く。一覧（`docs/universe/wayback/`）には URL と保存の日付だけを書く
 
 ## 5. 保存
 

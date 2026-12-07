@@ -7,3 +7,4 @@ export * from "./upfront.ts";
 export * from "./wikipedia.ts";
 export * from "./release-import.ts";
 export * from "./write.ts";
+export * from "./wayback.ts";

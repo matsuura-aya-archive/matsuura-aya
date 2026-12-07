@@ -2,6 +2,12 @@ import { describe, expect, it } from "vitest";
 import {
   attachRegistered,
   attachWikipedia,
+  decodeHtml,
+  groupPages,
+  normalizeUrl,
+  parseCdx,
+  snapshotUrl,
+  sourcePageKeys,
   fromMusicBrainz,
   parseWorksList,
   similarity,
@@ -211,5 +217,44 @@ describe("公式の個別のページ", () => {
 
   it("作りの違うページは読めないと知らせる", () => {
     expect(() => parseDetailPage("<html></html>", "x")).toThrow();
+  });
+});
+
+describe("Wayback の保存ページ", () => {
+  it("同じページの書き方の違いをまとめ、HTML だけを残す", () => {
+    const rows = parseCdx([
+      ["timestamp", "original", "mimetype", "digest"],
+      ["20040810232336", "http://www.tsunku.net:80/matsuura_aya.htm", "text/html", "A"],
+      ["20041001000000", "http://www.tsunku.net/matsuura_aya.htm", "text/html", "A"],
+      ["20050101000000", "https://tsunku.net/matsuura_aya.htm", "text/html", "B"],
+      ["20050101000000", "http://www.tsunku.net/img/a.jpg", "image/jpeg", "C"],
+      ["20100704082055", "http://www.tsunku.net/pw_Music.php?@PS@=none&@Artist_ID@=10", "text/html", "D"],
+      ["20250911154642", "https://www.tsunku.net/producework.php?inc=04&%40DB_ID%40=1", "text/html", "E"],
+    ]);
+    const pages = groupPages(rows);
+    expect(pages.map((p) => [p.key, p.first, p.last, p.captures])).toEqual([
+      ["tsunku.net/matsuura_aya.htm", "20040810232336", "20050101000000", 3],
+      ["tsunku.net/producework.php?inc=04&@DB_ID@=1", "20250911154642", "20250911154642", 1],
+      ["tsunku.net/pw_Music.php?@PS@=none&@Artist_ID@=10", "20100704082055", "20100704082055", 1],
+    ]);
+    expect(pages[0]!.original).toBe("https://tsunku.net/matsuura_aya.htm");
+    expect(pages[0]!.versions.map((v) => v.timestamp)).toEqual(["20040810232336", "20050101000000"]);
+    expect(groupPages(rows, /matsuura/).length).toBe(1);
+    expect(normalizeUrl("http://www.tsunku.net:80/pw_Music.php?")).toBe("tsunku.net/pw_Music.php");
+  });
+
+  it("出典の url と wayback から、指しているページを取り出す", () => {
+    expect(sourcePageKeys("https://www.helloproject.com/aya/", "https://web.archive.org/web/20040810232336/http://www.tsunku.net:80/matsuura_aya.htm")).toEqual([
+      "helloproject.com/aya/",
+      "tsunku.net/matsuura_aya.htm",
+    ]);
+    expect(sourcePageKeys(null, "https://web.archive.org/web/20040810232336id_/http://tsunku.net/a.htm")).toEqual(["tsunku.net/a.htm"]);
+  });
+
+  it("文字コードを meta か中身で判定する", () => {
+    const sjis = new Uint8Array([0x8f, 0xbc, 0x89, 0x59]); // 「松浦」の Shift_JIS
+    expect(decodeHtml(sjis)).toBe("松浦");
+    expect(decodeHtml(new TextEncoder().encode('<meta charset="utf-8">松浦'))).toBe('<meta charset="utf-8">松浦');
+    expect(snapshotUrl("20040810232336", "http://tsunku.net/a.htm", true)).toBe("https://web.archive.org/web/20040810232336id_/http://tsunku.net/a.htm");
   });
 });

@@ -52,8 +52,15 @@ export async function fetchJson<T = unknown>(url: string, options: FetchOptions 
   return JSON.parse(await fetchText(url, { ...options, headers: { Accept: "application/json", ...options.headers } })) as T;
 }
 
-/** 本文を文字列で取る。キャッシュと再試行は fetchJson と同じ */
+/** 本文を文字列（UTF-8）で取る。キャッシュと再試行は fetchJson と同じ */
 export async function fetchText(url: string, options: FetchOptions = {}): Promise<string> {
+  return fetchBytes(url, options, (bytes) => new TextDecoder().decode(bytes));
+}
+
+/**
+ * 本文を `decode` で文字列にして取る（Shift_JIS のページなど）。キャッシュには文字列にした後の UTF-8 を置く
+ */
+export async function fetchBytes(url: string, options: FetchOptions, decode: (bytes: Uint8Array) => string): Promise<string> {
   const key = createHash("sha256").update(url).digest("hex").slice(0, 32);
   const file = join(cacheDir(), `${key}.txt`);
   if (!options.refresh && existsSync(file)) return readFileSync(file, "utf8");
@@ -67,13 +74,13 @@ export async function fetchText(url: string, options: FetchOptions = {}): Promis
     lastRequest.set(host, Date.now());
     const res = await fetch(url, { headers: { "User-Agent": userAgent(), ...options.headers } });
     if (res.ok) {
-      const text = await res.text();
+      const text = decode(new Uint8Array(await res.arrayBuffer()));
       mkdirSync(cacheDir(), { recursive: true });
       writeFileSync(file, text);
       return text;
     }
-    // 混雑（503）と速度超過（429）は待って取り直す
-    if ((res.status === 503 || res.status === 429) && attempt < retries) {
+    // 混雑（502・503・504）と速度超過（429）は待って取り直す
+    if ([429, 502, 503, 504].includes(res.status) && attempt < retries) {
       await sleep(interval * 2 ** (attempt + 1));
       continue;
     }

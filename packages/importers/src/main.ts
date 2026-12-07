@@ -12,6 +12,7 @@ import { upfrontDetail, upfrontReleases } from "./upfront.ts";
 import { attachRegistered, attachWikipedia, mergeUniverse, renderUniverse, type Registered } from "./universe.ts";
 import { MATSUURA_QID, performerWorks } from "./wikidata.ts";
 import { fetchWikitext, parseWorksList, wpUrl } from "./wikipedia.ts";
+import { cdxList, fetchSnapshot, groupPages, renderWaybackList, snapshotUrl, sourcePageKeys } from "./wayback.ts";
 
 const WP_PAGE = "松浦亜弥";
 /** 記事「松浦亜弥」の作品の節。節の名前が変わったら直す */
@@ -47,6 +48,13 @@ const USAGE = `使い方: pnpm aya-import <コマンド> [--refresh]
   archive-sources [--limit 件数] [--write]
                    出典の非公開の写しと Wayback の保存を作る（PLAN §6.2）。--write で data/sources/ の
                    wayback と private_copy を書き換える。結果の要約を JSON で出す
+
+  wayback-list <名前> <前方一致> [--match 正規表現]
+                   Wayback の保存ページを CDX で一覧にし、出典で処理済みかを付けて docs/universe/wayback/<名前>.md に書く
+                   （例: wayback-list tsunku tsunku.net/ --match 'matsuura|Artist_ID'）
+
+  wayback-fetch <前方一致> [--match 正規表現] [--grep 正規表現] [--limit 件数] [--versions] [--json]
+                   当たるページのいちばん新しい保存（--versions では中身の違う版をすべて）を取り（非公開領域のキャッシュに置く）、題名と、--grep に当たる箇所を出す
 
   --refresh        キャッシュ（非公開領域の cache/importers、AYA_IMPORT_CACHE）を使わずに取り直す`;
 
@@ -194,9 +202,61 @@ async function importAll(refresh: boolean, dryRun: boolean, filter: string | und
   return 0;
 }
 
+async function waybackList(name: string | undefined, prefix: string | undefined, match: string | undefined, refresh: boolean): Promise<number> {
+  if (!name || !/^[a-z0-9-]+$/.test(name) || !prefix) {
+    console.error("使い方: wayback-list <名前（英小文字・数字・-）> <前方一致> [--match 正規表現]");
+    return 2;
+  }
+  const pages = groupPages(await cdxList(prefix, { refresh }), match ? new RegExp(match, "i") : undefined);
+  const used = new Map<string, string[]>();
+  for (const e of loadDataset(root).entities) {
+    if (e.data.type !== "source") continue;
+    for (const k of sourcePageKeys(e.data.url as string | null, e.data.wayback as string | null)) used.set(k, [...(used.get(k) ?? []), String(e.data.id)]);
+  }
+  const dir = join(root, "docs", "universe", "wayback");
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, `${name}.md`), renderWaybackList(name, prefix, match, pages, used, today()));
+  console.log(`docs/universe/wayback/${name}.md: ${pages.length} ページ（処理済み ${pages.filter((p) => used.has(p.key)).length}）`);
+  return 0;
+}
+
+const plain = (html: string) =>
+  html
+    .replace(/<(script|style)[\s\S]*?<\/\1>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+
+async function waybackFetch(prefix: string | undefined, match: string | undefined, grep: string | undefined, limit: number, json: boolean, versions: boolean, refresh: boolean): Promise<number> {
+  if (!prefix) {
+    console.error("使い方: wayback-fetch <前方一致> [--match 正規表現] [--grep 正規表現] [--limit 件数] [--json]");
+    return 2;
+  }
+  const pages = groupPages(await cdxList(prefix, { refresh }), match ? new RegExp(match, "i") : undefined);
+  // --versions では中身の違う版をすべて、そうでなければいちばん新しい保存だけを取る
+  const captures = pages.flatMap((p) => (versions ? p.versions : [{ timestamp: p.last, original: p.original }]).map((c) => ({ ...c, key: p.key }))).slice(0, limit);
+  const re = grep ? new RegExp(grep, "g") : null;
+  const out = [];
+  for (const p of captures) {
+    try {
+      const html = await fetchSnapshot(p, { refresh });
+      const text = plain(html);
+      const title = /<title[^>]*>([\s\S]*?)<\/title>/i.exec(html)?.[1]?.trim() ?? "";
+      const hits = re ? [...text.matchAll(re)].map((m) => text.slice(Math.max(0, m.index! - 60), m.index! + 140)) : [];
+      if (re && hits.length === 0) continue;
+      out.push({ page: p.key, snapshot: snapshotUrl(p.timestamp, p.original), title, length: text.length, hits: hits.slice(0, 5), ...(json ? { text } : {}) });
+    } catch (e) {
+      out.push({ page: p.key, snapshot: snapshotUrl(p.timestamp, p.original), error: (e as Error).message });
+    }
+  }
+  console.log(json ? JSON.stringify(out, null, 2) : out.map((o) => `${o.page}\t${"error" in o ? o.error : `${o.title}（${o.length} 字）${o.hits.map((h) => `\n  … ${h}`).join("")}`}`).join("\n"));
+  return 0;
+}
+
 const { values, positionals } = parseArgs({
   allowPositionals: true,
-  options: { refresh: { type: "boolean" }, json: { type: "boolean" }, "dry-run": { type: "boolean" }, only: { type: "string" }, help: { type: "boolean" }, limit: { type: "string", default: "10" }, write: { type: "boolean" } },
+  options: { refresh: { type: "boolean" }, json: { type: "boolean" }, "dry-run": { type: "boolean" }, only: { type: "string" }, help: { type: "boolean" }, limit: { type: "string", default: "10" }, write: { type: "boolean" }, match: { type: "string" }, grep: { type: "string" }, versions: { type: "boolean" } },
 });
 const [cmd] = positionals;
 if (values.help || !cmd) {
@@ -219,6 +279,12 @@ switch (cmd) {
     break;
   case "archive-sources":
     process.exitCode = await archiveSources(root, Number(values.limit), values.write ?? false, today());
+    break;
+  case "wayback-list":
+    process.exitCode = await waybackList(positionals[1], positionals[2], values.match, values.refresh ?? false);
+    break;
+  case "wayback-fetch":
+    process.exitCode = await waybackFetch(positionals[1], values.match, values.grep, Number(values.limit), values.json ?? false, values.versions ?? false, values.refresh ?? false);
     break;
   default:
     console.error(`未知のコマンド: ${cmd}\n\n${USAGE}`);
