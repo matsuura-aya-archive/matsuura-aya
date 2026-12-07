@@ -92,3 +92,24 @@ export async function releaseGroupReleases(rgMbid: string, options: FetchOptions
   }
   return out;
 }
+
+/**
+ * 曲にだけ名前がある盤（V.A. のオムニバスなど。盤の名義にはない）を、作品（release group）ごとにまとめて取る。
+ * MusicBrainz の track_artist は、盤の名義にその人がいるものを返さない
+ */
+export async function trackArtistReleases(artistMbid: string, options: FetchOptions = {}): Promise<{ groups: MbReleaseGroup[]; releases: MbRelease[] }> {
+  const groups = new Map<string, MbReleaseGroup>();
+  const releases: MbRelease[] = [];
+  for (let offset = 0; ; offset += 100) {
+    const page = await fetchJson<{ "release-count": number; releases: (RawRelease & { "release-group": RawReleaseGroup })[] }>(
+      `${MB_API}/release?track_artist=${artistMbid}&inc=release-groups+labels&limit=100&offset=${offset}&fmt=json`,
+      options,
+    );
+    for (const r of page.releases) {
+      releases.push(parseRelease(r));
+      if (!groups.has(r["release-group"].id)) groups.set(r["release-group"].id, parseReleaseGroup(r["release-group"]));
+    }
+    if (offset + 100 >= page["release-count"] || page.releases.length === 0) break;
+  }
+  return { groups: [...groups.values()], releases };
+}

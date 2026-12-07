@@ -7,7 +7,10 @@ aliases: [ね～え？]
 credits:
   - { role: lyricist, ref: people/tsunku, as: つんく }
   - { role: composer, ref: people/tsunku, as: つんく }
+tie_ups:
+  - { production: productions/tissera-petit-sexy-pricute, kind: cm, note: "Billboard JAPAN の紹介文は「あやや本人出演で話題となった、エフティ資生堂『ティセラ プチセクシー・プリキュート』CMソング「ね～え？」」" }
 sources:
   - { ref: sources/up-front-works-epbe-5108, supports: [name, credits] }
-updated: 2026-12-04
+  - { ref: sources/billboard-japan-goods-87312, supports: [tie_ups] }
+updated: 2026-12-07
 ---

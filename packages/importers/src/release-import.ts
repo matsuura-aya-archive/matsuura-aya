@@ -159,7 +159,9 @@ export function mssFromMs(ms: number | null | undefined): string | null {
 const VERSION_RE = /^(.*?)\s*[(（]([^()（）]+)[)）]\s*$/;
 
 /** トラックの題名から、楽曲の題名と版（Instrumental など）を分ける */
-export function splitVersion(title: string, workTitle?: string | null): { base: string; version: RecordingVersion; label: string | null } {
+export function splitVersion(title0: string, workTitle?: string | null): { base: string; version: RecordingVersion; label: string | null } {
+  // ベスト盤の「曲名【○○セレクト】」の【】は曲名ではないので外す（題名が【】だけのものは残す）
+  const title = title0.replace(/\s*【[^】]*】\s*$/, "") || title0;
   // 「曲〜Instrumental〜」の形（〜副題〜は題名の一部のことが多いので、Instrumental だけ）
   const tilde = /^(.*?)\s*[〜～~]\s*(instrumental)\s*[〜～~]\s*$/i.exec(title);
   if (tilde) return { base: tilde[1]!.trim(), version: "instrumental", label: tilde[2]! };
@@ -471,7 +473,7 @@ export function planRelease(input: ImportInput): ImportPlan {
   const recordingFor = (track: UfwTrack, mbTrack: MbTrack | null, latinTitle0: string | null, mbSource: string | null, fallbackSlug: string): string | null => {
     const work = mbTrack?.works[0] ?? null;
     // MusicBrainz に楽曲がなくても、括弧の前が登録済み（この取り込みで作ったものを含む）の楽曲の題名なら、その版とみなす
-    const head = VERSION_RE.exec(track.title)?.[1]?.trim();
+    const head = VERSION_RE.exec(track.title.replace(/\s*【[^】]*】\s*$/, ""))?.[1]?.trim();
     const knownTitle = work?.title ?? (head && existing.findByName("works", head) ? head : null);
     const { base, version, label } = splitVersion(track.title, knownTitle);
     const latinTitle = latinTitle0 ?? latinOf(track.title);
@@ -609,6 +611,11 @@ export function planRelease(input: ImportInput): ImportPlan {
       } else {
         for (const t of tracksOfDisc) {
           const base = multiDisc ? { disc: discNo, no: t.no } : { no: t.no };
+          // 公式のページで題名が空の章がある（歌ドキッ！ Vol.9 など）。題名を作らずに飛ばす
+          if (!t.title.trim()) {
+            plan.warnings.push(`盤 ${catalog} の ${t.no} 番目の章は、公式のページに題名がないので書かなかった`);
+            continue;
+          }
           chapters.push({ ...base, title: t.title, ...(mss(t.duration) ? { duration: mss(t.duration) } : {}) });
         }
       }

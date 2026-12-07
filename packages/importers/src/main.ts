@@ -7,9 +7,9 @@ import { loadDataset, validateDataset } from "@aya/schema";
 import { Existing, mbForCatalogs, planRelease } from "./release-import.ts";
 import { writeEntity } from "./write.ts";
 import { archiveSources } from "./archive-run.ts";
-import { MATSUURA_MBID, artistReleaseGroups, releaseGroupReleases } from "./musicbrainz.ts";
+import { MATSUURA_MBID, artistReleaseGroups, releaseGroupReleases, trackArtistReleases } from "./musicbrainz.ts";
 import { upfrontDetail, upfrontReleases } from "./upfront.ts";
-import { attachRegistered, attachWikipedia, creditHasName, mergeUniverse, renderUniverse, renderUnits, type Registered, type UnitUniverse } from "./universe.ts";
+import { attachRegistered, attachWikipedia, creditHasName, mergeUniverse, renderParticipations, renderUniverse, renderUnits, type Registered, type UnitUniverse } from "./universe.ts";
 import { MATSUURA_QID, performerWorks } from "./wikidata.ts";
 import { fetchWikitext, parseWorksList, wpUrl } from "./wikipedia.ts";
 import { cdxList, fetchSnapshot, groupPages, renderWaybackList, snapshotUrl, sourcePageKeys } from "./wayback.ts";
@@ -37,6 +37,10 @@ const USAGE = `使い方: pnpm aya-import <コマンド> [--refresh]
 
   universe-units   松浦が加わったユニット（data/groups の members）の作品の全件の一覧を、公式と MusicBrainz から作り、
                    docs/universe/units.md に書く（D-053）
+
+  universe-participations
+                   名義に松浦もユニットもない作品（V.A. など）で松浦が歌うか出るものの全件の一覧を、公式の個別のページと
+                   MusicBrainz から作り、docs/universe/participations.md に書く（D-054）
 
   release-all [--dry-run] [--only <題名の一部|品番>]
                    公式の松浦のリリースをすべて（または --only で絞って）発売日の順に取り込む
@@ -106,6 +110,33 @@ function registeredReleaseGroups(): Registered[] {
       const date = typeof e.data.first_release_date === "string" ? e.data.first_release_date : null;
       return { id: String(e.data.id), musicbrainz: ext.musicbrainz, wikidata: ext.wikidata, catalogs: catalogsOf.get(String(e.data.id)) ?? [], name, date };
     });
+}
+
+/** 名義に松浦もユニットもない作品のうち、松浦が歌うか出るものの全件の一覧（D-054） */
+async function universeParticipations(refresh: boolean): Promise<number> {
+  const { entities } = loadDataset(root);
+  const existing = new Existing(entities);
+  const unitNames = entities
+    .filter((e) => e.data.type === "group" && ((e.data.members ?? []) as { person?: string }[]).some((m) => m.person === "people/matsuura-aya"))
+    .map((e) => (e.data.name as { ja: string }).ja);
+  // 松浦かユニットの名義の作品は music.md と units.md にある。ここではそれ以外の名義の作品をすべて個別のページで確かめる
+  // （V.A. だけでなく、モーニング娘。のライブの映像に松浦が出るものもある）
+  const all = await upfrontReleases("", 2000, 2100, { refresh });
+  const targets = all.filter((r) => !r.releaseName.includes("松浦亜弥") && !unitNames.some((n) => creditHasName(r.releaseName, n)));
+  const hits = [];
+  for (const r of targets) {
+    const d = await upfrontDetail(r.url, { refresh });
+    const names = d.editions.flatMap((e) => e.discs.flatMap((di) => di.groups.flatMap((g) => g.tracks.flatMap((t) => t.credits.filter((c) => c.label === "歌" || c.label === "出演").map((c) => c.value)))));
+    if (names.some((n) => existing.singsWithMatsuura(n)) || JSON.stringify(d).includes("松浦亜弥")) hits.push(r);
+  }
+  const { groups, releases } = await trackArtistReleases(MATSUURA_MBID, { refresh });
+  const registered = registeredReleaseGroups();
+  const rows = attachRegistered(mergeUniverse(groups, [], registered, { releases: hits, mbReleases: releases }), registered);
+  const dir = join(root, "docs/universe");
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, "participations.md"), renderParticipations(rows, today(), targets.length));
+  console.log(`docs/universe/participations.md: 公式 ${hits.length}（${targets.length} 件を確かめた）、MusicBrainz ${groups.length}、${rows.length} 件（登録済み ${rows.filter((r) => r.registered).length}）`);
+  return 0;
 }
 
 /** 松浦が加わったユニットの作品の全件の一覧（D-053） */
@@ -304,6 +335,9 @@ if (values.help || !cmd) {
 switch (cmd) {
   case "universe-music":
     process.exitCode = await universeMusic(values.refresh ?? false);
+    break;
+  case "universe-participations":
+    process.exitCode = await universeParticipations(values.refresh ?? false);
     break;
   case "universe-units":
     process.exitCode = await universeUnits(values.refresh ?? false);

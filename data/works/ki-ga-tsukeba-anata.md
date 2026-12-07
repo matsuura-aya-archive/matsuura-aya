@@ -6,7 +6,10 @@ external_ids: { musicbrainz: ecbd26b2-6382-3d33-878d-ad65ca313653 }
 credits:
   - { role: lyricist, ref: people/tsunku, as: つんく }
   - { role: composer, ref: people/tsunku, as: つんく }
+tie_ups:
+  - { production: productions/gogo-no-kocha-cm-2005, kind: cm, note: "tsunku.net の注記は「「午後の紅茶」CM曲」" }
 sources:
   - { ref: sources/up-front-works-epce-5376, supports: [ name, credits ] }
-updated: 2026-12-05
+  - { ref: sources/tsunku-net-matsuura-aya-20110816, supports: [tie_ups] }
+updated: 2026-12-07
 ---

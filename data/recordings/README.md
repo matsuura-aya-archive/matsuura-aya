@@ -2,7 +2,7 @@
 
 # 音源（recordings）
 
-228 件。[データの一覧に戻る](../README.md)
+237 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -45,6 +45,7 @@
 | [チュッ！夏パ〜ティ(Instrumental)](epce-5111-1-instrumental.md) | 確認済み |
 | [HELLO!また会おうね(三人祭 version)](epce-5111-2.md) | 確認済み |
 | [よくある親子のセレナーデ(おどる♡11 Version)](epce-5163-2.md) | 確認済み |
+| [星砂の島・私の島](epce-5244-2.md) | 確認済み |
 | [恋愛戦隊シツレンジャー](epce-5337-1.md) | 確認済み |
 | [恋愛戦隊シツレンジャー(Instrumental)](epce-5337-1-instrumental.md) | 確認済み |
 | [三角関係](epce-5343-2.md) | 確認済み |
@@ -53,6 +54,8 @@
 | [好きすぎて バカみたい(Instrumental)](epce-5381-1-instrumental.md) | 確認済み |
 | [好きすぎて バカみたい(女王リミックス)](epce-5381-1-remix.md) | 確認済み |
 | [あなたに会いたい](epce-5415-13.md) | 確認済み |
+| [ダイスキ楽天イーグルス](epce-5527-16.md) | 確認済み |
+| [熱い魂](epce-5527-17.md) | 確認済み |
 | [みんなひとり](epce-5732-13.md) | 確認済み |
 | [横浜ロンド](epce-5732-4.md) | 確認済み |
 | [ホームにて](epce-5732-5.md) | 確認済み |
@@ -116,6 +119,7 @@
 | [恋してごめんね](koishite-gomen-ne.md) | 確認済み |
 | [鎖鎌戦士ザクザクムーンのテーマ](kusarigama-senshi-zakuzaku-moon-no-theme.md) | 確認済み |
 | [LOVE LIKE CRAZY](love-like-crazy.md) | 確認済み |
+| [LOVE LIKE CRAZY(Smooth Jazzy Remix)](love-like-crazy-smooth-jazzy-remix.md) | 確認済み |
 | [LOVE涙色](love-namidairo.md) | 確認済み |
 | [LOVE涙色(Instrumental)](love-namidairo-instrumental.md) | 確認済み |
 | [LOVE涙色](love-namidairo-naked-songs.md) | 確認済み |
@@ -124,6 +128,7 @@
 | [LU LU LU(Instrumental)](lu-lu-lu-instrumental.md) | 確認済み |
 | [待ち合わせ](machiawase.md) | 確認済み |
 | [MERRY X'MAS FOR YOU](merry-xmas-for-you.md) | 確認済み |
+| [MERRY X'MAS FOR YOU(holly night version)](merry-xmas-for-you-holly-night-version.md) | 確認済み |
 | [♡桃色片想い♡](momoiro-kataomoi.md) | 確認済み |
 | [♡桃色片想い♡(Instrumental)](momoiro-kataomoi-instrumental.md) | 確認済み |
 | [元彼](motokare.md) | 確認済み |
@@ -162,9 +167,13 @@
 | [故郷](pkcp-5008-16.md) | 確認済み |
 | [パイナップルパラダイス](pkcp-5013-1.md) | 確認済み |
 | [ハッピーハッピプリンセス](pkcp-5013-14.md) | 確認済み |
+| [バルコニーじゃなくて縁側といいます](pkcp-5020-10.md) | 確認済み |
+| [笑顔バンザイ](pkcp-5020-2.md) | 確認済み |
+| [はや〜い乗り物](pkcp-5020-3.md) | 確認済み |
 | [なごり雪](pkcp-5035-4.md) | 確認済み |
 | [スカボロー・フェア](pkcp-5035-8.md) | 確認済み |
 | [ラッパと娘](rappa-to-musume.md) | 確認済み |
+| [Ready Go!](ready-go.md) | 確認済み |
 | [レスキュー！レスキュー！](rescue-rescue.md) | 確認済み |
 | [Rock My Body](rock-my-body.md) | 確認済み |
 | [S君](s-kun.md) | 確認済み |

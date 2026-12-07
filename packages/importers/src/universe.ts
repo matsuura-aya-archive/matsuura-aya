@@ -310,3 +310,20 @@ PLAN §5.8 の「全件」のうち、松浦がメンバーに入っているユ
   }
   return out;
 }
+
+/** 参加作品の全件の一覧（V.A. の作品など、名義に松浦もユニットもないが、松浦が歌う・出る作品。D-054） */
+export function renderParticipations(rows: UniverseRow[], accessed: string, scanned: number): string {
+  return `# 全件の一覧: 松浦が加わった他の名義の作品
+
+PLAN §5.8 の「全件」のうち、名義に松浦もユニットもない作品（V.A. のオムニバス、Hello! Project の合同の作品など）で、松浦が歌うか出るもの（D-054）。\`pnpm aya-import universe-participations\` で作る生成物なので、手で直さない。列は [music.md](music.md) と同じ。
+
+- 出典: アップフロントワークス公式サイトのリリース一覧のうち、名義が V.A. か Hello! Project のもの ${scanned} 件の個別のページ（歌唱か出演に松浦亜弥か、松浦のいるユニットの名前があるもの。信頼度 A）、MusicBrainz（松浦の名前が曲にだけある盤。track_artist）
+- 名義がほかの人の作品（デュエットなど）は、公式の一覧からは探していない。MusicBrainz にあれば載る
+- 取得日: ${accessed}
+- 件数: ${rows.length}（登録済み ${rows.filter((r) => r.registered).length}）
+
+| 題名 | 種類 | 発売日（公式） | 初出（MusicBrainz） | 初出（Wikidata） | 公式 | MusicBrainz | Wikidata | Wikipedia | 登録 | 注記 |
+|---|---|---|---|---|---|---|---|---|---|---|
+${renderRows(rows)}
+`;
+}

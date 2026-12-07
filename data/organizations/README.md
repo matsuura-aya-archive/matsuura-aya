@@ -2,7 +2,7 @@
 
 # 組織（organizations）
 
-8 件。[データの一覧に戻る](../README.md)
+9 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 種別 | 状態 |
 |---|---|---|
@@ -13,4 +13,5 @@
 | [アップフロントエージェンシー](up-front-agency.md) | agency | 確認済み |
 | [アップフロントクリエイト](up-front-create.md) | agency | 確認済み |
 | [アップフロントプロモーション](up-front-promotion.md) | agency | 確認済み |
+| [UP-FRONT WORKS](up-front-works.md) | label | 確認済み |
 | [zetima](zetima.md) | label | 確認済み |

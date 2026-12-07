@@ -7,9 +7,9 @@
 
 | ランク | 情報源 | 扱い |
 |---|---|---|
-| A | 公式（Wayback Machine に残った当時の公式ページを含む）、つんく♂公式の制作作品DB、現物（盤・誌面・映像）、配信サービスの公式クレジット、本人・関係者の公式アカウント、ORICON の人物の作品一覧のチャートの順位（D-043） | 単独で確認済み |
+| A | 公式（Wayback Machine に残った当時の公式ページを含む）、つんく♂公式の制作作品DB、現物（盤・誌面・映像）、配信サービスの公式クレジット、本人・関係者の公式アカウント、ORICON の人物の作品一覧のチャートの順位（D-043）、発売元の系列の直営の通販の商品ページ（D-055） | 単独で確認済み |
 | B | 主要な音楽・芸能報道、MusicBrainz、Discogs、Wikidata、国立国会図書館、JASRAC J-WID、大宅壮一文庫の索引、新聞のテレビ欄、Billboard JAPAN の商品紹介文（D-033） | 単独で確認済み。A と矛盾すれば A を優先する |
-| C | Wikipedia、Hello! Project Wiki、generasia、LiveFans、非公式の X 投稿 | 記録してよいが未確認 |
+| C | Wikipedia、Hello! Project Wiki、generasia、LiveFans、非公式の X 投稿、一般の店の通販の商品ページ（D-055） | 記録してよいが未確認 |
 | D | 伝聞、出典不明 | 原則として記録しない。例外は `d_reason` に理由を書き、未確認として扱う（DECISIONS の D-007） |
 
 - 週刊誌は B に含めない。週刊誌だけが報じた事実は `reported_only` として書く（[私生活の方針](PRIVACY-POLICY.md) §3）

@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import {
   attachRegistered,
+  splitVersion,
+  renderParticipations,
   splitCreditValue,
   attachWikipedia,
   decodeHtml,
@@ -307,5 +309,23 @@ describe("クレジットの値を名前ごとに分ける", () => {
     expect(splitCreditValue("arranger", "Leo.Sidran/ホーンアレンジ:")).toEqual([{ role: "arranger", as: "Leo.Sidran" }]);
     expect(splitCreditValue("arranger", "たいせー&小西貴雄")).toEqual([{ role: "arranger", as: "たいせー&小西貴雄" }]);
     expect(splitCreditValue("composer", "つんく")).toEqual([{ role: "composer", as: "つんく" }]);
+  });
+});
+
+describe("参加作品の一覧（D-054）", () => {
+  it("1 つの表にし、登録済みの数を出す", () => {
+    const rows = mergeUniverse([rg("mb9", "プッチベスト3", "2002-12-18")], [], [{ id: "release-groups/epce-5193", musicbrainz: "mb9" }], { releases: [], mbReleases: [] });
+    const md = renderParticipations(rows, "2026-12-07", 407);
+    expect(md).toContain("件数: 1（登録済み 1）");
+    expect(md).toContain("407 件の個別のページ");
+    expect(md).toContain("`release-groups/epce-5193`");
+  });
+});
+
+describe("ベスト盤の【】の注記", () => {
+  it("曲名の後ろの【○○セレクト】を外し、題名が【】だけなら残す", () => {
+    expect(splitVersion("♡桃色片想い♡【岡村美波セレクト】").base).toBe("♡桃色片想い♡");
+    expect(splitVersion("可能性の道(2005 Version)【小野田紗栞セレクト】", "可能性の道")).toEqual({ base: "可能性の道", version: "other", label: "2005 Version" });
+    expect(splitVersion("【浪花エンジェルズ】").base).toBe("【浪花エンジェルズ】");
   });
 });
