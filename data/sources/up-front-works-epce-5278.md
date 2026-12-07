@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: 風信子（EPCE-5278）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2744/
-wayback: null
+wayback: https://web.archive.org/web/20261207084536/https://up-front-works.jp/release/2744/
 private_copy: true
 publisher: アップフロントワークス
 published: null

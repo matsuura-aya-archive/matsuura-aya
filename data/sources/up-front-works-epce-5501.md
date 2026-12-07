@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: ダブル レインボウ（EPCE-5501）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2759/
-wayback: null
+wayback: https://web.archive.org/web/20261207085033/https://up-front-works.jp/release/2759/
 private_copy: true
 publisher: アップフロントワークス
 published: null

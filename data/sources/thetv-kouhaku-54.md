@@ -5,7 +5,7 @@ title: "WEBザテレビジョン: 第54回NHK紅白歌合戦"
 kind: web
 reliability: B
 url: https://thetv.jp/program/0000916741/54/
-wayback: null
+wayback: https://web.archive.org/web/20261207082308/https://thetv.jp/program/0000916741/54/
 private_copy: true
 publisher: KADOKAWA（WEBザテレビジョン）
 published: null

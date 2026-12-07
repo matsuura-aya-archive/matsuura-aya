@@ -6,7 +6,7 @@ kind: import
 reliability: B
 url: https://www.wikidata.org/wiki/Q181844
 wayback: null
-private_copy: false
+private_copy: true
 publisher: Wikidata
 published: null
 accessed: 2026-12-04

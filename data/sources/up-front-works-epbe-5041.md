@@ -5,8 +5,8 @@ title: "UP-FRONT WORKS: シングルV「幸せビーム！好き好きビーム�
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/3912/
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261207082630/https://up-front-works.jp/release/3912/
+private_copy: true
 publisher: アップフロントワークス
 published: null
 accessed: 2026-12-07

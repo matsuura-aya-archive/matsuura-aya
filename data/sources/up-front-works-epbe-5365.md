@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: 松浦亜弥コンサートツアー2009秋 ～想いあ
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2722/
-wayback: null
+wayback: https://web.archive.org/web/20261207083917/https://up-front-works.jp/release/2722/
 private_copy: true
 publisher: アップフロントワークス
 published: null

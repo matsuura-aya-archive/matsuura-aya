@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: シングルV「ずっと 好きでいいですか」（
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2709/
-wayback: null
+wayback: https://web.archive.org/web/20261207083452/https://up-front-works.jp/release/2709/
 private_copy: true
 publisher: アップフロントワークス
 published: null

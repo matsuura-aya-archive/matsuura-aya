@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: 松浦亜弥コンサートツアー2007秋 ～ダブル
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2718/
-wayback: null
+wayback: https://web.archive.org/web/20261207083808/https://up-front-works.jp/release/2718/
 private_copy: true
 publisher: アップフロントワークス
 published: null

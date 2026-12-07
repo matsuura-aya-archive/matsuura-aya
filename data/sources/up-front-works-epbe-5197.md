@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: 砂を噛むように…NAMIDA 〜スタジオライブ�
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2713/
-wayback: null
+wayback: https://web.archive.org/web/20261207083645/https://up-front-works.jp/release/2713/
 private_copy: true
 publisher: アップフロントワークス
 published: null

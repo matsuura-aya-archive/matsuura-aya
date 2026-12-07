@@ -5,8 +5,8 @@ title: "UP-FRONT WORKS: 万才！ガッタス Gatas Long Interview（UFBW-1086�
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/3287/
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261207085714/https://up-front-works.jp/release/3287/
+private_copy: true
 publisher: アップフロントワークス
 published: null
 accessed: 2026-12-07

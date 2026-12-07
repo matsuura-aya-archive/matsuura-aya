@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: 松浦亜弥コンサートツアー2006秋 『進化ノ
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2716/
-wayback: null
+wayback: https://web.archive.org/web/20261207083713/https://up-front-works.jp/release/2716/
 private_copy: true
 publisher: アップフロントワークス
 published: null

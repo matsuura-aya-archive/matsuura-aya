@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: THE LAST NIGHT（EPCE-5239）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2739/
-wayback: null
+wayback: https://web.archive.org/web/20261207084438/https://up-front-works.jp/release/2739/
 private_copy: true
 publisher: アップフロントワークス
 published: null

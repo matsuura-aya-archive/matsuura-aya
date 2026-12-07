@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: 想いあふれて（EPCE-5611）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2761/
-wayback: null
+wayback: https://web.archive.org/web/20261126095541/https://up-front-works.jp/release/2761/
 private_copy: true
 publisher: アップフロントワークス
 published: null

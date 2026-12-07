@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: 気がつけば あなた（EPCE-5376）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2752/
-wayback: null
+wayback: https://web.archive.org/web/20261207084839/https://up-front-works.jp/release/2752/
 private_copy: true
 publisher: アップフロントワークス
 published: null

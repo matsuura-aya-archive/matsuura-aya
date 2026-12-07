@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: 松浦シングルMクリップス①（EPBE-5044）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2688/
-wayback: null
+wayback: https://web.archive.org/web/20261207082639/https://up-front-works.jp/release/2688/
 private_copy: true
 publisher: アップフロントワークス
 published: null

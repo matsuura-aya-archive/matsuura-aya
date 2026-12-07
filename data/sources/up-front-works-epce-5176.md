@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: The 美学（EPCE-5176）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2730/
-wayback: null
+wayback: https://web.archive.org/web/20261207084227/https://up-front-works.jp/release/2730/
 private_copy: true
 publisher: アップフロントワークス
 published: null

@@ -7,7 +7,7 @@ reliability: C
 d_reason: null
 url: https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E6%B5%A6%E4%BA%9C%E5%BC%A5&oldid=111923750
 wayback: null
-private_copy: false
+private_copy: true
 publisher: Wikipedia
 published: null
 accessed: 2026-12-06

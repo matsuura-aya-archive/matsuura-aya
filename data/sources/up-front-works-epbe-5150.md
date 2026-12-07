@@ -5,8 +5,8 @@ title: "UP-FRONT WORKS: シングルV「恋愛戦隊シツレンジャー」（E
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2849/
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261207083434/https://up-front-works.jp/release/2849/
+private_copy: true
 publisher: アップフロントワークス
 published: null
 accessed: 2026-12-07

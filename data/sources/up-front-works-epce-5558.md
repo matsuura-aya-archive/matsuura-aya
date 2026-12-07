@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: きずな（EPCE-5558）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2760/
-wayback: null
+wayback: https://web.archive.org/web/20261207085042/https://up-front-works.jp/release/2760/
 private_copy: true
 publisher: アップフロントワークス
 published: null

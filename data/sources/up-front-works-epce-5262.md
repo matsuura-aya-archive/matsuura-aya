@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: 奇跡の香りダンス。（EPCE-5262）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2742/
-wayback: null
+wayback: https://web.archive.org/web/20261207084528/https://up-front-works.jp/release/2742/
 private_copy: true
 publisher: アップフロントワークス
 published: null

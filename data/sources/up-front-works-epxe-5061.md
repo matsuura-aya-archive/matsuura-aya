@@ -5,8 +5,8 @@ title: "UP-FRONT WORKS: 松浦亜弥 ラグジュアリー・クリスマス・�
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/4056/
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261207085235/https://up-front-works.jp/release/4056/
+private_copy: true
 publisher: アップフロントワークス
 published: null
 accessed: 2026-12-04

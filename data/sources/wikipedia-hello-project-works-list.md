@@ -6,7 +6,7 @@ kind: web
 reliability: C
 url: https://ja.wikipedia.org/w/index.php?oldid=111750780
 wayback: null
-private_copy: false
+private_copy: true
 publisher: Wikipedia
 published: 2026-11-13
 accessed: 2026-12-04

@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: 松浦亜弥コンサートツアー2004秋 〜松◇ク
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2708/
-wayback: null
+wayback: https://web.archive.org/web/20261207083444/https://up-front-works.jp/release/2708/
 private_copy: true
 publisher: アップフロントワークス
 published: null

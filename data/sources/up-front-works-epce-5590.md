@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: プッチベスト 9（EPCE-5590）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/708/
-wayback: null
+wayback: https://web.archive.org/web/20261207085052/https://up-front-works.jp/release/708/
 private_copy: true
 publisher: アップフロントワークス
 published: null

@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: シングルV「YOUR SONG ～青春宣誓～」（EPBE-5
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2704/
-wayback: null
+wayback: https://web.archive.org/web/20261207083251/https://up-front-works.jp/release/2704/
 private_copy: true
 publisher: アップフロントワークス
 published: null

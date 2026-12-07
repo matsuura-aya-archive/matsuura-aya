@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: Live in 上海（EPBE-5206）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2715/
-wayback: null
+wayback: https://web.archive.org/web/20261207083703/https://up-front-works.jp/release/2715/
 private_copy: true
 publisher: アップフロントワークス
 published: null

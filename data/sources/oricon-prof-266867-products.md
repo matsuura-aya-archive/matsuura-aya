@@ -5,7 +5,7 @@ title: "ORICON NEWS: 松浦亜弥の作品一覧"
 kind: web
 reliability: A
 url: https://www.oricon.co.jp/prof/266867/products/
-wayback: null
+wayback: https://web.archive.org/web/20261207082136/https://www.oricon.co.jp/prof/266867/products/
 private_copy: true
 publisher: ORICON NEWS
 published: null

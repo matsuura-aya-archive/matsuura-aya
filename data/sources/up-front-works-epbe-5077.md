@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: シングルV「GOOD BYE 夏男」（EPBE-5077）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2697/
-wayback: null
+wayback: https://web.archive.org/web/20261207082953/https://up-front-works.jp/release/2697/
 private_copy: true
 publisher: アップフロントワークス
 published: null

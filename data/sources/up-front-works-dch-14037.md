@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: FOLK SONGS 2（DCH-14037）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/3226/
-wayback: null
+wayback: https://web.archive.org/web/20261207082430/https://up-front-works.jp/release/3226/
 private_copy: true
 publisher: アップフロントワークス
 published: null

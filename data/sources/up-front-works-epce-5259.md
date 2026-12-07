@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: ×3（EPCE-5259）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2741/
-wayback: null
+wayback: https://web.archive.org/web/20261207084519/https://up-front-works.jp/release/2741/
 private_copy: true
 publisher: アップフロントワークス
 published: null

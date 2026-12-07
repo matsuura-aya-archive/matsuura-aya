@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: Yeah！ めっちゃライブ at 中野サンプラザ�
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2693/
-wayback: null
+wayback: https://web.archive.org/web/20261207082745/https://up-front-works.jp/release/2693/
 private_copy: true
 publisher: アップフロントワークス
 published: null

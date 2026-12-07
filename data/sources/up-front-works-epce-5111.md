@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: チュッ！夏パ〜ティ（EPCE-5111）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/3914/
-wayback: null
+wayback: https://web.archive.org/web/20261207084019/https://up-front-works.jp/release/3914/
 private_copy: true
 publisher: アップフロントワークス
 published: null

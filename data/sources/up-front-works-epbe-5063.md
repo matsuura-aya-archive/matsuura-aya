@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: シングルV「ね〜え？」（EPBE-5063）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2695/
-wayback: null
+wayback: https://web.archive.org/web/20261207082835/https://up-front-works.jp/release/2695/
 private_copy: true
 publisher: アップフロントワークス
 published: null

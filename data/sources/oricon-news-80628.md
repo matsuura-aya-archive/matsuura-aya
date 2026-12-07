@@ -5,7 +5,7 @@ title: "ORICON NEWS: ジャンルと世代を超え「日本を元気に」! 実
 kind: web
 reliability: B
 url: https://www.oricon.co.jp/news/80628/full/
-wayback: null
+wayback: https://web.archive.org/web/20261207082141/https://www.oricon.co.jp/news/80628/full/
 private_copy: true
 publisher: オリコン
 published: 2010-10-04

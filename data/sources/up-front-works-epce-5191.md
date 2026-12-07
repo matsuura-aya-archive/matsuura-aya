@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: 草原の人（EPCE-5191）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2731/
-wayback: null
+wayback: https://web.archive.org/web/20261207084235/https://up-front-works.jp/release/2731/
 private_copy: true
 publisher: アップフロントワークス
 published: null

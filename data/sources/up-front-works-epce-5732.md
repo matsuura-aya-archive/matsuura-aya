@@ -5,8 +5,8 @@ title: "UP-FRONT WORKS: Click you Link me（EPCE-5732）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2763/
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261207085142/https://up-front-works.jp/release/2763/
+private_copy: true
 publisher: アップフロントワークス
 published: null
 accessed: 2026-12-04

@@ -5,8 +5,8 @@ title: "UP-FRONT WORKS: 松浦亜弥 10TH ANNIVERSARY BEST（EPCE-5831）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2764/
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261207085246/https://up-front-works.jp/release/2764/
+private_copy: true
 publisher: アップフロントワークス
 published: null
 accessed: 2026-12-04

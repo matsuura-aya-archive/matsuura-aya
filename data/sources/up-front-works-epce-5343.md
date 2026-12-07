@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: ALL FOR ONE & ONE FOR ALL!（EPCE-5343）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/597/
-wayback: null
+wayback: https://web.archive.org/web/20261207084803/https://up-front-works.jp/release/597/
 private_copy: true
 publisher: アップフロントワークス
 published: null

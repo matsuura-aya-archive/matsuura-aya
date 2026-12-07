@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: コンサートツアー2003春 松リングPINK（EPBE-
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2698/
-wayback: null
+wayback: https://web.archive.org/web/20261207083103/https://up-front-works.jp/release/2698/
 private_copy: true
 publisher: アップフロントワークス
 published: null

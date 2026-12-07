@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: ミュージカル「草原の人」 オリジナルキ�
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2734/
-wayback: null
+wayback: https://web.archive.org/web/20261207084328/https://up-front-works.jp/release/2734/
 private_copy: true
 publisher: アップフロントワークス
 published: null

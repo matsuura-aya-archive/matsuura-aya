@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: Yeah！めっちゃホリディ（EPCE-5158）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2729/
-wayback: null
+wayback: https://web.archive.org/web/20261207084135/https://up-front-works.jp/release/2729/
 private_copy: true
 publisher: アップフロントワークス
 published: null
