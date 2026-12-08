@@ -309,7 +309,7 @@
 | [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、大宮ソニックシティ](2006-05-21-omiya-sonic-city-2.md) | 2006-05-21 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、神奈川県民ホール](2006-05-28-kanagawa-kenmin-hall-1.md) | 2006-05-28 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、神奈川県民ホール](2006-05-28-kanagawa-kenmin-hall-2.md) | 2006-05-28 | concert | 確認済み |
-| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、仙台サンプラザ](2006-06-04-sendai-sunplaza.md) | 2006-06-04 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、仙台サンプラザホール](2006-06-04-sendai-sunplaza.md) | 2006-06-04 | concert | 確認済み |
 | [新天地 ARK](2006-06-09-shanghai-xintiandi-ark.md) | 2006-06-09 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、東京厚生年金会館](2006-06-24-tokyo-kosei-nenkin-kaikan-1.md) | 2006-06-24 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、東京厚生年金会館](2006-06-24-tokyo-kosei-nenkin-kaikan-2.md) | 2006-06-24 | concert | 確認済み |

@@ -2,7 +2,7 @@
 
 # 会場（venues）
 
-120 件。[データの一覧に戻る](../README.md)
+119 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -95,7 +95,6 @@
 | [佐賀市文化会館](saga-shi-bunka-kaikan.md) | 確認済み |
 | [さいたま市文化センター](saitama-shi-bunka-center.md) | 確認済み |
 | [酒田市民会館（希望ホール）](sakata-shimin-kaikan.md) | 確認済み |
-| [仙台サンプラザ](sendai-sunplaza.md) | 確認済み |
 | [仙台サンプラザホール](sendai-sunplaza-hall.md) | 確認済み |
 | [新天地 ARK](shanghai-xintiandi-ark.md) | 確認済み |
 | [渋川市民会館](shibukawa-shimin-kaikan.md) | 確認済み |
