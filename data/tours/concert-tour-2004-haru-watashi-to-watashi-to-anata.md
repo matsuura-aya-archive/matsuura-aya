@@ -9,5 +9,7 @@ video: [release-groups/epbe-5143]
 sources:
   - { ref: sources/helloproject-biography-2004, supports: [name, kind, period, performers] }
   - { ref: sources/helloproject-matsuuraaya-united-news-20040619, supports: [video] }
-updated: 2026-12-04
+  - { ref: sources/helloproject-information-tour-20040201, supports: [name, kind, performers] }
+  - { ref: sources/helloproject-information-tour-20040503, supports: [name, kind, performers, period] }
+updated: 2026-12-08
 ---

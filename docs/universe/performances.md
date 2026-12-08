@@ -163,51 +163,51 @@ W8 には、東京国際フォーラムの 6/28 公演の情報は誤りだっ�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2004-04-03〜06-27 | **コンサートツアー2004春 ～私と私とあなた～**（14 公演） | W12、W13 | A の出典あり。登録済み `tours/concert-tour-2004-haru-watashi-to-watashi-to-anata`。映像は `release-groups/epbe-5143` |
-| 2004-04-03 | 東京 府中の森芸術劇場 | W12 | A の出典あり |
-| 2004-04-04 | 東京 府中の森芸術劇場 | W12 | A の出典あり |
-| 2004-04-06 | 静岡 静岡市民文化会館 大ホール | W12 | A の出典あり |
-| 2004-04-10 | 大阪 大阪厚生年金会館 大ホール | W12 | A の出典あり |
-| 2004-04-11 | 大阪 大阪厚生年金会館 大ホール | W12 | A の出典あり |
-| 2004-04-17 | 神奈川 パシフィコ横浜国立大ホール | W12 | A の出典あり |
-| 2004-04-18 | 神奈川 パシフィコ横浜国立大ホール | W12 | A の出典あり |
-| 2004-05-08 | 大阪 大阪国際会議場 メインホール | W13 | A の出典あり |
-| 2004-05-09 | 大阪 大阪国際会議場 メインホール | W13 | A の出典あり |
-| 2004-05-30 | 長野 長野県県民文化会館 | W13 | A の出典あり |
-| 2004-06-05 | 東京 NHKホール | W13 | 登録済み `performances/2004-06-05-nhk-hall` |
-| 2004-06-06 | 東京 NHKホール | W13 | A の出典あり |
-| 2004-06-26 | 愛知 名古屋市民会館 | W13 | A の出典あり |
-| 2004-06-27 | 愛知 名古屋市民会館 | W13 | A の出典あり |
+| 2004-04-03〜06-27 | **コンサートツアー2004春 ～私と私とあなた～**（14 公演） | W12、W13 | 登録済み `tours/concert-tour-2004-haru-watashi-to-watashi-to-anata`。映像は `release-groups/epbe-5143` |
+| 2004-04-03 | 東京 府中の森芸術劇場 | W12 | 登録済み `performances/2004-04-03-fuchu-no-mori-geijutsu-gekijo` |
+| 2004-04-04 | 東京 府中の森芸術劇場 | W12 | 登録済み `performances/2004-04-04-fuchu-no-mori-geijutsu-gekijo-1`、`performances/2004-04-04-fuchu-no-mori-geijutsu-gekijo-2` |
+| 2004-04-06 | 静岡 静岡市民文化会館 大ホール | W12 | 登録済み `performances/2004-04-06-shizuoka-shimin-bunka-kaikan-1`、`performances/2004-04-06-shizuoka-shimin-bunka-kaikan-2` |
+| 2004-04-10 | 大阪 大阪厚生年金会館 大ホール | W12 | 登録済み `performances/2004-04-10-osaka-kosei-nenkin-kaikan-1`、`performances/2004-04-10-osaka-kosei-nenkin-kaikan-2` |
+| 2004-04-11 | 大阪 大阪厚生年金会館 大ホール | W12 | 登録済み `performances/2004-04-11-osaka-kosei-nenkin-kaikan-1`、`performances/2004-04-11-osaka-kosei-nenkin-kaikan-2` |
+| 2004-04-17 | 神奈川 パシフィコ横浜国立大ホール | W12 | 登録済み `performances/2004-04-17-pacifico-yokohama-kokuritsu-dai-hall-1`、`performances/2004-04-17-pacifico-yokohama-kokuritsu-dai-hall-2` |
+| 2004-04-18 | 神奈川 パシフィコ横浜国立大ホール | W12 | 登録済み `performances/2004-04-18-pacifico-yokohama-kokuritsu-dai-hall-1`、`performances/2004-04-18-pacifico-yokohama-kokuritsu-dai-hall-2` |
+| 2004-05-08 | 大阪 大阪国際会議場 メインホール | W13 | 登録済み `performances/2004-05-08-osaka-kokusai-kaigijo-main-hall-1`、`performances/2004-05-08-osaka-kokusai-kaigijo-main-hall-2` |
+| 2004-05-09 | 大阪 大阪国際会議場 メインホール | W13 | 登録済み `performances/2004-05-09-osaka-kokusai-kaigijo-main-hall-1`、`performances/2004-05-09-osaka-kokusai-kaigijo-main-hall-2` |
+| 2004-05-30 | 長野 長野県県民文化会館 | W13 | 登録済み `performances/2004-05-30-nagano-ken-kenmin-bunka-kaikan-1`、`performances/2004-05-30-nagano-ken-kenmin-bunka-kaikan-2` |
+| 2004-06-05 | 東京 NHKホール | W13 | 登録済み `performances/2004-06-05-nhk-hall`のうちどの回かを示す出典がなく、分けていない（D-068） |
+| 2004-06-06 | 東京 NHKホール | W13 | 登録済み `performances/2004-06-06-nhk-hall-1`、`performances/2004-06-06-nhk-hall-2` |
+| 2004-06-26 | 愛知 名古屋市民会館 | W13 | 登録済み `performances/2004-06-26-nagoya-shimin-kaikan-1`、`performances/2004-06-26-nagoya-shimin-kaikan-2` |
+| 2004-06-27 | 愛知 名古屋市民会館 | W13 | 登録済み `performances/2004-06-27-nagoya-shimin-kaikan-1`、`performances/2004-06-27-nagoya-shimin-kaikan-2` |
 
-W13 は愛・地球博パートナーシップ事業イベントの表示つき。4 月 19 日から 5 月 7 日の間の保存がなく、この間に公演があったかは分からない。
+W13 は愛・地球博パートナーシップ事業イベントの表示つき。公演は回ごとに登録した（D-068。1 回だけの 2004-04-03 は番号なし）。2004-06-05 NHKホールは、前から登録済みで、当日 2 回（15:30、19:00 開演）のどちらの記録かを示す出典がないので分けていない（D-068）。4 月 19 日から 5 月 7 日の間の保存がなく、この間に公演があったかは分からない。
 
 ### 松浦亜弥 コンサートツアー2004秋 ～松◇クリスタル◇～、代々木スペシャル（2004-09-18〜11-30）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2004-09-18〜11-30 | **コンサートツアー2004秋 ～松◇クリスタル◇～（代々木スペシャルを含む）**（22 公演） | W14 | A の出典あり。映像は `release-groups/epbe-5155`（「松◇クリスタル◇代々木スペシャル」） |
-| 2004-09-18 | 神奈川 ハーモニーホール座間 | W14 | A の出典あり |
-| 2004-09-19 | 神奈川 ハーモニーホール座間 | W14 | A の出典あり |
-| 2004-09-20 | 茨城 ひたちなか市文化会館 | W14 | A の出典あり |
-| 2004-10-02 | 福岡 福岡サンパレス | W14 | A の出典あり |
-| 2004-10-03 | 広島 広島厚生年金会館 | W14 | A の出典あり |
-| 2004-10-09 | 大阪 大阪厚生年金会館 | W14 | A の出典あり |
-| 2004-10-10 | 大阪 大阪厚生年金会館 | W14 | A の出典あり |
-| 2004-10-16 | 栃木 足利市民会館 | W14 | A の出典あり |
-| 2004-10-23 | 埼玉 和光市民文化センター大ホール | W14 | A の出典あり |
-| 2004-10-24 | 群馬 伊勢崎市文化会館 | W14 | A の出典あり |
-| 2004-09-25 | 国立代々木競技場 第一体育館 | W14 | A の出典あり |
-| 2004-09-26 | 国立代々木競技場 第一体育館 | W14 | A の出典あり |
-| 2004-10-30 | 三木市文化会館 | W14 | A の出典あり |
-| 2004-10-31 | 京都 京都会館第一ホール | W14 | A の出典あり |
-| 2004-11-03 | 愛知 名古屋国際会議場 センチュリーホール | W14 | A の出典あり |
-| 2004-11-06 | 和歌山 和歌山県民文化会館 大ホール | W14 | A の出典あり |
-| 2004-11-07 | 徳島 鳴門市文化会館 | W14 | A の出典あり |
-| 2004-11-21 | 茨城 神栖町文化センター | W14 | A の出典あり |
-| 2004-11-23 | 静岡 アクトシティ浜松 | W14 | A の出典あり |
-| 2004-11-25 | 大分 大分グランシア | W14 | A の出典あり |
-| 2004-11-28 | 宮崎 宮崎市文化ホール | W14 | A の出典あり |
-| 2004-11-30 | 佐賀 佐賀市文化会館 | W14 | A の出典あり |
+| 2004-09-18〜11-30 | **コンサートツアー2004秋 ～松◇クリスタル◇～（代々木スペシャルを含む）**（22 公演） | W14 | 登録済み `tours/concert-tour-2004-aki-matsu-crystal`。映像は `release-groups/epbe-5155`（「松◇クリスタル◇代々木スペシャル」） |
+| 2004-09-18 | 神奈川 ハーモニーホール座間 | W14 | 登録済み `performances/2004-09-18-harmony-hall-zama-1`、`performances/2004-09-18-harmony-hall-zama-2` |
+| 2004-09-19 | 神奈川 ハーモニーホール座間 | W14 | 登録済み `performances/2004-09-19-harmony-hall-zama` |
+| 2004-09-20 | 茨城 ひたちなか市文化会館 | W14 | 登録済み `performances/2004-09-20-hitachinaka-shi-bunka-kaikan-1`、`performances/2004-09-20-hitachinaka-shi-bunka-kaikan-2` |
+| 2004-10-02 | 福岡 福岡サンパレス | W14 | 登録済み `performances/2004-10-02-fukuoka-sunpalace` |
+| 2004-10-03 | 広島 広島厚生年金会館 | W14 | 登録済み `performances/2004-10-03-hiroshima-kosei-nenkin-kaikan-1`、`performances/2004-10-03-hiroshima-kosei-nenkin-kaikan-2` |
+| 2004-10-09 | 大阪 大阪厚生年金会館 | W14 | 登録済み `performances/2004-10-09-osaka-kosei-nenkin-kaikan-1`、`performances/2004-10-09-osaka-kosei-nenkin-kaikan-2` |
+| 2004-10-10 | 大阪 大阪厚生年金会館 | W14 | 登録済み `performances/2004-10-10-osaka-kosei-nenkin-kaikan-1`、`performances/2004-10-10-osaka-kosei-nenkin-kaikan-2` |
+| 2004-10-16 | 栃木 足利市民会館 | W14 | 登録済み `performances/2004-10-16-ashikaga-shimin-kaikan-1`、`performances/2004-10-16-ashikaga-shimin-kaikan-2` |
+| 2004-10-23 | 埼玉 和光市民文化センター大ホール | W14 | 登録済み `performances/2004-10-23-wako-shimin-bunka-center-dai-hall-1`、`performances/2004-10-23-wako-shimin-bunka-center-dai-hall-2` |
+| 2004-10-24 | 群馬 伊勢崎市文化会館 | W14 | 登録済み `performances/2004-10-24-isesaki-shi-bunka-kaikan-1`、`performances/2004-10-24-isesaki-shi-bunka-kaikan-2` |
+| 2004-09-25 | 国立代々木競技場 第一体育館 | W14 | 登録済み `performances/2004-09-25-yoyogi-daiichi-taiikukan` |
+| 2004-09-26 | 国立代々木競技場 第一体育館 | W14 | 登録済み `performances/2004-09-26-yoyogi-daiichi-taiikukan-1`、`performances/2004-09-26-yoyogi-daiichi-taiikukan-2` |
+| 2004-10-30 | 三木市文化会館 | W14 | 登録済み `performances/2004-10-30-miki-shi-bunka-kaikan-1`、`performances/2004-10-30-miki-shi-bunka-kaikan-2` |
+| 2004-10-31 | 京都 京都会館第一ホール | W14 | 登録済み `performances/2004-10-31-kyoto-kaikan-daiichi-hall-1`、`performances/2004-10-31-kyoto-kaikan-daiichi-hall-2` |
+| 2004-11-03 | 愛知 名古屋国際会議場 センチュリーホール | W14 | 登録済み `performances/2004-11-03-nagoya-kokusai-kaigijo-century-hall-1`、`performances/2004-11-03-nagoya-kokusai-kaigijo-century-hall-2` |
+| 2004-11-06 | 和歌山 和歌山県民文化会館 大ホール | W14 | 登録済み `performances/2004-11-06-wakayama-kenmin-bunka-kaikan` |
+| 2004-11-07 | 徳島 鳴門市文化会館 | W14 | 登録済み `performances/2004-11-07-naruto-shi-bunka-kaikan-1`、`performances/2004-11-07-naruto-shi-bunka-kaikan-2` |
+| 2004-11-21 | 茨城 神栖町文化センター | W14 | 登録済み `performances/2004-11-21-kamisu-machi-bunka-center-1`、`performances/2004-11-21-kamisu-machi-bunka-center-2` |
+| 2004-11-23 | 静岡 アクトシティ浜松 | W14 | 登録済み `performances/2004-11-23-act-city-hamamatsu-1`、`performances/2004-11-23-act-city-hamamatsu-2` |
+| 2004-11-25 | 大分 大分グランシア | W14 | 登録済み `performances/2004-11-25-oita-guranshia` |
+| 2004-11-28 | 宮崎 宮崎市文化ホール | W14 | 登録済み `performances/2004-11-28-miyazaki-shi-bunka-hall` |
+| 2004-11-30 | 佐賀 佐賀市文化会館 | W14 | 登録済み `performances/2004-11-30-saga-shi-bunka-kaikan` |
 
 W14 では、代々木スペシャル（9/25、9/26）の表が別になっている。日付順に並べ直した。公式ページはツアー名を「松◇クリスタル◇」とし、代々木の表には「代々木スペシャル」の名がある。
 
@@ -215,19 +215,21 @@ W14 では、代々木スペシャル（9/25、9/26）の表が別になって�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2005-02-25〜05-07 | **コンサートツアー2005春 101回目のKISS ～HAND IN HAND～（愛・地球博前夜祭記念のスペシャルコンサートを含む）**（12 公演） | W15 | A の出典あり。映像は `release-groups/epbe-5177` |
-| 2005-02-25 | 神奈川 ハーモニーホール座間 | W15 | A の出典あり |
-| 2005-02-26 | 神奈川 ハーモニーホール座間 | W15 | A の出典あり |
-| 2005-03-12 | 埼玉 熊谷会館 | W15 | A の出典あり |
-| 2005-03-13 | 群馬 渋川市民会館 | W15 | A の出典あり |
-| 2005-03-20 | 愛知 豊橋勤労福祉会館 | W15 | A の出典あり |
-| 2005-03-21 | 愛知 豊田市民文化会館 | W15 | A の出典あり |
-| 2005-04-16 | 茨城 茨城県立県民文化センター | W15 | A の出典あり |
-| 2005-04-23 | 愛知 愛知厚生年金会館 | W15 | A の出典あり |
-| 2005-05-03 | 東京 中野サンプラザ | W15 | A の出典あり |
-| 2005-05-04 | 東京 中野サンプラザ | W15 | A の出典あり |
-| 2005-05-05 | 東京 中野サンプラザ | W15 | 登録済み `performances/2005-05-05-nakano-sunplaza` |
-| 2005-05-07 | 大阪 大阪厚生年金会館大ホール | W15 | A の出典あり |
+| 2005-02-25〜05-07 | **コンサートツアー2005春 101回目のKISS ～HAND IN HAND～（愛・地球博前夜祭記念のスペシャルコンサートを含む）**（12 公演） | W15 | 登録済み `tours/concert-tour-2005-haru-101kaime-no-kiss-hand-in-hand`。映像は `release-groups/epbe-5177` |
+| 2005-02-25 | 神奈川 ハーモニーホール座間 | W15 | 登録済み `performances/2005-02-25-harmony-hall-zama-1`、`performances/2005-02-25-harmony-hall-zama-2` |
+| 2005-02-26 | 神奈川 ハーモニーホール座間 | W15 | 登録済み `performances/2005-02-26-harmony-hall-zama-1`、`performances/2005-02-26-harmony-hall-zama-2` |
+| 2005-03-12 | 埼玉 熊谷会館 | W15 | 登録済み `performances/2005-03-12-kumagaya-kaikan-1`、`performances/2005-03-12-kumagaya-kaikan-2` |
+| 2005-03-13 | 群馬 渋川市民会館 | W15 | 登録済み `performances/2005-03-13-shibukawa-shimin-kaikan-1`、`performances/2005-03-13-shibukawa-shimin-kaikan-2` |
+| 2005-03-20 | 愛知 豊橋勤労福祉会館 | W15 | 登録済み `performances/2005-03-20-toyohashi-kinro-fukushi-kaikan-1`、`performances/2005-03-20-toyohashi-kinro-fukushi-kaikan-2` |
+| 2005-03-21 | 愛知 豊田市民文化会館 | W15 | 登録済み `performances/2005-03-21-toyota-shimin-bunka-kaikan-1`、`performances/2005-03-21-toyota-shimin-bunka-kaikan-2` |
+| 2005-04-16 | 茨城 茨城県立県民文化センター | W15 | 登録済み `performances/2005-04-16-ibaraki-kenritsu-kenmin-bunka-center-1`、`performances/2005-04-16-ibaraki-kenritsu-kenmin-bunka-center-2` |
+| 2005-04-23 | 愛知 愛知厚生年金会館 | W15 | 登録済み `performances/2005-04-23-aichi-kosei-nenkin-kaikan-1`、`performances/2005-04-23-aichi-kosei-nenkin-kaikan-2` |
+| 2005-05-03 | 東京 中野サンプラザ | W15 | 登録済み `performances/2005-05-03-nakano-sunplaza-1`、`performances/2005-05-03-nakano-sunplaza-2` |
+| 2005-05-04 | 東京 中野サンプラザ | W15 | 登録済み `performances/2005-05-04-nakano-sunplaza` |
+| 2005-05-05 | 東京 中野サンプラザ | W15 | 登録済み `performances/2005-05-05-nakano-sunplaza`のうちどの回かを示す出典がなく、分けていない（D-068） |
+| 2005-05-07 | 大阪 大阪厚生年金会館大ホール | W15 | 登録済み `performances/2005-05-07-osaka-kosei-nenkin-kaikan-1`、`performances/2005-05-07-osaka-kosei-nenkin-kaikan-2` |
+
+W15 のゲストはメロン記念日。2005-05-05 中野サンプラザは前から登録済みで、当日 2 回（13:00、17:00 開演）のどちらの記録かを示す出典がないので分けていない（D-068）。2005-05-04 は 1 回（18:00 開演）。
 
 ## 2005 年
 
@@ -237,37 +239,37 @@ W14 では、代々木スペシャル（9/25、9/26）の表が別になって�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2005-05-21〜06-26 | **ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～**（12 公演。愛・地球博パートナーシップ事業イベントの表示つき） | W15 | A の出典あり。映像は `release-groups/epbe-5185` |
-| 2005-05-21 | 草加市文化会館 | W15 | A の出典あり |
-| 2005-05-22 | 草加市文化会館 | W15 | A の出典あり |
-| 2005-05-28 | 丸亀市民会館 | W15 | A の出典あり |
-| 2005-05-29 | 高知県立県民文化ホール | W15 | A の出典あり |
-| 2005-06-04 | 結城市民文化センターアクロス | W15 | A の出典あり |
-| 2005-06-05 | 本庄市民文化会館 | W15 | A の出典あり |
-| 2005-06-11 | 石川厚生年金会館 | W15 | A の出典あり |
-| 2005-06-12 | 新潟県民会館 | W15 | A の出典あり |
-| 2005-06-18 | 豊中市立市民会館 | W15 | A の出典あり |
-| 2005-06-19 | 富士市文化会館ロゼシアター | W15 | A の出典あり |
-| 2005-06-25 | 神戸ポートピアホール | W15 | 登録済み `performances/2005-06-25-kobe-portopia-hall` |
-| 2005-06-26 | びわ湖ホール | W15 | A の出典あり |
+| 2005-05-21〜06-26 | **ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～**（12 公演。愛・地球博パートナーシップ事業イベントの表示つき） | W15 | 登録済み `tours/hello-project-party-2005-matsuura-captain`。映像は `release-groups/epbe-5185` |
+| 2005-05-21 | 草加市文化会館 | W15 | 登録済み `performances/2005-05-21-soka-shi-bunka-kaikan` |
+| 2005-05-22 | 草加市文化会館 | W15 | 登録済み `performances/2005-05-22-soka-shi-bunka-kaikan-1`、`performances/2005-05-22-soka-shi-bunka-kaikan-2` |
+| 2005-05-28 | 丸亀市民会館 | W15 | 登録済み `performances/2005-05-28-marugame-shimin-kaikan-1`、`performances/2005-05-28-marugame-shimin-kaikan-2` |
+| 2005-05-29 | 高知県立県民文化ホール | W15 | 登録済み `performances/2005-05-29-kochi-kenritsu-kenmin-bunka-hall-1`、`performances/2005-05-29-kochi-kenritsu-kenmin-bunka-hall-2` |
+| 2005-06-04 | 結城市民文化センターアクロス | W15 | 登録済み `performances/2005-06-04-yuki-shimin-bunka-center-across-1`、`performances/2005-06-04-yuki-shimin-bunka-center-across-2` |
+| 2005-06-05 | 本庄市民文化会館 | W15 | 登録済み `performances/2005-06-05-honjo-shimin-bunka-kaikan-1`、`performances/2005-06-05-honjo-shimin-bunka-kaikan-2` |
+| 2005-06-11 | 石川厚生年金会館 | W15 | 登録済み `performances/2005-06-11-ishikawa-kosei-nenkin-kaikan-1`、`performances/2005-06-11-ishikawa-kosei-nenkin-kaikan-2` |
+| 2005-06-12 | 新潟県民会館 | W15 | 登録済み `performances/2005-06-12-niigata-kenmin-kaikan-1`、`performances/2005-06-12-niigata-kenmin-kaikan-2` |
+| 2005-06-18 | 豊中市立市民会館 | W15 | 登録済み `performances/2005-06-18-toyonaka-shiritsu-shimin-kaikan-1`、`performances/2005-06-18-toyonaka-shiritsu-shimin-kaikan-2` |
+| 2005-06-19 | 富士市文化会館ロゼシアター | W15 | 登録済み `performances/2005-06-19-fuji-shi-bunka-kaikan-rosetheater-1`、`performances/2005-06-19-fuji-shi-bunka-kaikan-rosetheater-2` |
+| 2005-06-25 | 神戸ポートピアホール | W15 | 登録済み `performances/2005-06-25-kobe-portopia-hall`のうちどの回かを示す出典がなく、分けていない（D-068） |
+| 2005-06-26 | びわ湖ホール | W15 | 登録済み `performances/2005-06-26-biwako-hall-1`、`performances/2005-06-26-biwako-hall-2` |
 
-W15 の出演は「松浦亜弥／W／メロン記念日」。この版の表には都道府県が書かれていない。
+W15 の出演は「松浦亜弥／W／メロン記念日」。この版の表には都道府県が書かれていない。2005-06-25 神戸ポートピアホールは前から登録済みで、当日 2 回（15:00、18:30 開演）のどちらの記録かを示す出典がないので分けていない（D-068）。2005-05-22 草加市文化会館の 2 回目は開場 16:30、開演 17:30。2005-06-18 豊中市立市民会館の W15 の表は組み方が崩れていて、開演 14:30 と 18:00 と読んだ。
 
 ### ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～（2005-11-03〜12-04）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2005-11-03〜12-04 | **ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～**（10 公演） | W40 | A の出典あり |
-| 2005-11-03 | サンシティー越谷 市民ホール | W40 | A の出典あり |
-| 2005-11-05 | 守山市民ホール | W40 | A の出典あり |
-| 2005-11-06 | 大阪厚生年金会館 大ホール | W40 | A の出典あり |
-| 2005-11-12 | 羽生市産業文化ホール | W40 | A の出典あり |
-| 2005-11-19 | パルセいいざか | W40 | A の出典あり |
-| 2005-11-20 | 北上市文化交流センター さくらホール | W40 | A の出典あり |
-| 2005-11-25 | 湯沢文化会館 | W40 | A の出典あり |
-| 2005-11-26 | 酒田市民会館（希望ホール） | W40 | A の出典あり |
-| 2005-11-27 | 原町市民文化会館 | W40 | A の出典あり |
-| 2005-12-04 | パシフィコ横浜国立大ホール | W40 | A の出典あり |
+| 2005-11-03〜12-04 | **ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～**（10 公演） | W40 | 登録済み `tours/hello-project-party-2005-matsuura-captain-neo` |
+| 2005-11-03 | サンシティー越谷 市民ホール | W40 | 登録済み `performances/2005-11-03-suncity-koshigaya-shimin-hall-1`、`performances/2005-11-03-suncity-koshigaya-shimin-hall-2` |
+| 2005-11-05 | 守山市民ホール | W40 | 登録済み `performances/2005-11-05-moriyama-shimin-hall-1`、`performances/2005-11-05-moriyama-shimin-hall-2` |
+| 2005-11-06 | 大阪厚生年金会館 大ホール | W40 | 登録済み `performances/2005-11-06-osaka-kosei-nenkin-kaikan-1`、`performances/2005-11-06-osaka-kosei-nenkin-kaikan-2` |
+| 2005-11-12 | 羽生市産業文化ホール | W40 | 登録済み `performances/2005-11-12-hanyu-sangyo-bunka-hall-1`、`performances/2005-11-12-hanyu-sangyo-bunka-hall-2` |
+| 2005-11-19 | パルセいいざか | W40 | 登録済み `performances/2005-11-19-parce-iizaka-1`、`performances/2005-11-19-parce-iizaka-2` |
+| 2005-11-20 | 北上市文化交流センター さくらホール | W40 | 登録済み `performances/2005-11-20-kitakami-shi-bunka-koryu-center-sakura-hall-1`、`performances/2005-11-20-kitakami-shi-bunka-koryu-center-sakura-hall-2` |
+| 2005-11-25 | 湯沢文化会館 | W40 | 登録済み `performances/2005-11-25-yuzawa-bunka-kaikan` |
+| 2005-11-26 | 酒田市民会館（希望ホール） | W40 | 登録済み `performances/2005-11-26-sakata-shimin-kaikan-1`、`performances/2005-11-26-sakata-shimin-kaikan-2` |
+| 2005-11-27 | 原町市民文化会館 | W40 | 登録済み `performances/2005-11-27-haramachi-shimin-bunka-kaikan-1`、`performances/2005-11-27-haramachi-shimin-bunka-kaikan-2` |
+| 2005-12-04 | パシフィコ横浜国立大ホール | W40 | 登録済み `performances/2005-12-04-pacifico-yokohama-kokuritsu-dai-hall-1`、`performances/2005-12-04-pacifico-yokohama-kokuritsu-dai-hall-2` |
 
 W40 の出演は「松浦亜弥・W・メロン記念日」。この版の表には都道府県が書かれていない。
 
