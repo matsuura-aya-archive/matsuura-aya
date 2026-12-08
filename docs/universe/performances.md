@@ -226,7 +226,7 @@ W14 では、代々木スペシャル（9/25、9/26）の表が別になって�
 | 2005-04-23 | 愛知 愛知厚生年金会館 | W15 | 登録済み `performances/2005-04-23-aichi-kosei-nenkin-kaikan-1`、`performances/2005-04-23-aichi-kosei-nenkin-kaikan-2` |
 | 2005-05-03 | 東京 中野サンプラザ | W15 | 登録済み `performances/2005-05-03-nakano-sunplaza-1`、`performances/2005-05-03-nakano-sunplaza-2` |
 | 2005-05-04 | 東京 中野サンプラザ | W15 | 登録済み `performances/2005-05-04-nakano-sunplaza` |
-| 2005-05-05 | 東京 中野サンプラザ | W15 | 登録済み `performances/2005-05-05-nakano-sunplaza`のうちどの回かを示す出典がなく、分けていない（D-068） |
+| 2005-05-05 | 東京 中野サンプラザ | W15 | 登録済み `performances/2005-05-05-nakano-sunplaza`のうちどの回かを示す出典がなく、分けていない（D-068）。映像 EPBE-5177（Billboard JAPAN の紹介文で 5/5 の中野サンプラザ公演）の曲順は、回を分けないこの公演に登録 |
 | 2005-05-07 | 大阪 大阪厚生年金会館大ホール | W15 | 登録済み `performances/2005-05-07-osaka-kosei-nenkin-kaikan-1`、`performances/2005-05-07-osaka-kosei-nenkin-kaikan-2` |
 
 W15 のゲストはメロン記念日。2005-05-05 中野サンプラザは前から登録済みで、当日 2 回（13:00、17:00 開演）のどちらの記録かを示す出典がないので分けていない（D-068）。2005-05-04 は 1 回（18:00 開演）。
@@ -250,7 +250,7 @@ W15 のゲストはメロン記念日。2005-05-05 中野サンプラザは前�
 | 2005-06-12 | 新潟県民会館 | W15 | 登録済み `performances/2005-06-12-niigata-kenmin-kaikan-1`、`performances/2005-06-12-niigata-kenmin-kaikan-2` |
 | 2005-06-18 | 豊中市立市民会館 | W15 | 登録済み `performances/2005-06-18-toyonaka-shiritsu-shimin-kaikan-1`、`performances/2005-06-18-toyonaka-shiritsu-shimin-kaikan-2` |
 | 2005-06-19 | 富士市文化会館ロゼシアター | W15 | 登録済み `performances/2005-06-19-fuji-shi-bunka-kaikan-rosetheater-1`、`performances/2005-06-19-fuji-shi-bunka-kaikan-rosetheater-2` |
-| 2005-06-25 | 神戸ポートピアホール | W15 | 登録済み `performances/2005-06-25-kobe-portopia-hall`のうちどの回かを示す出典がなく、分けていない（D-068） |
+| 2005-06-25 | 神戸ポートピアホール | W15 | 登録済み `performances/2005-06-25-kobe-portopia-hall`のうちどの回かを示す出典がなく、分けていない（D-068）。映像 EPBE-5185（Billboard JAPAN の紹介文で 6/25 の神戸ポートピアホール公演）の曲順を、回を分けないこの公演に登録 |
 | 2005-06-26 | びわ湖ホール | W15 | 登録済み `performances/2005-06-26-biwako-hall-1`、`performances/2005-06-26-biwako-hall-2` |
 
 W15 の出演は「松浦亜弥／W／メロン記念日」。この版の表には都道府県が書かれていない。2005-06-25 神戸ポートピアホールは前から登録済みで、当日 2 回（15:00、18:30 開演）のどちらの記録かを示す出典がないので分けていない（D-068）。2005-05-22 草加市文化会館の 2 回目は開場 16:30、開演 17:30。2005-06-18 豊中市立市民会館の W15 の表は組み方が崩れていて、開演 14:30 と 18:00 と読んだ。
@@ -291,7 +291,7 @@ W40 の出演は「松浦亜弥・W・メロン記念日」。この版の表に
 | 2006-05-28 | 神奈川県民ホール | W16 | 登録済み `performances/2006-05-28-kanagawa-kenmin-hall-1`、`performances/2006-05-28-kanagawa-kenmin-hall-2` |
 | 2006-06-04 | 仙台サンプラザ | W16 | 登録済み `performances/2006-06-04-sendai-sunplaza` |
 | 2006-06-24 | 東京厚生年金会館 | W16 | 登録済み `performances/2006-06-24-tokyo-kosei-nenkin-kaikan-1`、`performances/2006-06-24-tokyo-kosei-nenkin-kaikan-2` |
-| 2006-06-25 | 東京厚生年金会館 | W16 | 登録済み `performances/2006-06-25-tokyo-kosei-nenkin-kaikan` |
+| 2006-06-25 | 東京厚生年金会館 | W16 | 登録済み `performances/2006-06-25-tokyo-kosei-nenkin-kaikan`。映像 EPBE-5204（Billboard JAPAN の紹介文で 6/25 の東京厚生年金会館公演）の曲順を登録 |
 
 W16 のゲストはカントリー娘。。この版の日程の表には都道府県が書かれていない。
 
@@ -299,7 +299,7 @@ W16 のゲストはカントリー娘。。この版の日程の表には都道�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2006-06-09 | **Live in 上海**（1 公演）。上海 新天地 ARK（`venues/shanghai-xintiandi-ark`） | （今回の読み取りでは公式の保存ページに行き当たらず） | 登録済み `performances/2006-06-09-shanghai-xintiandi-ark`。映像は `release-groups/epbe-5206` |
+| 2006-06-09 | **Live in 上海**（1 公演）。上海 新天地 ARK（`venues/shanghai-xintiandi-ark`） | （今回の読み取りでは公式の保存ページに行き当たらず。映像の紹介は公式ディスコグラフィー v_023） | 登録済み `performances/2006-06-09-shanghai-xintiandi-ark`。映像は `release-groups/epbe-5206`。映像 EPBE-5206 は「2006年6月9日…ＡＲＫで行われたライブ映像」（ハロプロ公式ディスコグラフィー）で、曲順を登録 |
 
 登録済みの出典は、データの側の記録を参照する。公式のスケジュールのページ（W16 など）には載っていなかった。
 
@@ -314,7 +314,7 @@ W16 のゲストはカントリー娘。。この版の日程の表には都道�
 | 2006-09-18 | 静岡市民文化会館 | W17 | 登録済み `performances/2006-09-18-shizuoka-shimin-bunka-kaikan-1`、`performances/2006-09-18-shizuoka-shimin-bunka-kaikan-2` |
 | 2006-10-07 | 愛知厚生年金会館 大ホール | W17 | 登録済み `performances/2006-10-07-aichi-kosei-nenkin-kaikan-1`、`performances/2006-10-07-aichi-kosei-nenkin-kaikan-2` |
 | 2006-10-09 | グリーンホール 相模大野 | W17 | 登録済み `performances/2006-10-09-green-hall-sagami-ono-1`、`performances/2006-10-09-green-hall-sagami-ono-2` |
-| 2006-10-22 | 東京厚生年金会館 | W17 | 登録済み `performances/2006-10-22-tokyo-kosei-nenkin-kaikan` |
+| 2006-10-22 | 東京厚生年金会館 | W17 | 登録済み `performances/2006-10-22-tokyo-kosei-nenkin-kaikan`。映像 EPBE-5225（Billboard JAPAN の紹介文で 10/22 の東京厚生年金会館公演）の曲順を登録。特典映像の「MC(10月29日夜公演)」は 10/29 の 2 回の公演に結べず未記入 |
 | 2006-10-29 | 東京厚生年金会館 | W17 | 登録済み `performances/2006-10-29-tokyo-kosei-nenkin-kaikan-1`、`performances/2006-10-29-tokyo-kosei-nenkin-kaikan-2` |
 | 2006-11-05 | 群馬県民会館 | W17 | 登録済み `performances/2006-11-05-gunma-kenmin-kaikan-1`、`performances/2006-11-05-gunma-kenmin-kaikan-2` |
 
@@ -350,7 +350,7 @@ W22 は、ファンクラブ向けの受付の案内。ほかに保田圭・高�
 | 2007-10-14 | ハーモニーホール座間 | W18 | 登録済み `performances/2007-10-14-harmony-hall-zama-1`、`performances/2007-10-14-harmony-hall-zama-2` |
 | 2007-10-20 | 大阪厚生年金会館 大ホール | W18 | 登録済み `performances/2007-10-20-osaka-kosei-nenkin-kaikan-1`、`performances/2007-10-20-osaka-kosei-nenkin-kaikan-2` |
 | 2007-11-03 | 東京厚生年金会館 | W18 | 登録済み `performances/2007-11-03-tokyo-kosei-nenkin-kaikan-1`、`performances/2007-11-03-tokyo-kosei-nenkin-kaikan-2` |
-| 2007-11-04 | 東京厚生年金会館 | W18 | 登録済み `performances/2007-11-04-tokyo-kosei-nenkin-kaikan` |
+| 2007-11-04 | 東京厚生年金会館 | W18 | 登録済み `performances/2007-11-04-tokyo-kosei-nenkin-kaikan`。映像 EPBE-5279（音楽ナタリーの記事で 11/4 の東京厚生年金会館公演）の曲順を登録 |
 | 2007-11-10 | 川口リリア メインホール | W18 | 登録済み `performances/2007-11-10-kawaguchi-lilia-main-hall-1`、`performances/2007-11-10-kawaguchi-lilia-main-hall-2` |
 | 2007-11-24 | 愛知厚生年金会館 | W18 | 登録済み `performances/2007-11-24-aichi-kosei-nenkin-kaikan-1`、`performances/2007-11-24-aichi-kosei-nenkin-kaikan-2` |
 
@@ -377,7 +377,7 @@ W22 は、ファンクラブ向けの受付の案内。ほかに保田圭・高�
 | 2008-05-25 | ハーモニー ホール座間 （神奈川） | W19 | 登録済み `performances/2008-05-25-harmony-hall-zama-1`、`performances/2008-05-25-harmony-hall-zama-2` |
 | 2008-05-31 | 大阪厚生年金会館 大ホール（大阪） | W19 | 登録済み `performances/2008-05-31-osaka-kosei-nenkin-kaikan-1`、`performances/2008-05-31-osaka-kosei-nenkin-kaikan-2` |
 | 2008-06-07 | 中野サンプラザ（東京） | W19 | 登録済み `performances/2008-06-07-nakano-sunplaza-1`、`performances/2008-06-07-nakano-sunplaza-2` |
-| 2008-06-08 | 中野サンプラザ（東京） | W19 | 登録済み `performances/2008-06-08-nakano-sunplaza` |
+| 2008-06-08 | 中野サンプラザ（東京） | W19 | 登録済み `performances/2008-06-08-nakano-sunplaza`。映像 EPBE-5303（Billboard JAPAN の紹介文で 6/8 の中野サンプラザ公演）の曲順を登録 |
 | 2008-06-21 | 愛知厚生年金会館（愛知） | W19 | 登録済み `performances/2008-06-21-aichi-kosei-nenkin-kaikan-1`、`performances/2008-06-21-aichi-kosei-nenkin-kaikan-2` |
 | 2008-06-25 | 東京厚生年金会館（東京） | W19 | 登録済み `performances/2008-06-25-tokyo-kosei-nenkin-kaikan` |
 | 2008-07-05 | 姫路市文化センター（兵庫） | W19 | 登録済み `performances/2008-07-05-himeji-shi-bunka-center-1`、`performances/2008-07-05-himeji-shi-bunka-center-2` |

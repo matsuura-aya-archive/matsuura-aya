@@ -10,6 +10,6 @@ private_copy: true
 publisher: Billboard JAPAN
 published: null
 accessed: 2026-12-04
-locator: 商品の紹介文（D-033）
+locator: 商品の紹介文とトラックリスト（D-033）
 updated: 2026-12-04
 ---

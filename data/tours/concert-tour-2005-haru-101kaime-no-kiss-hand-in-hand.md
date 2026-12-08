@@ -6,8 +6,10 @@ aliases: ["101回目のKISS"]
 kind: solo
 period: { from: 2005-02-25, to: 2005-05-07 }
 performers: [people/matsuura-aya, groups/melon-kinenbi]
+video: [release-groups/epbe-5177]
 sources:
   - { ref: sources/helloproject-information-tour-20050404, supports: [name, kind, performers, period, body] }
+  - { ref: sources/billboard-japan-goods-87197, supports: [video] }
 updated: 2026-12-08
 ---
 
