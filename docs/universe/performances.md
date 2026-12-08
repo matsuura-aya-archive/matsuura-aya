@@ -27,7 +27,7 @@ PRIVACY-POLICY に関わるものは書かなかった。ファンクラブの�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2002-04-07〜06-02 | **ファーストコンサートツアー2002春 “ファーストデート”**（15 公演） | W2、W1 | A の出典あり。映像は `release-groups/epbe-5039` |
+| 2002-04-07〜06-02 | **ファーストコンサートツアー2002春 “ファーストデート”**（15 公演） | W2、W1 | 登録済み `tours/concert-tour-2002-haru-first-date`。映像は `release-groups/epbe-5039` |
 | 2002-04-07 | 北海道 Zepp Sapporo | W2 | 登録済み `performances/2002-04-07-zepp-sapporo-1`、`performances/2002-04-07-zepp-sapporo-2` |
 | 2002-04-13 | 宮城 Zepp Sendai | W2 | 登録済み `performances/2002-04-13-zepp-sendai-1`、`performances/2002-04-13-zepp-sendai-2` |
 | 2002-04-14 | 新潟 新潟県民会館 | W2 | 登録済み `performances/2002-04-14-niigata-kenmin-kaikan-1`、`performances/2002-04-14-niigata-kenmin-kaikan-2` |
@@ -51,7 +51,7 @@ PRIVACY-POLICY に関わるものは書かなかった。ファンクラブの�
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
 | 2002-08（日程は不明） | **サマーライブ2002コンサート**（公演数不明） | W4 | 出典探し |
-| 2002-08-13 | 徳島 松茂町工業団地野外特設会場（中止になった公演。公演数には数えない） | W4 | A の出典あり（中止の告知） |
+| 2002-08-13 | 徳島 松茂町工業団地野外特設会場（中止になった公演。公演数には数えない） | W4 | 登録しない（中止。スキーマに中止の状態がない） |
 
 W4 のニュースに、サマーライブ2002とコンサートツアー2002秋が並び、その後に「8/13（火）徳島/松茂町工業団地野外特設会場の公演が主催者側の事情により急遽中止」とある。どちらの公演かは書かれていない。日程のページ（`information/tour.html`）の 2002 年 6 月から 10 月の間の保存がなく、日程は取れていない。
 
@@ -59,7 +59,7 @@ W4 のニュースに、サマーライブ2002とコンサートツアー2002秋
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2002-09-01〜12-07 | **コンサートツアー2002秋 “Yeah!めっちゃライブ”**（日程が取れたのは 19 公演） | W5、W6、W7 | A の出典あり（9-10 月前半の日程は出典探し）。映像は `release-groups/epbe-5061` |
+| 2002-09-01〜12-07 | **コンサートツアー2002秋 “Yeah!めっちゃライブ”**（日程が取れたのは 19 公演） | W5、W6、W7 | 登録済み `tours/concert-tour-2002-aki-yeah-meccha-live`（9-10 月前半の日程は出典探し）。映像は `release-groups/epbe-5061` |
 | 2002-09-01〜10-09 | 開始は 9 月 1 日。この間の日程と会場は未取得 | W5 | 出典探し |
 | 2002-10-10 | 神奈川 神奈川県民ホール | W6 | 登録済み `performances/2002-10-10-kanagawa-kenmin-hall` |
 | 2002-10-12 | 宮城 仙台サンプラザホール | W6 | 登録済み `performances/2002-10-12-sendai-sunplaza-hall-1`、`performances/2002-10-12-sendai-sunplaza-hall-2` |
@@ -89,7 +89,7 @@ W5 のニュースに「9/1（日）よりスタートする秋コンサート�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2003-04-06〜07-02 | **コンサートツアー2003春 ～松リングPINK～**（27 公演） | W8、W9 | A の出典あり。映像は `release-groups/epbe-5089` |
+| 2003-04-06〜07-02 | **コンサートツアー2003春 ～松リングPINK～**（27 公演） | W8、W9 | 登録済み `tours/concert-tour-2003-haru-matsuring-pink`。映像は `release-groups/epbe-5089` |
 | 2003-04-06 | 松戸森のホール21 | W8 | 登録済み `performances/2003-04-06-matsudo-mori-no-hall-21-1`、`performances/2003-04-06-matsudo-mori-no-hall-21-2` |
 | 2003-04-12 | 黒磯市文化会館 | W8 | 登録済み `performances/2003-04-12-kuroiso-shimin-bunka-kaikan-1`、`performances/2003-04-12-kuroiso-shimin-bunka-kaikan-2` |
 | 2003-04-13 | 郡山市民文化センター | W8 | 登録済み `performances/2003-04-13-koriyama-shimin-bunka-center-1`、`performances/2003-04-13-koriyama-shimin-bunka-center-2` |
@@ -124,7 +124,7 @@ W8 には、東京国際フォーラムの 6/28 公演の情報は誤りだっ�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2003-08-30〜12-07 | **コンサートツアー2003秋 ～あややヒットパレード！～**（31 公演（三田祭の特別編を含む）） | W10、W11 | A の出典あり。登録済み `tours/concert-tour-2003-aki-ayaya-hit-parade`。映像は `release-groups/concert-tour-2003-aki-ayaya-hit-parade` |
+| 2003-08-30〜12-07 | **コンサートツアー2003秋 ～あややヒットパレード！～**（31 公演（三田祭の特別編を含む）） | W10、W11 | 登録済み `tours/concert-tour-2003-aki-ayaya-hit-parade`。映像は `release-groups/concert-tour-2003-aki-ayaya-hit-parade` |
 | 2003-08-30 | 埼玉 三郷市文化会館 | W10 | 登録済み `performances/2003-08-30-misato-shimin-bunka-kaikan-1`、`performances/2003-08-30-misato-shimin-bunka-kaikan-2` |
 | 2003-09-04 | 静岡 アクトシティ浜松 | W10 | 登録済み `performances/2003-09-04-act-city-hamamatsu` |
 | 2003-09-06 | 大阪 大阪厚生年金会館・大ホール | W10 | 登録済み `performances/2003-09-06-osaka-kosei-nenkin-kaikan-1`、`performances/2003-09-06-osaka-kosei-nenkin-kaikan-2` |
@@ -345,7 +345,7 @@ W22 は、ファンクラブ向けの受付の案内。ほかに保田圭・高�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2007-10-13〜11-24 | **コンサートツアー2007秋 ～ダブル レインボウ～**（7 公演） | W18 | A の出典あり。登録済み `tours/concert-tour-2007-aki-double-rainbow`。映像は `release-groups/epbe-5279` |
+| 2007-10-13〜11-24 | **コンサートツアー2007秋 ～ダブル レインボウ～**（7 公演） | W18 | 登録済み `tours/concert-tour-2007-aki-double-rainbow`。映像は `release-groups/epbe-5279` |
 | 2007-10-13 | ハーモニーホール座間 | W18 | 登録済み `performances/2007-10-13-harmony-hall-zama-1`、`performances/2007-10-13-harmony-hall-zama-2` |
 | 2007-10-14 | ハーモニーホール座間 | W18 | 登録済み `performances/2007-10-14-harmony-hall-zama-1`、`performances/2007-10-14-harmony-hall-zama-2` |
 | 2007-10-20 | 大阪厚生年金会館 大ホール | W18 | 登録済み `performances/2007-10-20-osaka-kosei-nenkin-kaikan-1`、`performances/2007-10-20-osaka-kosei-nenkin-kaikan-2` |
@@ -591,7 +591,7 @@ W34 は 2013-05-16 付の開催決定のお知らせ。当日券の予約販売�
 ## 数の集計と、調べていないこと
 
 - ツアー・イベントの単位: 32 件
-- 公演の日付の行: A の出典ありが 12 行、登録済みが 218 行、出典探し（日付か会場が未取得）が 6 行、出典探し（C のみ）が 1 行。中止の 1 行（2002-08-13）は数えていない
+- 公演の日付の行（2026-12-08 の点検）: 登録済みが 232 行、出典探し（日付か会場が未取得）が 2 行、出典探し（C のみ）が 0 行。中止の 1 行（2002-08-13）は数えていない。回ごとに分けたので（D-068）、`data/performances/` の件数（403。紅白歌合戦と合同公演を含む）は行の数より多い
 - 登録済みの公演のうち、この一覧の範囲外は紅白歌合戦（`kind: tv`）と合同公演（`performances/2002-07-hello-project-one-happy-summer-day`）の行。この一覧には含めていない
 - 見ていない: LiveFans などの信頼度 C の公演一覧、up-front-works.jp の個別のページの収録日、雑誌や報道、2014 年以降、2001 年の単独イベント（新曲発売イベントなど）、2009 年秋ツアーの日程、2011 年と 2013 年のイベントの日付、マニアックライブ vol.2 と vol.5 の会場
 - 取れなかった: ファンクラブ「AYAWAY」の公演の一覧のページ（`event_Tour_SetList.php` などはログインへの転送になっていて、本文がない）、2002-06 から 2002-10 の間の日程のページの保存
