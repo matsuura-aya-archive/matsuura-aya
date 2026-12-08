@@ -6,7 +6,7 @@ kind: web
 reliability: A
 url: http://www.helloproject.com/matsuuraaya/index.html
 wayback: https://web.archive.org/web/20011203231203/http://www.helloproject.com:80/matsuuraaya/index.html
-private_copy: false
+private_copy: true
 publisher: Hello! Project 公式サイト
 published: null
 accessed: 2026-12-07

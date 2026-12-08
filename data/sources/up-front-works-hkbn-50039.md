@@ -5,8 +5,8 @@ title: "UP-FRONT WORKS: Hello! Project 2004 Winter～C'MON!ダンスワールド
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/4339/
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261207184150/https://up-front-works.jp/release/4339/
+private_copy: true
 publisher: アップフロントワークス
 published: null
 accessed: 2026-12-07

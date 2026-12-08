@@ -1,10 +1,13 @@
 // data/ から Starlight のページを作る（生成物。src/content/docs/ は手で編集しない）
 import { execFileSync } from "node:child_process";
-import { mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import {
   ENTITY_TYPES,
   TYPE_DIRS,
+  UNIVERSE_FILES,
+  computeCoverage,
+  renderCoverage,
   leaves,
   loadDataset,
   validateDataset,
@@ -714,7 +717,7 @@ writeFileSync(
     `松浦亜弥に関する情報を、出典付きで記録しています。\n\n` +
     `## 収録件数\n\n| 種類 | 件数 | 全項目が確認済み |\n|---|---|---|\n${counts.join("\n")}\n\n` +
     `「確認済み」は、公式や現物など信頼度 A・B の出典で支えられた項目です。それ以外の項目には「未確認」と表示し、出典を示します。\n\n` +
-    `[年表](${link("timeline/")})　[ディスコグラフィ](${link("discography/")})　[このサイトについて](${link("about/")})\n`,
+    `[年表](${link("timeline/")})　[ディスコグラフィ](${link("discography/")})　[網羅率](${link("coverage/")})　[このサイトについて](${link("about/")})\n`,
 );
 writeFileSync(
   join(outDir, "about.md"),
@@ -739,4 +742,15 @@ writeFileSync(
     `GitHub の Organization [${ORG}](https://github.com/${ORG}) が運営しています。運営しているアカウントは [${OPERATOR}](https://github.com/${OPERATOR}) です。データと作り方はすべて[リポジトリ](${REPO})で公開しています。\n\n` +
     `## ライセンス\n\nデータは [CC0 1.0](${REPO}/blob/main/LICENSE-DATA)、文章は [CC BY 4.0](${REPO}/blob/main/LICENSE-CONTENT)、コードは [MIT](${REPO}/blob/main/LICENSE) です。引用した発言は CC0 の対象外です。画像・音声・映像・歌詞は収録しません。\n`,
 );
+// 網羅率（#103）。全件の一覧（docs/universe/）は data/ と同じ版のものを読む
+{
+  const base = process.env.AYA_DATA_ROOT ?? root;
+  const universes = UNIVERSE_FILES.filter(([, f]) => existsSync(join(base, f))).map(([name, f]) => ({ name, markdown: readFileSync(join(base, f), "utf8") }));
+  const page =
+    frontmatter("網羅率", { description: "網羅率: 全件の一覧の登録、確認状態、項目の埋まり方" }) +
+    "このアーカイブがどこまで埋まっているかを、データから集計しています。「全件の一覧」は、公式のディスコグラフィ、MusicBrainz、Wikidata、Wikipedia などを合わせた作品の一覧です（[docs/universe](" +
+    `${REPO}/tree/main/docs/universe)）。\n\n` +
+    renderCoverage(computeCoverage(entities, statuses, universes), { listMissing: true });
+  writeFileSync(join(outDir, "coverage.md"), page);
+}
 console.log(`${entities.length} 件の実体からページを作った`);

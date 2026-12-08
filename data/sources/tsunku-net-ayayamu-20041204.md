@@ -7,7 +7,7 @@ reliability: A
 d_reason: null
 url: http://www.tsunku.net/ayayamu.htm
 wayback: https://web.archive.org/web/20041204011231/http://www.tsunku.net:80/ayayamu.htm
-private_copy: false
+private_copy: true
 publisher: つんく♂オフィシャルサイト
 published: null
 accessed: 2026-12-07

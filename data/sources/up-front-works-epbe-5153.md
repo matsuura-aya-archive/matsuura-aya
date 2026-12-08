@@ -5,8 +5,8 @@ title: "UP-FRONT WORKS: 二人ゴト～○○とあなた～総集編 Vol.1（EP
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/340/
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261207182847/https://up-front-works.jp/release/340/
+private_copy: true
 publisher: アップフロントワークス
 published: null
 accessed: 2026-12-07

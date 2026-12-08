@@ -6,7 +6,7 @@ kind: web
 reliability: A
 url: http://www.helloproject.com/matsuuraaya/united/musical.html
 wayback: https://web.archive.org/web/20021228095335/http://www.helloproject.com:80/matsuuraaya/united/musical.html
-private_copy: false
+private_copy: true
 publisher: Hello! Project 公式サイト
 published: null
 accessed: 2026-12-07

@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 武藤聖児 }
+  - { role: arranger, ref: people/muto-seiji, as: 武藤聖児 }
 conflicts:
   - field: duration
     values:

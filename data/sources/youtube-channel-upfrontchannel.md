@@ -6,7 +6,7 @@ kind: import
 reliability: A
 url: https://www.youtube.com/@upfrontchannel
 wayback: null
-private_copy: false
+private_copy: true
 publisher: アップフロントグループ
 published: null
 accessed: 2026-12-07

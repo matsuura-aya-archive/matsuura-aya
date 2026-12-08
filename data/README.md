@@ -4,7 +4,7 @@
 
 | フォルダ | 内容 | 件数 |
 |---|---|---|
-| [people](people/README.md) | 人物 | 109 |
+| [people](people/README.md) | 人物 | 137 |
 | [groups](groups/README.md) | グループ | 18 |
 | [organizations](organizations/README.md) | 組織 | 9 |
 | [works](works/README.md) | 楽曲 | 193 |

@@ -5,8 +5,8 @@ title: "UP-FRONT WORKS: アイドルをさがせ！ヒストリー3 ～ハロプ
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/3238/
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261207184047/https://up-front-works.jp/release/3238/
+private_copy: true
 publisher: アップフロントワークス
 published: null
 accessed: 2026-12-07

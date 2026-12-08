@@ -5,7 +5,7 @@ title: "つんく♂ オフィシャルウェブサイト: つんく♂ベスト
 kind: web
 reliability: A
 url: https://www.tsunku.net/discographydetail.php?@DB_ID@=10
-wayback: null
+wayback: https://web.archive.org/web/20261207182650/https://www.tsunku.net/discographydetail.php?@DB_ID@=10
 private_copy: true
 publisher: つんく♂
 published: null

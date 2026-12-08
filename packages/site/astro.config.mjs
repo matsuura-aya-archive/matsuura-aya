@@ -31,6 +31,7 @@ export default defineConfig({
         { label: "このサイトについて", link: "/about/" },
         { label: "年表", link: "/timeline/" },
         { label: "ディスコグラフィ", link: "/discography/" },
+        { label: "網羅率", link: "/coverage/" },
         // 種類の一覧ページへのリンクだけを置く（D-050）。scripts/gen-pages.ts が作った種類だけ
         ...groups
           .filter(([, dir]) => existsSync(new URL(`./src/content/docs/${dir}/index.md`, import.meta.url)))

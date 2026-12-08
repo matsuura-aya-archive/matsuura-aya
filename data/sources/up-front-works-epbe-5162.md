@@ -5,8 +5,8 @@ title: "UP-FRONT WORKS: プッチベスト 5 DVD（EPBE-5162）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/347/
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261207182948/https://up-front-works.jp/release/347/
+private_copy: true
 publisher: アップフロントワークス
 published: null
 accessed: 2026-12-07

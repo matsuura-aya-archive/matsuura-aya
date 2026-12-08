@@ -5,6 +5,9 @@ import { dirname, join, resolve } from "node:path";
 import { parseArgs } from "node:util";
 import {
   ENTITY_TYPES,
+  UNIVERSE_FILES,
+  computeCoverage,
+  renderCoverage,
   SLUG_RE,
   TYPE_DIRS,
   isEntityType,
@@ -25,6 +28,7 @@ const USAGE = `使い方: aya <コマンド> [オプション]
                                         確認済みでない項目を一覧にする（状態: unverified / conflict / missing）
   classify [--base main] [--branch 名前] [--force-review] [--json]
                                         変更を「自動」と「要確認」に分ける（docs/adr/0006）
+  coverage [--json]                     網羅率（全件の一覧の登録、確認状態、項目の埋まり方、出典）を出す（#103）
   index [--check]                       data/ の各フォルダの索引（README.md）を作り直す（--check は古ければ 1 で終わる）
   sample [--since 日付] [--count 件数] [--seed 種] [--ref main]
                                         抜き取り検査の対象を選び、JSON で出す（docs/PLAN.md §10.10）
@@ -142,6 +146,15 @@ function cmdQueue(root: string, type: string | undefined, state: string | undefi
   return 0;
 }
 
+function cmdCoverage(root: string, json: boolean): number {
+  const { entities, errors } = loadDataset(root);
+  const { statuses } = validateDataset(entities, errors);
+  const universes = UNIVERSE_FILES.filter(([, f]) => existsSync(join(root, f))).map(([name, f]) => ({ name, markdown: readFileSync(join(root, f), "utf8") }));
+  const c = computeCoverage(entities, statuses, universes);
+  console.log(json ? JSON.stringify(c, null, 2) : renderCoverage(c, { listMissing: true }));
+  return 0;
+}
+
 function cmdIndex(root: string, check: boolean): number {
   const { entities, errors } = loadDataset(root);
   const expected = buildFolderIndexes(validateDataset(entities, errors));
@@ -191,6 +204,8 @@ function main(argv: string[]): number {
       return cmdValidate(root, rest, values.json);
     case "queue":
       return cmdQueue(root, values.type, values.state, values.json);
+    case "coverage":
+      return cmdCoverage(root, values.json);
     case "index":
       return cmdIndex(root, values.check);
     case "sample": {

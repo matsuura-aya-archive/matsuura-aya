@@ -2,7 +2,7 @@
 
 # 人物（people）
 
-109 件。[データの一覧に戻る](../README.md)
+137 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -23,13 +23,18 @@
 | [後藤悦治郎](goto-etsujiro.md) | 確認済み |
 | [後藤真希](goto-maki.md) | 確認済み |
 | [橋本由香利](hashimoto-yukari.md) | 確認済み |
+| [服部良一](hattori-ryoichi.md) | 確認済み |
 | [服部隆之](hattori-takayuki.md) | 確認済み |
 | [平家みちよ](heike-michiyo.md) | 確認済み |
+| [Ray Hildebrand](hildebrand-ray.md) | 確認済み |
 | [平田祥一郎](hirata-shoichiro.md) | 確認済み |
 | [市川淳](ichikawa-jun.md) | 確認済み |
 | [飯田圭織](iida-kaori.md) | 確認済み |
 | [今井千尋](imai-chihiro.md) | 確認済み |
 | [稲葉貴子](inaba-atsuko.md) | 確認済み |
+| [井上赳](inoue-takeshi.md) | 確認済み |
+| [井上陽水](inoue-yosui.md) | 確認済み |
+| [犬童球渓](inudo-kyukei.md) | 確認済み |
 | [伊勢正三](ise-shozo.md) | 確認済み |
 | [石井リカ](ishii-rika.md) | 確認済み |
 | [石川梨華](ishikawa-rika.md) | 確認済み |
@@ -39,44 +44,58 @@
 | [甲斐正人](kai-masato.md) | 確認済み |
 | [梶野秀樹](kajino-hideki.md) | 確認済み |
 | [KAN](kan.md) | 確認済み |
+| [タカオカンベ](kanbe-takao.md) | 確認済み |
+| [樫原伸彦](kashiwara-nobuhiko.md) | 確認済み |
 | [加藤和枝](kato-kazue.md) | 確認済み |
+| [河村光陽](kawamura-kouyou.md) | 確認済み |
 | [木村信司](kimura-shinji.md) | 確認済み |
 | [喜多条忠](kitajo-makoto.md) | 確認済み |
 | [小林建樹](kobayashi-tateki.md) | 確認済み |
 | [小島久政](kojima-hisamasa.md) | 確認済み |
+| [コモリタミノル](komorita-minoru.md) | 確認済み |
 | [小西貴雄](konishi-takao.md) | 確認済み |
 | [小西康陽](konishi-yasuharu.md) | 確認済み |
 | [紺野あさ美](konno-asami.md) | 確認済み |
 | [河野伸](kono-shin.md) | 確認済み |
+| [越部信義](koshibe-nobuyoshi.md) | 確認済み |
 | [久保田洋司](kubota-yoji.md) | 確認済み |
 | [熊田豊](kumada-yutaka.md) | 確認済み |
 | [前田有紀](maeda-yuki.md) | 確認済み |
+| [前嶋康明](maejima-yasuaki.md) | 確認済み |
 | [馬飼野康二](makaino-koji.md) | 確認済み |
 | [馬飼野俊一](makaino-shunichi.md) | 確認済み |
+| [松田聖子](matsuda-seiko.md) | 確認済み |
 | [松尾和博](matsuo-kazuhiro.md) | 確認済み |
+| [荒井由実](matsutoya-yumi.md) | 確認済み |
 | [松浦亜弥](matsuura-aya.md) | 確認済み |
 | [南こうせつ](minami-kosetsu.md) | 確認済み |
 | [みうな](miuna.md) | 確認済み |
 | [三浦徳子](miura-yoshiko.md) | 確認済み |
 | [宮川彬良](miyagawa-akira.md) | 確認済み |
+| [もりちよこ](mori-chiyoko.md) | 確認済み |
 | [森村メラ](morimura-mera.md) | 確認済み |
 | [守尾崇](morio-takashi.md) | 確認済み |
 | [森高千里](moritaka-chisato.md) | 確認済み |
 | [村井大](murai-dai.md) | 確認済み |
 | [村田めぐみ](murata-megumi.md) | 確認済み |
 | [村山達哉](murayama-tatsuya.md) | 確認済み |
+| [武藤聖児](muto-seiji.md) | 確認済み |
 | [名越由貴夫](nagoshi-yukio.md) | 確認済み |
 | [中野雄太](nakano-yuta.md) | 確認済み |
 | [中澤裕子](nakazawa-yuko.md) | 確認済み |
 | [成海カズト](narumi-kazuto.md) | 確認済み |
 | [西田昌史](nishida-masafumi.md) | 確認済み |
 | [小川麻琴](ogawa-makoto.md) | 確認済み |
+| [小倉良](ogura-ryo.md) | 確認済み |
 | [岡ナオキ](oka-naoki.md) | 確認済み |
+| [岡野貞一](okano-teiichi.md) | 確認済み |
 | [大久保薫](okubo-kaoru.md) | 確認済み |
 | [大友民男](otomo-tamio.md) | 確認済み |
 | [音羽志保](otowa-shiho.md) | 確認済み |
+| [音羽たかし](otowa-takashi.md) | 確認済み |
 | [popY](popy.md) | 確認済み |
 | [りんね](rinne.md) | 確認済み |
+| [さだまさし](sada-masashi.md) | 確認済み |
 | [さいとう大三](saito-daizo.md) | 確認済み |
 | [斉藤英夫](saito-hideo.md) | 確認済み |
 | [斉藤瞳](saito-hitomi.md) | 確認済み |
@@ -86,15 +105,21 @@
 | [佐久間誠](sakuma-makoto.md) | 確認済み |
 | [里田まい](satoda-mai.md) | 確認済み |
 | [柴田あゆみ](shibata-ayumi.md) | 確認済み |
+| [新堂敦士](shindo-atsushi.md) | 確認済み |
 | [スガシカオ](suga-shikao.md) | 確認済み |
 | [鈴木Daichi秀行](suzuki-hideyuki-daichi.md) | 確認済み |
 | [鈴木雅之](suzuki-masayuki.md) | 確認済み |
 | [鈴木俊介](suzuki-shunsuke.md) | 確認済み |
 | [橘慶太](tachibana-keita.md) | 確認済み |
+| [田鹿祐一](tajika-yuichi.md) | 確認済み |
 | [高橋諭一](takahashi-yuichi.md) | 確認済み |
+| [高野辰之](takano-tatsuyuki.md) | 確認済み |
 | [隆勇人](takashi-hayato.md) | 確認済み |
 | [竹上良成](takegami-yoshinari.md) | 確認済み |
+| [武島羽衣](takeshima-hagoromo.md) | 確認済み |
 | [竹内まりや](takeuchi-mariya.md) | 確認済み |
+| [滝廉太郎](taki-rentarou.md) | 確認済み |
+| [たきのえいじ](takino-eiji.md) | 確認済み |
 | [玉城千春](tamashiro-chiharu.md) | 確認済み |
 | [田中直](tanaka-nao.md) | 確認済み |
 | [谷村新司](tanimura-shinji.md) | 確認済み |
@@ -102,11 +127,14 @@
 | [寺島尚彦](terashima-naohiko.md) | 確認済み |
 | [辻希美](tsuji-nozomi.md) | 確認済み |
 | [つんく♂](tsunku.md) | 確認済み |
+| [鶴由雄](tsuru-yoshio.md) | 確認済み |
 | [上野圭市](ueno-keiichi.md) | 確認済み |
 | [上杉洋史](uesugi-hiroshi.md) | 確認済み |
 | [浦野直](urano-nao.md) | 確認済み |
 | [渡部チェル](watanabe-cher.md) | 確認済み |
+| [ヲノサトル](wono-satoru.md) | 確認済み |
 | [山村哲也](yamamura-tetsuya.md) | 確認済み |
+| [山尾正人](yamao-masato.md) | 確認済み |
 | [山沢大洋](yamasawa-taiyo.md) | 確認済み |
 | [柳沢英樹](yanagisawa-hideki.md) | 確認済み |
 | [保田圭](yasuda-kei.md) | 確認済み |

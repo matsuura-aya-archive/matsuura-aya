@@ -7,7 +7,7 @@ reliability: A
 d_reason: null
 url: https://www.tsunku.net/producework.php?Music_ArtistID=74
 wayback: https://web.archive.org/web/20221208230233/https://www.tsunku.net/producework.php?Music_ArtistID=74
-private_copy: false
+private_copy: true
 publisher: つんく♂オフィシャルウェブサイト
 published: null
 accessed: 2026-12-07

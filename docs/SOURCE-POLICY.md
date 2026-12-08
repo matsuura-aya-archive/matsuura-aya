@@ -8,7 +8,7 @@
 | ランク | 情報源 | 扱い |
 |---|---|---|
 | A | 公式（Wayback Machine に残った当時の公式ページを含む）、つんく♂公式の制作作品DB、現物（盤・誌面・映像）、配信サービスの公式クレジット、本人・関係者の公式アカウント、ORICON の人物の作品一覧のチャートの順位（D-043）、発売元の系列の直営の通販の商品ページ（D-055） | 単独で確認済み |
-| B | 主要な音楽・芸能報道、MusicBrainz、Discogs、Wikidata、国立国会図書館、JASRAC J-WID、大宅壮一文庫の索引、新聞のテレビ欄、Billboard JAPAN の商品紹介文（D-033） | 単独で確認済み。A と矛盾すれば A を優先する |
+| B | 主要な音楽・芸能報道、MusicBrainz、Discogs、Wikidata、国立国会図書館、大宅壮一文庫の索引、新聞のテレビ欄、Billboard JAPAN の商品紹介文（D-033） | 単独で確認済み。A と矛盾すれば A を優先する |
 | C | Wikipedia、Hello! Project Wiki、generasia、LiveFans、非公式の X 投稿、一般の店の通販の商品ページ（D-055） | 記録してよいが未確認 |
 | D | 伝聞、出典不明 | 原則として記録しない。例外は `d_reason` に理由を書き、未確認として扱う（DECISIONS の D-007） |
 
@@ -33,6 +33,7 @@ Web ページ、X の投稿、Issue、PR のコメントなど、外から読み
 - MusicBrainz API は 1 秒に 1 回まで。連絡先を含む User-Agent を付け、混雑の応答には時間を置いて再試行する。連絡先には窓口のメールアドレスを使い、個人のアドレスは使わない
 - Discogs は API だけを使い、個人用トークンで 1 分に 60 回まで照会する。サイトは自動で取得しない（DECISIONS の D-046）
 - YouTube は Data API v3 だけを使い、公式と確かめたチャンネルの動画一覧だけを照会する。API キーは `~/.config/matsuura-aya/youtube-api-key`（mode 600）に置く（DECISIONS の D-056）
+- JASRAC の J-WID は使わない。注意事項が自動の検索、直接のリンク、無断の複製を禁じているため（DECISIONS の D-057）
 - Wayback Machine の保存ページは、CDX API で一覧にしてから 1 件ずつ取る（`pnpm aya-import wayback-list`・`wayback-fetch`）。CDX も保存ページも 3 秒に 1 回までにし、混雑の応答には時間を置いて再試行する。取った本文は非公開領域のキャッシュに置く。一覧（`docs/universe/wayback/`）には URL と保存の日付だけを書く
 
 ## 5. 保存

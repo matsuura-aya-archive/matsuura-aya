@@ -5,8 +5,8 @@ title: "UP-FRONT WORKS: プッチベスト20 2020 Blu-ray Disc（EPXE-5163）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/6190/
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261207184033/https://up-front-works.jp/release/6190/
+private_copy: true
 publisher: アップフロントワークス
 published: null
 accessed: 2026-12-07

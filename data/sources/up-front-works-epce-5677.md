@@ -5,8 +5,8 @@ title: "UP-FRONT WORKS: プッチベスト 10（EPCE-5677）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/760/
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261207183810/https://up-front-works.jp/release/760/
+private_copy: true
 publisher: アップフロントワークス
 published: null
 accessed: 2026-12-07

@@ -5,8 +5,8 @@ title: "MusicBrainz: ラブとポップ ～大人になっても忘れられな�
 kind: import
 reliability: B
 url: https://musicbrainz.org/release/42697cc2-53c0-4c77-8c46-8ce7dc573ee5
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261207180852/https://musicbrainz.org/__meb_verify
+private_copy: true
 publisher: MusicBrainz
 published: null
 accessed: 2026-12-07

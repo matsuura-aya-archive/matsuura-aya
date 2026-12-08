@@ -1,5 +1,8 @@
 import { describe, expect, it } from "vitest";
 import {
+  computeCoverage,
+  parseUniverse,
+  renderCoverage,
   EdtfDate,
   Performance,
   Production,
@@ -302,5 +305,38 @@ describe("データ全体の検査", () => {
     const messages = validateDataset([official, person("people/matsuura-aya"), quote]).issues.map((i) => i.message);
     expect(messages).toContain("引用は要旨より短くする");
     expect(messages.some((m) => m.startsWith("非公開領域のパス"))).toBe(true);
+  });
+});
+
+describe("網羅率（coverage）", () => {
+  it("全件の一覧の表から、行と登録済みを数える", () => {
+    const md = [
+      "| 題名 | 種類 | 登録 |",
+      "|---|---|---|",
+      "| A | Single | `release-groups/a` |",
+      "| B | Album |  |",
+      "",
+      "## 別のユニット",
+      "| 題名 | 種類 | 登録 |",
+      "|---|---|---|",
+      "| C | Single | `release-groups/c` |",
+    ].join("\n");
+    const u = parseUniverse("テスト", md);
+    expect(u).toEqual({ name: "テスト", total: 3, registered: 2, missing: ["B"] });
+  });
+
+  it("項目の埋まり方とクレジットの結び付きを数える", () => {
+    const entities = [
+      { file: "data/works/a.md", data: { id: "works/a", type: "work", name: { ja: "A", kana: "えー" }, credits: [{ role: "lyricist", ref: "people/x", as: "X" }, { role: "composer", as: "Y" }] } },
+      { file: "data/works/b.md", data: { id: "works/b", type: "work", name: { ja: "B", kana: null }, credits: [] } },
+      { file: "data/sources/s.md", data: { id: "sources/s", type: "source", reliability: "A", wayback: "https://web.archive.org/x", private_copy: true } },
+    ];
+    const c = computeCoverage(entities, new Map(), []);
+    const work = c.fields.find((f) => f.type === "work")!;
+    expect(work.fields.find((f) => f.label === "読み")).toEqual({ label: "読み", filled: 1, total: 2 });
+    expect(work.fields.find((f) => f.label === "作曲")).toEqual({ label: "作曲", filled: 1, total: 2 });
+    expect(c.credits).toEqual({ total: 2, linked: 1 });
+    expect(c.sources).toEqual({ total: 1, byRank: { A: 1 }, wayback: 1, privateCopy: 1 });
+    expect(renderCoverage(c)).toContain("| 人物に結んだクレジット | 1 / 2 | 50% |");
   });
 });

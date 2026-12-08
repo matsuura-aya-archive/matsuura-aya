@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: 武藤聖児 }
+  - { role: arranger, ref: people/muto-seiji, as: 武藤聖児 }
 streaming: { apple_music: "https://music.apple.com/jp/album/%E3%83%81%E3%83%A7%E3%82%B3%E3%83%AC%E3%83%BC%E3%83%88%E9%AD%82-instrumental/303714274?i=303714277" }
 sources:
   - { ref: sources/itunes-lookup-80269133, supports: [streaming] }

@@ -12,7 +12,7 @@ artist_credit:
   parts:
     - { ref: people/matsuura-aya, as: 松浦亜弥 }
 credits:
-  - { role: arranger, as: コモリタミノル }
+  - { role: arranger, ref: people/komorita-minoru, as: コモリタミノル }
 conflicts:
   - field: duration
     values:

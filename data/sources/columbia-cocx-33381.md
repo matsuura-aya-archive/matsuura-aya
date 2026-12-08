@@ -5,7 +5,7 @@ title: "日本コロムビア: 劇場版 とっとこハム太郎「ハム太郎
 kind: web
 reliability: A
 url: https://columbia.jp/prod-info/COCX-33381/
-wayback: null
+wayback: https://web.archive.org/web/20261207180238/https://columbia.jp/prod-info/COCX-33381/
 private_copy: true
 publisher: 日本コロムビア
 published: null

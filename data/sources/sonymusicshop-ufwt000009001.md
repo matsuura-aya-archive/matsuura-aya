@@ -5,7 +5,7 @@ title: "Sony Music Shop: Click you Link me（アナログ盤）【完全生産�
 kind: web
 reliability: A
 url: https://www.sonymusicshop.jp/m/item/itemShw.php?site=S&cd=UFWT000009001
-wayback: null
+wayback: https://web.archive.org/web/20261207182635/https://www.sonymusicshop.jp/m/item/itemShw.php?site=S&cd=UFWT000009001
 private_copy: true
 publisher: ソニー・ミュージックソリューションズ
 published: null

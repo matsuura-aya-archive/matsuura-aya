@@ -5,8 +5,8 @@ title: "UP-FRONT WORKS: プッチベスト4 DVD（EPBE-5100）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/320/
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261207182828/https://up-front-works.jp/release/320/
+private_copy: true
 publisher: アップフロントワークス
 published: null
 accessed: 2026-12-07

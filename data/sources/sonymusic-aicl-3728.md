@@ -5,7 +5,7 @@ title: "Sony Music: ラブとポップ ～大人になっても忘れられな�
 kind: web
 reliability: A
 url: https://www.sonymusic.co.jp/Music/Arch/AI/dj_kazu/AICL-3728/index.html
-wayback: null
+wayback: https://web.archive.org/web/20261207182544/https://www.sonymusic.co.jp/Music/Arch/AI/dj_kazu/AICL-3728/index.html
 private_copy: true
 publisher: ソニー・ミュージックエンタテインメント
 published: null

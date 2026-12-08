@@ -5,7 +5,7 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。`pnpm ay
 - 出典: アップフロントワークス公式サイトのリリース一覧（名義に「松浦亜弥」を含むもの。信頼度 A）、MusicBrainz（松浦亜弥の名義を含む release group）、Wikidata（演者 P175 が松浦亜弥 Q181844 の項目）。MusicBrainz と Wikidata は CC0
 - 公式のリリースは、品番で MusicBrainz の盤に結び、その作品の行に並べる
 - Wikipedia の記事「松浦亜弥」の作品の節（[取得した版](https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E6%B5%A6%E4%BA%9C%E5%BC%A5&oldid=111923750)。信頼度 C）は品番がないので、日付と題名で結ぶ。漏れを探すために使う。Wikipedia にしかないものは未確認として登録し、A・B の出典を探す（D-047）
-- 取得日: 2026-12-06
+- 取得日: 2026-12-08
 - 件数: 101（公式 75、MusicBrainz 39、Wikidata 33、Wikipedia 83、MusicBrainz と Wikidata の両方 30）。登録済み 97
 
 | 題名 | 種類 | 発売日（公式） | 初出（MusicBrainz） | 初出（Wikidata） | 公式 | MusicBrainz | Wikidata | Wikipedia | 登録 | 注記 |
