@@ -6,3 +6,4 @@ export * from "./verification.ts";
 export * from "./load.ts";
 export * from "./validate.ts";
 export * from "./coverage.ts";
+export * from "./rights.ts";

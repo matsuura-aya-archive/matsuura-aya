@@ -3,6 +3,7 @@ import type { z } from "zod";
 import { SCHEMAS } from "./entities.ts";
 import type { EntityFile, LoadError } from "./load.ts";
 import { leaves } from "./paths.ts";
+import { CHART_ROWS, chartTableRows, longBracketQuotes, textUnits, verseLikeRuns } from "./rights.ts";
 import { DIR_TO_TYPE, MATSUURA_ID, REF_RE, isEntityDir, type EntityType } from "./types.ts";
 import { computeStatus, type EntityStatus, type SourceInfo } from "./verification.ts";
 
@@ -187,6 +188,16 @@ export function validateDataset(entities: EntityFile[], loadErrors: LoadError[] 
       const excerpt = data.excerpt;
       if ([...excerpt].length > QUOTE_EXCERPT_MAX) error(file, `引用は ${QUOTE_EXCERPT_MAX} 字以下にする`, "excerpt");
       if ([...excerpt].length >= [...String(data.summary ?? "")].length) error(file, "引用は要旨より短くする", "excerpt");
+    }
+
+    // 歌詞らしい長文、長いかぎかっこ、チャート表の転載（COPYRIGHT-POLICY §2・§3・§5）
+    for (const u of textUnits(data)) {
+      for (const n of longBracketQuotes(u.text)) error(file, `かぎかっこの中が ${n} 字ある。引用は 100 字以下にする`, u.path);
+      for (const line of verseLikeRuns(u.text)) {
+        error(file, `${line} 行目から短い行が続く（歌詞らしい）。歌詞は書かない。一覧なら「- 」の箇条書きにする`, u.path);
+      }
+      const rows = chartTableRows(u.text);
+      if (rows >= CHART_ROWS) error(file, `順位で始まる表の行が ${rows} 行ある（チャート表の転載）。チャートは個別の事実だけを書く`, u.path);
     }
 
     // 非公開情報の混入

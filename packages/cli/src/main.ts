@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // aya コマンド（docs/PLAN.md §16 のステップ6）
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { parseArgs } from "node:util";
 import {
@@ -12,7 +12,12 @@ import {
   TYPE_DIRS,
   isEntityType,
   loadDataset,
+  privateOverlap,
+  shingles,
+  textUnits,
   validateDataset,
+  type EntityFile,
+  type Issue,
   type EntityStatus,
   type FieldState,
 } from "@aya/schema";
@@ -83,9 +88,43 @@ function cmdNew(root: string, args: string[], name: string | undefined): number 
   return 0;
 }
 
+/** 非公開領域（出典の写し）。ないときは、非公開の本文との一致を見ない */
+const PRIVATE_ROOT = process.env.AYA_PRIVATE_ROOT ?? "/media/recordings/matsuura-aya-private";
+
+/**
+ * 公開する文字列が、出典の非公開の写し（最新の .txt）と長く一致していないか（PLAN §6.4、#107）。
+ * 写しは CI にないので、ここ（手元と vm-lab の aya validate）だけで見る
+ */
+function privateOverlapIssues(entities: EntityFile[]): Issue[] {
+  const dir = join(PRIVATE_ROOT, "sources");
+  if (!existsSync(dir)) return [];
+  const cache = new Map<string, Set<string> | null>();
+  const load = (ref: string): Set<string> | null => {
+    if (cache.has(ref)) return cache.get(ref)!;
+    const d = join(dir, ref.replace(/^sources\//, ""));
+    const txt = existsSync(d) ? readdirSync(d).filter((f) => f.endsWith(".txt")).sort().at(-1) : undefined;
+    const set = txt ? shingles(readFileSync(join(d, txt), "utf8")) : null;
+    cache.set(ref, set);
+    return set;
+  };
+  const out: Issue[] = [];
+  for (const e of entities) {
+    const units = textUnits(e.data);
+    for (const s of (e.data.sources as { ref?: string }[] | undefined) ?? []) {
+      const set = s?.ref ? load(s.ref) : null;
+      const hit = set && privateOverlap(units, set);
+      if (hit) {
+        out.push({ level: "error", file: e.file, path: hit.path, message: `出典 ${s.ref} の本文と長く一致する（「${hit.match.slice(0, 15)}…」）。自分の言葉で要約する` });
+        break;
+      }
+    }
+  }
+  return out;
+}
+
 function cmdValidate(root: string, files: string[], json: boolean): number {
   const { entities, errors } = loadDataset(root);
-  const { issues } = validateDataset(entities, errors);
+  const issues = [...validateDataset(entities, errors).issues, ...privateOverlapIssues(entities)];
   const wanted = new Set(files.map((f) => f.replace(/^\.\//, "")));
   const shown = wanted.size > 0 ? issues.filter((i) => wanted.has(i.file)) : issues;
   const errorCount = shown.filter((i) => i.level === "error").length;
