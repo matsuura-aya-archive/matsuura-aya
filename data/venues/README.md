@@ -2,16 +2,18 @@
 
 # 会場（venues）
 
-115 件。[データの一覧に戻る](../README.md)
+120 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
 | [アクトシティ浜松](act-city-hamamatsu.md) | 確認済み |
 | [愛知厚生年金会館](aichi-kosei-nenkin-kaikan.md) | 確認済み |
+| [赤坂BLITZ](akasaka-blitz.md) | 確認済み |
 | [秋田県民会館](akita-kenmin-kaikan.md) | 確認済み |
 | [アルカスSASEBO](arcas-sasebo.md) | 確認済み |
 | [足利市民会館](ashikaga-shimin-kaikan.md) | 確認済み |
 | [びわ湖ホール](biwako-hall.md) | 確認済み |
+| [COTTON CLUB](cotton-club.md) | 確認済み |
 | [フラミンゴ ジ アルーシャ](flamingo-ji-arusha.md) | 確認済み |
 | [府中の森芸術劇場](fuchu-no-mori-geijutsu-gekijo.md) | 確認済み |
 | [富士市文化会館ロゼシアター](fuji-shi-bunka-kaikan-rosetheater.md) | 確認済み |
@@ -63,12 +65,14 @@
 | [三郷市文化会館](misato-shimin-bunka-kaikan.md) | 確認済み |
 | [宮崎市文化ホール](miyazaki-shi-bunka-hall.md) | 確認済み |
 | [宮崎市民文化ホール](miyazaki-shimin-bunka-hall.md) | 確認済み |
+| [森ノ宮ピロティ](morinomiya-piloti.md) | 確認済み |
 | [守山市民ホール](moriyama-shimin-hall.md) | 確認済み |
 | [宗像ユリックス](munakata-yurix.md) | 確認済み |
 | [長野県県民文化会館](nagano-ken-kenmin-bunka-kaikan.md) | 確認済み |
 | [長野県松本文化会館](nagano-ken-matsumoto-bunka-kaikan.md) | 確認済み |
 | [長野県民会館](nagano-kenmin-kaikan.md) | 確認済み |
 | [長岡市立劇場](nagaoka-shiritsu-gekijo.md) | 確認済み |
+| [名古屋ブルーノート](nagoya-blue-note.md) | 確認済み |
 | [名古屋国際会議場 センチュリーホール](nagoya-kokusai-kaigijo-century-hall.md) | 確認済み |
 | [名古屋市民会館](nagoya-shimin-kaikan.md) | 確認済み |
 | [中野サンプラザ](nakano-sunplaza.md) | 確認済み |
@@ -114,6 +118,7 @@
 | [和光市民文化センター大ホール](wako-shimin-bunka-center-dai-hall.md) | 確認済み |
 | [ウェスティンナゴヤキャッスル 天守の間](westin-nagoya-castle-tenshu-no-ma.md) | 確認済み |
 | [山形国際ホテル 富士の間](yamagata-kokusai-hotel-fuji-no-ma.md) | 確認済み |
+| [横浜BLITZ](yokohama-blitz.md) | 確認済み |
 | [国立代々木競技場 第一体育館](yoyogi-daiichi-taiikukan.md) | 確認済み |
 | [結城市民文化センターアクロス](yuki-shimin-bunka-center-across.md) | 確認済み |
 | [湯沢文化会館](yuzawa-bunka-kaikan.md) | 確認済み |

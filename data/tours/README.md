@@ -2,7 +2,7 @@
 
 # ツアー（tours）
 
-19 件。[データの一覧に戻る](../README.md)
+26 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -25,3 +25,10 @@
 | [松浦亜弥コンサートツアー2008春 『AYA The Witch』](concert-tour-2008-haru-aya-the-witch.md) | 2008-05-24 | solo | 確認済み |
 | [松浦亜弥 Special Live 2008 at STB139](special-live-2008-at-stb139.md) | 2008-10-20 | solo | 確認済み |
 | [松浦亜弥 X'masディナーショー2008](xmas-dinner-show-2008.md) | 2008-12-19 | dinner-show | 確認済み |
+| [松浦亜弥 マニアックライブ vol.2](maniac-live-vol2-2009.md) | 2009-07-18 | fanclub | 確認済み |
+| [松浦亜弥 クリスマスディナーショー2009](xmas-dinner-show-2009.md) | 2009-12-20 | dinner-show | 確認済み |
+| [松浦亜弥 Special Live 2010 at STB139](special-live-2010-at-stb139.md) | 2010-02-14 | solo | 確認済み |
+| [松浦亜弥 マニアックライブ vol.3](maniac-live-vol3-2010.md) | 2010-06-26 | fanclub | 確認済み |
+| [松浦亜弥 COTTON CLUB LIVE](cotton-club-live-2010.md) | 2010-09-11 | solo | 確認済み |
+| [松浦亜弥 “Click you Link me” スペシャルナイト](click-you-link-me-special-night-2010.md) | 2010-12-10 | solo | 確認済み |
+| [松浦亜弥 マニアックライブ vol.4](maniac-live-vol4-2012.md) | 2012-02-05 | fanclub | 確認済み |

@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-446 件。[データの一覧に戻る](../README.md)
+454 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -269,6 +269,14 @@
 | [つんく♂オフィシャルサイト 制作作品（松浦亜弥、DB_ID 260）2025-11-03 の保存](tsunku-net-producework-74-260-20251103.md) |  | A |
 | [つんく♂オフィシャルウェブサイト Produce Work 松浦亜弥「いやよ、スカパー！なしじゃ。」2025-11-04 の保存](tsunku-net-producework-74-847-20251104.md) |  | A |
 | [Many Happy Returns\[CD\] - Chage - UNIVERSAL MUSIC JAPAN](universal-music-chage-umck-1299.md) |  | A |
+| [Ayaway -松浦亜弥オフィシャルファンクラブサイト: 2009.7/18（土)・25(土) 松浦亜弥 マニアックライブvol.2 オリジナルグッズ](up-fc-ayaway-065news.md) |  | A |
+| [Ayaway -松浦亜弥オフィシャルファンクラブサイト: 松浦亜弥コンサートツアー2009秋～想いあふれて～DVD発売決定！](up-fc-ayaway-096news.md) |  | A |
+| [Ayaway -松浦亜弥オフィシャルファンクラブサイト: 「松浦亜弥 Special Live 2010 at STB139」一般発売のお知らせ](up-fc-ayaway-099news.md) |  | A |
+| [Ayaway -松浦亜弥オフィシャルファンクラブサイト: 「松浦亜弥 COTTON CLUB LIVE」FC先行受付のお知らせ](up-fc-ayaway-news-info-1269.md) |  | A |
+| [Ayaway -松浦亜弥オフィシャルファンクラブサイト: スペシャルライブにてアナログＬＰ盤「Click you　Link me」の先行受付を行ないます！](up-fc-ayaway-news-info-1683.md) |  | A |
+| [Ayaway -松浦亜弥オフィシャルファンクラブサイト: 「松浦亜弥　マニアックライブ　vol.4」当日券予約のお知らせ](up-fc-ayaway-news-info-2922.md) |  | A |
+| [Ayaway -松浦亜弥オフィシャルファンクラブサイト: 松浦亜弥クリスマスディナーショーグッズ通信販売受付中！](up-fc-ayaway-news-info-84.md) |  | A |
+| [Ayaway -松浦亜弥オフィシャルファンクラブサイト: 緊急！！『松浦亜弥 マニアックライブvol.3』 当日券販売のお知らせ](up-fc-ayaway-news-info-943.md) |  | A |
 | [松浦亜弥 プロフィール \| アップフロントクリエイト](up-front-create-aya-matsuura-profile.md) |  | A |
 | [ディスコグラフィー｜松浦亜弥｜アップフロントクリエイト](up-front-create-matuura-discography-20131005.md) |  | A |
 | [アップフロントクリエイト（トップ）](up-front-create-top-20130921.md) |  | A |

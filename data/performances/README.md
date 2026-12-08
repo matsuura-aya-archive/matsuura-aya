@@ -2,7 +2,7 @@
 
 # 公演・出演（performances）
 
-384 件。[データの一覧に戻る](../README.md)
+403 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -390,3 +390,22 @@
 | [松浦亜弥 X'masディナーショー2008、品川プリンスホテル アネックスタワー プリンスホール](2008-12-23-shinagawa-prince-hotel-annex-tower-prince-hall-1.md) | 2008-12-23 | concert | 確認済み |
 | [松浦亜弥 X'masディナーショー2008、品川プリンスホテル アネックスタワー プリンスホール](2008-12-23-shinagawa-prince-hotel-annex-tower-prince-hall-2.md) | 2008-12-23 | concert | 確認済み |
 | [中野サンプラザ](2009-10-04-nakano-sunplaza.md) | 2009-10-04 | concert | 確認済み |
+| [松浦亜弥 クリスマスディナーショー2009](2009-12-20-christmas-dinner-show.md) | 2009-12-20 | concert | 確認済み |
+| [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-02-14-stb139-1.md) | 2010-02-14 | concert | 確認済み |
+| [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-02-14-stb139-2.md) | 2010-02-14 | concert | 確認済み |
+| [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-13-stb139-1.md) | 2010-03-13 | concert | 確認済み |
+| [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-13-stb139-2.md) | 2010-03-13 | concert | 確認済み |
+| [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-14-stb139-1.md) | 2010-03-14 | concert | 確認済み |
+| [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-14-stb139-2.md) | 2010-03-14 | concert | 確認済み |
+| [松浦亜弥 マニアックライブ vol.3、森ノ宮ピロティ](2010-06-26-morinomiya-piloti.md) | 2010-06-26 | fanclub | 確認済み |
+| [松浦亜弥 マニアックライブ vol.3、横浜BLITZ](2010-06-27-yokohama-blitz-1.md) | 2010-06-27 | fanclub | 確認済み |
+| [松浦亜弥 マニアックライブ vol.3、横浜BLITZ](2010-06-27-yokohama-blitz-2.md) | 2010-06-27 | fanclub | 確認済み |
+| [松浦亜弥 COTTON CLUB LIVE、COTTON CLUB](2010-09-11-cotton-club-1.md) | 2010-09-11 | concert | 確認済み |
+| [松浦亜弥 COTTON CLUB LIVE、COTTON CLUB](2010-09-11-cotton-club-2.md) | 2010-09-11 | concert | 確認済み |
+| [松浦亜弥 COTTON CLUB LIVE、COTTON CLUB](2010-09-12-cotton-club-1.md) | 2010-09-12 | concert | 確認済み |
+| [松浦亜弥 COTTON CLUB LIVE、COTTON CLUB](2010-09-12-cotton-club-2.md) | 2010-09-12 | concert | 確認済み |
+| [松浦亜弥 “Click you Link me” スペシャルナイト、COTTON CLUB](2010-12-10-cotton-club.md) | 2010-12-10 | concert | 確認済み |
+| [松浦亜弥 “Click you Link me” スペシャルナイト、COTTON CLUB](2010-12-11-cotton-club.md) | 2010-12-11 | concert | 確認済み |
+| [松浦亜弥 “Click you Link me” スペシャルナイト、名古屋ブルーノート](2010-12-14-nagoya-blue-note.md) | 2010-12-14 | concert | 確認済み |
+| [松浦亜弥 マニアックライブ vol.4、赤坂BLITZ](2012-02-05-akasaka-blitz-1.md) | 2012-02-05 | fanclub | 確認済み |
+| [松浦亜弥 マニアックライブ vol.4、赤坂BLITZ](2012-02-05-akasaka-blitz-2.md) | 2012-02-05 | fanclub | 確認済み |
