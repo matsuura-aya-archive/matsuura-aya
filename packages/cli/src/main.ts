@@ -22,6 +22,7 @@ import {
   type FieldState,
 } from "@aya/schema";
 import { classify } from "./classify.ts";
+import { checkLinks, linkTargets, renderLinkReport } from "./links.ts";
 import { buildFolderIndexes, staleIndexes, writeIndexes } from "./folder-index.ts";
 import { autoMergedFiles, pickFacts } from "./sample.ts";
 
@@ -35,6 +36,7 @@ const USAGE = `使い方: aya <コマンド> [オプション]
                                         変更を「自動」と「要確認」に分ける（docs/adr/0006）
   coverage [--json]                     網羅率（全件の一覧の登録、確認状態、項目の埋まり方、出典）を出す（#103）
   index [--check]                       data/ の各フォルダの索引（README.md）を作り直す（--check は古ければ 1 で終わる）
+  links [--json]                        外部リンク（Wayback の保存のない出典の URL、配信のリンク）の死活を確かめる（PLAN §6.4）。切れていれば 1 で終わる
   sample [--since 日付] [--count 件数] [--seed 種] [--ref main]
                                         抜き取り検査の対象を選び、JSON で出す（docs/PLAN.md §10.10）
 
@@ -209,7 +211,7 @@ function cmdIndex(root: string, check: boolean): number {
   return 0;
 }
 
-function main(argv: string[]): number {
+async function main(argv: string[]): Promise<number> {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
@@ -239,6 +241,12 @@ function main(argv: string[]): number {
   switch (command) {
     case "new":
       return cmdNew(root, rest, values.name);
+    case "links": {
+      const { entities } = loadDataset(root);
+      const results = await checkLinks(linkTargets(entities));
+      console.log(values.json ? JSON.stringify(results, null, 2) : renderLinkReport(results));
+      return results.some((r) => !r.ok) ? 1 : 0;
+    }
     case "validate":
       return cmdValidate(root, rest, values.json);
     case "queue":
@@ -282,7 +290,7 @@ function main(argv: string[]): number {
 }
 
 try {
-  process.exitCode = main(process.argv.slice(2));
+  process.exitCode = await main(process.argv.slice(2));
 } catch (e) {
   console.error((e as Error).message);
   process.exitCode = 2;
