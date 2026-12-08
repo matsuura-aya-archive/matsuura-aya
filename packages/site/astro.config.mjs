@@ -25,6 +25,19 @@ export default defineConfig({
       locales: { root: { label: "日本語", lang: "ja" } },
       components: { Footer: "./src/components/Footer.astro" },
       customCss: ["./src/styles/custom.css"],
+      // Cookie を使わない Cloudflare Web Analytics（PLAN §1）。トークンは公開してよい値で、デプロイのときだけ渡す
+      head: process.env.AYA_CF_BEACON_TOKEN
+        ? [
+            {
+              tag: "script",
+              attrs: {
+                defer: true,
+                src: "https://static.cloudflareinsights.com/beacon.min.js",
+                "data-cf-beacon": JSON.stringify({ token: process.env.AYA_CF_BEACON_TOKEN }),
+              },
+            },
+          ]
+        : [],
       // 名前順の隣の項目への「前へ」「次へ」は意味がないので出さない（#83）
       pagination: false,
       sidebar: [

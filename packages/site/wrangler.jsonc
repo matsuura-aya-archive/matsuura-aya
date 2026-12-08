@@ -1,0 +1,14 @@
+// Cloudflare Workers の静的アセットとして配信する（docs/PLAN.md §9.1、#80）。
+// デプロイは .github/workflows/deploy.yml が行う。手順は ops/cloudflare/README.md
+{
+  "name": "matsuura-aya",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  // workers.dev の URL で公開する（独自ドメインは当面なし。PLAN §15）
+  "workers_dev": true,
+  "preview_urls": true
+}
