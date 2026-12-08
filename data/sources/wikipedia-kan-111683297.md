@@ -6,7 +6,7 @@ kind: web
 reliability: C
 d_reason: null
 url: https://ja.wikipedia.org/w/index.php?title=KAN&oldid=111683297
-wayback: null
+wayback: https://web.archive.org/web/20261208045040/https://ja.wikipedia.org/w/index.php?title=KAN&oldid=111683297
 private_copy: true
 publisher: Wikipedia
 published: null

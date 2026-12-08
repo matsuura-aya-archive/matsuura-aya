@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: あたらしい どうよう（PKBP-5006）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/3124/
-wayback: null
+wayback: https://web.archive.org/web/20261208044256/https://up-front-works.jp/release/3124/
 private_copy: true
 publisher: アップフロントワークス
 published: null

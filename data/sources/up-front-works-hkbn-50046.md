@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: Hello! Project 2004 summer～夏のド～ン！～（HKB
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/4268/
-wayback: null
+wayback: https://web.archive.org/web/20261208043953/https://up-front-works.jp/release/4268/
 private_copy: true
 publisher: アップフロントワークス
 published: null

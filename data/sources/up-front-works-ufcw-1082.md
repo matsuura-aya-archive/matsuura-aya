@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: ハロー！プロジェクトの全曲から集めち�
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/2336/
-wayback: null
+wayback: https://web.archive.org/web/20261208044723/https://up-front-works.jp/release/2336/
 private_copy: true
 publisher: アップフロントワークス
 published: null

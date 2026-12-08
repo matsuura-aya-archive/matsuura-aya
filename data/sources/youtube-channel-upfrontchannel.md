@@ -5,7 +5,7 @@ title: "YouTube: アップフロントチャンネル（UP-FRONT GROUP の公式
 kind: import
 reliability: A
 url: https://www.youtube.com/@upfrontchannel
-wayback: null
+wayback: https://web.archive.org/web/20261113030825/https://www.youtube.com/@upfrontchannel
 private_copy: true
 publisher: アップフロントグループ
 published: null

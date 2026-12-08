@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: プッチベスト 10 DVD（EPBE-5364）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/451/
-wayback: null
+wayback: https://web.archive.org/web/20261127053916/https://up-front-works.jp/release/451/
 private_copy: true
 publisher: アップフロントワークス
 published: null

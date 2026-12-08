@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: Hello! Project 2007 Winter LIVE DVD BOX（HKBN-50081）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/4274/
-wayback: null
+wayback: https://web.archive.org/web/20261208044042/https://up-front-works.jp/release/4274/
 private_copy: true
 publisher: アップフロントワークス
 published: null

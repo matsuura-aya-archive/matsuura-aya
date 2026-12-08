@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: アイドルをさがせ！ヒストリーPart3～ハロ
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/3249/
-wayback: null
+wayback: https://web.archive.org/web/20261208044143/https://up-front-works.jp/release/3249/
 private_copy: true
 publisher: アップフロントワークス
 published: null

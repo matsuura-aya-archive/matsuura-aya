@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: Tears なみだコンピ（PKCP-5159）"
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/1910/
-wayback: null
+wayback: https://web.archive.org/web/20261208044518/https://up-front-works.jp/release/1910/
 private_copy: true
 publisher: アップフロントワークス
 published: null

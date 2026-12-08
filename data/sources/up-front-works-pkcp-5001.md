@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: ザ・童謡ポップス①クリスマスと冬のう�
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/3112/
-wayback: null
+wayback: https://web.archive.org/web/20261208044306/https://up-front-works.jp/release/3112/
 private_copy: true
 publisher: アップフロントワークス
 published: null

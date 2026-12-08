@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: TOHOKU RAKUTEN GOLDEN EAGLES 5TH ANNIVERSARY “SONGS of
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/3269/
-wayback: null
+wayback: https://web.archive.org/web/20261208044617/https://up-front-works.jp/release/3269/
 private_copy: true
 publisher: アップフロントワークス
 published: null

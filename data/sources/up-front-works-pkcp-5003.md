@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: ザ・童謡ポップス②春のうた集（PKCP-5003�
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/3114/
-wayback: null
+wayback: https://web.archive.org/web/20261208044315/https://up-front-works.jp/release/3114/
 private_copy: true
 publisher: アップフロントワークス
 published: null

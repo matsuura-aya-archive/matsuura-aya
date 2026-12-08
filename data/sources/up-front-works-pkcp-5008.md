@@ -5,7 +5,7 @@ title: "UP-FRONT WORKS: ザ・童謡ポップス④秋のうた集（PKCP-5008�
 kind: web
 reliability: A
 url: https://up-front-works.jp/release/4145/
-wayback: null
+wayback: https://web.archive.org/web/20261208044408/https://up-front-works.jp/release/4145/
 private_copy: true
 publisher: アップフロントワークス
 published: null
