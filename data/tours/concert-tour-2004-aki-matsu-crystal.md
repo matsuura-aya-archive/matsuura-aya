@@ -6,7 +6,9 @@ aliases: ["松◇クリスタル◇", "松◇クリスタル◇代々木スペ�
 kind: solo
 period: { from: 2004-09-18, to: 2004-11-30 }
 performers: [people/matsuura-aya]
+video: [release-groups/epbe-5155]
 sources:
+  - { ref: sources/up-front-works-epbe-5155, supports: [video] }
   - { ref: sources/helloproject-information-tour-20040917, supports: [name, kind, performers, period, body] }
 updated: 2026-12-08
 ---

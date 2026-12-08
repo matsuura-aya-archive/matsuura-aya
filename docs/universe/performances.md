@@ -72,7 +72,7 @@ W4 のニュースに、サマーライブ2002とコンサートツアー2002秋
 | 2002-11-02 | 静岡 静岡市民文化会館 | W6 | 登録済み `performances/2002-11-02-shizuoka-shimin-bunka-kaikan` |
 | 2002-11-10 | 東京 東京厚生年金会館 | W6 | 登録済み `performances/2002-11-10-tokyo-kosei-nenkin-kaikan-1`、`performances/2002-11-10-tokyo-kosei-nenkin-kaikan-2` |
 | 2002-11-16 | 中野サンプラザホール | W6 | 登録済み `performances/2002-11-16-nakano-sunplaza-1`、`performances/2002-11-16-nakano-sunplaza-2` |
-| 2002-11-17 | 中野サンプラザホール | W6 | 登録済み `performances/2002-11-17-nakano-sunplaza` |
+| 2002-11-17 | 中野サンプラザホール | W6 | 登録済み `performances/2002-11-17-nakano-sunplaza`。映像 EPBE-5061 の曲順を登録 |
 | 2002-11-19 | 埼玉 大宮ソニックシティ | W6 | 登録済み `performances/2002-11-19-omiya-sonic-city` |
 | 2002-11-25 | 鹿児島 鹿児島市民文化ホール（第1） | W6 | 登録済み `performances/2002-11-25-kagoshima-shimin-bunka-hall` |
 | 2002-11-27 | 宮崎 宮崎市民文化ホール | W6 | 登録済み `performances/2002-11-27-miyazaki-shimin-bunka-hall` |
@@ -116,7 +116,7 @@ W5 のニュースに「9/1（日）よりスタートする秋コンサート�
 | 2003-06-21 | 新潟県民会館 | W9 | 登録済み `performances/2003-06-21-niigata-kenmin-kaikan-1`、`performances/2003-06-21-niigata-kenmin-kaikan-2` |
 | 2003-06-22 | 富山オーバードホール | W9 | 登録済み `performances/2003-06-22-toyama-aubade-hall` |
 | 2003-06-24 | 兵庫 神戸国際会館こくさいホール | W9 | 登録済み `performances/2003-06-24-kobe-kokusai-kaikan-kokusai-hall` |
-| 2003-07-02 | 東京 東京国際フォーラムA（追加公演） | W9 | 登録済み `performances/2003-07-02-tokyo-kokusai-forum`。Billboard JAPAN の紹介文は 2003-07-05 で、公式の 7/2 を採った（D-067） |
+| 2003-07-02 | 東京 東京国際フォーラムA（追加公演） | W9 | 登録済み `performances/2003-07-02-tokyo-kokusai-forum`。Billboard JAPAN の紹介文は 2003-07-05 で、公式の 7/2 を採った（D-067）。映像 EPBE-5089 の曲順を登録 |
 
 W8 には、東京国際フォーラムの 6/28 公演の情報は誤りだったというお詫びがある。W9 では追加公演の日付が 7/2（水）。Billboard JAPAN の紹介文は 7/5 だが、公式の 7/2 を採った（D-067）。
 
@@ -174,7 +174,7 @@ W8 には、東京国際フォーラムの 6/28 公演の情報は誤りだっ�
 | 2004-05-08 | 大阪 大阪国際会議場 メインホール | W13 | 登録済み `performances/2004-05-08-osaka-kokusai-kaigijo-main-hall-1`、`performances/2004-05-08-osaka-kokusai-kaigijo-main-hall-2` |
 | 2004-05-09 | 大阪 大阪国際会議場 メインホール | W13 | 登録済み `performances/2004-05-09-osaka-kokusai-kaigijo-main-hall-1`、`performances/2004-05-09-osaka-kokusai-kaigijo-main-hall-2` |
 | 2004-05-30 | 長野 長野県県民文化会館 | W13 | 登録済み `performances/2004-05-30-nagano-ken-kenmin-bunka-kaikan-1`、`performances/2004-05-30-nagano-ken-kenmin-bunka-kaikan-2` |
-| 2004-06-05 | 東京 NHKホール | W13 | 登録済み `performances/2004-06-05-nhk-hall`のうちどの回かを示す出典がなく、分けていない（D-068） |
+| 2004-06-05 | 東京 NHKホール | W13 | 登録済み `performances/2004-06-05-nhk-hall`のうちどの回かを示す出典がなく、分けていない（D-068）。映像 EPBE-5143 の曲順を、回を分けないこの公演に登録 |
 | 2004-06-06 | 東京 NHKホール | W13 | 登録済み `performances/2004-06-06-nhk-hall-1`、`performances/2004-06-06-nhk-hall-2` |
 | 2004-06-26 | 愛知 名古屋市民会館 | W13 | 登録済み `performances/2004-06-26-nagoya-shimin-kaikan-1`、`performances/2004-06-26-nagoya-shimin-kaikan-2` |
 | 2004-06-27 | 愛知 名古屋市民会館 | W13 | 登録済み `performances/2004-06-27-nagoya-shimin-kaikan-1`、`performances/2004-06-27-nagoya-shimin-kaikan-2` |
@@ -185,7 +185,7 @@ W13 は愛・地球博パートナーシップ事業イベントの表示つき�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2004-09-18〜11-30 | **コンサートツアー2004秋 ～松◇クリスタル◇～（代々木スペシャルを含む）**（22 公演） | W14 | 登録済み `tours/concert-tour-2004-aki-matsu-crystal`。映像は `release-groups/epbe-5155`（「松◇クリスタル◇代々木スペシャル」） |
+| 2004-09-18〜11-30 | **コンサートツアー2004秋 ～松◇クリスタル◇～（代々木スペシャルを含む）**（22 公演） | W14 | 登録済み `tours/concert-tour-2004-aki-matsu-crystal`。映像は `release-groups/epbe-5155`（「松◇クリスタル◇代々木スペシャル」）。映像 EPBE-5155 の曲順は、回を特定できないため `performances/2004-09-yoyogi-special`（日付の範囲）に登録 |
 | 2004-09-18 | 神奈川 ハーモニーホール座間 | W14 | 登録済み `performances/2004-09-18-harmony-hall-zama-1`、`performances/2004-09-18-harmony-hall-zama-2` |
 | 2004-09-19 | 神奈川 ハーモニーホール座間 | W14 | 登録済み `performances/2004-09-19-harmony-hall-zama` |
 | 2004-09-20 | 茨城 ひたちなか市文化会館 | W14 | 登録済み `performances/2004-09-20-hitachinaka-shi-bunka-kaikan-1`、`performances/2004-09-20-hitachinaka-shi-bunka-kaikan-2` |
