@@ -21,10 +21,11 @@ conflicts:
       - { value: "5:15", sources: [ sources/musicbrainz-release-epce-5239 ] }
     adopted: "5:11"
     reason: 公式（信頼度 A）の表記を採る
-streaming: { apple_music: "https://music.apple.com/jp/album/the-last-night/206239375?i=206239385" }
+streaming: { apple_music: "https://music.apple.com/jp/album/the-last-night/206239375?i=206239385", youtube: "https://www.youtube.com/watch?v=UmxFhFbyQF8" }
 sources:
   - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5239, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5239, supports: [ duration ] }
-updated: 2026-12-06
+  - { ref: sources/youtube-channel-upfrontchannel, supports: [streaming.youtube] }
+updated: 2026-12-07
 ---

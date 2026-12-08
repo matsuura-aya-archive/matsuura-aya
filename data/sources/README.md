@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-423 件。[データの一覧に戻る](../README.md)
+424 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -429,3 +429,4 @@
 | [Wikipedia: KAN（版 111683297）](wikipedia-kan-111683297.md) |  | C |
 | [Wikipedia: 松浦亜弥（版 111923750）](wikipedia-matsuura-aya-111923750.md) |  | C |
 | [Warner Music Japan: Mariya's Songbook（初回限定盤）（WPCL-11618/9）](wmg-compi-11088.md) |  | A |
+| [YouTube: アップフロントチャンネル（UP-FRONT GROUP の公式チャンネル）の動画一覧](youtube-channel-upfrontchannel.md) |  | A |

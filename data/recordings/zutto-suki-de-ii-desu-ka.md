@@ -21,10 +21,11 @@ conflicts:
       - { value: "4:08", sources: [ sources/musicbrainz-release-epce-5353 ] }
     adopted: "4:03"
     reason: 公式（信頼度 A）の表記を採る
-streaming: { apple_music: "https://music.apple.com/jp/album/%E3%81%99-%E3%81%A3%E3%81%A8-%E5%A5%BD%E3%81%8D%E3%81%A6-%E3%81%84%E3%81%84%E3%81%A6-%E3%81%99%E3%81%8B/1704758227?i=1704758228" }
+streaming: { apple_music: "https://music.apple.com/jp/album/%E3%81%99-%E3%81%A3%E3%81%A8-%E5%A5%BD%E3%81%8D%E3%81%A6-%E3%81%84%E3%81%84%E3%81%A6-%E3%81%99%E3%81%8B/1704758227?i=1704758228", youtube: "https://www.youtube.com/watch?v=MmLatZZU8UE" }
 sources:
   - { ref: sources/itunes-lookup-80269133, supports: [streaming] }
   - { ref: sources/up-front-works-epce-5353, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5353, supports: [ duration ] }
-updated: 2026-12-06
+  - { ref: sources/youtube-channel-upfrontchannel, supports: [streaming.youtube] }
+updated: 2026-12-07
 ---

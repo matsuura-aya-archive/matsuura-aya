@@ -13,7 +13,9 @@ artist_credit:
     - { ref: groups/gam, as: GAM }
 credits:
   - { role: arranger, ref: people/nishida-masafumi, as: 西田昌史 }
+streaming: { youtube: "https://www.youtube.com/watch?v=nCBnZax5NdY" }
 sources:
   - { ref: sources/up-front-works-hkcn-50037, supports: [ name, work, version, duration, artist_credit, credits ] }
+  - { ref: sources/youtube-channel-upfrontchannel, supports: [streaming.youtube] }
 updated: 2026-12-07
 ---

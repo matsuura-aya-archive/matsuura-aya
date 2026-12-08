@@ -13,7 +13,9 @@ artist_credit:
     - { ref: groups/nochiura-natsumi, as: 後浦なつみ }
 credits:
   - { role: arranger, ref: people/akira, as: AKIRA }
+streaming: { youtube: "https://www.youtube.com/watch?v=F1j8dW-rz2A" }
 sources:
   - { ref: sources/up-front-works-epce-5337, supports: [ name, work, version, duration, artist_credit, credits ] }
+  - { ref: sources/youtube-channel-upfrontchannel, supports: [streaming.youtube] }
 updated: 2026-12-07
 ---
