@@ -7,6 +7,8 @@ export const UNIVERSE_FILES: [name: string, file: string][] = [
   ["松浦の作品（music.md）", "docs/universe/music.md"],
   ["ユニットの作品（units.md）", "docs/universe/units.md"],
   ["参加作品（participations.md）", "docs/universe/participations.md"],
+  ["単独公演の日程（performances.md）", "docs/universe/performances.md"],
+  ["合同公演の日程（joint-performances.md）", "docs/universe/joint-performances.md"],
 ];
 
 /** 全件の一覧（docs/universe/*.md）の 1 つ分 */
@@ -30,14 +32,22 @@ export interface Coverage {
   states: { type: string; total: number; verified: number; partial: number; unverified: number }[];
   fields: { type: string; total: number; fields: FieldCoverage[] }[];
   credits: { total: number; linked: number };
+  /** ツアーごとの曲順の埋まり方（PLAN §9.1 の「曲順が欠けている公演」）。曲順のない公演のあるツアーだけ */
+  setlists: { tour: string; name: string; performances: number; withSetlist: number }[];
   sources: { total: number; byRank: Record<string, number>; wayback: number; privateCopy: number };
 }
 
+/** 公演の一覧の日程の行（「| 2002-04-07 | …」）。日付の範囲で始まるツアーの行と、出典の表（「| W1 |」）は数えない */
+const PERFORMANCE_ROW = /^\| \d{4}-\d{2}-\d{2} \|/;
+
 /**
  * 全件の一覧の Markdown の表から、行の数と登録済みの数を数える。
- * 行は「| 題名 | …」で始まる表の行（見出しと区切りを除く）。登録済みは「`release-groups/…`」の入った行
+ * 作品の一覧（music.md など）: 行は「| 題名 | …」で始まる表の行（見出しと区切りを除く）。登録済みは「`release-groups/…`」の入った行。
+ * 公演の一覧（performances.md・joint-performances.md）: 行は日程の行。登録済みは「`performances/…`」の入った行。
+ * 公演の一覧の「登録しない」（中止など）と「対象外」の行は数えない
  */
 export function parseUniverse(name: string, markdown: string): UniverseCoverage {
+  if (/performances\.md/.test(name)) return parsePerformanceUniverse(name, markdown);
   let total = 0;
   let registered = 0;
   const missing: string[] = [];
@@ -46,6 +56,22 @@ export function parseUniverse(name: string, markdown: string): UniverseCoverage 
     total++;
     if (line.includes("`release-groups/")) registered++;
     else missing.push(line.split("|")[1]!.trim());
+  }
+  return { name, total, registered, missing };
+}
+
+function parsePerformanceUniverse(name: string, markdown: string): UniverseCoverage {
+  let total = 0;
+  let registered = 0;
+  const missing: string[] = [];
+  for (const line of markdown.split("\n")) {
+    if (!PERFORMANCE_ROW.test(line)) continue;
+    const cells = line.split("|").map((c) => c.trim());
+    const status = cells[cells.length - 2] ?? "";
+    if (/^登録しない/.test(status)) continue;
+    total++;
+    if (line.includes("`performances/")) registered++;
+    else missing.push(`${cells[1]} ${cells[2]}`);
   }
   return { name, total, registered, missing };
 }
@@ -102,6 +128,18 @@ const FIELD_SPECS: Record<string, FieldSpec[]> = {
     path("タイアップ", "tie_ups"),
   ],
   person: [path("読み", "name.kana"), path("MusicBrainz の ID", "external_ids.musicbrainz"), path("Wikidata の ID", "external_ids.wikidata")],
+  // 公演の記録の深さ（PLAN §1.1）。紅白などの番組の歌唱も数に入る
+  performance: [
+    path("会場", "venue"),
+    path("開演時刻・回", "slot"),
+    path("出演者", "performers"),
+    path("曲順", "setlist"),
+    ["曲ごとの歌唱メンバー（曲順のある公演の全曲）", (d) => has(d.setlist) && (d.setlist as { performers?: unknown }[]).every((x) => has(x.performers))],
+    path("映像化", "video"),
+    path("動員数", "attendance_reported"),
+    path("公演時間", "duration_minutes"),
+  ],
+  venue: [path("都道府県", "prefecture"), path("所在地", "address"), path("緯度経度", "coordinates"), path("収容人数", "capacity"), path("Wikidata の ID", "external_ids.wikidata")],
 };
 
 /** クレジットを集める（作品・音源・曲目のクレジット） */
@@ -148,6 +186,21 @@ export function computeCoverage(
       if (has(c.ref)) linked++;
     }
   }
+  const tourName = new Map<string, string>();
+  for (const t of byType.get("tour") ?? []) tourName.set(String(t.data.id), String((t.data.name as { ja?: string } | undefined)?.ja ?? t.data.id));
+  const perTour = new Map<string, { performances: number; withSetlist: number }>();
+  for (const p of byType.get("performance") ?? []) {
+    if (p.data.kind === "tv" || p.data.kind === "radio") continue;
+    const key = String(p.data.tour ?? "（ツアーなし）");
+    const t = perTour.get(key) ?? { performances: 0, withSetlist: 0 };
+    t.performances++;
+    if (has(p.data.setlist)) t.withSetlist++;
+    perTour.set(key, t);
+  }
+  const setlists = [...perTour.entries()]
+    .filter(([, t]) => t.withSetlist < t.performances)
+    .map(([tour, t]) => ({ tour, name: tourName.get(tour) ?? tour, ...t }))
+    .sort((a, b) => a.tour.localeCompare(b.tour));
   const sources = byType.get("source") ?? [];
   const byRank: Record<string, number> = {};
   for (const s of sources) byRank[String(s.data.reliability)] = (byRank[String(s.data.reliability)] ?? 0) + 1;
@@ -156,6 +209,7 @@ export function computeCoverage(
     states,
     fields,
     credits: { total, linked },
+    setlists,
     sources: {
       total: sources.length,
       byRank,
@@ -188,6 +242,10 @@ export function renderCoverage(c: Coverage, options: { listMissing?: boolean } =
   for (const f of c.fields) {
     out += `\n### ${TYPE_LABEL[f.type] ?? f.type}（${f.total} 件）\n\n| 項目 | 入っている | 割合 |\n|---|---|---|\n`;
     for (const x of f.fields) out += `| ${x.label} | ${x.filled} | ${pct(x.filled, x.total)} |\n`;
+  }
+  if (c.setlists.length > 0) {
+    out += "\n## 曲順のない公演（ツアーごと）\n\n| ツアー | 公演 | 曲順のある公演 |\n|---|---|---|\n";
+    for (const t of c.setlists) out += `| ${t.name} | ${t.performances} | ${t.withSetlist} |\n`;
   }
   out += `\n## クレジットと出典\n\n| 項目 | 件数 | 割合 |\n|---|---|---|\n`;
   out += `| 人物に結んだクレジット | ${c.credits.linked} / ${c.credits.total} | ${pct(c.credits.linked, c.credits.total)} |\n`;

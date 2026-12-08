@@ -325,6 +325,33 @@ describe("網羅率（coverage）", () => {
     expect(u).toEqual({ name: "テスト", total: 3, registered: 2, missing: ["B"] });
   });
 
+  it("公演の一覧は日程の行だけを数え、「登録しない」の行と出典の表を除く", () => {
+    const md = [
+      "| 日付 | 公演・会場 | 出典 | 状態 |",
+      "|---|---|---|---|",
+      "| 2002-04-07〜06-02 | **ツアー** | W2 | 登録済み `tours/x` |",
+      "| 2002-04-07 | 北海道 Zepp Sapporo | W2 | 登録済み `performances/2002-04-07-zepp-sapporo-1` |",
+      "| 2002-04-13 | 宮城 Zepp Sendai | W2 | A の出典あり |",
+      "| 2002-08-13 | 徳島（中止） | W4 | 登録しない（中止） |",
+      "| W2 | https://web.archive.org/web/2002/x |",
+    ].join("\n");
+    const u = parseUniverse("単独公演の日程（performances.md）", md);
+    expect(u).toEqual({ name: "単独公演の日程（performances.md）", total: 2, registered: 1, missing: ["2002-04-13 宮城 Zepp Sendai"] });
+  });
+
+  it("ツアーごとに曲順のない公演を数える。番組の歌唱は除く", () => {
+    const entities = [
+      { file: "data/tours/t.md", data: { id: "tours/t", type: "tour", name: { ja: "T" } } },
+      { file: "data/performances/a.md", data: { id: "performances/a", type: "performance", kind: "concert", tour: "tours/t", setlist: [{ order: 1, title: "x", performers: ["people/m"] }] } },
+      { file: "data/performances/b.md", data: { id: "performances/b", type: "performance", kind: "concert", tour: "tours/t" } },
+      { file: "data/performances/c.md", data: { id: "performances/c", type: "performance", kind: "tv" } },
+    ];
+    const c = computeCoverage(entities, new Map(), []);
+    expect(c.setlists).toEqual([{ tour: "tours/t", name: "T", performances: 2, withSetlist: 1 }]);
+    const perf = c.fields.find((f) => f.type === "performance")!;
+    expect(perf.fields.find((f) => f.label === "曲順")).toEqual({ label: "曲順", filled: 1, total: 3 });
+  });
+
   it("項目の埋まり方とクレジットの結び付きを数える", () => {
     const entities = [
       { file: "data/works/a.md", data: { id: "works/a", type: "work", name: { ja: "A", kana: "えー" }, credits: [{ role: "lyricist", ref: "people/x", as: "X" }, { role: "composer", as: "Y" }] } },
