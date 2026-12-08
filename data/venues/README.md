@@ -2,7 +2,7 @@
 
 # 会場（venues）
 
-99 件。[データの一覧に戻る](../README.md)
+115 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -12,22 +12,27 @@
 | [アルカスSASEBO](arcas-sasebo.md) | 確認済み |
 | [足利市民会館](ashikaga-shimin-kaikan.md) | 確認済み |
 | [びわ湖ホール](biwako-hall.md) | 確認済み |
+| [フラミンゴ ジ アルーシャ](flamingo-ji-arusha.md) | 確認済み |
 | [府中の森芸術劇場](fuchu-no-mori-geijutsu-gekijo.md) | 確認済み |
 | [富士市文化会館ロゼシアター](fuji-shi-bunka-kaikan-rosetheater.md) | 確認済み |
 | [福井フェニックスプラザ](fukui-phoenix-plaza.md) | 確認済み |
 | [福岡サンパレス](fukuoka-sunpalace.md) | 確認済み |
 | [御殿場市民会館](gotemba-shimin-kaikan.md) | 確認済み |
 | [グリーンホール相模大野](green-hall-sagami-ono.md) | 確認済み |
+| [群馬県民会館](gunma-kenmin-kaikan.md) | 確認済み |
 | [八王子市民会館](hachioji-shimin-kaikan.md) | 確認済み |
 | [秦野市文化会館](hadano-shi-bunka-kaikan.md) | 確認済み |
 | [羽生市産業文化ホール](hanyu-sangyo-bunka-hall.md) | 確認済み |
 | [原町市民文化会館](haramachi-shimin-bunka-kaikan.md) | 確認済み |
 | [ハーモニーホール座間](harmony-hall-zama.md) | 確認済み |
+| [姫路市文化センター](himeji-shi-bunka-center.md) | 確認済み |
+| [ラ・クロシェット（広尾）](hiroo-la-kuroshetto.md) | 確認済み |
 | [広島厚生年金会館](hiroshima-kosei-nenkin-kaikan.md) | 確認済み |
 | [ひたちなか市文化会館](hitachinaka-shi-bunka-kaikan.md) | 確認済み |
 | [北海道厚生年金会館](hokkaido-kosei-nenkin-kaikan.md) | 確認済み |
 | [本庄市民文化会館](honjo-shimin-bunka-kaikan.md) | 確認済み |
 | [茨城県立県民文化センター](ibaraki-kenritsu-kenmin-bunka-center.md) | 確認済み |
+| [市川市文化会館](ichikawa-shi-bunka-kaikan.md) | 確認済み |
 | [一宮市民会館](ichinomiya-shimin-kaikan.md) | 確認済み |
 | [伊勢崎市文化会館](isesaki-shi-bunka-kaikan.md) | 確認済み |
 | [石川厚生年金会館](ishikawa-kosei-nenkin-kaikan.md) | 確認済み |
@@ -37,7 +42,9 @@
 | [鹿児島市民文化ホール](kagoshima-shimin-bunka-hall.md) | 確認済み |
 | [神栖町文化センター](kamisu-machi-bunka-center.md) | 確認済み |
 | [神奈川県民ホール](kanagawa-kenmin-hall.md) | 確認済み |
+| [川口リリア メインホール](kawaguchi-lilia-main-hall.md) | 確認済み |
 | [慶應義塾大学 日吉キャンパス 日吉記念館](keio-hiyoshi-kinenkan.md) | 確認済み |
+| [桐生市市民文化会館 シルクホール](kiryu-shi-shimin-bunka-kaikan-silk-hall.md) | 確認済み |
 | [岸和田市立浪切ホール](kishiwada-namikiri-hall.md) | 確認済み |
 | [北上市文化交流センター さくらホール](kitakami-shi-bunka-koryu-center-sakura-hall.md) | 確認済み |
 | [神戸国際会館 こくさいホール](kobe-kokusai-kaikan-kokusai-hall.md) | 確認済み |
@@ -78,15 +85,22 @@
 | [音更町文化センター](otofuke-bunka-center.md) | 確認済み |
 | [パシフィコ横浜 国立大ホール](pacifico-yokohama-kokuritsu-dai-hall.md) | 確認済み |
 | [パルセいいざか](parce-iizaka.md) | 確認済み |
+| [ルネッサンス サッポロ ホテル](renaissance-sapporo-hotel.md) | 確認済み |
+| [リーガロイヤルホテル広島 ロイヤルホール](rihga-royal-hotel-hiroshima-royal-hall.md) | 確認済み |
+| [リーガロイヤルホテル タワーウイング 光琳の間](rihga-royal-hotel-osaka-tower-wing-korin-no-ma.md) | 確認済み |
 | [佐賀市文化会館](saga-shi-bunka-kaikan.md) | 確認済み |
 | [さいたま市文化センター](saitama-shi-bunka-center.md) | 確認済み |
 | [酒田市民会館（希望ホール）](sakata-shimin-kaikan.md) | 確認済み |
+| [仙台サンプラザ](sendai-sunplaza.md) | 確認済み |
 | [仙台サンプラザホール](sendai-sunplaza-hall.md) | 確認済み |
 | [新天地 ARK](shanghai-xintiandi-ark.md) | 確認済み |
 | [渋川市民会館](shibukawa-shimin-kaikan.md) | 確認済み |
+| [品川プリンスホテル アネックスタワー プリンスホール](shinagawa-prince-hotel-annex-tower-prince-hall.md) | 確認済み |
+| [品川プリンスホテル エグゼクティブタワー メインバンケットホール](shinagawa-prince-hotel-executive-tower-main-banquet-hall.md) | 確認済み |
 | [静岡市民文化会館](shizuoka-shimin-bunka-kaikan.md) | 確認済み |
 | [周南市文化会館](shunan-shimin-bunka-kaikan.md) | 確認済み |
 | [草加市文化会館](soka-shi-bunka-kaikan.md) | 確認済み |
+| [スイートベイジル ＳＴＢ１３９](stb139.md) | 確認済み |
 | [サンシティ越谷市民ホール](suncity-koshigaya-shimin-hall.md) | 確認済み |
 | [東京国際フォーラム](tokyo-kokusai-forum.md) | 確認済み |
 | [東京厚生年金会館](tokyo-kosei-nenkin-kaikan.md) | 確認済み |
@@ -98,6 +112,8 @@
 | [宇都宮市文化会館](utsunomiya-shimin-bunka-kaikan.md) | 確認済み |
 | [和歌山県民文化会館 大ホール](wakayama-kenmin-bunka-kaikan.md) | 確認済み |
 | [和光市民文化センター大ホール](wako-shimin-bunka-center-dai-hall.md) | 確認済み |
+| [ウェスティンナゴヤキャッスル 天守の間](westin-nagoya-castle-tenshu-no-ma.md) | 確認済み |
+| [山形国際ホテル 富士の間](yamagata-kokusai-hotel-fuji-no-ma.md) | 確認済み |
 | [国立代々木競技場 第一体育館](yoyogi-daiichi-taiikukan.md) | 確認済み |
 | [結城市民文化センターアクロス](yuki-shimin-bunka-center-across.md) | 確認済み |
 | [湯沢文化会館](yuzawa-bunka-kaikan.md) | 確認済み |

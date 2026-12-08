@@ -2,7 +2,7 @@
 
 # 公演・出演（performances）
 
-293 件。[データの一覧に戻る](../README.md)
+384 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -291,11 +291,102 @@
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、パシフィコ横浜 国立大ホール](2005-12-04-pacifico-yokohama-kokuritsu-dai-hall-1.md) | 2005-12-04 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、パシフィコ横浜 国立大ホール](2005-12-04-pacifico-yokohama-kokuritsu-dai-hall-2.md) | 2005-12-04 | concert | 確認済み |
 | [第56回NHK紅白歌合戦](2005-12-31-nhk-hall.md) | 2005-12-31 | tv | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、桐生市市民文化会館 シルクホール](2006-04-15-kiryu-shi-shimin-bunka-kaikan-silk-hall-1.md) | 2006-04-15 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、桐生市市民文化会館 シルクホール](2006-04-15-kiryu-shi-shimin-bunka-kaikan-silk-hall-2.md) | 2006-04-15 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、宇都宮市文化会館](2006-04-16-utsunomiya-shimin-bunka-kaikan-1.md) | 2006-04-16 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、宇都宮市文化会館](2006-04-16-utsunomiya-shimin-bunka-kaikan-2.md) | 2006-04-16 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、大阪厚生年金会館](2006-04-23-osaka-kosei-nenkin-kaikan-1.md) | 2006-04-23 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、大阪厚生年金会館](2006-04-23-osaka-kosei-nenkin-kaikan-2.md) | 2006-04-23 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、愛知厚生年金会館](2006-04-30-aichi-kosei-nenkin-kaikan-1.md) | 2006-04-30 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、愛知厚生年金会館](2006-04-30-aichi-kosei-nenkin-kaikan-2.md) | 2006-04-30 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、中野サンプラザ](2006-05-04-nakano-sunplaza-1.md) | 2006-05-04 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、中野サンプラザ](2006-05-04-nakano-sunplaza-2.md) | 2006-05-04 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、中野サンプラザ](2006-05-05-nakano-sunplaza-1.md) | 2006-05-05 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、中野サンプラザ](2006-05-05-nakano-sunplaza-2.md) | 2006-05-05 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、市川市文化会館](2006-05-14-ichikawa-shi-bunka-kaikan-1.md) | 2006-05-14 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、市川市文化会館](2006-05-14-ichikawa-shi-bunka-kaikan-2.md) | 2006-05-14 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、大宮ソニックシティ](2006-05-21-omiya-sonic-city-1.md) | 2006-05-21 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、大宮ソニックシティ](2006-05-21-omiya-sonic-city-2.md) | 2006-05-21 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、神奈川県民ホール](2006-05-28-kanagawa-kenmin-hall-1.md) | 2006-05-28 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、神奈川県民ホール](2006-05-28-kanagawa-kenmin-hall-2.md) | 2006-05-28 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、仙台サンプラザ](2006-06-04-sendai-sunplaza.md) | 2006-06-04 | concert | 確認済み |
 | [新天地 ARK](2006-06-09-shanghai-xintiandi-ark.md) | 2006-06-09 | concert | 確認済み |
-| [東京厚生年金会館](2006-06-25-tokyo-kosei-nenkin-kaikan.md) | 2006-06-25 | concert | 確認済み |
-| [東京厚生年金会館](2006-10-22-tokyo-kosei-nenkin-kaikan.md) | 2006-10-22 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、東京厚生年金会館](2006-06-24-tokyo-kosei-nenkin-kaikan-1.md) | 2006-06-24 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、東京厚生年金会館](2006-06-24-tokyo-kosei-nenkin-kaikan-2.md) | 2006-06-24 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、東京厚生年金会館](2006-06-25-tokyo-kosei-nenkin-kaikan.md) | 2006-06-25 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、松戸森のホール21](2006-09-09-matsudo-mori-no-hall-21.md) | 2006-09-09 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、松戸森のホール21](2006-09-10-matsudo-mori-no-hall-21-1.md) | 2006-09-10 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、松戸森のホール21](2006-09-10-matsudo-mori-no-hall-21-2.md) | 2006-09-10 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、大阪厚生年金会館](2006-09-17-osaka-kosei-nenkin-kaikan-1.md) | 2006-09-17 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、大阪厚生年金会館](2006-09-17-osaka-kosei-nenkin-kaikan-2.md) | 2006-09-17 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、静岡市民文化会館](2006-09-18-shizuoka-shimin-bunka-kaikan-1.md) | 2006-09-18 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、静岡市民文化会館](2006-09-18-shizuoka-shimin-bunka-kaikan-2.md) | 2006-09-18 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、愛知厚生年金会館](2006-10-07-aichi-kosei-nenkin-kaikan-1.md) | 2006-10-07 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、愛知厚生年金会館](2006-10-07-aichi-kosei-nenkin-kaikan-2.md) | 2006-10-07 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、グリーンホール相模大野](2006-10-09-green-hall-sagami-ono-1.md) | 2006-10-09 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、グリーンホール相模大野](2006-10-09-green-hall-sagami-ono-2.md) | 2006-10-09 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、東京厚生年金会館](2006-10-22-tokyo-kosei-nenkin-kaikan.md) | 2006-10-22 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、東京厚生年金会館](2006-10-29-tokyo-kosei-nenkin-kaikan-1.md) | 2006-10-29 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、東京厚生年金会館](2006-10-29-tokyo-kosei-nenkin-kaikan-2.md) | 2006-10-29 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、群馬県民会館](2006-11-05-gunma-kenmin-kaikan-1.md) | 2006-11-05 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』、群馬県民会館](2006-11-05-gunma-kenmin-kaikan-2.md) | 2006-11-05 | concert | 確認済み |
+| [松浦亜弥 MATSUURA AYA First Dinner Show 2006 Winter、ルネッサンス サッポロ ホテル](2006-12-17-renaissance-sapporo-hotel.md) | 2006-12-17 | concert | 確認済み |
+| [松浦亜弥 MATSUURA AYA First Dinner Show 2006 Winter、品川プリンスホテル エグゼクティブタワー メインバンケットホール](2006-12-19-shinagawa-prince-hotel-executive-tower-main-banquet-hall-1.md) | 2006-12-19 | concert | 確認済み |
+| [松浦亜弥 MATSUURA AYA First Dinner Show 2006 Winter、品川プリンスホテル エグゼクティブタワー メインバンケットホール](2006-12-19-shinagawa-prince-hotel-executive-tower-main-banquet-hall-2.md) | 2006-12-19 | concert | 確認済み |
+| [松浦亜弥 MATSUURA AYA First Dinner Show 2006 Winter、ウェスティンナゴヤキャッスル 天守の間](2006-12-24-westin-nagoya-castle-tenshu-no-ma-1.md) | 2006-12-24 | concert | 確認済み |
+| [松浦亜弥 MATSUURA AYA First Dinner Show 2006 Winter、ウェスティンナゴヤキャッスル 天守の間](2006-12-24-westin-nagoya-castle-tenshu-no-ma-2.md) | 2006-12-24 | concert | 確認済み |
+| [松浦亜弥 MATSUURA AYA First Dinner Show 2006 Winter、リーガロイヤルホテル タワーウイング 光琳の間](2006-12-26-rihga-royal-hotel-osaka-tower-wing-korin-no-ma-1.md) | 2006-12-26 | concert | 確認済み |
+| [松浦亜弥 MATSUURA AYA First Dinner Show 2006 Winter、リーガロイヤルホテル タワーウイング 光琳の間](2006-12-26-rihga-royal-hotel-osaka-tower-wing-korin-no-ma-2.md) | 2006-12-26 | concert | 確認済み |
 | [第57回NHK紅白歌合戦](2006-12-31-nhk-hall.md) | 2006-12-31 | tv | 確認済み |
+| [松浦亜弥 カジュアルディナーショー 2007年4月度、ラ・クロシェット（広尾）](2007-04-07-hiroo-la-kuroshetto-1.md) | 2007-04-07 | concert | 確認済み |
+| [松浦亜弥 カジュアルディナーショー 2007年4月度、ラ・クロシェット（広尾）](2007-04-07-hiroo-la-kuroshetto-2.md) | 2007-04-07 | concert | 確認済み |
+| [松浦亜弥 カジュアルディナーショー 2007年4月度、ラ・クロシェット（広尾）](2007-04-08-hiroo-la-kuroshetto-1.md) | 2007-04-08 | concert | 確認済み |
+| [松浦亜弥 カジュアルディナーショー 2007年4月度、ラ・クロシェット（広尾）](2007-04-08-hiroo-la-kuroshetto-2.md) | 2007-04-08 | concert | 確認済み |
+| [松浦亜弥 カジュアルディナーショー 2007年4月度、フラミンゴ ジ アルーシャ](2007-04-15-flamingo-ji-arusha-1.md) | 2007-04-15 | concert | 確認済み |
+| [松浦亜弥 カジュアルディナーショー 2007年4月度、フラミンゴ ジ アルーシャ](2007-04-15-flamingo-ji-arusha-2.md) | 2007-04-15 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～、ハーモニーホール座間](2007-10-13-harmony-hall-zama-1.md) | 2007-10-13 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～、ハーモニーホール座間](2007-10-13-harmony-hall-zama-2.md) | 2007-10-13 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～、ハーモニーホール座間](2007-10-14-harmony-hall-zama-1.md) | 2007-10-14 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～、ハーモニーホール座間](2007-10-14-harmony-hall-zama-2.md) | 2007-10-14 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～、大阪厚生年金会館](2007-10-20-osaka-kosei-nenkin-kaikan-1.md) | 2007-10-20 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～、大阪厚生年金会館](2007-10-20-osaka-kosei-nenkin-kaikan-2.md) | 2007-10-20 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～、東京厚生年金会館](2007-11-03-tokyo-kosei-nenkin-kaikan-1.md) | 2007-11-03 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～、東京厚生年金会館](2007-11-03-tokyo-kosei-nenkin-kaikan-2.md) | 2007-11-03 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～、東京厚生年金会館](2007-11-04-tokyo-kosei-nenkin-kaikan.md) | 2007-11-04 | concert | 確認済み |
-| [中野サンプラザ](2008-06-08-nakano-sunplaza.md) | 2008-06-08 | concert | 確認済み |
-| [東京厚生年金会館](2008-06-25-tokyo-kosei-nenkin-kaikan.md) | 2008-06-25 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～、川口リリア メインホール](2007-11-10-kawaguchi-lilia-main-hall-1.md) | 2007-11-10 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～、川口リリア メインホール](2007-11-10-kawaguchi-lilia-main-hall-2.md) | 2007-11-10 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～、愛知厚生年金会館](2007-11-24-aichi-kosei-nenkin-kaikan-1.md) | 2007-11-24 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～、愛知厚生年金会館](2007-11-24-aichi-kosei-nenkin-kaikan-2.md) | 2007-11-24 | concert | 確認済み |
+| [松浦亜弥 X'masディナーショー2007、山形国際ホテル 富士の間](2007-12-08-yamagata-kokusai-hotel-fuji-no-ma-1.md) | 2007-12-08 | concert | 確認済み |
+| [松浦亜弥 X'masディナーショー2007、山形国際ホテル 富士の間](2007-12-08-yamagata-kokusai-hotel-fuji-no-ma-2.md) | 2007-12-08 | concert | 確認済み |
+| [松浦亜弥 X'masディナーショー2007、品川プリンスホテル アネックスタワー プリンスホール](2007-12-22-shinagawa-prince-hotel-annex-tower-prince-hall-1.md) | 2007-12-22 | concert | 確認済み |
+| [松浦亜弥 X'masディナーショー2007、品川プリンスホテル アネックスタワー プリンスホール](2007-12-22-shinagawa-prince-hotel-annex-tower-prince-hall-2.md) | 2007-12-22 | concert | 確認済み |
+| [松浦亜弥 X'masディナーショー2007、リーガロイヤルホテル タワーウイング 光琳の間](2007-12-23-rihga-royal-hotel-osaka-tower-wing-korin-no-ma-1.md) | 2007-12-23 | concert | 確認済み |
+| [松浦亜弥 X'masディナーショー2007、リーガロイヤルホテル タワーウイング 光琳の間](2007-12-23-rihga-royal-hotel-osaka-tower-wing-korin-no-ma-2.md) | 2007-12-23 | concert | 確認済み |
+| [松浦亜弥 X'masディナーショー2007、ウェスティンナゴヤキャッスル 天守の間](2007-12-25-westin-nagoya-castle-tenshu-no-ma.md) | 2007-12-25 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、ハーモニーホール座間](2008-05-24-harmony-hall-zama-1.md) | 2008-05-24 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、ハーモニーホール座間](2008-05-24-harmony-hall-zama-2.md) | 2008-05-24 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、ハーモニーホール座間](2008-05-25-harmony-hall-zama-1.md) | 2008-05-25 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、ハーモニーホール座間](2008-05-25-harmony-hall-zama-2.md) | 2008-05-25 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、大阪厚生年金会館](2008-05-31-osaka-kosei-nenkin-kaikan-1.md) | 2008-05-31 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、大阪厚生年金会館](2008-05-31-osaka-kosei-nenkin-kaikan-2.md) | 2008-05-31 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、中野サンプラザ](2008-06-07-nakano-sunplaza-1.md) | 2008-06-07 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、中野サンプラザ](2008-06-07-nakano-sunplaza-2.md) | 2008-06-07 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、中野サンプラザ](2008-06-08-nakano-sunplaza.md) | 2008-06-08 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、愛知厚生年金会館](2008-06-21-aichi-kosei-nenkin-kaikan-1.md) | 2008-06-21 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、愛知厚生年金会館](2008-06-21-aichi-kosei-nenkin-kaikan-2.md) | 2008-06-21 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、東京厚生年金会館](2008-06-25-tokyo-kosei-nenkin-kaikan.md) | 2008-06-25 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、姫路市文化センター](2008-07-05-himeji-shi-bunka-center-1.md) | 2008-07-05 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、姫路市文化センター](2008-07-05-himeji-shi-bunka-center-2.md) | 2008-07-05 | concert | 確認済み |
+| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-10-20-stb139.md) | 2008-10-20 | concert | 確認済み |
+| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-10-21-stb139.md) | 2008-10-21 | concert | 確認済み |
+| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-10-26-stb139-1.md) | 2008-10-26 | concert | 確認済み |
+| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-10-26-stb139-2.md) | 2008-10-26 | concert | 確認済み |
+| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-11-09-stb139-1.md) | 2008-11-09 | concert | 確認済み |
+| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-11-09-stb139-2.md) | 2008-11-09 | concert | 確認済み |
+| [松浦亜弥 X'masディナーショー2008、リーガロイヤルホテル タワーウイング 光琳の間](2008-12-19-rihga-royal-hotel-osaka-tower-wing-korin-no-ma.md) | 2008-12-19 | concert | 確認済み |
+| [松浦亜弥 X'masディナーショー2008、リーガロイヤルホテル広島 ロイヤルホール](2008-12-21-rihga-royal-hotel-hiroshima-royal-hall-1.md) | 2008-12-21 | concert | 確認済み |
+| [松浦亜弥 X'masディナーショー2008、リーガロイヤルホテル広島 ロイヤルホール](2008-12-21-rihga-royal-hotel-hiroshima-royal-hall-2.md) | 2008-12-21 | concert | 確認済み |
+| [松浦亜弥 X'masディナーショー2008、品川プリンスホテル アネックスタワー プリンスホール](2008-12-23-shinagawa-prince-hotel-annex-tower-prince-hall-1.md) | 2008-12-23 | concert | 確認済み |
+| [松浦亜弥 X'masディナーショー2008、品川プリンスホテル アネックスタワー プリンスホール](2008-12-23-shinagawa-prince-hotel-annex-tower-prince-hall-2.md) | 2008-12-23 | concert | 確認済み |
 | [中野サンプラザ](2009-10-04-nakano-sunplaza.md) | 2009-10-04 | concert | 確認済み |

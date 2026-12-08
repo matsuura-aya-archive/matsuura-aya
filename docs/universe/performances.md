@@ -279,18 +279,18 @@ W40 の出演は「松浦亜弥・W・メロン記念日」。この版の表に
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2006-04-15〜06-25 | **コンサートツアー2006春 ～OTONA no NAMIDA～**（12 公演） | W16 | A の出典あり。映像は `release-groups/epbe-5204` |
-| 2006-04-15 | 桐生市 市民文化会館 シルクホール | W16 | A の出典あり |
-| 2006-04-16 | 宇都宮市文化会館 | W16 | A の出典あり |
-| 2006-04-23 | 大阪厚生年金会館 大ホール | W16 | A の出典あり |
-| 2006-04-30 | 愛知厚生年金会館 | W16 | A の出典あり |
-| 2006-05-04 | 中野サンプラザ | W16 | A の出典あり |
-| 2006-05-05 | 中野サンプラザ | W16 | A の出典あり |
-| 2006-05-14 | 市川市文化会館 | W16 | A の出典あり |
-| 2006-05-21 | 大宮ソニックシティ | W16 | A の出典あり |
-| 2006-05-28 | 神奈川県民ホール | W16 | A の出典あり |
-| 2006-06-04 | 仙台サンプラザ | W16 | A の出典あり |
-| 2006-06-24 | 東京厚生年金会館 | W16 | A の出典あり |
+| 2006-04-15〜06-25 | **コンサートツアー2006春 ～OTONA no NAMIDA～**（12 公演） | W16 | 登録済み `tours/concert-tour-2006-haru-otona-no-namida`。映像は `release-groups/epbe-5204` |
+| 2006-04-15 | 桐生市 市民文化会館 シルクホール | W16 | 登録済み `performances/2006-04-15-kiryu-shi-shimin-bunka-kaikan-silk-hall-1`、`performances/2006-04-15-kiryu-shi-shimin-bunka-kaikan-silk-hall-2` |
+| 2006-04-16 | 宇都宮市文化会館 | W16 | 登録済み `performances/2006-04-16-utsunomiya-shimin-bunka-kaikan-1`、`performances/2006-04-16-utsunomiya-shimin-bunka-kaikan-2` |
+| 2006-04-23 | 大阪厚生年金会館 大ホール | W16 | 登録済み `performances/2006-04-23-osaka-kosei-nenkin-kaikan-1`、`performances/2006-04-23-osaka-kosei-nenkin-kaikan-2` |
+| 2006-04-30 | 愛知厚生年金会館 | W16 | 登録済み `performances/2006-04-30-aichi-kosei-nenkin-kaikan-1`、`performances/2006-04-30-aichi-kosei-nenkin-kaikan-2` |
+| 2006-05-04 | 中野サンプラザ | W16 | 登録済み `performances/2006-05-04-nakano-sunplaza-1`、`performances/2006-05-04-nakano-sunplaza-2` |
+| 2006-05-05 | 中野サンプラザ | W16 | 登録済み `performances/2006-05-05-nakano-sunplaza-1`、`performances/2006-05-05-nakano-sunplaza-2` |
+| 2006-05-14 | 市川市文化会館 | W16 | 登録済み `performances/2006-05-14-ichikawa-shi-bunka-kaikan-1`、`performances/2006-05-14-ichikawa-shi-bunka-kaikan-2` |
+| 2006-05-21 | 大宮ソニックシティ | W16 | 登録済み `performances/2006-05-21-omiya-sonic-city-1`、`performances/2006-05-21-omiya-sonic-city-2` |
+| 2006-05-28 | 神奈川県民ホール | W16 | 登録済み `performances/2006-05-28-kanagawa-kenmin-hall-1`、`performances/2006-05-28-kanagawa-kenmin-hall-2` |
+| 2006-06-04 | 仙台サンプラザ | W16 | 登録済み `performances/2006-06-04-sendai-sunplaza` |
+| 2006-06-24 | 東京厚生年金会館 | W16 | 登録済み `performances/2006-06-24-tokyo-kosei-nenkin-kaikan-1`、`performances/2006-06-24-tokyo-kosei-nenkin-kaikan-2` |
 | 2006-06-25 | 東京厚生年金会館 | W16 | 登録済み `performances/2006-06-25-tokyo-kosei-nenkin-kaikan` |
 
 W16 のゲストはカントリー娘。。この版の日程の表には都道府県が書かれていない。
@@ -307,26 +307,26 @@ W16 のゲストはカントリー娘。。この版の日程の表には都道�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2006-09-09〜11-05 | **コンサートツアー2006秋 『進化ノ季節・・・』**（9 公演） | W17 | A の出典あり。映像は `release-groups/epbe-5225` |
-| 2006-09-09 | 松戸森のホール21 大ホール | W17 | A の出典あり |
-| 2006-09-10 | 松戸森のホール21 大ホール | W17 | A の出典あり |
-| 2006-09-17 | 大阪厚生年金会館 大ホール | W17 | A の出典あり |
-| 2006-09-18 | 静岡市民文化会館 | W17 | A の出典あり |
-| 2006-10-07 | 愛知厚生年金会館 大ホール | W17 | A の出典あり |
-| 2006-10-09 | グリーンホール 相模大野 | W17 | A の出典あり |
+| 2006-09-09〜11-05 | **コンサートツアー2006秋 『進化ノ季節・・・』**（9 公演） | W17 | 登録済み `tours/concert-tour-2006-aki-shinka-no-kisetsu`。映像は `release-groups/epbe-5225` |
+| 2006-09-09 | 松戸森のホール21 大ホール | W17 | 登録済み `performances/2006-09-09-matsudo-mori-no-hall-21` |
+| 2006-09-10 | 松戸森のホール21 大ホール | W17 | 登録済み `performances/2006-09-10-matsudo-mori-no-hall-21-1`、`performances/2006-09-10-matsudo-mori-no-hall-21-2` |
+| 2006-09-17 | 大阪厚生年金会館 大ホール | W17 | 登録済み `performances/2006-09-17-osaka-kosei-nenkin-kaikan-1`、`performances/2006-09-17-osaka-kosei-nenkin-kaikan-2` |
+| 2006-09-18 | 静岡市民文化会館 | W17 | 登録済み `performances/2006-09-18-shizuoka-shimin-bunka-kaikan-1`、`performances/2006-09-18-shizuoka-shimin-bunka-kaikan-2` |
+| 2006-10-07 | 愛知厚生年金会館 大ホール | W17 | 登録済み `performances/2006-10-07-aichi-kosei-nenkin-kaikan-1`、`performances/2006-10-07-aichi-kosei-nenkin-kaikan-2` |
+| 2006-10-09 | グリーンホール 相模大野 | W17 | 登録済み `performances/2006-10-09-green-hall-sagami-ono-1`、`performances/2006-10-09-green-hall-sagami-ono-2` |
 | 2006-10-22 | 東京厚生年金会館 | W17 | 登録済み `performances/2006-10-22-tokyo-kosei-nenkin-kaikan` |
-| 2006-10-29 | 東京厚生年金会館 | W17 | A の出典あり |
-| 2006-11-05 | 群馬県民会館 | W17 | A の出典あり |
+| 2006-10-29 | 東京厚生年金会館 | W17 | 登録済み `performances/2006-10-29-tokyo-kosei-nenkin-kaikan-1`、`performances/2006-10-29-tokyo-kosei-nenkin-kaikan-2` |
+| 2006-11-05 | 群馬県民会館 | W17 | 登録済み `performances/2006-11-05-gunma-kenmin-kaikan-1`、`performances/2006-11-05-gunma-kenmin-kaikan-2` |
 
 ### 松浦亜弥 MATSUURA AYA First Dinner Show 2006 Winter（2006-12）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2006-12-17〜12-26 | **First Dinner Show 2006 Winter**（4 日程） | W21 | A の出典あり |
-| 2006-12-17 | 札幌 ルネッサンス サッポロ ホテル | W21 | A の出典あり |
-| 2006-12-19 | 品川プリンスホテル エグゼクティブタワー メインバンケットホール（5F）。2 回 | W21 | A の出典あり |
-| 2006-12-24 | ウェスティンナゴヤキャッスル 天守の間。2 回 | W21 | A の出典あり |
-| 2006-12-26 | リーガロイヤルホテル タワーウイング 光琳の間。2 回 | W21 | A の出典あり |
+| 2006-12-17〜12-26 | **First Dinner Show 2006 Winter**（4 日程） | W21 | 登録済み `tours/first-dinner-show-2006-winter` |
+| 2006-12-17 | 札幌 ルネッサンス サッポロ ホテル | W21 | 登録済み `performances/2006-12-17-renaissance-sapporo-hotel` |
+| 2006-12-19 | 品川プリンスホテル エグゼクティブタワー メインバンケットホール（5F）。2 回 | W21 | 登録済み `performances/2006-12-19-shinagawa-prince-hotel-executive-tower-main-banquet-hall-1`、`performances/2006-12-19-shinagawa-prince-hotel-executive-tower-main-banquet-hall-2` |
+| 2006-12-24 | ウェスティンナゴヤキャッスル 天守の間。2 回 | W21 | 登録済み `performances/2006-12-24-westin-nagoya-castle-tenshu-no-ma-1`、`performances/2006-12-24-westin-nagoya-castle-tenshu-no-ma-2` |
+| 2006-12-26 | リーガロイヤルホテル タワーウイング 光琳の間。2 回 | W21 | 登録済み `performances/2006-12-26-rihga-royal-hotel-osaka-tower-wing-korin-no-ma-1`、`performances/2006-12-26-rihga-royal-hotel-osaka-tower-wing-korin-no-ma-2` |
 
 ## 2007 年
 
@@ -334,10 +334,10 @@ W16 のゲストはカントリー娘。。この版の日程の表には都道�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2007-04-07〜04-15 | **カジュアルディナーショー（2007 年 4 月度）**（3 日程） | W22 | A の出典あり |
-| 2007-04-07 | 東京 広尾 ラ・クロシェット。2 回 | W22 | A の出典あり |
-| 2007-04-08 | 東京 広尾 ラ・クロシェット。2 回 | W22 | A の出典あり |
-| 2007-04-15 | 大阪 フラミンゴ ジ アルーシャ（大阪市浪速区）。2 回 | W22 | A の出典あり |
+| 2007-04-07〜04-15 | **カジュアルディナーショー（2007 年 4 月度）**（3 日程） | W22 | 登録済み `tours/casual-dinner-show-2007-04` |
+| 2007-04-07 | 東京 広尾 ラ・クロシェット。2 回 | W22 | 登録済み `performances/2007-04-07-hiroo-la-kuroshetto-1`、`performances/2007-04-07-hiroo-la-kuroshetto-2` |
+| 2007-04-08 | 東京 広尾 ラ・クロシェット。2 回 | W22 | 登録済み `performances/2007-04-08-hiroo-la-kuroshetto-1`、`performances/2007-04-08-hiroo-la-kuroshetto-2` |
+| 2007-04-15 | 大阪 フラミンゴ ジ アルーシャ（大阪市浪速区）。2 回 | W22 | 登録済み `performances/2007-04-15-flamingo-ji-arusha-1`、`performances/2007-04-15-flamingo-ji-arusha-2` |
 
 W22 は、ファンクラブ向けの受付の案内。ほかに保田圭・高橋愛の公演が同じ表にあるが、対象外。
 
@@ -346,23 +346,23 @@ W22 は、ファンクラブ向けの受付の案内。ほかに保田圭・高�
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
 | 2007-10-13〜11-24 | **コンサートツアー2007秋 ～ダブル レインボウ～**（7 公演） | W18 | A の出典あり。登録済み `tours/concert-tour-2007-aki-double-rainbow`。映像は `release-groups/epbe-5279` |
-| 2007-10-13 | ハーモニーホール座間 | W18 | A の出典あり |
-| 2007-10-14 | ハーモニーホール座間 | W18 | A の出典あり |
-| 2007-10-20 | 大阪厚生年金会館 大ホール | W18 | A の出典あり |
-| 2007-11-03 | 東京厚生年金会館 | W18 | A の出典あり |
+| 2007-10-13 | ハーモニーホール座間 | W18 | 登録済み `performances/2007-10-13-harmony-hall-zama-1`、`performances/2007-10-13-harmony-hall-zama-2` |
+| 2007-10-14 | ハーモニーホール座間 | W18 | 登録済み `performances/2007-10-14-harmony-hall-zama-1`、`performances/2007-10-14-harmony-hall-zama-2` |
+| 2007-10-20 | 大阪厚生年金会館 大ホール | W18 | 登録済み `performances/2007-10-20-osaka-kosei-nenkin-kaikan-1`、`performances/2007-10-20-osaka-kosei-nenkin-kaikan-2` |
+| 2007-11-03 | 東京厚生年金会館 | W18 | 登録済み `performances/2007-11-03-tokyo-kosei-nenkin-kaikan-1`、`performances/2007-11-03-tokyo-kosei-nenkin-kaikan-2` |
 | 2007-11-04 | 東京厚生年金会館 | W18 | 登録済み `performances/2007-11-04-tokyo-kosei-nenkin-kaikan` |
-| 2007-11-10 | 川口リリア メインホール | W18 | A の出典あり |
-| 2007-11-24 | 愛知厚生年金会館 | W18 | A の出典あり |
+| 2007-11-10 | 川口リリア メインホール | W18 | 登録済み `performances/2007-11-10-kawaguchi-lilia-main-hall-1`、`performances/2007-11-10-kawaguchi-lilia-main-hall-2` |
+| 2007-11-24 | 愛知厚生年金会館 | W18 | 登録済み `performances/2007-11-24-aichi-kosei-nenkin-kaikan-1`、`performances/2007-11-24-aichi-kosei-nenkin-kaikan-2` |
 
 ### 松浦亜弥 X'masディナーショー2007（2007-12）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2007-12-08〜12-25 | **X'masディナーショー2007**（4 日程） | W23 | A の出典あり |
-| 2007-12-08 | 山形国際ホテル 3F 富士の間。2 回 | W23 | A の出典あり |
-| 2007-12-22 | 品川プリンスホテル アネックスタワー 5F プリンスホール。2 回 | W23 | A の出典あり |
-| 2007-12-23 | リーガロイヤルホテル タワーウイング 光琳の間。2 回 | W23 | A の出典あり |
-| 2007-12-25 | ウェスティンナゴヤキャッスル 天守の間 | W23 | A の出典あり |
+| 2007-12-08〜12-25 | **X'masディナーショー2007**（4 日程） | W23 | 登録済み `tours/xmas-dinner-show-2007` |
+| 2007-12-08 | 山形国際ホテル 3F 富士の間。2 回 | W23 | 登録済み `performances/2007-12-08-yamagata-kokusai-hotel-fuji-no-ma-1`、`performances/2007-12-08-yamagata-kokusai-hotel-fuji-no-ma-2` |
+| 2007-12-22 | 品川プリンスホテル アネックスタワー 5F プリンスホール。2 回 | W23 | 登録済み `performances/2007-12-22-shinagawa-prince-hotel-annex-tower-prince-hall-1`、`performances/2007-12-22-shinagawa-prince-hotel-annex-tower-prince-hall-2` |
+| 2007-12-23 | リーガロイヤルホテル タワーウイング 光琳の間。2 回 | W23 | 登録済み `performances/2007-12-23-rihga-royal-hotel-osaka-tower-wing-korin-no-ma-1`、`performances/2007-12-23-rihga-royal-hotel-osaka-tower-wing-korin-no-ma-2` |
+| 2007-12-25 | ウェスティンナゴヤキャッスル 天守の間 | W23 | 登録済み `performances/2007-12-25-westin-nagoya-castle-tenshu-no-ma` |
 
 2007 年初夏の GAM「1stコンサートツアー2007初夏 ～グレイト亜弥＆美貴～」は、藤本美貴とのユニットの公演なので対象外に置いた（`release-groups/hkbn-50088`）。
 
@@ -372,25 +372,25 @@ W22 は、ファンクラブ向けの受付の案内。ほかに保田圭・高�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2008-05-24〜07-05 | **コンサートツアー2008春 『AYA The Witch』**（8 公演） | W19 | A の出典あり。映像は `release-groups/epbe-5303` |
-| 2008-05-24 | ハーモニー ホール座間 （神奈川） | W19 | A の出典あり |
-| 2008-05-25 | ハーモニー ホール座間 （神奈川） | W19 | A の出典あり |
-| 2008-05-31 | 大阪厚生年金会館 大ホール（大阪） | W19 | A の出典あり |
-| 2008-06-07 | 中野サンプラザ（東京） | W19 | A の出典あり |
+| 2008-05-24〜07-05 | **コンサートツアー2008春 『AYA The Witch』**（8 公演） | W19 | 登録済み `tours/concert-tour-2008-haru-aya-the-witch`。映像は `release-groups/epbe-5303` |
+| 2008-05-24 | ハーモニー ホール座間 （神奈川） | W19 | 登録済み `performances/2008-05-24-harmony-hall-zama-1`、`performances/2008-05-24-harmony-hall-zama-2` |
+| 2008-05-25 | ハーモニー ホール座間 （神奈川） | W19 | 登録済み `performances/2008-05-25-harmony-hall-zama-1`、`performances/2008-05-25-harmony-hall-zama-2` |
+| 2008-05-31 | 大阪厚生年金会館 大ホール（大阪） | W19 | 登録済み `performances/2008-05-31-osaka-kosei-nenkin-kaikan-1`、`performances/2008-05-31-osaka-kosei-nenkin-kaikan-2` |
+| 2008-06-07 | 中野サンプラザ（東京） | W19 | 登録済み `performances/2008-06-07-nakano-sunplaza-1`、`performances/2008-06-07-nakano-sunplaza-2` |
 | 2008-06-08 | 中野サンプラザ（東京） | W19 | 登録済み `performances/2008-06-08-nakano-sunplaza` |
-| 2008-06-21 | 愛知厚生年金会館（愛知） | W19 | A の出典あり |
+| 2008-06-21 | 愛知厚生年金会館（愛知） | W19 | 登録済み `performances/2008-06-21-aichi-kosei-nenkin-kaikan-1`、`performances/2008-06-21-aichi-kosei-nenkin-kaikan-2` |
 | 2008-06-25 | 東京厚生年金会館（東京） | W19 | 登録済み `performances/2008-06-25-tokyo-kosei-nenkin-kaikan` |
-| 2008-07-05 | 姫路市文化センター（兵庫） | W19 | A の出典あり |
+| 2008-07-05 | 姫路市文化センター（兵庫） | W19 | 登録済み `performances/2008-07-05-himeji-shi-bunka-center-1`、`performances/2008-07-05-himeji-shi-bunka-center-2` |
 
 ### 松浦亜弥 Special Live 2008 at STB139（2008-10-20〜11-09）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2008-10-20〜11-09 | **Special Live 2008 at STB139**（4 日程） | W20 | A の出典あり |
-| 2008-10-20 | スイートベイジル ＳＴＢ１３９（東京） | W20 | A の出典あり |
-| 2008-10-21 | スイートベイジル ＳＴＢ１３９（東京） | W20 | A の出典あり |
-| 2008-10-26 | スイートベイジル ＳＴＢ１３９（東京） | W20 | A の出典あり |
-| 2008-11-09 | スイートベイジル ＳＴＢ１３９（東京） | W20 | A の出典あり |
+| 2008-10-20〜11-09 | **Special Live 2008 at STB139**（4 日程） | W20 | 登録済み `tours/special-live-2008-at-stb139` |
+| 2008-10-20 | スイートベイジル ＳＴＢ１３９（東京） | W20 | 登録済み `performances/2008-10-20-stb139` |
+| 2008-10-21 | スイートベイジル ＳＴＢ１３９（東京） | W20 | 登録済み `performances/2008-10-21-stb139` |
+| 2008-10-26 | スイートベイジル ＳＴＢ１３９（東京） | W20 | 登録済み `performances/2008-10-26-stb139-1`、`performances/2008-10-26-stb139-2` |
+| 2008-11-09 | スイートベイジル ＳＴＢ１３９（東京） | W20 | 登録済み `performances/2008-11-09-stb139-1`、`performances/2008-11-09-stb139-2` |
 
 ### 松浦亜弥 ファンクラブイベント VOL 1-2008（マニアックライブ vol.1 にあたるとみられる）
 
@@ -405,10 +405,10 @@ W37 は、2009 年のマニアックライブ vol.2 を「1 年ぶりのファ�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2008-12-19〜12-23 | **X'masディナーショー2008**（3 日程） | W24 | A の出典あり |
-| 2008-12-19 | 大阪 リーガロイヤルホテル タワーウイング 3F 光琳の間 | W24 | A の出典あり |
-| 2008-12-21 | 広島 リーガロイヤルホテル広島 4F ロイヤルホール | W24 | A の出典あり |
-| 2008-12-23 | 東京 品川プリンスホテル アネックスタワー 5F プリンスホール | W24 | A の出典あり |
+| 2008-12-19〜12-23 | **X'masディナーショー2008**（3 日程） | W24 | 登録済み `tours/xmas-dinner-show-2008` |
+| 2008-12-19 | 大阪 リーガロイヤルホテル タワーウイング 3F 光琳の間 | W24 | 登録済み `performances/2008-12-19-rihga-royal-hotel-osaka-tower-wing-korin-no-ma` |
+| 2008-12-21 | 広島 リーガロイヤルホテル広島 4F ロイヤルホール | W24 | 登録済み `performances/2008-12-21-rihga-royal-hotel-hiroshima-royal-hall-1`、`performances/2008-12-21-rihga-royal-hotel-hiroshima-royal-hall-2` |
+| 2008-12-23 | 東京 品川プリンスホテル アネックスタワー 5F プリンスホール | W24 | 登録済み `performances/2008-12-23-shinagawa-prince-hotel-annex-tower-prince-hall-1`、`performances/2008-12-23-shinagawa-prince-hotel-annex-tower-prince-hall-2` |
 
 ## 2009 年
 
@@ -591,7 +591,7 @@ W34 は 2013-05-16 付の開催決定のお知らせ。当日券の予約販売�
 ## 数の集計と、調べていないこと
 
 - ツアー・イベントの単位: 32 件
-- 公演の日付の行: A の出典ありが 219 行、登録済みが 13 行、出典探し（日付か会場が未取得）が 6 行、出典探し（C のみ）が 1 行。中止の 1 行（2002-08-13）は数えていない
+- 公演の日付の行: A の出典ありが 12 行、登録済みが 218 行、出典探し（日付か会場が未取得）が 6 行、出典探し（C のみ）が 1 行。中止の 1 行（2002-08-13）は数えていない
 - 登録済みの公演のうち、この一覧の範囲外は紅白歌合戦（`kind: tv`）と合同公演（`performances/2002-07-hello-project-one-happy-summer-day`）の行。この一覧には含めていない
 - 見ていない: LiveFans などの信頼度 C の公演一覧、up-front-works.jp の個別のページの収録日、雑誌や報道、2014 年以降、2001 年の単独イベント（新曲発売イベントなど）、2009 年秋ツアーの日程、2011 年と 2013 年のイベントの日付、マニアックライブ vol.2 と vol.5 の会場
 - 取れなかった: ファンクラブ「AYAWAY」の公演の一覧のページ（`event_Tour_SetList.php` などはログインへの転送になっていて、本文がない）、2002-06 から 2002-10 の間の日程のページの保存

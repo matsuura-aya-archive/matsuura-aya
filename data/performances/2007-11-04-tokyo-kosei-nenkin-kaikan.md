@@ -10,5 +10,6 @@ performers: [people/matsuura-aya]
 video: [releases/epbe-5279]
 sources:
   - { ref: sources/natalie-music-4602, supports: [kind, tour, date, venue, performers, video] }
-updated: 2026-12-04
+  - { ref: sources/helloproject-schedule-matsuura-20071102, supports: [date, venue] }
+updated: 2026-12-08
 ---
