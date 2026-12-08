@@ -1,8 +1,13 @@
 ---
 id: venues/kochi-kenmin-bunka-hall
 type: venue
-name: { ja: "高知県民文化ホール" }
+name: { ja: 高知県民文化ホール }
+external_ids: { wikidata: Q11672468 }
+coordinates: { lat: 33.556836, lon: 133.533127 }
+address: 高知県高知市本町4-3-30
+prefecture: 高知県
 sources:
-  - { ref: sources/helloproject-information-tour-20030417, supports: [name] }
-updated: 2026-12-08
+  - { ref: sources/helloproject-information-tour-20030417, supports: [ name ] }
+  - { ref: sources/wikidata-q11672468, supports: [ external_ids.wikidata, coordinates, address, prefecture ] }
+updated: 2026-12-09
 ---

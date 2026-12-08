@@ -12,6 +12,7 @@ import { upfrontDetail, upfrontReleases } from "./upfront.ts";
 import { attachRegistered, attachWikipedia, creditHasName, mergeUniverse, renderParticipations, renderUniverse, renderUnits, type Registered, type UnitUniverse } from "./universe.ts";
 import { MATSUURA_QID, performerWorks } from "./wikidata.ts";
 import { fetchWikitext, parseWorksList, wpUrl } from "./wikipedia.ts";
+import { venuesWikidata } from "./venues.ts";
 import { cdxList, fetchSnapshot, groupPages, renderWaybackList, snapshotUrl, sourcePageKeys } from "./wayback.ts";
 
 const WP_PAGE = "松浦亜弥";
@@ -66,7 +67,12 @@ const USAGE = `使い方: pnpm aya-import <コマンド> [--refresh]
   wayback-fetch <前方一致> [--match 正規表現] [--grep 正規表現] [--limit 件数] [--versions] [--json]
                    当たるページのいちばん新しい保存（--versions では中身の違う版をすべて）を取り（非公開領域のキャッシュに置く）、題名と、--grep に当たる箇所を出す
 
-  --refresh        キャッシュ（非公開領域の cache/importers、AYA_IMPORT_CACHE）を使わずに取り直す`;
+  --refresh        キャッシュ（非公開領域の cache/importers、AYA_IMPORT_CACHE）を使わずに取り直す
+  venues-wikidata [--write] [--json]
+                   data/venues の会場を Wikidata と照らし、名前（name.ja・aliases）が日本の項目のラベルか別名と
+                   ちょうど同じで、項目が 1 つに決まる会場に、Wikidata の ID・緯度経度・収容人数・所在地（と空なら
+                   都道府県）を書き、出典 sources/wikidata-q… を作る（D-002、D-074）。決まらない会場は一覧に出すだけ
+`;
 
 // AYA_ROOT で別の作業コピー（runner の一時的な worktree など）を対象にできる
 const root = process.env.AYA_ROOT ?? join(import.meta.dirname, "../../..");
@@ -358,6 +364,16 @@ switch (cmd) {
   case "wayback-list":
     process.exitCode = await waybackList(positionals[1], positionals[2], values.match, values.refresh ?? false);
     break;
+  case "venues-wikidata": {
+    const res = await venuesWikidata(root, { write: values.write ?? false, today: today(), refresh: values.refresh ?? false });
+    if (values.json) console.log(JSON.stringify(res, null, 2));
+    else {
+      for (const r of res) console.log(`${r.status}\t${r.id}\t${r.name}\t${r.qids.join(",")}`);
+      const count = (s: string) => res.filter((r) => r.status === s).length;
+      console.log(`決まった ${count("matched")}、複数 ${count("ambiguous")}、なし ${count("none")}、済み ${count("skipped")}${values.write ? "（書き込んだ）" : "（--write で書き込む）"}`);
+    }
+    break;
+  }
   case "wayback-fetch":
     process.exitCode = await waybackFetch(positionals[1], values.match, values.grep, Number(values.limit), values.json ?? false, values.versions ?? false, values.refresh ?? false);
     break;

@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-455 件。[データの一覧に戻る](../README.md)
+520 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -455,8 +455,73 @@
 | [UP-FRONT WORKS: ハロー！プロジェクトの全曲から集めちゃいました！ Vol.6 女子ミュージシャン編 \[大森靖子・津野米咲(赤い公園) ・ユリナ(住所不定無職)\]（UFCW-1082）](up-front-works-ufcw-1082.md) |  | A |
 | [UP-FRONT WORKS: ハロー！プロジェクトの全曲から集めちゃいました！Vol.7 映画「あの頃。」編(劔樹人)（UFCW-1153）](up-front-works-ufcw-1153.md) |  | A |
 | [UP-FRONT WORKS: ファースト KISS（UFWT-9013）](up-front-works-ufwt-9013.md) |  | A |
+| [Wikidata: 国立代々木競技場（Q1069457）](wikidata-q1069457.md) |  | B |
+| [Wikidata: アクトシティ浜松（Q1096141）](wikidata-q1096141.md) |  | B |
+| [Wikidata: 横浜BLITZ（Q11262853）](wikidata-q11262853.md) |  | B |
+| [Wikidata: さいたま市文化センター（Q11267410）](wikidata-q11267410.md) |  | B |
+| [Wikidata: さっぽろ芸術文化の館（Q11268029）](wikidata-q11268029.md) |  | B |
+| [Wikidata: グリーンホール相模大野（Q11300580）](wikidata-q11300580.md) |  | B |
+| [Wikidata: ハーモニーホール座間（Q11327368）](wikidata-q11327368.md) |  | B |
+| [Wikidata: フェニックス・プラザ（Q11332685）](wikidata-q11332685.md) |  | B |
+| [Wikidata: 三木市文化会館（Q11355615）](wikidata-q11355615.md) |  | B |
+| [Wikidata: 佐賀市文化会館（Q11384646）](wikidata-q11384646.md) |  | B |
+| [Wikidata: 八王子市民会館（Q11391576）](wikidata-q11391576.md) |  | B |
+| [Wikidata: 北陸電力会館 本多の森ホール（Q11404486）](wikidata-q11404486.md) |  | B |
+| [Wikidata: 南相馬市民文化会館（Q11408291）](wikidata-q11408291.md) |  | B |
+| [Wikidata: 名古屋市民会館（Q11415005）](wikidata-q11415005.md) |  | B |
+| [Wikidata: 周南市文化会館（Q11416863）](wikidata-q11416863.md) |  | B |
+| [Wikidata: 大宮ソニックシティ（Q11434388）](wikidata-q11434388.md) |  | B |
+| [Wikidata: 姫路市文化センター（Q11447479）](wikidata-q11447479.md) |  | B |
+| [Wikidata: 宇都宮市文化会館（Q11449745）](wikidata-q11449745.md) |  | B |
+| [Wikidata: 宗像ユリックス（Q11451848）](wikidata-q11451848.md) |  | B |
+| [Wikidata: 宮崎市民文化ホール（Q11454262）](wikidata-q11454262.md) |  | B |
+| [Wikidata: 富士市文化会館ロゼシアター（Q11456024）](wikidata-q11456024.md) |  | B |
+| [Wikidata: 岩手県民会館（Q11474691）](wikidata-q11474691.md) |  | B |
+| [Wikidata: 岸和田市立浪切ホール（Q11475833）](wikidata-q11475833.md) |  | B |
+| [Wikidata: 市川市文化会館（Q11480266）](wikidata-q11480266.md) |  | B |
+| [Wikidata: 広島市文化交流会館（Q11484544）](wikidata-q11484544.md) |  | B |
+| [Wikidata: 府中の森芸術劇場（Q11486011）](wikidata-q11486011.md) |  | B |
+| [Wikidata: 滋賀県立芸術劇場びわ湖ホール（Q11564678）](wikidata-q11564678.md) |  | B |
+| [Wikidata: 熊本市民会館（Q11568017）](wikidata-q11568017.md) |  | B |
+| [Wikidata: 神奈川県民ホール（Q11588982）](wikidata-q11588982.md) |  | B |
+| [Wikidata: 秋田県民会館（Q11595424）](wikidata-q11595424.md) |  | B |
+| [Wikidata: 群馬県民会館（Q11609597）](wikidata-q11609597.md) |  | B |
+| [Wikidata: 茨城県立県民文化センター（Q11617462）](wikidata-q11617462.md) |  | B |
+| [Wikidata: 豊橋勤労福祉会館（Q11633793）](wikidata-q11633793.md) |  | B |
+| [Wikidata: 豊田市民文化会館（Q11634042）](wikidata-q11634042.md) |  | B |
+| [Wikidata: 郡山市民文化センター（Q11643173）](wikidata-q11643173.md) |  | B |
+| [Wikidata: 長岡市立劇場（Q11652056）](wikidata-q11652056.md) |  | B |
+| [Wikidata: 長野県松本文化会館（Q11654335）](wikidata-q11654335.md) |  | B |
+| [Wikidata: 長野県県民文化会館（Q11654354）](wikidata-q11654354.md) |  | B |
+| [Wikidata: 静岡市民文化会館（Q11662966）](wikidata-q11662966.md) |  | B |
+| [Wikidata: 香川県県民ホール（Q11667355）](wikidata-q11667355.md) |  | B |
+| [Wikidata: 高知県立県民文化ホール（Q11672468）](wikidata-q11672468.md) |  | B |
+| [Wikidata: 鳥取県立県民文化会館（Q11674580）](wikidata-q11674580.md) |  | B |
+| [Wikidata: 鳴門市文化会館（Q11675424）](wikidata-q11675424.md) |  | B |
+| [Wikidata: 鹿児島市民文化ホール（Q11676557）](wikidata-q11676557.md) |  | B |
+| [Wikidata: 東京国際フォーラム（Q1359892）](wikidata-q1359892.md) |  | B |
+| [Wikidata: ひたちなか市文化会館（Q139465650）](wikidata-q139465650.md) |  | B |
+| [Wikidata: 熊谷会館（Q141884155）](wikidata-q141884155.md) |  | B |
+| [Wikidata: 湯沢文化会館（Q141886059）](wikidata-q141886059.md) |  | B |
+| [Wikidata: 伊勢崎市文化会館（Q141992618）](wikidata-q141992618.md) |  | B |
+| [Wikidata: アルカスSASEBO（Q17192090）](wikidata-q17192090.md) |  | B |
+| [Wikidata: プレミアホテル -TSUBAKI- 札幌（Q17214571）](wikidata-q17214571.md) |  | B |
 | [Wikidata: 松浦亜弥（Q181844）](wikidata-q181844.md) |  | B |
+| [Wikidata: 守山市市民文化会館（Q18457909）](wikidata-q18457909.md) |  | B |
+| [Wikidata: こくさいホール（Q25349639）](wikidata-q25349639.md) |  | B |
+| [Wikidata: 丸亀市民会館（Q30922827）](wikidata-q30922827.md) |  | B |
 | [Wikidata: Musical "Sōgen no Hito" Original Cast Ban（Q3328526）](wikidata-q3328526.md) |  | B |
+| [Wikidata: パルセいいざか（Q38267012）](wikidata-q38267012.md) |  | B |
+| [Wikidata: 赤坂BLITZ（Q555220）](wikidata-q555220.md) |  | B |
+| [Wikidata: 太田市民会館（Q55532649）](wikidata-q55532649.md) |  | B |
+| [Wikidata: なら100年会館（Q6965228）](wikidata-q6965228.md) |  | B |
+| [Wikidata: 新潟県民会館（Q7034388）](wikidata-q7034388.md) |  | B |
+| [Wikidata: 仙台サンプラザ（Q7450185）](wikidata-q7450185.md) |  | B |
+| [Wikidata: NHKホール（Q773124）](wikidata-q773124.md) |  | B |
+| [Wikidata: 東京厚生年金会館（Q7813925）](wikidata-q7813925.md) |  | B |
+| [Wikidata: オリックス劇場（Q9032165）](wikidata-q9032165.md) |  | B |
+| [Wikidata: 愛知厚生年金会館（Q9666191）](wikidata-q9666191.md) |  | B |
+| [Wikidata: 名古屋ブルーノート（Q97619534）](wikidata-q97619534.md) |  | B |
 | [Wikipedia: KAN（版 111683297）](wikipedia-kan-111683297.md) |  | C |
 | [Wikipedia: 松浦亜弥（版 111923750）](wikipedia-matsuura-aya-111923750.md) |  | C |
 | [Warner Music Japan: Mariya's Songbook（初回限定盤）（WPCL-11618/9）](wmg-compi-11088.md) |  | A |
