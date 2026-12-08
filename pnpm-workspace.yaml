@@ -1,2 +1,7 @@
 packages:
   - "packages/*"
+# 依存のインストール時のスクリプト。wrangler（#80）の esbuild と workerd は、
+# 各 OS 用のバイナリを optionalDependencies で入れるので、スクリプトは動かさない
+allowBuilds:
+  esbuild: false
+  workerd: false

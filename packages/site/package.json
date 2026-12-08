@@ -13,5 +13,8 @@
     "@astrojs/starlight": "0.43.2",
     "@aya/schema": "workspace:*",
     "astro": "7.4.14"
+  },
+  "devDependencies": {
+    "wrangler": "4.167.0"
   }
 }
