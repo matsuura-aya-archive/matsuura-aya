@@ -28,18 +28,18 @@ PRIVACY-POLICY に関わるものは書かなかった。
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2002-01-02〜02-10 | **ハロー！プロジェクト2002～今年もすごいぞ！～**（11 日 25 回。松浦は出演者に載っている） | W44、W1 | A の出典あり。映像は `release-groups/hkbn-50010` |
-| 2002-01-02 | 東京 中野サンプラザ（1 回） | W44 | A の出典あり |
-| 2002-01-03 | 東京 中野サンプラザ（3 回） | W44 | A の出典あり |
-| 2002-01-05 | 東京 中野サンプラザ（2 回） | W44 | A の出典あり |
-| 2002-01-06 | 東京 中野サンプラザ（3 回） | W44 | A の出典あり |
-| 2002-01-12 | 愛知 名古屋市民会館（2 回） | W44 | A の出典あり |
-| 2002-01-13 | 愛知 名古屋市民会館（3 回） | W44 | A の出典あり |
-| 2002-01-19 | 福井 福井フェニックスプラザ（2 回） | W44 | A の出典あり |
-| 2002-01-26 | 大阪 大阪厚生年金会館（2 回） | W44 | A の出典あり |
-| 2002-01-27 | 大阪 大阪厚生年金会館（3 回） | W44 | A の出典あり |
-| 2002-02-02 | 福岡 福岡サンパレス（2 回） | W44 | A の出典あり |
-| 2002-02-10 | 宮城 仙台サンプラザ（2 回） | W44 | A の出典あり |
+| 2002-01-02〜02-10 | **ハロー！プロジェクト2002～今年もすごいぞ！～**（11 日 25 回。松浦は出演者に載っている） | W44、W1 | 登録済み `tours/hello-project-2002-kotoshi-mo-sugoizo`。映像は `release-groups/hkbn-50010` |
+| 2002-01-02 | 東京 中野サンプラザ（1 回） | W44 | 登録済み `performances/2002-01-02-nakano-sunplaza` |
+| 2002-01-03 | 東京 中野サンプラザ（3 回） | W44 | 登録済み `performances/2002-01-03-nakano-sunplaza-1`、`performances/2002-01-03-nakano-sunplaza-2`、`performances/2002-01-03-nakano-sunplaza-3` |
+| 2002-01-05 | 東京 中野サンプラザ（2 回） | W44 | 登録済み `performances/2002-01-05-nakano-sunplaza-1`、`performances/2002-01-05-nakano-sunplaza-2` |
+| 2002-01-06 | 東京 中野サンプラザ（3 回） | W44 | 登録済み `performances/2002-01-06-nakano-sunplaza-1`、`performances/2002-01-06-nakano-sunplaza-2`、`performances/2002-01-06-nakano-sunplaza-3` |
+| 2002-01-12 | 愛知 名古屋市民会館（2 回） | W44 | 登録済み `performances/2002-01-12-nagoya-shimin-kaikan-1`、`performances/2002-01-12-nagoya-shimin-kaikan-2` |
+| 2002-01-13 | 愛知 名古屋市民会館（3 回） | W44 | 登録済み `performances/2002-01-13-nagoya-shimin-kaikan-1`、`performances/2002-01-13-nagoya-shimin-kaikan-2`、`performances/2002-01-13-nagoya-shimin-kaikan-3` |
+| 2002-01-19 | 福井 福井フェニックスプラザ（2 回） | W44 | 登録済み `performances/2002-01-19-fukui-phoenix-plaza-1`、`performances/2002-01-19-fukui-phoenix-plaza-2` |
+| 2002-01-26 | 大阪 大阪厚生年金会館（2 回） | W44 | 登録済み `performances/2002-01-26-osaka-kosei-nenkin-kaikan-1`、`performances/2002-01-26-osaka-kosei-nenkin-kaikan-2` |
+| 2002-01-27 | 大阪 大阪厚生年金会館（3 回） | W44 | 登録済み `performances/2002-01-27-osaka-kosei-nenkin-kaikan-1`、`performances/2002-01-27-osaka-kosei-nenkin-kaikan-2`、`performances/2002-01-27-osaka-kosei-nenkin-kaikan-3` |
+| 2002-02-02 | 福岡 福岡サンパレス（2 回） | W44 | 登録済み `performances/2002-02-02-fukuoka-sunpalace-1`、`performances/2002-02-02-fukuoka-sunpalace-2` |
+| 2002-02-10 | 宮城 仙台サンプラザ（2 回） | W44 | 登録済み `performances/2002-02-10-sendai-sunplaza-hall-1`、`performances/2002-02-10-sendai-sunplaza-hall-2` |
 
 W44 に「中澤裕子は福岡・宮城の公演には出演しない」「2/10 仙台はカントリー娘。が出演できなくなった」とある。W1 の出演者には石井リカ、藤本美貴も載っている（W44 の版にはない）。
 
@@ -47,7 +47,7 @@ W44 に「中澤裕子は福岡・宮城の公演には出演しない」「2/10
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2002-03-03 | **TBS ラジオ LIVE954 ～ラジオチルドレン、深夜の逆襲！～** 神奈川 横浜アリーナ（16:00 開場、17:00 開演。タンポポと松浦が出演と書かれている） | W1 | A の出典あり。他者主催のイベント（要判断。末尾） |
+| 2002-03-03 | **TBS ラジオ LIVE954 ～ラジオチルドレン、深夜の逆襲！～** 神奈川 横浜アリーナ（16:00 開場、17:00 開演。タンポポと松浦が出演と書かれている） | W1 | 登録済み `performances/2002-03-03-yokohama-arena` |
 
 ### Hello! Project 2002 ～ONE HAPPY SUMMER DAY～（2002-07-13〜07-28）
 
@@ -65,7 +65,7 @@ W44 に「中澤裕子は福岡・宮城の公演には出演しない」「2/10
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2002-08-29 | **オールナイトニッポン35周年記念「そんなのアリーナ！？エピソード3」** 神奈川 横浜アリーナ（16:00 / 17:30 の 2 つの時刻。レギュラーの 4 人の 1 人として松浦が参加と書かれている） | W4、W45 | A の出典あり。他者主催のイベント（要判断） |
+| 2002-08-29 | **オールナイトニッポン35周年記念「そんなのアリーナ！？エピソード3」** 神奈川 横浜アリーナ（16:00 / 17:30 の 2 つの時刻。レギュラーの 4 人の 1 人として松浦が参加と書かれている） | W4、W45 | 登録済み `performances/2002-08-29-yokohama-arena` |
 
 
 ## 2003 年
@@ -74,15 +74,15 @@ W44 に「中澤裕子は福岡・宮城の公演には出演しない」「2/10
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2003-01-02〜01-26 | **Hello! Project 2003 Winter ～楽しんじゃってます～**（8 日 20 回。松浦は出演者に載っている（予定）） | W7 | A の出典あり。映像は `release-groups/hkvn-50027` |
-| 2003-01-02 | 東京 中野サンプラザ（1 回） | W7 | A の出典あり |
-| 2003-01-03 | 東京 中野サンプラザ（3 回） | W7 | A の出典あり |
-| 2003-01-04 | 東京 中野サンプラザ（3 回） | W7 | A の出典あり |
-| 2003-01-05 | 東京 中野サンプラザ（3 回） | W7 | A の出典あり |
-| 2003-01-11 | 愛知 名古屋 センチュリーホール（2 回） | W7 | A の出典あり |
-| 2003-01-12 | 愛知 名古屋 センチュリーホール（3 回） | W7 | A の出典あり |
-| 2003-01-25 | 神奈川 横浜アリーナ（2 回） | W7 | A の出典あり |
-| 2003-01-26 | 神奈川 横浜アリーナ（3 回） | W7 | A の出典あり |
+| 2003-01-02〜01-26 | **Hello! Project 2003 Winter ～楽しんじゃってます～**（8 日 20 回。松浦は出演者に載っている（予定）） | W7 | 登録済み `tours/hello-project-2003-winter-tanoshinjattemasu`。映像は `release-groups/hkvn-50027` |
+| 2003-01-02 | 東京 中野サンプラザ（1 回） | W7 | 登録済み `performances/2003-01-02-nakano-sunplaza` |
+| 2003-01-03 | 東京 中野サンプラザ（3 回） | W7 | 登録済み `performances/2003-01-03-nakano-sunplaza-1`、`performances/2003-01-03-nakano-sunplaza-2`、`performances/2003-01-03-nakano-sunplaza-3` |
+| 2003-01-04 | 東京 中野サンプラザ（3 回） | W7 | 登録済み `performances/2003-01-04-nakano-sunplaza-1`、`performances/2003-01-04-nakano-sunplaza-2`、`performances/2003-01-04-nakano-sunplaza-3` |
+| 2003-01-05 | 東京 中野サンプラザ（3 回） | W7 | 登録済み `performances/2003-01-05-nakano-sunplaza-1`、`performances/2003-01-05-nakano-sunplaza-2`、`performances/2003-01-05-nakano-sunplaza-3` |
+| 2003-01-11 | 愛知 名古屋 センチュリーホール（2 回） | W7 | 登録済み `performances/2003-01-11-nagoya-kokusai-kaigijo-century-hall-1`、`performances/2003-01-11-nagoya-kokusai-kaigijo-century-hall-2` |
+| 2003-01-12 | 愛知 名古屋 センチュリーホール（3 回） | W7 | 登録済み `performances/2003-01-12-nagoya-kokusai-kaigijo-century-hall-1`、`performances/2003-01-12-nagoya-kokusai-kaigijo-century-hall-2`、`performances/2003-01-12-nagoya-kokusai-kaigijo-century-hall-3` |
+| 2003-01-25 | 神奈川 横浜アリーナ（2 回） | W7 | 登録済み `performances/2003-01-25-yokohama-arena-1`、`performances/2003-01-25-yokohama-arena-2` |
+| 2003-01-26 | 神奈川 横浜アリーナ（3 回） | W7 | 登録済み `performances/2003-01-26-yokohama-arena-1`、`performances/2003-01-26-yokohama-arena-2`、`performances/2003-01-26-yokohama-arena-3` |
 
 W7 に、一部の公演時間の訂正の注記がある。回数は訂正後の時刻で数えた。
 
@@ -90,13 +90,13 @@ W7 に、一部の公演時間の訂正の注記がある。回数は訂正後�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2003-07-19〜08-03 | **Hello! Project 2003夏～よっしゃ！ビックリサマー！！～**（6 日 12 回） | W9 | A の出典あり。出演者の欄が W9 にないので、松浦の出演は映像の公式ページ（`release-groups/hkvn-50035`、[participations.md](participations.md)）の歌唱の欄が根拠。ツアーには松浦を出演者として結び、回ごとの出演は回ごとの出典が見つかるまで保留する（D-069） |
-| 2003-07-19 | 愛知 名古屋市総合体育館 レインボーホール（2 回） | W9 | A の出典あり（松浦の出演は上の通り） |
-| 2003-07-20 | 愛知 名古屋市総合体育館 レインボーホール（2 回） | W9 | 同上 |
-| 2003-07-26 | 東京 国立代々木競技場 第一体育館（2 回） | W9 | 同上 |
-| 2003-07-27 | 東京 国立代々木競技場 第一体育館（2 回） | W9 | 同上 |
-| 2003-08-02 | 大阪 大阪城ホール（2 回） | W9 | 同上 |
-| 2003-08-03 | 大阪 大阪城ホール（2 回） | W9 | 同上 |
+| 2003-07-19〜08-03 | **Hello! Project 2003夏～よっしゃ！ビックリサマー！！～**（6 日 12 回） | W9 | 登録済み `tours/hello-project-2003-natsu-bikkuri-summer`。出演者の欄が W9 にないので、松浦の出演は映像の公式ページ（`release-groups/hkvn-50035`、[participations.md](participations.md)）の歌唱の欄が根拠。ツアーには松浦を出演者として結び、回ごとの出演は回ごとの出典が見つかるまで保留する（D-069） |
+| 2003-07-19 | 愛知 名古屋市総合体育館 レインボーホール（2 回） | W9 | 登録済み `performances/2003-07-19-nagoya-rainbow-hall-1`、`performances/2003-07-19-nagoya-rainbow-hall-2`（出演者は書かない。上の通り） |
+| 2003-07-20 | 愛知 名古屋市総合体育館 レインボーホール（2 回） | W9 | 登録済み `performances/2003-07-20-nagoya-rainbow-hall-1`、`performances/2003-07-20-nagoya-rainbow-hall-2`（出演者は書かない。上の通り） |
+| 2003-07-26 | 東京 国立代々木競技場 第一体育館（2 回） | W9 | 登録済み `performances/2003-07-26-yoyogi-daiichi-taiikukan-1`、`performances/2003-07-26-yoyogi-daiichi-taiikukan-2`（出演者は書かない。上の通り） |
+| 2003-07-27 | 東京 国立代々木競技場 第一体育館（2 回） | W9 | 登録済み `performances/2003-07-27-yoyogi-daiichi-taiikukan-1`、`performances/2003-07-27-yoyogi-daiichi-taiikukan-2`（出演者は書かない。上の通り） |
+| 2003-08-02 | 大阪 大阪城ホール（2 回） | W9 | 登録済み `performances/2003-08-02-osaka-jo-hall-1`、`performances/2003-08-02-osaka-jo-hall-2`（出演者は書かない。上の通り） |
+| 2003-08-03 | 大阪 大阪城ホール（2 回） | W9 | 登録済み `performances/2003-08-03-osaka-jo-hall-1`、`performances/2003-08-03-osaka-jo-hall-2`（出演者は書かない。上の通り） |
 
 松浦亜弥の公式サイトのニュースに、写真集「松浦亜弥 in Hello! Project2003 夏」の告知がある（2003-10-02 の保存）。
 
@@ -107,29 +107,29 @@ W7 に、一部の公演時間の訂正の注記がある。回数は訂正後�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2004-01-03〜01-25 | **Hello! Project 2004 Winter ～C'MON!ダンスワールド～**（追加公演を含め 10 日 23 回。松浦は出演者に載っている） | W11 | A の出典あり。映像は `release-groups/hkbn-50039` |
-| 2004-01-03 | 東京 中野サンプラザ（1 回） | W11 | A の出典あり |
-| 2004-01-04 | 東京 中野サンプラザ（3 回） | W11 | A の出典あり |
-| 2004-01-05 | 東京 中野サンプラザ（2 回） | W11 | A の出典あり |
-| 2004-01-06 | 東京 中野サンプラザ（3 回） | W11 | A の出典あり |
-| 2004-01-10 | 大阪 大阪厚生年金会館 大ホール（2 回） | W11 | A の出典あり |
-| 2004-01-11 | 大阪 大阪厚生年金会館 大ホール（3 回） | W11 | A の出典あり |
-| 2004-01-17 | 愛知 名古屋市民会館 大ホール（2 回） | W11 | A の出典あり |
-| 2004-01-18 | 愛知 名古屋市民会館 大ホール（3 回） | W11 | A の出典あり |
-| 2004-01-24 | 神奈川 横浜アリーナ（追加公演、2 回） | W11 | A の出典あり |
-| 2004-01-25 | 神奈川 横浜アリーナ（追加公演、2 回） | W11 | A の出典あり |
+| 2004-01-03〜01-25 | **Hello! Project 2004 Winter ～C'MON!ダンスワールド～**（追加公演を含め 10 日 23 回。松浦は出演者に載っている） | W11 | 登録済み `tours/hello-project-2004-winter-cmon-dance-world`。映像は `release-groups/hkbn-50039` |
+| 2004-01-03 | 東京 中野サンプラザ（1 回） | W11 | 登録済み `performances/2004-01-03-nakano-sunplaza` |
+| 2004-01-04 | 東京 中野サンプラザ（3 回） | W11 | 登録済み `performances/2004-01-04-nakano-sunplaza-1`、`performances/2004-01-04-nakano-sunplaza-2`、`performances/2004-01-04-nakano-sunplaza-3` |
+| 2004-01-05 | 東京 中野サンプラザ（2 回） | W11 | 登録済み `performances/2004-01-05-nakano-sunplaza-1`、`performances/2004-01-05-nakano-sunplaza-2` |
+| 2004-01-06 | 東京 中野サンプラザ（3 回） | W11 | 登録済み `performances/2004-01-06-nakano-sunplaza-1`、`performances/2004-01-06-nakano-sunplaza-2`、`performances/2004-01-06-nakano-sunplaza-3` |
+| 2004-01-10 | 大阪 大阪厚生年金会館 大ホール（2 回） | W11 | 登録済み `performances/2004-01-10-osaka-kosei-nenkin-kaikan-1`、`performances/2004-01-10-osaka-kosei-nenkin-kaikan-2` |
+| 2004-01-11 | 大阪 大阪厚生年金会館 大ホール（3 回） | W11 | 登録済み `performances/2004-01-11-osaka-kosei-nenkin-kaikan-1`、`performances/2004-01-11-osaka-kosei-nenkin-kaikan-2`、`performances/2004-01-11-osaka-kosei-nenkin-kaikan-3` |
+| 2004-01-17 | 愛知 名古屋市民会館 大ホール（2 回） | W11 | 登録済み `performances/2004-01-17-nagoya-shimin-kaikan-1`、`performances/2004-01-17-nagoya-shimin-kaikan-2` |
+| 2004-01-18 | 愛知 名古屋市民会館 大ホール（3 回） | W11 | 登録済み `performances/2004-01-18-nagoya-shimin-kaikan-1`、`performances/2004-01-18-nagoya-shimin-kaikan-2`、`performances/2004-01-18-nagoya-shimin-kaikan-3` |
+| 2004-01-24 | 神奈川 横浜アリーナ（追加公演、2 回） | W11 | 登録済み `performances/2004-01-24-yokohama-arena-1`、`performances/2004-01-24-yokohama-arena-2` |
+| 2004-01-25 | 神奈川 横浜アリーナ（追加公演、2 回） | W11 | 登録済み `performances/2004-01-25-yokohama-arena-1`、`performances/2004-01-25-yokohama-arena-2` |
 
 ### Hello! Project 2004 SUMMER ～夏のドーン！～（2004-07-17〜08-01）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2004-07-17〜08-01 | **Hello! Project 2004 SUMMER ～夏のドーン！～**（6 日 12 回。松浦は出演者に載っている） | W13 | A の出典あり。映像は `release-groups/hkbn-50046` |
-| 2004-07-17 | 愛知 名古屋市総合体育館 レインボーホール（2 回） | W13 | A の出典あり |
-| 2004-07-18 | 愛知 名古屋市総合体育館 レインボーホール（2 回） | W13 | A の出典あり |
-| 2004-07-24 | 大阪 大阪城ホール（2 回） | W13 | A の出典あり |
-| 2004-07-25 | 大阪 大阪城ホール（2 回。昼公演は開場 12:00、開演 13:00 に変更） | W13 | A の出典あり |
-| 2004-07-31 | 東京 国立代々木競技場 第一体育館（2 回） | W13 | A の出典あり |
-| 2004-08-01 | 東京 国立代々木競技場 第一体育館（2 回） | W13 | A の出典あり |
+| 2004-07-17〜08-01 | **Hello! Project 2004 SUMMER ～夏のドーン！～**（6 日 12 回。松浦は出演者に載っている） | W13 | 登録済み `tours/hello-project-2004-summer-natsu-no-don`。映像は `release-groups/hkbn-50046` |
+| 2004-07-17 | 愛知 名古屋市総合体育館 レインボーホール（2 回） | W13 | 登録済み `performances/2004-07-17-nagoya-rainbow-hall-1`、`performances/2004-07-17-nagoya-rainbow-hall-2` |
+| 2004-07-18 | 愛知 名古屋市総合体育館 レインボーホール（2 回） | W13 | 登録済み `performances/2004-07-18-nagoya-rainbow-hall-1`、`performances/2004-07-18-nagoya-rainbow-hall-2` |
+| 2004-07-24 | 大阪 大阪城ホール（2 回） | W13 | 登録済み `performances/2004-07-24-osaka-jo-hall-1`、`performances/2004-07-24-osaka-jo-hall-2` |
+| 2004-07-25 | 大阪 大阪城ホール（2 回。昼公演は開場 12:00、開演 13:00 に変更） | W13 | 登録済み `performances/2004-07-25-osaka-jo-hall-1`、`performances/2004-07-25-osaka-jo-hall-2` |
+| 2004-07-31 | 東京 国立代々木競技場 第一体育館（2 回） | W13 | 登録済み `performances/2004-07-31-yoyogi-daiichi-taiikukan-1`、`performances/2004-07-31-yoyogi-daiichi-taiikukan-2` |
+| 2004-08-01 | 東京 国立代々木競技場 第一体育館（2 回） | W13 | 登録済み `performances/2004-08-01-yoyogi-daiichi-taiikukan-1`、`performances/2004-08-01-yoyogi-daiichi-taiikukan-2` |
 
 ### 2004 年の六月のイベント
 
@@ -362,7 +362,7 @@ W1、W3、W4、W9、W10、W11、W13、W15、W18、W40〜W43 は [performances.md
 
 - ツアー・イベントの単位: 25 件（うち他者主催のイベント・公演は LIVE954、そんなのアリーナ、シャ乱Q、MELON GREETING、神宮花火、au の 6 件）。運動会 2 件は対象外にした（D-069）
 - 日程の行（2026-12-08）: 登録済みが 6 日分（ONE HAPPY SUMMER DAY。`performances/` は日付の範囲で 1 件）、A の出典ありが 97 行（1 日だけのイベントの行を含む）、出典探しが 6 行（2004-06-14 神宮花火、2004-06 au、2006-01-03、2007-06-16、2009-01-11、MELON GREETING）、出典探し（C のみ）が 0 行
-- 登録済みの映像作品との対応は、`release-groups/` の ID で付けた。公演としての登録（`data/performances/`）は、ONE HAPPY SUMMER DAY 以外は、まだない
+- 登録済みの映像作品との対応は、`release-groups/` の ID で付けた。公演としての登録（`data/performances/`）は、2002〜2004 年の分（ONE HAPPY SUMMER DAY は日付の範囲で 1 件、ほかは回ごと）が済み、2005 年以降は、まだない
 - 見ていない: LiveFans など信頼度 C の公演一覧、Wikipedia、雑誌や報道、2001 年の合同公演（保存ページの最初が 2001-08 で、それ以前がない。2001 年春のモーニング娘。のコンサートの映像 `release-groups/epbe-5019` に松浦が参加しているが、公演の日程と出演者の欄は取れていない）、2006〜2008 年の夏の合同公演（スケジュールのページに松浦が載っていない。載らなかったのか、保存されなかったのかは分からない）、2010 年以降のハロプロの公演、DEF.DIVA・ごまっとう・SALT5・三人祭・H.P.オールスターズの単独のライブ（上のページに見当たらない）、ファンクラブのイベント（ハロプロ☆ミーティングなど）
 - 取れなかった: ニュースの見出しの先のページ（神宮花火、au ミュージックプロジェクト）、各公演の個別の出演者の変更（「一部変更となる場合がある」の注記だけ）
 - 扱い（D-069）: 運動会は対象外にして Phase 5 で扱う。ほかの主催の公演（LIVE954、そんなのアリーナ、シャ乱Q）は、公式のページに松浦の出演があるので含める。MELON GREETING は開催の出典が取れるまで出典探し。2003 夏はツアーに結び、回ごとの出演は保留。2004 年 6 月のイベントは詳細が取れるまで出典探し

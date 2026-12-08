@@ -4,17 +4,17 @@
 
 | フォルダ | 内容 | 件数 |
 |---|---|---|
-| [people](people/README.md) | 人物 | 137 |
-| [groups](groups/README.md) | グループ | 19 |
+| [people](people/README.md) | 人物 | 208 |
+| [groups](groups/README.md) | グループ | 27 |
 | [organizations](organizations/README.md) | 組織 | 9 |
 | [works](works/README.md) | 楽曲 | 193 |
 | [recordings](recordings/README.md) | 音源 | 237 |
 | [release-groups](release-groups/README.md) | 作品 | 189 |
 | [releases](releases/README.md) | 盤 | 266 |
-| [tours](tours/README.md) | ツアー | 26 |
-| [performances](performances/README.md) | 公演・出演 | 403 |
-| [venues](venues/README.md) | 会場 | 119 |
+| [tours](tours/README.md) | ツアー | 31 |
+| [performances](performances/README.md) | 公演・出演 | 497 |
+| [venues](venues/README.md) | 会場 | 122 |
 | [productions](productions/README.md) | 番組・作品 | 21 |
 | [milestones](milestones/README.md) | 年表 | 78 |
 | [quotes](quotes/README.md) | 発言 | 1 |
-| [sources](sources/README.md) | 出典 | 520 |
+| [sources](sources/README.md) | 出典 | 537 |

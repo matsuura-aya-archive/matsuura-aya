@@ -2,7 +2,7 @@
 
 # 会場（venues）
 
-119 件。[データの一覧に戻る](../README.md)
+122 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -74,6 +74,7 @@
 | [長岡市立劇場](nagaoka-shiritsu-gekijo.md) | 確認済み |
 | [名古屋ブルーノート](nagoya-blue-note.md) | 確認済み |
 | [名古屋国際会議場 センチュリーホール](nagoya-kokusai-kaigijo-century-hall.md) | 確認済み |
+| [名古屋市総合体育館 レインボーホール](nagoya-rainbow-hall.md) | 確認済み |
 | [名古屋市民会館](nagoya-shimin-kaikan.md) | 確認済み |
 | [中野サンプラザ](nakano-sunplaza.md) | 確認済み |
 | [なら100年会館](nara-100nen-kaikan.md) | 確認済み |
@@ -83,6 +84,7 @@
 | [大分グランシア](oita-guranshia.md) | 確認済み |
 | [大分グランシアタ](oita-guranshiata.md) | 確認済み |
 | [大宮ソニックシティ](omiya-sonic-city.md) | 確認済み |
+| [大阪城ホール](osaka-jo-hall.md) | 確認済み |
 | [大阪国際会議場 メインホール](osaka-kokusai-kaigijo-main-hall.md) | 確認済み |
 | [大阪厚生年金会館](osaka-kosei-nenkin-kaikan.md) | 確認済み |
 | [太田市民会館](ota-shimin-kaikan.md) | 確認済み |
@@ -117,6 +119,7 @@
 | [和光市民文化センター大ホール](wako-shimin-bunka-center-dai-hall.md) | 確認済み |
 | [ウェスティンナゴヤキャッスル 天守の間](westin-nagoya-castle-tenshu-no-ma.md) | 確認済み |
 | [山形国際ホテル 富士の間](yamagata-kokusai-hotel-fuji-no-ma.md) | 確認済み |
+| [横浜アリーナ](yokohama-arena.md) | 確認済み |
 | [横浜BLITZ](yokohama-blitz.md) | 確認済み |
 | [国立代々木競技場 第一体育館](yoyogi-daiichi-taiikukan.md) | 確認済み |
 | [結城市民文化センターアクロス](yuki-shimin-bunka-center-across.md) | 確認済み |
