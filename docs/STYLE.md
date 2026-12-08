@@ -116,7 +116,7 @@ conflicts:
 
 ## 9. コミットと PR
 
-- コミットは Conventional Commits の形で、本文の末尾に来歴を書く（PLAN §10.11）
+- コミットは Conventional Commits の形で、本文の末尾に来歴を書く（PLAN §10.11）。`main` には PR の題と本文で squash されるので、**PR の本文の末尾にも同じ来歴を書く**
 
 ```
 AI-Model: <使ったモデル>
@@ -125,7 +125,7 @@ Skill: <使ったスキル>
 Task: #<Issue の番号>
 ```
 
-- PR の本文には、事実ごとに出典と根拠の要約を書く
+- PR の本文には、事実ごとに出典と根拠の要約と、`pnpm aya classify --base main` の判定を書く
 
 ## 10. 盤
 
