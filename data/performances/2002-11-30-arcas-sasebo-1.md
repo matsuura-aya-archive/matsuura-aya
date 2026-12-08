@@ -1,0 +1,13 @@
+---
+id: performances/2002-11-30-arcas-sasebo-1
+type: performance
+kind: concert
+tour: tours/concert-tour-2002-aki-yeah-meccha-live
+date: 2002-11-30
+slot: "15:30 開演"
+venue: venues/arcas-sasebo
+performers: [people/matsuura-aya, groups/melon-kinenbi]
+sources:
+  - { ref: sources/helloproject-information-tour-20021014, supports: [kind, tour, date, slot, venue, performers] }
+updated: 2026-12-08
+---

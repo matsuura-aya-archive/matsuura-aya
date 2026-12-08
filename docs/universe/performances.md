@@ -28,20 +28,20 @@ PRIVACY-POLICY に関わるものは書かなかった。ファンクラブの�
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
 | 2002-04-07〜06-02 | **ファーストコンサートツアー2002春 “ファーストデート”**（15 公演） | W2、W1 | A の出典あり。映像は `release-groups/epbe-5039` |
-| 2002-04-07 | 北海道 Zepp Sapporo | W2 | A の出典あり |
-| 2002-04-13 | 宮城 Zepp Sendai | W2 | A の出典あり |
-| 2002-04-14 | 新潟 新潟県民会館 | W2 | A の出典あり |
-| 2002-04-17 | 香川 香川県民ホール グランドホール | W2 | A の出典あり |
-| 2002-04-18 | 広島 広島厚生年金会館 | W2 | A の出典あり |
-| 2002-04-20 | 福岡 Zepp Fukuoka | W2 | A の出典あり |
-| 2002-04-21 | 鹿児島 鹿児島市民文化ホール 第一ホール | W2 | A の出典あり |
-| 2002-04-27 | 大阪 Zepp Osaka | W2 | A の出典あり |
-| 2002-04-28 | 大阪 Zepp Osaka | W2 | A の出典あり |
-| 2002-05-04 | 兵庫 神戸国際会館 こくさいホール | W2 | A の出典あり |
-| 2002-05-06 | 神奈川 パシフィコ横浜 国立大ホール | W2 | A の出典あり |
-| 2002-05-12 | 石川 石川厚生年金会館 | W2 | A の出典あり |
-| 2002-05-18 | 大阪 大阪厚生年金会館 大ホール | W2 | A の出典あり |
-| 2002-05-26 | 愛知 名古屋国際会議場 センチュリーホール | W2 | A の出典あり |
+| 2002-04-07 | 北海道 Zepp Sapporo | W2 | 登録済み `performances/2002-04-07-zepp-sapporo-1`、`performances/2002-04-07-zepp-sapporo-2` |
+| 2002-04-13 | 宮城 Zepp Sendai | W2 | 登録済み `performances/2002-04-13-zepp-sendai-1`、`performances/2002-04-13-zepp-sendai-2` |
+| 2002-04-14 | 新潟 新潟県民会館 | W2 | 登録済み `performances/2002-04-14-niigata-kenmin-kaikan-1`、`performances/2002-04-14-niigata-kenmin-kaikan-2` |
+| 2002-04-17 | 香川 香川県民ホール グランドホール | W2 | 登録済み `performances/2002-04-17-kagawa-kenmin-hall` |
+| 2002-04-18 | 広島 広島厚生年金会館 | W2 | 登録済み `performances/2002-04-18-hiroshima-kosei-nenkin-kaikan` |
+| 2002-04-20 | 福岡 Zepp Fukuoka | W2 | 登録済み `performances/2002-04-20-zepp-fukuoka-1`、`performances/2002-04-20-zepp-fukuoka-2` |
+| 2002-04-21 | 鹿児島 鹿児島市民文化ホール 第一ホール | W2 | 登録済み `performances/2002-04-21-kagoshima-shimin-bunka-hall` |
+| 2002-04-27 | 大阪 Zepp Osaka | W2 | 登録済み `performances/2002-04-27-zepp-osaka-1`、`performances/2002-04-27-zepp-osaka-2` |
+| 2002-04-28 | 大阪 Zepp Osaka | W2 | 登録済み `performances/2002-04-28-zepp-osaka-1`、`performances/2002-04-28-zepp-osaka-2`、`performances/2002-04-28-zepp-osaka-3` |
+| 2002-05-04 | 兵庫 神戸国際会館 こくさいホール | W2 | 登録済み `performances/2002-05-04-kobe-kokusai-kaikan-kokusai-hall-1`、`performances/2002-05-04-kobe-kokusai-kaikan-kokusai-hall-2` |
+| 2002-05-06 | 神奈川 パシフィコ横浜 国立大ホール | W2 | 登録済み `performances/2002-05-06-pacifico-yokohama-1`、`performances/2002-05-06-pacifico-yokohama-2` |
+| 2002-05-12 | 石川 石川厚生年金会館 | W2 | 登録済み `performances/2002-05-12-ishikawa-kosei-nenkin-kaikan-1`、`performances/2002-05-12-ishikawa-kosei-nenkin-kaikan-2` |
+| 2002-05-18 | 大阪 大阪厚生年金会館 大ホール | W2 | 登録済み `performances/2002-05-18-osaka-kosei-nenkin-kaikan-1`、`performances/2002-05-18-osaka-kosei-nenkin-kaikan-2` |
+| 2002-05-26 | 愛知 名古屋国際会議場 センチュリーホール | W2 | 登録済み `performances/2002-05-26-nagoya-kokusai-kaigijo-century-hall-1`、`performances/2002-05-26-nagoya-kokusai-kaigijo-century-hall-2` |
 | 2002-06-02 | 東京 東京国際フォーラム ホールA | W2 | 登録済み `performances/2002-06-02-tokyo-kokusai-forum` |
 
 4 月 7 日より前の日程が保存ページになかったので、これより前に公演があったかは分からない。6 月 2 日の東京国際フォーラム ホール A は W3 にもある。
@@ -61,25 +61,25 @@ W4 のニュースに、サマーライブ2002とコンサートツアー2002秋
 |---|---|---|---|
 | 2002-09-01〜12-07 | **コンサートツアー2002秋 “Yeah!めっちゃライブ”**（日程が取れたのは 19 公演） | W5、W6、W7 | A の出典あり（9-10 月前半の日程は出典探し）。映像は `release-groups/epbe-5061` |
 | 2002-09-01〜10-09 | 開始は 9 月 1 日。この間の日程と会場は未取得 | W5 | 出典探し |
-| 2002-10-10 | 神奈川 神奈川県民ホール | W6 | A の出典あり |
-| 2002-10-12 | 宮城 仙台サンプラザホール | W6 | A の出典あり |
-| 2002-10-14 | 秋田 秋田県民会館 | W6 | A の出典あり |
-| 2002-10-19 | 大阪 大阪厚生年金会館 | W6 | A の出典あり |
-| 2002-10-20 | 大阪 大阪厚生年金会館 | W6 | A の出典あり |
-| 2002-10-22 | 石川 石川厚生年金会館 | W6 | A の出典あり |
-| 2002-10-23 | 福井 福井フェニックスプラザ | W6 | A の出典あり |
-| 2002-10-28 | 北海道 北海道厚生年金会館 | W6 | A の出典あり |
-| 2002-11-02 | 静岡 静岡市民文化会館 | W6 | A の出典あり |
-| 2002-11-10 | 東京 東京厚生年金会館 | W6 | A の出典あり |
-| 2002-11-16 | 中野サンプラザホール | W6 | A の出典あり |
+| 2002-10-10 | 神奈川 神奈川県民ホール | W6 | 登録済み `performances/2002-10-10-kanagawa-kenmin-hall` |
+| 2002-10-12 | 宮城 仙台サンプラザホール | W6 | 登録済み `performances/2002-10-12-sendai-sunplaza-hall-1`、`performances/2002-10-12-sendai-sunplaza-hall-2` |
+| 2002-10-14 | 秋田 秋田県民会館 | W6 | 登録済み `performances/2002-10-14-akita-kenmin-kaikan` |
+| 2002-10-19 | 大阪 大阪厚生年金会館 | W6 | 登録済み `performances/2002-10-19-osaka-kosei-nenkin-kaikan-1`、`performances/2002-10-19-osaka-kosei-nenkin-kaikan-2` |
+| 2002-10-20 | 大阪 大阪厚生年金会館 | W6 | 登録済み `performances/2002-10-20-osaka-kosei-nenkin-kaikan-1`、`performances/2002-10-20-osaka-kosei-nenkin-kaikan-2` |
+| 2002-10-22 | 石川 石川厚生年金会館 | W6 | 登録済み `performances/2002-10-22-ishikawa-kosei-nenkin-kaikan` |
+| 2002-10-23 | 福井 福井フェニックスプラザ | W6 | 登録済み `performances/2002-10-23-fukui-phoenix-plaza` |
+| 2002-10-28 | 北海道 北海道厚生年金会館 | W6 | 登録済み `performances/2002-10-28-hokkaido-kosei-nenkin-kaikan` |
+| 2002-11-02 | 静岡 静岡市民文化会館 | W6 | 登録済み `performances/2002-11-02-shizuoka-shimin-bunka-kaikan` |
+| 2002-11-10 | 東京 東京厚生年金会館 | W6 | 登録済み `performances/2002-11-10-tokyo-kosei-nenkin-kaikan-1`、`performances/2002-11-10-tokyo-kosei-nenkin-kaikan-2` |
+| 2002-11-16 | 中野サンプラザホール | W6 | 登録済み `performances/2002-11-16-nakano-sunplaza-1`、`performances/2002-11-16-nakano-sunplaza-2` |
 | 2002-11-17 | 中野サンプラザホール | W6 | 登録済み `performances/2002-11-17-nakano-sunplaza` |
-| 2002-11-19 | 埼玉 大宮ソニックシティ | W6 | A の出典あり |
-| 2002-11-25 | 鹿児島 鹿児島市民文化ホール（第1） | W6 | A の出典あり |
-| 2002-11-27 | 宮崎 宮崎市民文化ホール | W6 | A の出典あり |
-| 2002-11-28 | 大分 大分グランシアタ | W6 | A の出典あり |
-| 2002-11-30 | 長崎 アルカスSASEBO | W6 | A の出典あり |
-| 2002-12-01 | 福岡 九州厚生年金会館 | W6 | A の出典あり |
-| 2002-12-07 | 愛知 名古屋国際会議場 センチュリーホール | W6 | A の出典あり |
+| 2002-11-19 | 埼玉 大宮ソニックシティ | W6 | 登録済み `performances/2002-11-19-omiya-sonic-city` |
+| 2002-11-25 | 鹿児島 鹿児島市民文化ホール（第1） | W6 | 登録済み `performances/2002-11-25-kagoshima-shimin-bunka-hall` |
+| 2002-11-27 | 宮崎 宮崎市民文化ホール | W6 | 登録済み `performances/2002-11-27-miyazaki-shimin-bunka-hall` |
+| 2002-11-28 | 大分 大分グランシアタ | W6 | 登録済み `performances/2002-11-28-oita-guranshiata` |
+| 2002-11-30 | 長崎 アルカスSASEBO | W6 | 登録済み `performances/2002-11-30-arcas-sasebo-1`、`performances/2002-11-30-arcas-sasebo-2` |
+| 2002-12-01 | 福岡 九州厚生年金会館 | W6 | 登録済み `performances/2002-12-01-kyushu-kosei-nenkin-kaikan-1`、`performances/2002-12-01-kyushu-kosei-nenkin-kaikan-2` |
+| 2002-12-07 | 愛知 名古屋国際会議場 センチュリーホール | W6 | 登録済み `performances/2002-12-07-nagoya-kokusai-kaigijo-century-hall-1`、`performances/2002-12-07-nagoya-kokusai-kaigijo-century-hall-2` |
 
 W5 のニュースに「9/1（日）よりスタートする秋コンサート」とある。W6 は 10 月 10 日からの日程で、それより前は消えている。12 月 7 日は W7 にもある。W6 に「11/25（日）の鹿児島・鹿屋市文化会館公演の会場が急遽変更」との告知があるが、表の 11 月 25 日（月）の鹿児島市民文化ホールとの関係は書かれていない。
 
@@ -90,72 +90,72 @@ W5 のニュースに「9/1（日）よりスタートする秋コンサート�
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
 | 2003-04-06〜07-02 | **コンサートツアー2003春 ～松リングPINK～**（27 公演） | W8、W9 | A の出典あり。映像は `release-groups/epbe-5089` |
-| 2003-04-06 | 松戸森のホール21 | W8 | A の出典あり |
-| 2003-04-12 | 黒磯市文化会館 | W8 | A の出典あり |
-| 2003-04-13 | 郡山市民文化センター | W8 | A の出典あり |
-| 2003-04-19 | 八王子市民会館 | W9 | A の出典あり |
-| 2003-04-20 | 羽生市産業文化ホール | W9 | A の出典あり |
-| 2003-04-26 | グリーンホール相模大野 | W9 | A の出典あり |
-| 2003-04-27 | サンシティ越谷市民ホール | W9 | A の出典あり |
-| 2003-04-29 | 宇都宮市文化会館 | W9 | A の出典あり |
-| 2003-04-30 | 仙台サンプラザホール | W9 | A の出典あり |
-| 2003-05-04 | 東京厚生年金会館 | W9 | A の出典あり |
-| 2003-05-05 | 東京厚生年金会館 | W9 | A の出典あり |
-| 2003-05-10 | 広島厚生年金会館 | W9 | A の出典あり |
-| 2003-05-17 | 長野県民会館 | W9 | A の出典あり |
-| 2003-05-18 | 大宮ソニックシティ | W9 | A の出典あり |
-| 2003-05-24 | 香川県民ホール | W9 | A の出典あり |
-| 2003-05-25 | 高知県民文化ホール | W9 | A の出典あり |
-| 2003-05-27 | 福岡サンパレス | W9 | A の出典あり |
-| 2003-05-31 | 愛知 名古屋国際会議場センチュリーホール | W9 | A の出典あり |
-| 2003-06-01 | 愛知 一宮市民会館 | W9 | A の出典あり |
-| 2003-06-07 | 大阪 大阪厚生年金会館・大ホール | W9 | A の出典あり |
-| 2003-06-08 | 大阪 大阪厚生年金会館・大ホール | W9 | A の出典あり |
-| 2003-06-15 | 北海道厚生年金会館 | W9 | A の出典あり |
-| 2003-06-17 | 岩手県民会館 | W9 | A の出典あり |
-| 2003-06-21 | 新潟県民会館 | W9 | A の出典あり |
-| 2003-06-22 | 富山オーバードホール | W9 | A の出典あり |
-| 2003-06-24 | 兵庫 神戸国際会館こくさいホール | W9 | A の出典あり |
-| 2003-07-02 | 東京 東京国際フォーラムA（追加公演） | W9 | A の出典あり。登録済み `performances/2003-07-05-tokyo-kokusai-forum` は 2003-07-05 で、日付が食い違う（要確認） |
+| 2003-04-06 | 松戸森のホール21 | W8 | 登録済み `performances/2003-04-06-matsudo-mori-no-hall-21-1`、`performances/2003-04-06-matsudo-mori-no-hall-21-2` |
+| 2003-04-12 | 黒磯市文化会館 | W8 | 登録済み `performances/2003-04-12-kuroiso-shimin-bunka-kaikan-1`、`performances/2003-04-12-kuroiso-shimin-bunka-kaikan-2` |
+| 2003-04-13 | 郡山市民文化センター | W8 | 登録済み `performances/2003-04-13-koriyama-shimin-bunka-center-1`、`performances/2003-04-13-koriyama-shimin-bunka-center-2` |
+| 2003-04-19 | 八王子市民会館 | W9 | 登録済み `performances/2003-04-19-hachioji-shimin-kaikan-1`、`performances/2003-04-19-hachioji-shimin-kaikan-2` |
+| 2003-04-20 | 羽生市産業文化ホール | W9 | 登録済み `performances/2003-04-20-hanyu-sangyo-bunka-hall-1`、`performances/2003-04-20-hanyu-sangyo-bunka-hall-2` |
+| 2003-04-26 | グリーンホール相模大野 | W9 | 登録済み `performances/2003-04-26-green-hall-sagami-ono-1`、`performances/2003-04-26-green-hall-sagami-ono-2` |
+| 2003-04-27 | サンシティ越谷市民ホール | W9 | 登録済み `performances/2003-04-27-suncity-koshigaya-shimin-hall-1`、`performances/2003-04-27-suncity-koshigaya-shimin-hall-2` |
+| 2003-04-29 | 宇都宮市文化会館 | W9 | 登録済み `performances/2003-04-29-utsunomiya-shimin-bunka-kaikan-1`、`performances/2003-04-29-utsunomiya-shimin-bunka-kaikan-2` |
+| 2003-04-30 | 仙台サンプラザホール | W9 | 登録済み `performances/2003-04-30-sendai-sunplaza-hall` |
+| 2003-05-04 | 東京厚生年金会館 | W9 | 登録済み `performances/2003-05-04-tokyo-kosei-nenkin-kaikan-1`、`performances/2003-05-04-tokyo-kosei-nenkin-kaikan-2` |
+| 2003-05-05 | 東京厚生年金会館 | W9 | 登録済み `performances/2003-05-05-tokyo-kosei-nenkin-kaikan-1`、`performances/2003-05-05-tokyo-kosei-nenkin-kaikan-2` |
+| 2003-05-10 | 広島厚生年金会館 | W9 | 登録済み `performances/2003-05-10-hiroshima-kosei-nenkin-kaikan-1`、`performances/2003-05-10-hiroshima-kosei-nenkin-kaikan-2` |
+| 2003-05-17 | 長野県民会館 | W9 | 登録済み `performances/2003-05-17-nagano-kenmin-kaikan` |
+| 2003-05-18 | 大宮ソニックシティ | W9 | 登録済み `performances/2003-05-18-omiya-sonic-city-1`、`performances/2003-05-18-omiya-sonic-city-2` |
+| 2003-05-24 | 香川県民ホール | W9 | 登録済み `performances/2003-05-24-kagawa-kenmin-hall` |
+| 2003-05-25 | 高知県民文化ホール | W9 | 登録済み `performances/2003-05-25-kochi-kenmin-bunka-hall-1`、`performances/2003-05-25-kochi-kenmin-bunka-hall-2` |
+| 2003-05-27 | 福岡サンパレス | W9 | 登録済み `performances/2003-05-27-fukuoka-sunpalace` |
+| 2003-05-31 | 愛知 名古屋国際会議場センチュリーホール | W9 | 登録済み `performances/2003-05-31-nagoya-kokusai-kaigijo-century-hall-1`、`performances/2003-05-31-nagoya-kokusai-kaigijo-century-hall-2` |
+| 2003-06-01 | 愛知 一宮市民会館 | W9 | 登録済み `performances/2003-06-01-ichinomiya-shimin-kaikan-1`、`performances/2003-06-01-ichinomiya-shimin-kaikan-2` |
+| 2003-06-07 | 大阪 大阪厚生年金会館・大ホール | W9 | 登録済み `performances/2003-06-07-osaka-kosei-nenkin-kaikan-1`、`performances/2003-06-07-osaka-kosei-nenkin-kaikan-2` |
+| 2003-06-08 | 大阪 大阪厚生年金会館・大ホール | W9 | 登録済み `performances/2003-06-08-osaka-kosei-nenkin-kaikan-1`、`performances/2003-06-08-osaka-kosei-nenkin-kaikan-2` |
+| 2003-06-15 | 北海道厚生年金会館 | W9 | 登録済み `performances/2003-06-15-hokkaido-kosei-nenkin-kaikan-1`、`performances/2003-06-15-hokkaido-kosei-nenkin-kaikan-2` |
+| 2003-06-17 | 岩手県民会館 | W9 | 登録済み `performances/2003-06-17-iwate-kenmin-kaikan` |
+| 2003-06-21 | 新潟県民会館 | W9 | 登録済み `performances/2003-06-21-niigata-kenmin-kaikan-1`、`performances/2003-06-21-niigata-kenmin-kaikan-2` |
+| 2003-06-22 | 富山オーバードホール | W9 | 登録済み `performances/2003-06-22-toyama-aubade-hall` |
+| 2003-06-24 | 兵庫 神戸国際会館こくさいホール | W9 | 登録済み `performances/2003-06-24-kobe-kokusai-kaikan-kokusai-hall` |
+| 2003-07-02 | 東京 東京国際フォーラムA（追加公演） | W9 | 登録済み `performances/2003-07-02-tokyo-kokusai-forum`。Billboard JAPAN の紹介文は 2003-07-05 で、公式の 7/2 を採った（D-067） |
 
-W8 には、東京国際フォーラムの 6/28 公演の情報は誤りだったというお詫びがある。W9 では追加公演の日付が 7/2（水）。登録済みの 2003-07-05 は Billboard JAPAN の紹介文による。
+W8 には、東京国際フォーラムの 6/28 公演の情報は誤りだったというお詫びがある。W9 では追加公演の日付が 7/2（水）。Billboard JAPAN の紹介文は 7/5 だが、公式の 7/2 を採った（D-067）。
 
 ### 松浦亜弥 コンサートツアー2003秋 ～あややヒットパレード！～（2003-08-30〜12-07）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
 | 2003-08-30〜12-07 | **コンサートツアー2003秋 ～あややヒットパレード！～**（31 公演（三田祭の特別編を含む）） | W10、W11 | A の出典あり。登録済み `tours/concert-tour-2003-aki-ayaya-hit-parade`。映像は `release-groups/concert-tour-2003-aki-ayaya-hit-parade` |
-| 2003-08-30 | 埼玉 三郷市文化会館 | W10 | A の出典あり |
-| 2003-09-04 | 静岡 アクトシティ浜松 | W10 | A の出典あり |
-| 2003-09-06 | 大阪 大阪厚生年金会館・大ホール | W10 | A の出典あり |
-| 2003-09-07 | 大阪 大阪厚生年金会館・大ホール | W10 | A の出典あり |
-| 2003-09-12 | 大分 大分グランシアタ | W10 | A の出典あり |
-| 2003-09-13 | 福岡 福岡サンパレス | W10 | A の出典あり |
-| 2003-09-15 | 福岡 宗像ユリックス<宗像総合市民センター> | W10 | A の出典あり |
-| 2003-09-18 | 熊本 熊本市民会館 | W10 | A の出典あり |
-| 2003-09-20 | 宮崎 宮崎市民文化ホール | W10 | A の出典あり |
-| 2003-09-21 | 鹿児島 鹿児島市民文化ホール・第一 | W10 | A の出典あり |
-| 2003-09-23 | 東京 八王子市民会館 | W10 | A の出典あり |
-| 2003-09-27 | 山口 周南市文化会館 | W10 | A の出典あり |
-| 2003-09-28 | 鳥取 鳥取県立県民文化会館・大ホール | W10 | A の出典あり |
-| 2003-10-04 | 北海道 音更町文化センター・大ホール | W10 | A の出典あり |
-| 2003-10-05 | 北海道 北海道厚生年金会館 | W10 | A の出典あり |
-| 2003-10-11 | 埼玉 さいたま市文化センター・大ホール | W10 | A の出典あり |
-| 2003-10-12 | 長野 長野県松本文化会館・大ホール | W10 | A の出典あり |
-| 2003-10-18 | 新潟 長岡市立劇場 | W10 | A の出典あり |
-| 2003-10-19 | 新潟 糸魚川市民会館 | W10 | A の出典あり |
-| 2003-10-25 | 大阪 岸和田市立浪切ホール | W10 | A の出典あり |
-| 2003-10-28 | 静岡 御殿場市民会館 | W10 | A の出典あり |
-| 2003-11-02 | 東京 東京厚生年金会館 | W10 | A の出典あり |
-| 2003-11-03 | 東京 東京厚生年金会館 | W10 | A の出典あり |
-| 2003-11-08 | 東京 東京厚生年金会館 | W10 | A の出典あり |
-| 2003-11-09 | 神奈川 秦野市文化会館 | W10 | A の出典あり |
-| 2003-11-24 | 群馬 太田市民会館 | W10 | A の出典あり |
-| 2003-11-28 | 宮城 仙台サンプラザホール | W10 | A の出典あり |
+| 2003-08-30 | 埼玉 三郷市文化会館 | W10 | 登録済み `performances/2003-08-30-misato-shimin-bunka-kaikan-1`、`performances/2003-08-30-misato-shimin-bunka-kaikan-2` |
+| 2003-09-04 | 静岡 アクトシティ浜松 | W10 | 登録済み `performances/2003-09-04-act-city-hamamatsu` |
+| 2003-09-06 | 大阪 大阪厚生年金会館・大ホール | W10 | 登録済み `performances/2003-09-06-osaka-kosei-nenkin-kaikan-1`、`performances/2003-09-06-osaka-kosei-nenkin-kaikan-2` |
+| 2003-09-07 | 大阪 大阪厚生年金会館・大ホール | W10 | 登録済み `performances/2003-09-07-osaka-kosei-nenkin-kaikan-1`、`performances/2003-09-07-osaka-kosei-nenkin-kaikan-2` |
+| 2003-09-12 | 大分 大分グランシアタ | W10 | 登録済み `performances/2003-09-12-oita-guranshiata` |
+| 2003-09-13 | 福岡 福岡サンパレス | W10 | 登録済み `performances/2003-09-13-fukuoka-sunpalace-1`、`performances/2003-09-13-fukuoka-sunpalace-2` |
+| 2003-09-15 | 福岡 宗像ユリックス<宗像総合市民センター> | W10 | 登録済み `performances/2003-09-15-munakata-yurix-1`、`performances/2003-09-15-munakata-yurix-2` |
+| 2003-09-18 | 熊本 熊本市民会館 | W10 | 登録済み `performances/2003-09-18-kumamoto-shimin-kaikan` |
+| 2003-09-20 | 宮崎 宮崎市民文化ホール | W10 | 登録済み `performances/2003-09-20-miyazaki-shimin-bunka-hall-1`、`performances/2003-09-20-miyazaki-shimin-bunka-hall-2` |
+| 2003-09-21 | 鹿児島 鹿児島市民文化ホール・第一 | W10 | 登録済み `performances/2003-09-21-kagoshima-shimin-bunka-hall-1`、`performances/2003-09-21-kagoshima-shimin-bunka-hall-2` |
+| 2003-09-23 | 東京 八王子市民会館 | W10 | 登録済み `performances/2003-09-23-hachioji-shimin-kaikan-1`、`performances/2003-09-23-hachioji-shimin-kaikan-2` |
+| 2003-09-27 | 山口 周南市文化会館 | W10 | 登録済み `performances/2003-09-27-shunan-shimin-bunka-kaikan-1`、`performances/2003-09-27-shunan-shimin-bunka-kaikan-2` |
+| 2003-09-28 | 鳥取 鳥取県立県民文化会館・大ホール | W10 | 登録済み `performances/2003-09-28-tottori-kenritsu-kenmin-bunka-kaikan-1`、`performances/2003-09-28-tottori-kenritsu-kenmin-bunka-kaikan-2` |
+| 2003-10-04 | 北海道 音更町文化センター・大ホール | W10 | 登録済み `performances/2003-10-04-otofuke-bunka-center-1`、`performances/2003-10-04-otofuke-bunka-center-2` |
+| 2003-10-05 | 北海道 北海道厚生年金会館 | W10 | 登録済み `performances/2003-10-05-hokkaido-kosei-nenkin-kaikan-1`、`performances/2003-10-05-hokkaido-kosei-nenkin-kaikan-2` |
+| 2003-10-11 | 埼玉 さいたま市文化センター・大ホール | W10 | 登録済み `performances/2003-10-11-saitama-shi-bunka-center-1`、`performances/2003-10-11-saitama-shi-bunka-center-2` |
+| 2003-10-12 | 長野 長野県松本文化会館・大ホール | W10 | 登録済み `performances/2003-10-12-nagano-ken-matsumoto-bunka-kaikan-1`、`performances/2003-10-12-nagano-ken-matsumoto-bunka-kaikan-2` |
+| 2003-10-18 | 新潟 長岡市立劇場 | W10 | 登録済み `performances/2003-10-18-nagaoka-shiritsu-gekijo` |
+| 2003-10-19 | 新潟 糸魚川市民会館 | W10 | 登録済み `performances/2003-10-19-itoigawa-shimin-kaikan` |
+| 2003-10-25 | 大阪 岸和田市立浪切ホール | W10 | 登録済み `performances/2003-10-25-kishiwada-namikiri-hall-1`、`performances/2003-10-25-kishiwada-namikiri-hall-2` |
+| 2003-10-28 | 静岡 御殿場市民会館 | W10 | 登録済み `performances/2003-10-28-gotemba-shimin-kaikan` |
+| 2003-11-02 | 東京 東京厚生年金会館 | W10 | 登録済み `performances/2003-11-02-tokyo-kosei-nenkin-kaikan-1`、`performances/2003-11-02-tokyo-kosei-nenkin-kaikan-2` |
+| 2003-11-03 | 東京 東京厚生年金会館 | W10 | 登録済み `performances/2003-11-03-tokyo-kosei-nenkin-kaikan-1`、`performances/2003-11-03-tokyo-kosei-nenkin-kaikan-2` |
+| 2003-11-08 | 東京 東京厚生年金会館 | W10 | 登録済み `performances/2003-11-08-tokyo-kosei-nenkin-kaikan-1`、`performances/2003-11-08-tokyo-kosei-nenkin-kaikan-2` |
+| 2003-11-09 | 神奈川 秦野市文化会館 | W10 | 登録済み `performances/2003-11-09-hadano-shi-bunka-kaikan-1`、`performances/2003-11-09-hadano-shi-bunka-kaikan-2` |
+| 2003-11-24 | 群馬 太田市民会館 | W10 | 登録済み `performances/2003-11-24-ota-shimin-kaikan-1`、`performances/2003-11-24-ota-shimin-kaikan-2` |
+| 2003-11-28 | 宮城 仙台サンプラザホール | W10 | 登録済み `performances/2003-11-28-sendai-sunplaza-hall` |
 | 2003-11-30 | 神奈川 パシフィコ横浜国立大ホール | W10 | 登録済み `performances/2003-11-30-pacifico-yokohama` |
-| 2003-11-15 | 神奈川 慶應義塾大学 日吉キャンパス 日吉記念館（第 45 回三田祭前夜祭「あややヒットパレード！特別編 in KEIO!（仮）」） | W10 | A の出典あり |
-| 2003-12-06 | 奈良 なら100年会館 | W11 | A の出典あり |
-| 2003-12-07 | 愛知 名古屋国際会議場センチュリーホール | W11 | A の出典あり |
+| 2003-11-15 | 神奈川 慶應義塾大学 日吉キャンパス 日吉記念館（第 45 回三田祭前夜祭「あややヒットパレード！特別編 in KEIO!（仮）」） | W10 | 登録済み `performances/2003-11-15-keio-hiyoshi-kinenkan` |
+| 2003-12-06 | 奈良 なら100年会館 | W11 | 登録済み `performances/2003-12-06-nara-100nen-kaikan-1`、`performances/2003-12-06-nara-100nen-kaikan-2` |
+| 2003-12-07 | 愛知 名古屋国際会議場センチュリーホール | W11 | 登録済み `performances/2003-12-07-nagoya-kokusai-kaigijo-century-hall-1`、`performances/2003-12-07-nagoya-kokusai-kaigijo-century-hall-2` |
 
 ## 2004 年
 
@@ -593,4 +593,4 @@ W34 は 2013-05-16 付の開催決定のお知らせ。当日券の予約販売�
 - 登録済みの公演のうち、この一覧の範囲外は紅白歌合戦（`kind: tv`）と合同公演（`performances/2002-07-hello-project-one-happy-summer-day`）の行。この一覧には含めていない
 - 見ていない: LiveFans などの信頼度 C の公演一覧、up-front-works.jp の個別のページの収録日、雑誌や報道、2014 年以降、2001 年の単独イベント（新曲発売イベントなど）、2009 年秋ツアーの日程、2011 年と 2013 年のイベントの日付、マニアックライブ vol.2 と vol.5 の会場
 - 取れなかった: ファンクラブ「AYAWAY」の公演の一覧のページ（`event_Tour_SetList.php` などはログインへの転送になっていて、本文がない）、2002-06 から 2002-10 の間の日程のページの保存
-- 食い違い: 2003 年春ツアーの追加公演の日付。公式は 2003-07-02、`data/performances/2003-07-05-tokyo-kokusai-forum` は 2003-07-05（要確認）
+- 食い違い: 2003 年春ツアーの追加公演の日付。公式は 2003-07-02、Billboard JAPAN の紹介文は 2003-07-05。公式を採った（D-067、`performances/2003-07-02-tokyo-kokusai-forum`）

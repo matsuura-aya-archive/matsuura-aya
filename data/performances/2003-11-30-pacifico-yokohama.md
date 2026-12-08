@@ -27,5 +27,6 @@ video: [releases/epbe-5108]
 sources:
   - { ref: sources/helloproject-matsuuraaya-discography-20040409, supports: [kind, tour, date, venue, setlist_basis, video] }
   - { ref: sources/up-front-works-epbe-5108, supports: [performers, setlist] }
-updated: 2026-12-04
+  - { ref: sources/helloproject-information-tour-20030806, supports: [tour, date, venue] }
+updated: 2026-12-08
 ---
