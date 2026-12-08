@@ -1,0 +1,37 @@
+# 公開サイトを Cloudflare Workers にデプロイする（docs/PLAN.md §9.1、#80。手順は ops/cloudflare/README.md）
+# リポジトリの変数 AYA_DEPLOY が true になるまで何もしない
+name: deploy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: vars.AYA_DEPLOY == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      # 各ページの「変更の履歴」を git の履歴から作るので、履歴をすべて取る（#80）
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm site:build
+        env:
+          AYA_SITE_URL: ${{ vars.AYA_SITE_URL }}
+          AYA_CF_BEACON_TOKEN: ${{ vars.AYA_CF_BEACON_TOKEN }}
+      - uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: packages/site
+          command: deploy
