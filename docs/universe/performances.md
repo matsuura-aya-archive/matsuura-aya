@@ -27,7 +27,7 @@ PRIVACY-POLICY に関わるものは書かなかった。ファンクラブの�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2002-04-07〜06-02 | **ファーストコンサートツアー2002春 “ファーストデート”**（15 公演） | W2、W1 | 登録済み `tours/concert-tour-2002-haru-first-date`。映像は `release-groups/epbe-5039` |
+| 2002-04-07〜06-02 | **ファーストコンサートツアー2002春 “ファーストデート”**（15 公演） | W2、W1 | 登録済み `tours/concert-tour-2002-haru-first-date`。映像は `release-groups/epbe-5039`（2002-06-02 東京国際フォーラムの回。曲順は章から登録） |
 | 2002-04-07 | 北海道 Zepp Sapporo | W2 | 登録済み `performances/2002-04-07-zepp-sapporo-1`、`performances/2002-04-07-zepp-sapporo-2` |
 | 2002-04-13 | 宮城 Zepp Sendai | W2 | 登録済み `performances/2002-04-13-zepp-sendai-1`、`performances/2002-04-13-zepp-sendai-2` |
 | 2002-04-14 | 新潟 新潟県民会館 | W2 | 登録済み `performances/2002-04-14-niigata-kenmin-kaikan-1`、`performances/2002-04-14-niigata-kenmin-kaikan-2` |
