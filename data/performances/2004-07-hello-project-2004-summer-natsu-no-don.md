@@ -34,7 +34,7 @@ setlist:
   - { order: 23, section: main, work: works/joshi-kashimashi-monogatari, performers: [groups/morning-musume] }
   - { order: 24, section: main, work: works/roman-my-dear-boy, performers: [groups/morning-musume] }
   - { order: 25, section: main, work: works/ai-araba-its-all-right, performers: [groups/morning-musume] }
-  - { order: 26, section: main, work: works/renai-revolution-21, performers: [groups/morning-musume] }
+  - { order: 26, section: main, work: works/hkbn-50010-25, performers: [groups/morning-musume] }
   - { order: 27, section: main, work: works/i-wish, performers: [groups/morning-musume] }
   - { order: 28, section: main, work: works/epce-5158-1, performers: [groups/morning-musume, people/nakazawa-yuko, people/abe-natsumi, people/yasuda-kei, people/goto-maki, people/inaba-atsuko, people/matsuura-aya, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, groups/hello-project-kids, groups/berryz-kobo, groups/w, people/ayaka, people/umeda-erika, people/murakami-megumi, people/yajima-maimi, people/suzuki-airi, people/nakajima-saki, people/okai-chisato, people/hagiwara-mai, people/iida-kaori, people/konno-asami, people/fujimoto-miki] }
   - { order: 29, section: main, work: works/go-girl-koi-no-victory, note: "出演: V.A." }

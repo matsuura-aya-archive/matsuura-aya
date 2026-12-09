@@ -10,7 +10,7 @@ setlist_basis: video
 performers: [groups/morning-musume, people/nakazawa-yuko, people/yasuda-kei, people/goto-maki, groups/w, people/inaba-atsuko, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, people/matsuura-aya, groups/miyuden, groups/hello-project-kids, groups/berryz-kobo]
 setlist:
   - { order: 1, section: main, work: works/dekkai-uchu-ni-ai-ga-aru, note: "出演: V.A." }
-  - { order: 2, section: main, work: works/the-peace, note: "出演: V.A." }
+  - { order: 2, section: main, work: works/hkbn-50010-23, note: "出演: V.A." }
   - { order: 3, section: main, work: works/epce-5158-1, note: "出演: V.A." }
   - { order: 4, section: main, work: works/the-manpower, note: "出演: V.A." }
   - { order: 5, section: main, work: works/robokiss, note: "出演: V.A." }
@@ -27,10 +27,10 @@ setlist:
   - { order: 16, section: main, work: works/morning-coffee, note: "出演: V.A." }
   - { order: 17, section: main, work: works/first-kiss, note: "出演: V.A." }
   - { order: 18, section: main, work: works/chokotto-love, note: "出演: V.A." }
-  - { order: 19, section: main, work: works/shiawase-desuka, note: "出演: V.A." }
+  - { order: 19, section: main, work: works/hkbn-50021-3, note: "出演: V.A." }
   - { order: 20, section: main, work: works/epce-5111-1, note: "出演: V.A." }
   - { order: 21, section: main, work: works/kowarenai-ai-ga-hoshii-no, note: "出演: V.A." }
-  - { order: 22, section: main, work: works/renai-revolution-21, note: "出演: V.A." }
+  - { order: 22, section: main, work: works/hkbn-50010-25, note: "出演: V.A." }
   - { order: 23, section: main, work: works/piriri-to-yuko, note: "出演: V.A." }
   - { order: 24, section: main, work: works/love-machine, note: "出演: V.A." }
   - { order: 25, section: main, work: works/koko-ni-iru-ze, note: "出演: V.A." }

@@ -26,10 +26,10 @@ setlist:
   - { order: 15, section: main, work: works/ojisama-to-yuki-no-yoru, performers: [groups/tanpopo] }
   - { order: 16, section: main, work: works/this-is-unmei, performers: [groups/melon-kinenbi] }
   - { order: 17, section: main, title: "メドレー", performers: [people/matsuura-aya] }
-  - { order: 18, section: main, work: works/the-peace, performers: [groups/morning-musume] }
+  - { order: 18, section: main, work: works/hkbn-50010-23, performers: [groups/morning-musume] }
   - { order: 19, section: main, title: "メドレー", performers: [groups/morning-musume] }
-  - { order: 20, section: main, work: works/renai-revolution-21, performers: [groups/morning-musume] }
-  - { order: 21, section: main, work: works/mr-moonlight-ai-no-big-band, performers: [groups/morning-musume, people/nakazawa-yuko, people/heike-michiyo, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, people/matsuura-aya, people/inaba-atsuko, people/ishii-rika, people/fujimoto-miki, people/ishikawa-rika, people/goto-maki, people/satoda-mai, groups/petitmoni, groups/tanpopo, groups/sanninmatsuri] }
+  - { order: 20, section: main, work: works/hkbn-50010-25, performers: [groups/morning-musume] }
+  - { order: 21, section: main, work: works/hkbn-50010-26, performers: [groups/morning-musume, people/nakazawa-yuko, people/heike-michiyo, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, people/matsuura-aya, people/inaba-atsuko, people/ishii-rika, people/fujimoto-miki, people/ishikawa-rika, people/goto-maki, people/satoda-mai, groups/petitmoni, groups/tanpopo, groups/sanninmatsuri] }
 video: [releases/hkbn-50010]
 sources:
   - { ref: sources/up-front-works-hkbn-50010, supports: [kind, tour, performers, setlist_basis, setlist, video, body] }

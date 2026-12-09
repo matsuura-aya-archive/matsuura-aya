@@ -10,7 +10,7 @@ setlist_basis: video
 performers: [people/nakazawa-yuko, people/abe-natsumi, people/yasuda-kei, people/yaguchi-mari, people/inaba-atsuko, people/ayaka, groups/melon-kinenbi, people/maeda-yuki, people/matsuura-aya, groups/miyuden, groups/gatas-brilhantes-hp]
 setlist:
   - { order: 1, section: main, work: works/joshi-kashimashi-monogatari, title: "女子かしまし物語(2008エルダーVer)", note: "出演: V.A." }
-  - { order: 2, section: main, work: works/the-peace, note: "出演: V.A." }
+  - { order: 2, section: main, work: works/hkbn-50010-23, note: "出演: V.A." }
   - { order: 3, section: main, work: works/yattaroze, note: "出演: V.A." }
   - { order: 4, section: main, work: works/narihajimeta-koi-no-bell, note: "出演: V.A." }
   - { order: 5, section: main, work: works/ai-ai-daiko, note: "出演: V.A." }
@@ -28,7 +28,7 @@ setlist:
   - { order: 17, section: main, work: works/akai-freesia, note: "出演: V.A." }
   - { order: 18, section: main, work: works/koisuru-angel-heart, note: "出演: V.A." }
   - { order: 19, section: main, title: "モーニングメドレー(抱いて HOLD ON ME!～ハッピ－サマーウェディング～Happy Night)", note: "出演: V.A." }
-  - { order: 20, section: main, work: works/renai-revolution-21, note: "出演: V.A." }
+  - { order: 20, section: main, work: works/hkbn-50010-25, note: "出演: V.A." }
   - { order: 21, section: main, work: works/michi-naru-mirai-e, note: "出演: V.A." }
 video: [releases/hkbn-50097]
 sources:

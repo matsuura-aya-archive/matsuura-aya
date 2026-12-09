@@ -15,7 +15,7 @@ setlist:
   - { order: 4, section: main, work: works/epce-5158-1, performers: [people/matsuura-aya] }
   - { order: 5, section: main, work: works/so-ieba, performers: [people/matsuura-aya] }
   - { order: 6, section: main, work: works/s-kun, performers: [people/matsuura-aya] }
-  - { order: 7, section: main, work: works/murasakishikibu, performers: [people/heike-michiyo] }
+  - { order: 7, section: main, work: works/epbe-5039-11, performers: [people/heike-michiyo] }
   - { order: 8, section: main, work: works/epce-5111-1, performers: [people/matsuura-aya], note: "公式の収録内容の曲名は「チュッ！夏パ〜ティ(六人祭 Version)」" }
   - { order: 9, title: 夏の夜はデインジャー！〜さぁ！恋人になろう(メロン記念日メドレー), section: medley, performers: [people/matsuura-aya], note: "メドレーの中の曲と歌唱者は公式の収録内容にない" }
   - { order: 10, section: main, work: works/dokki-doki-love-mail, performers: [people/matsuura-aya] }

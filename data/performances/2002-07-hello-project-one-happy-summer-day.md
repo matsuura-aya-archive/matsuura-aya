@@ -10,29 +10,29 @@ venue: null
 setlist_basis: video
 performers: [groups/happy-7, groups/sexy-8, groups/odoru-11, people/maeda-yuki, people/nakazawa-yuko, groups/country-musume, people/ishikawa-rika, people/heike-michiyo, groups/coconuts-musume, people/fujimoto-miki, people/goto-maki, groups/minimoni-hime, people/inaba-atsuko, people/ishii-rika, groups/melon-kinenbi, people/matsuura-aya, groups/morning-musume]
 setlist:
-  - { order: 1, work: works/shiawase-beam-suki-suki-beam, performers: [groups/happy-7] }
-  - { order: 2, work: works/shiawase-desuka, performers: [groups/sexy-8] }
+  - { order: 1, work: works/hkbn-50021-2, performers: [groups/happy-7] }
+  - { order: 2, work: works/hkbn-50021-3, performers: [groups/sexy-8] }
   - { order: 3, work: works/epce-5163-1, performers: [groups/odoru-11] }
-  - { order: 4, work: works/natsu-no-omoide, note: "出演: V.A." }
-  - { order: 5, work: works/tokyo-yoimachigusa, performers: [people/maeda-yuki] }
-  - { order: 6, work: works/tokyo-bijin, performers: [people/nakazawa-yuko] }
-  - { order: 7, work: works/iroppoi-onna-sexy-baby, performers: [groups/country-musume, people/ishikawa-rika] }
-  - { order: 8, work: works/murasakishikibu, performers: [people/heike-michiyo] }
+  - { order: 4, work: works/hkbn-50021-6, note: "出演: V.A." }
+  - { order: 5, work: works/hkbn-50021-8, performers: [people/maeda-yuki] }
+  - { order: 6, work: works/hkbn-50021-9, performers: [people/nakazawa-yuko] }
+  - { order: 7, work: works/hkbn-50021-11, performers: [groups/country-musume, people/ishikawa-rika] }
+  - { order: 8, work: works/epbe-5039-11, performers: [people/heike-michiyo] }
   - { order: 9, work: works/epde-1033-1, performers: [groups/coconuts-musume], note: "ハワイアン Version" }
-  - { order: 10, work: works/sotto-kuchizukete-gyutto-dakishimete, performers: [people/fujimoto-miki] }
-  - { order: 11, work: works/yaruki-its-easy, performers: [people/goto-maki] }
-  - { order: 12, work: works/ain-dance-no-uta, performers: [groups/minimoni-hime] }
-  - { order: 13, work: works/kamome-no-suihei-san, performers: [people/heike-michiyo, people/inaba-atsuko, groups/country-musume, people/maeda-yuki, people/fujimoto-miki, people/ishii-rika] }
-  - { order: 14, work: works/natsu-no-yoru-wa-dainja, performers: [groups/melon-kinenbi] }
+  - { order: 10, work: works/hkbn-50021-15, performers: [people/fujimoto-miki] }
+  - { order: 11, work: works/hkbn-50021-16, performers: [people/goto-maki] }
+  - { order: 12, work: works/hkbn-50021-17, performers: [groups/minimoni-hime] }
+  - { order: 13, work: works/hkbn-50021-19, performers: [people/heike-michiyo, people/inaba-atsuko, groups/country-musume, people/maeda-yuki, people/fujimoto-miki, people/ishii-rika] }
+  - { order: 14, work: works/hkbn-50021-20, performers: [groups/melon-kinenbi] }
   - { order: 15, work: works/epce-5158-1, performers: [people/matsuura-aya] }
   - { order: 16, work: works/epce-5141-1, performers: [people/matsuura-aya] }
   - { order: 17, work: works/do-it-now, performers: [groups/morning-musume] }
-  - { order: 18, work: works/mr-moonlight-ai-no-big-band, performers: [groups/morning-musume] }
+  - { order: 18, work: works/hkbn-50010-26, performers: [groups/morning-musume] }
   - { order: 19, work: works/i-wish, performers: [groups/morning-musume] }
-  - { order: 20, work: works/the-peace, performers: [groups/morning-musume] }
-  - { order: 21, work: works/renai-revolution-21, performers: [groups/morning-musume] }
+  - { order: 20, work: works/hkbn-50010-23, performers: [groups/morning-musume] }
+  - { order: 21, work: works/hkbn-50010-25, performers: [groups/morning-musume] }
   - { order: 22, title: ふるさとメドレー, section: medley, performers: [groups/happy-7, groups/sexy-8, groups/odoru-11, people/maeda-yuki, people/nakazawa-yuko, groups/country-musume, people/ishikawa-rika, people/heike-michiyo, groups/coconuts-musume, people/fujimoto-miki, people/goto-maki, groups/minimoni-hime, people/inaba-atsuko, people/ishii-rika, groups/melon-kinenbi, people/matsuura-aya, groups/morning-musume], note: "メドレーの曲名は公式の収録内容にない" }
-  - { order: 23, work: works/soda-were-alive, performers: [groups/happy-7, groups/sexy-8, groups/odoru-11, people/maeda-yuki, people/nakazawa-yuko, groups/country-musume, people/ishikawa-rika, people/heike-michiyo, groups/coconuts-musume, people/fujimoto-miki, people/goto-maki, groups/minimoni-hime, people/inaba-atsuko, people/ishii-rika, groups/melon-kinenbi, people/matsuura-aya, groups/morning-musume] }
+  - { order: 23, work: works/hkbn-50021-31, performers: [groups/happy-7, groups/sexy-8, groups/odoru-11, people/maeda-yuki, people/nakazawa-yuko, groups/country-musume, people/ishikawa-rika, people/heike-michiyo, groups/coconuts-musume, people/fujimoto-miki, people/goto-maki, groups/minimoni-hime, people/inaba-atsuko, people/ishii-rika, groups/melon-kinenbi, people/matsuura-aya, groups/morning-musume] }
 video: [releases/hkbn-50021]
 sources:
   - { ref: sources/up-front-works-hkbn-50021, supports: [kind, tour, performers, setlist_basis, setlist, video] }

@@ -9,7 +9,7 @@ venue: null
 setlist_basis: video
 performers: [groups/morning-musume, people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yasuda-kei, people/goto-maki, groups/w, people/inaba-atsuko, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, people/matsuura-aya, groups/miyuden, groups/hello-project-kids, groups/berryz-kobo]
 setlist:
-  - { order: 1, section: main, work: works/hello-no-theme, note: "出演: V.A." }
+  - { order: 1, section: main, work: works/hkbn-50055-2, note: "出演: V.A." }
   - { order: 2, section: main, work: works/koi-no-telephone-goal, note: "出演: V.A." }
   - { order: 3, section: main, work: works/the-manpower, note: "出演: V.A." }
   - { order: 4, section: main, work: works/21ji-made-no-cinderella, note: "出演: V.A." }
@@ -33,7 +33,7 @@ setlist:
   - { order: 22, section: main, title: "真夏の光線 ～ ハッピーサマーウェディング", note: "出演: V.A." }
   - { order: 23, section: main, work: works/osaka-koi-no-uta, note: "出演: V.A." }
   - { order: 24, section: main, work: works/magic-of-love, note: "出演: V.A." }
-  - { order: 25, section: main, work: works/yaruki-its-easy, note: "出演: V.A." }
+  - { order: 25, section: main, work: works/hkbn-50021-16, note: "出演: V.A." }
   - { order: 26, section: main, work: works/go-girl-koi-no-victory, note: "出演: V.A." }
   - { order: 27, section: main, work: works/all-for-one-one-for-all, note: "出演: V.A." }
 video: [releases/hkbn-50055]

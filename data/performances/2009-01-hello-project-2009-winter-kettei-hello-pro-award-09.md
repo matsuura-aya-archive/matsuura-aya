@@ -11,7 +11,7 @@ performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people
 setlist:
   - { order: 1, section: main, work: works/ame-no-furanai-hoshi-dewa-aisenai-daro, note: "出演: V.A." }
   - { order: 2, section: main, work: works/tgcs-5025-1, performers: [people/mano-erina] }
-  - { order: 3, section: main, work: works/minna-no-tamago, performers: [groups/shugo-chara-egg] }
+  - { order: 3, section: main, work: works/hkbn-50112-1-7, performers: [groups/shugo-chara-egg] }
   - { order: 4, section: main, work: works/come-together, performers: [groups/gatas-brilhantes-hp] }
   - { order: 5, section: main, work: works/pkcp-2043-1, performers: [people/maeda-yuki] }
   - { order: 6, section: main, work: works/uwaki-na-honey-pie, performers: [people/satoda-mai, people/korenaga-miki, people/noto-arisa, people/sengoku-minami, people/sawada-yuri] }
@@ -27,8 +27,8 @@ setlist:
   - { order: 16, section: main, work: works/epce-5136-6, performers: [people/matsuura-aya, people/inaba-atsuko, groups/melon-kinenbi, people/maeda-yuki, groups/berryz-kobo, groups/c-ute, people/miyoshi-erika, people/okada-yui, people/mitsui-aika, people/jun-jun] }
   - { order: 17, section: main, work: works/hare-ame-nochi-suki, performers: [people/abe-natsumi, people/yaguchi-mari, people/yoshizawa-hitomi, people/konno-asami, people/takahashi-ai, people/niigaki-risa, people/kamei-eri] }
   - { order: 18, section: main, work: works/ai-no-sono-touch-my-heart, performers: [people/iida-kaori, people/ishikawa-rika, people/tsuji-nozomi, people/ogawa-makoto, people/fujimoto-miki, people/michishige-sayumi, people/tanaka-reina] }
-  - { order: 19, section: main, work: works/co-no-mi-chi, performers: [groups/buono] }
-  - { order: 20, section: main, work: works/debut-koisuru-kado-niwa-fuku-kitaru, performers: [groups/ice-creamusume] }
+  - { order: 19, section: main, work: works/hkbn-50112-1-28, performers: [groups/buono] }
+  - { order: 20, section: main, work: works/hkbn-50112-1-30, performers: [groups/ice-creamusume] }
   - { order: 21, section: main, work: works/hitoshirezu-mune-wo-kanaderu-yoru-no-aki, performers: [people/nakazawa-yuko, people/iida-kaori, people/yasuda-kei, people/inaba-atsuko] }
   - { order: 22, section: main, work: works/magic-of-love, performers: [people/inaba-atsuko, people/maeda-yuki] }
   - { order: 23, section: main, work: works/screen, performers: [people/abe-natsumi] }

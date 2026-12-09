@@ -9,7 +9,7 @@ performers: [people/matsuura-aya, groups/w, groups/melon-kinenbi]
 setlist_basis: video
 setlist:
   - { order: 1, section: main, work: works/epce-5158-1, performers: [people/matsuura-aya, groups/w, groups/melon-kinenbi] }
-  - { order: 2, section: main, work: works/the-peace, performers: [people/matsuura-aya, groups/w, groups/melon-kinenbi] }
+  - { order: 2, section: main, work: works/hkbn-50010-23, performers: [people/matsuura-aya, groups/w, groups/melon-kinenbi] }
   - { order: 3, work: works/robokiss, section: main, performers: [groups/w, people/matsuura-aya] }
   - { order: 4, work: works/ai-no-imi-wo-oshiete, section: main, performers: [groups/w] }
   - { order: 5, work: works/dekoboko-seventeen, section: main, performers: [groups/w] }

@@ -35,7 +35,7 @@ setlist:
   - { order: 24, section: main, work: works/love-peace-hero-ga-yattekita, note: "出演: V.A." }
   - { order: 25, section: main, work: works/bonkyu-bonkyu-bomb-girl, note: "出演: V.A." }
   - { order: 26, section: main, work: works/koisuru-angel-heart, note: "出演: V.A." }
-  - { order: 27, section: main, work: works/renai-revolution-21, note: "出演: V.A." }
+  - { order: 27, section: main, work: works/hkbn-50010-25, note: "出演: V.A." }
   - { order: 28, section: main, work: works/all-for-one-one-for-all, note: "出演: V.A." }
 video: [releases/hkbn-50101, releases/hkbn-50097]
 sources:

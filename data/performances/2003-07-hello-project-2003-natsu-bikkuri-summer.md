@@ -36,8 +36,8 @@ setlist:
   - { order: 25, section: main, work: works/koko-ni-iru-ze, performers: [groups/morning-musume] }
   - { order: 26, section: main, work: works/do-it-now, performers: [groups/morning-musume] }
   - { order: 27, section: main, work: works/as-for-one-day, performers: [groups/morning-musume] }
-  - { order: 28, section: main, work: works/soda-were-alive, performers: [groups/morning-musume] }
-  - { order: 29, section: main, work: works/the-peace, performers: [people/matsuura-aya, groups/salt5, people/goto-maki, groups/hello-project-kids, people/nakazawa-yuko, groups/country-musume, people/konno-asami, people/fujimoto-miki, people/inaba-atsuko, groups/coconuts-musume, people/maeda-yuki, people/abe-natsumi, groups/melon-kinenbi, groups/morning-musume] }
+  - { order: 28, section: main, work: works/hkbn-50021-31, performers: [groups/morning-musume] }
+  - { order: 29, section: main, work: works/hkbn-50010-23, performers: [people/matsuura-aya, groups/salt5, people/goto-maki, groups/hello-project-kids, people/nakazawa-yuko, groups/country-musume, people/konno-asami, people/fujimoto-miki, people/inaba-atsuko, groups/coconuts-musume, people/maeda-yuki, people/abe-natsumi, groups/melon-kinenbi, groups/morning-musume] }
 video: [releases/hkbn-50035, releases/hkvn-50035]
 sources:
   - { ref: sources/up-front-works-hkbn-50035, supports: [kind, tour, performers, setlist_basis, setlist, video, body] }

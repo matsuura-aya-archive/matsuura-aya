@@ -12,7 +12,7 @@ setlist:
   - { order: 2, section: main, work: works/kiseki-no-kaori-dance, performers: [people/matsuura-aya] }
   - { order: 3, section: main, work: works/shine-more, performers: [people/matsuura-aya] }
   - { order: 4, title: あややメドレー, section: medley, performers: [people/matsuura-aya, groups/country-musume], note: "メドレーの中の曲は公式の収録内容にない。公式の収録内容の歌唱は「松浦亜弥 in カントリー娘。」" }
-  - { order: 5, section: main, work: works/iroppoi-onna-sexy-baby, performers: [groups/country-musume] }
+  - { order: 5, section: main, work: works/hkbn-50021-11, performers: [groups/country-musume] }
   - { order: 6, work: works/uwaki-na-honey-pie, section: main, performers: [groups/country-musume] }
   - { order: 7, section: main, work: works/epce-5203-1, performers: [people/matsuura-aya] }
   - { order: 8, section: main, work: works/epce-5117-1, performers: [people/matsuura-aya] }

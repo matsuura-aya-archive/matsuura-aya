@@ -30,8 +30,8 @@ setlist:
   - { order: 19, section: main, work: works/epce-5216-1, performers: [people/matsuura-aya] }
   - { order: 20, section: main, work: works/ai-araba-its-all-right, performers: [groups/morning-musume] }
   - { order: 21, section: main, work: works/pkcp-5003-13, performers: [groups/morning-musume] }
-  - { order: 22, section: main, work: works/the-peace, performers: [groups/morning-musume] }
-  - { order: 23, section: main, work: works/soda-were-alive, performers: [groups/morning-musume] }
+  - { order: 22, section: main, work: works/hkbn-50010-23, performers: [groups/morning-musume] }
+  - { order: 23, section: main, work: works/hkbn-50021-31, performers: [groups/morning-musume] }
   - { order: 24, section: main, work: works/22sai-no-watashi, performers: [people/abe-natsumi] }
   - { order: 25, section: main, work: works/furusato, performers: [groups/morning-musume] }
   - { order: 26, section: main, work: works/dekkai-uchu-ni-ai-ga-aru, performers: [groups/morning-musume, people/nakazawa-yuko, people/goto-maki, people/inaba-atsuko, people/matsuura-aya, groups/melon-kinenbi, groups/coconuts-musume, groups/country-musume, people/maeda-yuki, groups/hello-project-kids, groups/morning-musume-otome-gumi, groups/morning-musume-sakura-gumi, people/konno-asami, people/fujimoto-miki, people/iida-kaori, people/abe-natsumi] }

@@ -9,7 +9,7 @@ venue: venues/yokohama-arena
 setlist_basis: video
 performers: [groups/morning-musume, people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yasuda-kei, people/goto-maki, groups/miyuden, people/tsuji-nozomi, people/inaba-atsuko, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, people/matsuura-aya, groups/berryz-kobo, groups/c-ute, people/yaguchi-mari]
 setlist:
-  - { order: 1, section: main, work: works/hello-no-theme, note: "出演: V.A." }
+  - { order: 1, section: main, work: works/hkbn-50055-2, note: "出演: V.A." }
   - { order: 2, section: main, work: works/aruiteru, note: "出演: V.A." }
   - { order: 3, section: main, work: works/rai-rai-shinfu, note: "出演: V.A." }
   - { order: 4, section: main, work: works/munasawagi-scarlet, note: "出演: V.A." }
@@ -19,7 +19,7 @@ setlist:
   - { order: 8, section: main, work: works/egao-yes-nude, note: "出演: V.A." }
   - { order: 9, section: main, work: works/onegai-miwaku-no-target, note: "出演: V.A." }
   - { order: 10, section: main, work: works/hitoshirezu-mune-wo-kanaderu-yoru-no-aki, note: "出演: V.A." }
-  - { order: 11, section: main, work: works/young-days, note: "出演: V.A." }
+  - { order: 11, section: main, work: works/hkbn-50081-3-15, note: "出演: V.A." }
   - { order: 12, section: main, work: works/sakura-chirari, note: "出演: V.A." }
   - { order: 13, section: main, work: works/amasugita-kajitsu, note: "出演: V.A." }
   - { order: 14, section: medley, work: works/hkcn-50040-1-1, medley: "メロディーズ～Thanks!", note: "出演: V.A." }
