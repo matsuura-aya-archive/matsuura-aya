@@ -2,13 +2,14 @@
 
 # 人物（people）
 
-255 件。[データの一覧に戻る](../README.md)
+269 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
 | [２℃](2-c.md) | 確認済み |
 | [安倍なつみ](abe-natsumi.md) | 確認済み |
 | [AKIRA](akira.md) | 確認済み |
+| [阿久悠](aku-yo.md) | 確認済み |
 | [杏里](anri.md) | 確認済み |
 | [April Barbaran](april-barbaran.md) | 確認済み |
 | [荒木啓六](araki-keiroku.md) | 確認済み |
@@ -38,6 +39,7 @@
 | [羽賀朱音](haga-akane.md) | 確認済み |
 | [萩原舞](hagiwara-mai.md) | 確認済み |
 | [橋本由香利](hashimoto-yukari.md) | 確認済み |
+| [hasie](hasie.md) | 確認済み |
 | [はたけ](hatake-sharan-q.md) | 確認済み |
 | [服部良一](hattori-ryoichi.md) | 確認済み |
 | [服部隆之](hattori-takayuki.md) | 確認済み |
@@ -82,6 +84,8 @@
 | [樫原伸彦](kashiwara-nobuhiko.md) | 確認済み |
 | [加藤和枝](kato-kazue.md) | 確認済み |
 | [加藤紀子](kato-noriko.md) | 確認済み |
+| [加藤省吾](kato-shogo.md) | 確認済み |
+| [川口真](kawaguchi-makoto.md) | 確認済み |
 | [河村光陽](kawamura-kouyou.md) | 確認済み |
 | [木村信司](kimura-shinji.md) | 確認済み |
 | [北川莉央](kitagawa-rio.md) | 確認済み |
@@ -145,21 +149,26 @@
 | [村山達哉](murayama-tatsuya.md) | 確認済み |
 | [武藤聖児](muto-seiji.md) | 確認済み |
 | [武藤水華](mutou-mika.md) | 確認済み |
+| [永井ルイ](nagai-rui.md) | 確認済み |
 | [永井龍雲](nagai-ryun.md) | 確認済み |
 | [名越由貴夫](nagoshi-yukio.md) | 確認済み |
 | [中島早貴](nakajima-saki.md) | 確認済み |
+| [中島安敏](nakajima-yasutoshi.md) | 確認済み |
 | [中野雄太](nakano-yuta.md) | 確認済み |
+| [中山晋平](nakayama-shinpei.md) | 確認済み |
 | [中澤裕子](nakazawa-yuko.md) | 確認済み |
 | [成海カズト](narumi-kazuto.md) | 確認済み |
 | [夏焼雅](natsuyaki-miyabi.md) | 確認済み |
 | [新垣里沙](niigaki-risa.md) | 確認済み |
 | [西田昌史](nishida-masafumi.md) | 確認済み |
+| [野口雨情](noguchi-ujo.md) | 確認済み |
 | [野中美希](nonaka-miki.md) | 確認済み |
 | [能登有沙](noto-arisa.md) | 確認済み |
 | [小田さくら](oda-sakura.md) | 確認済み |
 | [尾形春水](ogata-haruna.md) | 確認済み |
 | [小川麻琴](ogawa-makoto.md) | 確認済み |
 | [小倉良](ogura-ryo.md) | 確認済み |
+| [及川眠子](oikawa-neko.md) | 確認済み |
 | [岡ナオキ](oka-naoki.md) | 確認済み |
 | [岡田唯](okada-yui.md) | 確認済み |
 | [岡井千聖](okai-chisato.md) | 確認済み |
@@ -171,6 +180,7 @@
 | [大友民男](otomo-tamio.md) | 確認済み |
 | [音羽志保](otowa-shiho.md) | 確認済み |
 | [音羽たかし](otowa-takashi.md) | 確認済み |
+| [尾関昌也](ozeki-masaya.md) | 確認済み |
 | [popY](popy.md) | 確認済み |
 | [りんね](rinne.md) | 確認済み |
 | [さだまさし](sada-masashi.md) | 確認済み |
@@ -226,14 +236,18 @@
 | [田中裕二](tanaka-yuji.md) | 確認済み |
 | [谷村新司](tanimura-shinji.md) | 確認済み |
 | [谷村有美](tanimura-yumi.md) | 確認済み |
+| [田尾将実](tao-masami.md) | 確認済み |
+| [TATOO](tatoo.md) | 確認済み |
 | [team124](team124.md) | 確認済み |
 | [寺島尚彦](terashima-naohiko.md) | 確認済み |
 | [徳永千奈美](tokunaga-chinami.md) | 確認済み |
+| [都倉俊一](tokura-shunichi.md) | 確認済み |
 | [嗣永桃子](tsugunaga-momoko.md) | 確認済み |
 | [辻希美](tsuji-nozomi.md) | 確認済み |
 | [つんく♂](tsunku.md) | 確認済み |
 | [鶴由雄](tsuru-yoshio.md) | 確認済み |
 | [上田ケンジ](ueda-kenji.md) | 確認済み |
+| [上田紅葉](ueda-momiji.md) | 確認済み |
 | [上野圭市](ueno-keiichi.md) | 確認済み |
 | [上杉洋史](uesugi-hiroshi.md) | 確認済み |
 | [梅田えりか](umeda-erika.md) | 確認済み |

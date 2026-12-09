@@ -11,29 +11,29 @@ performers: [groups/morning-musume, people/nakazawa-yuko, people/goto-maki, peop
 setlist:
   - { order: 1, section: main, work: works/ai-no-sono-touch-my-heart, performers: [groups/morning-musume-otome-gumi] }
   - { order: 2, section: main, work: works/hare-ame-nochi-suki, performers: [groups/morning-musume-sakura-gumi] }
-  - { order: 3, section: main, title: "Go Girl ～恋のヴィクトリー～", performers: [groups/morning-musume, groups/hello-project-kids] }
-  - { order: 4, section: main, title: "うわさのSEXY GUY", performers: [people/goto-maki] }
-  - { order: 5, section: main, title: "抱いてよ！PLEASE GO ON", performers: [people/goto-maki] }
+  - { order: 3, section: main, work: works/go-girl-koi-no-victory, performers: [groups/morning-musume, groups/hello-project-kids] }
+  - { order: 4, section: main, work: works/uwasa-no-sexy-guy, performers: [people/goto-maki] }
+  - { order: 5, section: main, work: works/daite-yo-please-go-on, performers: [people/goto-maki] }
   - { order: 6, section: main, work: works/genshoku-gal-hade-ni-yukube, performers: [people/goto-maki] }
   - { order: 7, section: main, title: "FIRST KISS", note: "出演: あぁ！" }
   - { order: 8, section: main, work: works/senpai-love-again, performers: [groups/country-musume, people/konno-asami, people/fujimoto-miki] }
-  - { order: 9, section: main, title: "黄色いお空で BOOM BOOM BOOM", performers: [people/inaba-atsuko, groups/coconuts-musume] }
-  - { order: 10, section: main, title: "さらさらの川", performers: [people/maeda-yuki] }
+  - { order: 9, section: main, work: works/kiiroi-osora-de-boom-boom-boom, performers: [people/inaba-atsuko, groups/coconuts-musume] }
+  - { order: 10, section: main, work: works/sarasara-no-kawa, performers: [people/maeda-yuki] }
   - { order: 11, section: main, work: works/eegekai-ni-dakarete, performers: [people/iida-kaori] }
-  - { order: 12, section: main, title: "白いTOKYO", note: "出演: ZYX" }
-  - { order: 13, section: main, title: "CRAZY ABOUT YOU", note: "出演: ミニモニ。" }
-  - { order: 14, section: main, title: "元気のない日の子守唄", performers: [people/nakazawa-yuko] }
-  - { order: 15, section: main, title: "MI DA RA 摩天楼", performers: [groups/melon-kinenbi] }
-  - { order: 16, section: main, title: "かわいい彼", performers: [groups/melon-kinenbi] }
+  - { order: 12, section: main, work: works/shiroi-tokyo, note: "出演: ZYX" }
+  - { order: 13, section: main, work: works/crazy-about-you, note: "出演: ミニモニ。" }
+  - { order: 14, section: main, work: works/genki-no-nai-hi-no-komoriuta, performers: [people/nakazawa-yuko] }
+  - { order: 15, section: main, work: works/mi-da-ra-matenro, performers: [groups/melon-kinenbi] }
+  - { order: 16, section: main, work: works/kawaii-kare, performers: [groups/melon-kinenbi] }
   - { order: 17, section: main, work: works/kiseki-no-kaori-dance, performers: [people/matsuura-aya] }
   - { order: 18, section: main, work: works/the-last-night, performers: [people/matsuura-aya] }
   - { order: 19, section: main, work: works/good-bye-natsuo, performers: [people/matsuura-aya] }
   - { order: 20, section: main, work: works/ai-araba-its-all-right, performers: [groups/morning-musume] }
-  - { order: 21, section: main, title: "シャボン玉", performers: [groups/morning-musume] }
+  - { order: 21, section: main, work: works/shabondama, performers: [groups/morning-musume] }
   - { order: 22, section: main, work: works/the-peace, performers: [groups/morning-musume] }
   - { order: 23, section: main, work: works/soda-were-alive, performers: [groups/morning-musume] }
-  - { order: 24, section: main, title: "22歳の私", performers: [people/abe-natsumi] }
-  - { order: 25, section: main, title: "ふるさと", performers: [groups/morning-musume] }
+  - { order: 24, section: main, work: works/22sai-no-watashi, performers: [people/abe-natsumi] }
+  - { order: 25, section: main, work: works/furusato, performers: [groups/morning-musume] }
   - { order: 26, section: main, work: works/dekkai-uchu-ni-ai-ga-aru, performers: [groups/morning-musume, people/nakazawa-yuko, people/goto-maki, people/inaba-atsuko, people/matsuura-aya, groups/melon-kinenbi, groups/coconuts-musume, groups/country-musume, people/maeda-yuki, groups/hello-project-kids, groups/morning-musume-otome-gumi, groups/morning-musume-sakura-gumi, people/konno-asami, people/fujimoto-miki, people/iida-kaori, people/abe-natsumi] }
 video: [releases/hkbn-50039]
 sources:

@@ -9,21 +9,21 @@ venue: null
 setlist_basis: video
 performers: [groups/morning-musume, people/nakazawa-yuko, people/heike-michiyo, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, people/matsuura-aya, people/inaba-atsuko, people/ishii-rika, people/fujimoto-miki, people/ishikawa-rika, people/goto-maki, people/satoda-mai, groups/petitmoni, groups/tanpopo, groups/sanninmatsuri]
 setlist:
-  - { order: 1, section: main, title: "ダンシング！夏祭り", note: "出演: 10人祭" }
-  - { order: 2, section: main, title: "サマーれげぇ！レインボー", note: "出演: 7人祭" }
+  - { order: 1, section: main, work: works/dancing-natsu-matsuri, note: "出演: 10人祭" }
+  - { order: 2, section: main, work: works/summer-reggae-rainbow, note: "出演: 7人祭" }
   - { order: 3, section: main, work: works/epce-5111-1, performers: [groups/sanninmatsuri] }
   - { order: 4, section: main, work: works/pkcp-5003-8, performers: [groups/morning-musume, people/nakazawa-yuko, people/heike-michiyo, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, people/matsuura-aya, people/inaba-atsuko, people/ishii-rika, people/fujimoto-miki, people/ishikawa-rika, people/goto-maki, people/satoda-mai, groups/petitmoni, groups/tanpopo, groups/sanninmatsuri] }
-  - { order: 5, section: main, title: "プロポーズ", performers: [people/heike-michiyo] }
+  - { order: 5, section: main, work: works/propose, performers: [people/heike-michiyo] }
   - { order: 6, section: main, title: "契り", performers: [people/maeda-yuki] }
-  - { order: 7, section: main, title: "恋人は心の応援団", performers: [groups/country-musume, people/ishikawa-rika] }
-  - { order: 8, section: main, title: "溢れちゃう．．．BE IN LOVE", performers: [people/goto-maki] }
-  - { order: 9, section: main, title: "ミニモニ。ひなまつり！", note: "出演: ミニモニ。" }
-  - { order: 10, section: main, title: "みかんの花咲く丘", performers: [people/inaba-atsuko, people/ishii-rika, people/fujimoto-miki, people/satoda-mai] }
-  - { order: 11, section: main, title: "Let's Do 大発見！", performers: [people/fujimoto-miki] }
-  - { order: 12, section: main, title: "二人暮し", performers: [people/nakazawa-yuko] }
-  - { order: 13, section: main, title: "情熱行き 未来船", performers: [groups/coconuts-musume] }
-  - { order: 14, section: main, title: "ぴったりしたいX'mas!", performers: [groups/petitmoni] }
-  - { order: 15, section: main, title: "王子様と雪の夜", performers: [groups/tanpopo] }
+  - { order: 7, section: main, work: works/koibito-wa-kokoro-no-oendan, performers: [groups/country-musume, people/ishikawa-rika] }
+  - { order: 8, section: main, work: works/afurechau-be-in-love, performers: [people/goto-maki] }
+  - { order: 9, section: main, work: works/mini-moni-hinamatsuri, note: "出演: ミニモニ。" }
+  - { order: 10, section: main, work: works/mikan-no-hana-saku-oka, performers: [people/inaba-atsuko, people/ishii-rika, people/fujimoto-miki, people/satoda-mai] }
+  - { order: 11, section: main, work: works/lets-do-dai-hakken, performers: [people/fujimoto-miki] }
+  - { order: 12, section: main, work: works/futarigurashi, performers: [people/nakazawa-yuko] }
+  - { order: 13, section: main, work: works/jonetsu-yuki-miraisen, performers: [groups/coconuts-musume] }
+  - { order: 14, section: main, work: works/pittari-shitai-xmas, performers: [groups/petitmoni] }
+  - { order: 15, section: main, work: works/ojisama-to-yuki-no-yoru, performers: [groups/tanpopo] }
   - { order: 16, section: main, work: works/this-is-unmei, performers: [groups/melon-kinenbi] }
   - { order: 17, section: main, title: "メドレー", performers: [people/matsuura-aya] }
   - { order: 18, section: main, work: works/the-peace, performers: [groups/morning-musume] }

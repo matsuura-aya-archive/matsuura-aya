@@ -10,32 +10,32 @@ setlist_basis: video
 performers: [people/matsuura-aya, groups/salt5, people/goto-maki, groups/hello-project-kids, people/nakazawa-yuko, groups/country-musume, people/konno-asami, people/fujimoto-miki, people/inaba-atsuko, groups/coconuts-musume, people/maeda-yuki, people/abe-natsumi, groups/melon-kinenbi, groups/morning-musume]
 setlist:
   - { order: 1, section: main, work: works/get-up-rapper, performers: [groups/salt5] }
-  - { order: 2, section: main, title: "壊れない愛がほしいの", note: "出演: 7AIR" }
-  - { order: 3, section: main, title: "BE ALL RIGHT!", note: "出演: 11WATER" }
-  - { order: 4, section: main, title: "われはうみのこ", note: "出演: Hello! Project" }
-  - { order: 5, section: main, title: "うわさのSEXY GUY", performers: [people/goto-maki] }
-  - { order: 6, section: main, title: "スクランブル", performers: [people/goto-maki] }
+  - { order: 2, section: main, work: works/kowarenai-ai-ga-hoshii-no, note: "出演: 7AIR" }
+  - { order: 3, section: main, work: works/be-all-right, note: "出演: 11WATER" }
+  - { order: 4, section: main, work: works/ware-wa-uminoko, note: "出演: Hello! Project" }
+  - { order: 5, section: main, work: works/uwasa-no-sexy-guy, performers: [people/goto-maki] }
+  - { order: 6, section: main, work: works/scramble, performers: [people/goto-maki] }
   - { order: 7, section: main, work: works/te-wo-nigitte-arukitai, performers: [people/goto-maki, groups/hello-project-kids] }
-  - { order: 8, section: main, title: "GET ALONG WITH YOU", performers: [people/nakazawa-yuko, groups/hello-project-kids] }
-  - { order: 9, section: main, title: "行くZYX! FLY HIGH", note: "出演: ZYX" }
+  - { order: 8, section: main, work: works/get-along-with-you, performers: [people/nakazawa-yuko, groups/hello-project-kids] }
+  - { order: 9, section: main, work: works/iku-zyx-fly-high, note: "出演: ZYX" }
   - { order: 10, section: main, work: works/uwaki-na-honey-pie, performers: [groups/country-musume, people/konno-asami, people/fujimoto-miki] }
   - { order: 11, section: main, work: works/uchu-de-la-ta-ta, performers: [people/inaba-atsuko, groups/coconuts-musume] }
-  - { order: 12, section: main, title: "東京きりぎりす", performers: [people/maeda-yuki] }
-  - { order: 13, section: main, title: "22歳の私", performers: [people/abe-natsumi] }
-  - { order: 14, section: main, title: "SEXY NIGHT〜忘れられない彼〜", note: "出演: ROMANS" }
-  - { order: 15, section: main, title: "ロックンロール県庁所在地〜おぼえちゃいなシリーズ〜", note: "出演: ミニモニ。" }
-  - { order: 16, section: main, title: "ミニモ二。数え歌〜お風呂ば〜じょん〜", note: "出演: ミニモニ。" }
-  - { order: 17, section: main, title: "チャンス of LOVE", performers: [groups/melon-kinenbi] }
+  - { order: 12, section: main, work: works/tokyo-kirigirisu, performers: [people/maeda-yuki] }
+  - { order: 13, section: main, work: works/22sai-no-watashi, performers: [people/abe-natsumi] }
+  - { order: 14, section: main, work: works/sexy-night-wasurerarenai-kare, note: "出演: ROMANS" }
+  - { order: 15, section: main, work: works/rokkunrooru-kenchoshozaichi-oboechaina-shiriizu, note: "出演: ミニモニ。" }
+  - { order: 16, section: main, work: works/mini-moni-counting-song-bath-version, note: "出演: ミニモニ。" }
+  - { order: 17, section: main, work: works/chance-of-love, performers: [groups/melon-kinenbi] }
   - { order: 18, section: main, work: works/akai-freesia, performers: [groups/melon-kinenbi] }
   - { order: 19, section: main, work: works/saa-koibito-ni-naro, performers: [groups/melon-kinenbi] }
   - { order: 20, section: main, work: works/good-bye-natsuo, performers: [people/matsuura-aya] }
   - { order: 21, section: main, work: works/nee, performers: [people/matsuura-aya] }
   - { order: 22, section: main, work: works/love-namidairo, performers: [people/matsuura-aya, groups/hello-project-kids] }
   - { order: 23, section: main, work: works/yeah-meccha-holiday, performers: [people/matsuura-aya] }
-  - { order: 24, section: main, title: "シャボン玉", performers: [groups/morning-musume] }
+  - { order: 24, section: main, work: works/shabondama, performers: [groups/morning-musume] }
   - { order: 25, section: main, work: works/koko-ni-iru-ze, performers: [groups/morning-musume] }
   - { order: 26, section: main, work: works/do-it-now, performers: [groups/morning-musume] }
-  - { order: 27, section: main, title: "AS FOR ONE DAY", performers: [groups/morning-musume] }
+  - { order: 27, section: main, work: works/as-for-one-day, performers: [groups/morning-musume] }
   - { order: 28, section: main, work: works/soda-were-alive, performers: [groups/morning-musume] }
   - { order: 29, section: main, work: works/the-peace, performers: [people/matsuura-aya, groups/salt5, people/goto-maki, groups/hello-project-kids, people/nakazawa-yuko, groups/country-musume, people/konno-asami, people/fujimoto-miki, people/inaba-atsuko, groups/coconuts-musume, people/maeda-yuki, people/abe-natsumi, groups/melon-kinenbi, groups/morning-musume] }
 video: [releases/hkbn-50035, releases/hkvn-50035]

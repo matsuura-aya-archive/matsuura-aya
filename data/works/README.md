@@ -2,7 +2,7 @@
 
 # 楽曲（works）
 
-松浦が歌った楽曲 195 件（ほかに、松浦が歌っていない楽曲 90 件）。[データの一覧に戻る](../README.md)
+松浦が歌った楽曲 195 件（ほかに、松浦が歌っていない楽曲 148 件）。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -204,10 +204,13 @@
 
 ## 松浦が歌っていない楽曲
 
-90 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
+148 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
 
 | 名前 | 状態 |
 |---|---|
+| [22歳の私](22sai-no-watashi.md) | 確認済み |
+| [あぁ いいな！](aa-ii-na.md) | 確認済み |
+| [溢れちゃう．．．BE IN LOVE](afurechau-be-in-love.md) | 確認済み |
 | [愛あらば IT'S ALL RIGHT](ai-araba-its-all-right.md) | 確認済み |
 | [愛のバカやろう](ai-no-bakayaro.md) | 確認済み |
 | [愛の意味を教えて！](ai-no-imi-wo-oshiete.md) | 確認済み |
@@ -221,43 +224,74 @@
 | [あなたなしでは生きてゆけない](anata-nashi-de-wa-ikite-yukenai.md) | 確認済み |
 | [青いスポーツカーの男](aoi-sportscar-no-otoko.md) | 確認済み |
 | [歩いてる](aruiteru.md) | 確認済み |
+| [AS FOR ONE DAY](as-for-one-day.md) | 確認済み |
 | [BABY! 恋に KNOCK OUT!](baby-koi-ni-knock-out.md) | 確認済み |
 | [バラライカ](balalaika.md) | 確認済み |
+| [BE ALL RIGHT!](be-all-right.md) | 確認済み |
+| [BE HAPPY 恋のやじろべえ](be-happy-koi-no-yajirobee.md) | 確認済み |
 | [僕らが生きる MY ASIA](bokura-ga-ikiru-my-asia.md) | 確認済み |
 | [ブギートレイン'03](boogie-train-03.md) | 確認済み |
+| [BYE BYE 最後の夜](bye-bye-saigo-no-yoru.md) | 確認済み |
+| [チャンス of LOVE](chance-of-love.md) | 確認済み |
 | [co・no・mi・chi](co-no-mi-chi.md) | 確認済み |
+| [CRAZY ABOUT YOU](crazy-about-you.md) | 確認済み |
+| [抱いてよ！ PLEASE GO ON](daite-yo-please-go-on.md) | 確認済み |
 | [抱きしめて 抱きしめて](dakishimete-dakishimete.md) | 確認済み |
+| [ダンシング！夏祭り](dancing-natsu-matsuri.md) | 確認済み |
 | [だって 生きてかなくちゃ](datte-ikitekanakucha.md) | 確認済み |
 | [デビュー！～恋する角には福来る～](debut-koisuru-kado-niwa-fuku-kitaru.md) | 確認済み |
 | [デコボコセブンティーン](dekoboko-seventeen.md) | 確認済み |
+| [DO MY BEST](do-my-best.md) | 確認済み |
+| [ドアの向こうでBellが鳴ってた](door-no-muko-de-bell-ga-natteta.md) | 確認済み |
 | [エーゲ海に抱かれて](eegekai-ni-dakarete.md) | 確認済み |
 | [笑顔YESヌード](egao-yes-nude.md) | 確認済み |
 | [遠慮はなしよ！](enryo-wa-nashi-yo.md) | 確認済み |
+| [ファイティングポーズはダテじゃない！](fighting-pose-wa-date-ja-nai.md) | 確認済み |
 | [FOREVER LOVE](forever-love.md) | 確認済み |
+| [ふるさと](furusato.md) | 確認済み |
+| [二人暮し](futarigurashi.md) | 確認済み |
+| [がんばっちゃえ！](ganbacchae.md) | 確認済み |
+| [元気のない日の子守唄](genki-no-nai-hi-no-komoriuta.md) | 確認済み |
 | [原色GAL 派手に行くべ！](genshoku-gal-hade-ni-yukube.md) | 確認済み |
+| [GET ALONG WITH YOU](get-along-with-you.md) | 確認済み |
 | [Give Me Up](give-me-up.md) | 確認済み |
 | [ガラスのパンプス](glass-no-pumps.md) | 確認済み |
+| [Go Girl 〜恋のヴィクトリー〜](go-girl-koi-no-victory.md) | 確認済み |
 | [はぴ☆はぴ サンデー！](hapi-hapi-sunday.md) | 確認済み |
+| [ハピネス 〜幸福歓迎！〜](happiness-kofuku-kangei.md) | 確認済み |
 | [晴れ 雨 のち スキ ♡](hare-ame-nochi-suki.md) | 確認済み |
+| [春が来た](haru-ga-kita.md) | 確認済み |
 | [Hello!のテーマ](hello-no-theme.md) | 確認済み |
 | [人知れず 胸を奏でる 夜の秋](hitoshirezu-mune-wo-kanaderu-yoru-no-aki.md) | 確認済み |
 | [I WISH](i-wish.md) | 確認済み |
 | [一月一日](ichigatsu-tsuitachi.md) | 確認済み |
+| [行くZYX! FLY HIGH](iku-zyx-fly-high.md) | 確認済み |
 | [色っぽい女～SEXY BABY～](iroppoi-onna-sexy-baby.md) | 確認済み |
+| [情熱行き 未来船](jonetsu-yuki-miraisen.md) | 確認済み |
+| [女子かしまし物語](joshi-kashimashi-monogatari.md) | 確認済み |
 | [十年愛](junen-ai.md) | 確認済み |
 | [カッチョイイゼ！JAPAN](kacchoii-ze-japan.md) | 確認済み |
 | [革命チックKISS](kakumei-chikku-kiss.md) | 確認済み |
 | [かもめの水兵さん](kamome-no-suihei-san.md) | 確認済み |
+| [かわいい彼](kawaii-kare.md) | 確認済み |
 | [ケンチャナ ～大丈夫～](kenchana-daijobu.md) | 確認済み |
+| [黄色いお空で BOOM BOOM BOOM](kiiroi-osora-de-boom-boom-boom.md) | 確認済み |
+| [恋人は心の応援団](koibito-wa-kokoro-no-oendan.md) | 確認済み |
 | [恋する♡エンジェル♡ハート](koisuru-angel-heart.md) | 確認済み |
 | [ここにいるぜぇ！](koko-ni-iru-ze.md) | 確認済み |
+| [壊れない愛がほしいの](kowarenai-ai-ga-hoshii-no.md) | 確認済み |
 | [悔し涙 ぽろり](kuyashi-namida-porori.md) | 確認済み |
 | [ラララーソソソ](lalala-sososo.md) | 確認済み |
+| [Let's Do 大発見！](lets-do-dai-hakken.md) | 確認済み |
 | [MADAYADE](madayade.md) | 確認済み |
 | [Magic of Love](magic-of-love.md) | 確認済み |
 | [真夏の光線](manatsu-no-kosen.md) | 確認済み |
 | [マノピアノ](manopiano.md) | 確認済み |
+| [MI DA RA 摩天楼](mi-da-ra-matenro.md) | 確認済み |
 | [未知なる未来へ](michi-naru-mirai-e.md) | 確認済み |
+| [みかんの花咲く丘](mikan-no-hana-saku-oka.md) | 確認済み |
+| [ミニモ二。数え歌～お風呂ば～じょん～](mini-moni-counting-song-bath-version.md) | 確認済み |
+| [ミニモニ。ひなまつり！](mini-moni-hinamatsuri.md) | 確認済み |
 | [みんなのたまご](minna-no-tamago.md) | 確認済み |
 | [未来の扉](mirai-no-tobira.md) | 確認済み |
 | [モーニングコーヒー](morning-coffee.md) | 確認済み |
@@ -265,36 +299,60 @@
 | [ムラサキシキブ](murasakishikibu.md) | 確認済み |
 | [泣いちゃうかも](naichau-kamo.md) | 確認済み |
 | [涙の色](namida-no-iro.md) | 確認済み |
+| [涙の太陽](namida-no-taiyo.md) | 確認済み |
 | [夏の思い出](natsu-no-omoide.md) | 確認済み |
 | [夏の夜はデインジャー！](natsu-no-yoru-wa-dainja.md) | 確認済み |
 | [Never Forget](never-forget.md) | 確認済み |
 | [日曜日 What's Going On？](nichiyobi-whats-going-on.md) | 確認済み |
 | [踊れ!モーニングカレー](odore-morning-curry.md) | 確認済み |
+| [王子様と雪の夜](ojisama-to-yuki-no-yoru.md) | 確認済み |
+| [お菓子つくっておっかすぃ～！](okashi-tsukutte-okkaswi.md) | 確認済み |
 | [お前の涙を俺にくれ](omae-no-namida-wo-ore-ni-kure.md) | 確認済み |
 | [お願い魅惑のターゲット](onegai-miwaku-no-target.md) | 確認済み |
 | [男友達](otoko-tomodachi.md) | 確認済み |
+| [乙女 パスタに感動](otome-pasta-ni-kando.md) | 確認済み |
 | [Papillon](papillon.md) | 確認済み |
+| [ピリリと行こう！](piriri-to-yuko.md) | 確認済み |
+| [ぴったりしたいX'mas!](pittari-shitai-xmas.md) | 確認済み |
+| [プロポーズ](propose.md) | 確認済み |
 | [来来！「幸福」](rai-rai-shinfu.md) | 確認済み |
 | [リゾナント ブルー](resonant-blue.md) | 確認済み |
+| [ロックンロール県庁所在地～おぼえちゃいなシリーズ～](rokkunrooru-kenchoshozaichi-oboechaina-shiriizu.md) | 確認済み |
+| [浪漫 〜MY DEAR BOY〜](roman-my-dear-boy.md) | 確認済み |
 | [ロマンティック 浮かれモード](romantic-ukare-mode.md) | 確認済み |
 | [さぁ！ 恋人になろう](saa-koibito-ni-naro.md) | 確認済み |
+| [さあ、早速盛り上げて 行こか〜！！](saa-sassoku-moriagete-iko-ka.md) | 確認済み |
 | [桜チラリ](sakura-chirari.md) | 確認済み |
+| [淋しい熱帯魚](samishii-nettaigyo.md) | 確認済み |
+| [サン・トワ・マミー](sans-toi-ma-mie.md) | 確認済み |
+| [さらさらの川](sarasara-no-kawa.md) | 確認済み |
 | [さよなら「友達にはなりたくないの」](sayonara-tomodachi-ni-wa-naritakunai-no.md) | 確認済み |
+| [スクランブル](scramble.md) | 確認済み |
 | [スクリーン](screen.md) | 確認済み |
 | [先輩 〜LOVE AGAIN〜](senpai-love-again.md) | 確認済み |
+| [SEXY NIGHT～忘れられない彼～](sexy-night-wasurerarenai-kare.md) | 確認済み |
+| [シャボン玉](shabondama.md) | 確認済み |
 | [幸せビーム！好き好きビーム！](shiawase-beam-suki-suki-beam.md) | 確認済み |
 | [幸せですか？](shiawase-desuka.md) | 確認済み |
+| [白いTOKYO](shiroi-tokyo.md) | 確認済み |
 | [SOME BOYS! TOUCH](some-boys-touch.md) | 確認済み |
 | [そっと口づけて ギュッと抱きしめて](sotto-kuchizukete-gyutto-dakishimete.md) | 確認済み |
+| [サウスポー](southpaw.md) | 確認済み |
 | [好きな先輩](suki-na-senpai.md) | 確認済み |
+| [サマーれげぇ！レインボー](summer-reggae-rainbow.md) | 確認済み |
 | [たんぽぽ](tanpopo-album-version.md) | 確認済み |
 | [This is 運命](this-is-unmei.md) | 確認済み |
 | [東京美人](tokyo-bijin.md) | 確認済み |
+| [東京きりぎりす](tokyo-kirigirisu.md) | 確認済み |
 | [東京みちくさ](tokyo-michikusa.md) | 確認済み |
 | [東京、宵街草。](tokyo-yoimachigusa.md) | 確認済み |
 | [うらら](urara.md) | 確認済み |
 | [ウソつきあんた](usotsuki-anta.md) | 確認済み |
+| [うわさのSEXY GUY](uwasa-no-sexy-guy.md) | 確認済み |
+| [われはうみのこ](ware-wa-uminoko.md) | 確認済み |
+| [WOW WOW WOW](wow-wow-wow.md) | 確認済み |
 | [やる気！IT'S EASY](yaruki-its-easy.md) | 確認済み |
+| [横浜蜃気楼](yokohama-shinkiro.md) | 確認済み |
 | [ヤングDAYS!!](young-days.md) | 確認済み |
 | [友情 純情 oh 青春](yujo-junjo-oh-seishun.md) | 確認済み |
 | [夢ならば](yume-naraba.md) | 確認済み |
