@@ -249,21 +249,6 @@ const DEFS: Record<string, () => ListDef> = {
     def.filters = [{ key: "pref", label: "都道府県", options: optionsOf(def.rows, "pref") }];
     return def;
   },
-  source: () => {
-    const KIND: Record<string, string> = { web: "Web", x: "X", physical: "現物", library: "図書館の資料", streaming: "配信", import: "データベース" };
-    const def = simple("source", {
-      heads: ["日付", "信頼度", "種類", "出典"],
-      row: (d) => ({
-        year: yearOf(d.published),
-        data: { rel: str(d.reliability), kind: str(d.kind), year: yearOf(d.published), date: dateKey(d.published), title: str(d.title), refs: withRefs(d.id) },
-        cells: [`<span class="date">${dot(d.published)}</span>`, `<span class="rank rank-${esc(d.reliability)}">${esc(d.reliability)}</span>`, esc(KIND[str(d.kind)] ?? d.kind), `${link(d.id)}${d.publisher ? ` <span class="small">（${esc(d.publisher)}）</span>` : ""}`],
-      }),
-      sorts: [{ label: "題名の順", key: "title" }, ...BY_DATE, { label: "使われている数（多い順）", key: "refs", desc: true, num: true }],
-      lead: T("このサイトの情報のもとになった出典の一覧です。A・B は公式や報道などの確かな出典です☆", "このサイトの情報のもとにした出典の一覧です。A・B は公式や報道などの確かな出典、C・D は参考程度の出典です。"),
-    });
-    def.filters = [{ key: "rel", label: "信頼度", options: optionsOf(def.rows, "rel") }, { key: "kind", label: "種類", options: optionsOf(def.rows, "kind", KIND) }];
-    return def;
-  },
   group: () => {
     const def = simple("group", {
       heads: ["グループ", "種類", "活動期間"],

@@ -1,0 +1,61 @@
+---
+// COVERAGE: どこまで記録できているか（D-088、#103、#171）。集計は packages/schema の computeCoverage（aya coverage と同じ）。
+// 全件の一覧（docs/universe/）はデータと同じ版のもの（AYA_DATA_ROOT）を読む
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { computeCoverage, UNIVERSE_FILES } from "@aya/schema";
+import Base from "../layouts/Base.astro";
+import { DATA_ROOT, entities, statuses } from "../lib/data.ts";
+import { TYPE_LABEL } from "../lib/entity.ts";
+import { esc, link, REPO, T } from "../lib/html.ts";
+
+const universes = UNIVERSE_FILES.filter(([, f]) => existsSync(join(DATA_ROOT, f))).map(([name, f]) => ({ name, markdown: readFileSync(join(DATA_ROOT, f), "utf8") }));
+const c = computeCoverage(entities, statuses, universes);
+// ■□ の棒（20 目盛り）。全部そろうまで満杯・100% にしない
+const bar = (n: number, total: number) => {
+  if (!total) return "－";
+  const r = n / total;
+  const k = n === total ? 20 : Math.min(19, Math.floor(r * 20));
+  return `<span class="tbar">${"■".repeat(k)}<span class="tbar-off">${"□".repeat(20 - k)}</span></span> ${n === total ? 100 : Math.min(99, Math.floor(r * 100))}%`;
+};
+const UNIVERSE_LABEL: Record<string, string> = {
+  "docs/universe/music.md": "松浦亜弥の作品", "docs/universe/units.md": "ユニットの作品", "docs/universe/participations.md": "参加した作品（V.A. など）",
+  "docs/universe/performances.md": "単独公演の日程", "docs/universe/joint-performances.md": "合同公演の日程",
+};
+const fileOf = new Map(UNIVERSE_FILES.map(([name, f]) => [name, f]));
+const uniRows = c.universes
+  .map((u) => {
+    const f = fileOf.get(u.name) ?? "";
+    const missing = u.missing.length ? `<details><summary>まだ登録していない ${u.missing.length} 件</summary><ul class="plain-list">${u.missing.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></details>` : "";
+    return `<tr><th><a href="${REPO}/blob/main/${f}">${UNIVERSE_LABEL[f] ?? esc(u.name)}</a></th><td class="num">${u.registered} / ${u.total}</td><td class="mono">${bar(u.registered, u.total)}${missing}</td></tr>`;
+  })
+  .join("");
+const stateRows = c.states
+  .map((s) => `<tr><th>${TYPE_LABEL[s.type] ?? esc(s.type)}</th><td class="num">${s.total}</td><td class="num">${s.verified}</td><td class="mono">${bar(s.verified, s.total)}</td></tr>`)
+  .join("");
+const fieldSecs = c.fields
+  .map((t) => `<h3 class="sub">${TYPE_LABEL[t.type] ?? esc(t.type)}（${t.total} 件）</h3><table class="list cov"><tbody>${t.fields.map((x) => `<tr><th>${esc(x.label)}</th><td class="num">${x.filled}</td><td class="mono">${bar(x.filled, x.total)}</td></tr>`).join("")}</tbody></table>`)
+  .join("");
+const setlistRows = c.setlists.map((s) => `<tr><td>${link(s.tour, s.name)}</td><td class="num">${s.withSetlist} / ${s.performances}</td><td class="mono">${bar(s.withSetlist, s.performances)}</td></tr>`).join("");
+const ranks = Object.entries(c.sources.byRank).map(([r, n]) => `<span class="rank rank-${esc(r)}">${esc(r)}</span> ${n} 件`).join("　");
+---
+<Base title="網羅の状況" current="網羅" description="松浦亜弥 非公式情報アーカイブの網羅率（全件の一覧の登録、確認状態、項目の埋まり方）">
+  <h1 class="page-title">網羅の状況</h1>
+  <p set:html={T("当サイトが、どこまで記録できているかの一覧です♪ まだまだ調べ中のところも多いので、気長に見守ってくださいね(^^)", "当サイトの記録が、どこまで進んでいるかの一覧です。まだ調べ中の部分も多いですが、少しずつ増やしていきますので、のんびりお付き合いください(^^)")} />
+  <h2 class="band">全件の一覧の登録</h2>
+  <p class="small">公式のディスコグラフィ、MusicBrainz、Wikidata、Wikipedia などを合わせて作った「全件の一覧」のうち、当サイトに登録した数です。一覧の件数は、同じ作品の別の品番を別に数えている行を含みます。</p>
+  <table class="list cov"><thead><tr><th>一覧</th><th>登録</th><th>進み具合</th></tr></thead><tbody set:html={uniRows} /></table>
+  <h2 class="band">種類ごとの確認の状況</h2>
+  <p class="small">当サイトに収録した数と、そのうち出典で確かめ終わった数（確認済み）です。「確認済み」は、出典が必要な項目がすべて A・B の出典で支えられているものです。</p>
+  <table class="list cov"><thead><tr><th>種類</th><th>収録</th><th>確認済み</th><th>確認済みの割合</th></tr></thead><tbody set:html={stateRows} /></table>
+  <h2 class="band">項目の埋まり方</h2>
+  <Fragment set:html={fieldSecs} />
+  <p class="small">クレジットのうち人物のページにつながっているもの：{c.credits.linked} / {c.credits.total}</p>
+  {setlistRows && <>
+    <h2 class="band">曲順の分かっている公演</h2>
+    <p class="small">曲順のない公演のあるツアーだけを出しています。</p>
+    <table class="list cov"><thead><tr><th>ツアー</th><th>曲順あり</th><th>進み具合</th></tr></thead><tbody set:html={setlistRows} /></table>
+  </>}
+  <h2 class="band">出典</h2>
+  <p>全 {c.sources.total} 件（<Fragment set:html={ranks} />）。Wayback Machine の保存のあるもの {c.sources.wayback} 件。</p>
+</Base>

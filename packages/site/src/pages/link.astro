@@ -1,0 +1,69 @@
+---
+// LINK: 公式サイト・SNS（出典に出てくるもの）、資料のサイト、バナー、ファンサイト（D-088、#171）
+import Base from "../layouts/Base.astro";
+import { all, str, type D } from "../lib/data.ts";
+import { esc, SITE, T } from "../lib/html.ts";
+import { BASE } from "../lib/urls.ts";
+
+const SNS = /^https:\/\/(www\.)?(x|twitter|instagram|youtube|ameblo)\.(com|jp)\//;
+// 出典の URL をサイト（origin）ごとにまとめる。発行元の名前は、そのサイトの出典で最も多いもの
+const sites = new Map<string, { names: Map<string, number>; n: number; official: boolean }>();
+for (const s of all("source").map((e) => e.data as D)) {
+  let origin = "";
+  try {
+    const u = new URL(str(s.url));
+    // SNS・動画はアカウント（最初のパス）ごと、ほかはサイトごと
+    const first = u.pathname.split("/")[1] ?? "";
+    origin = SNS.test(`${u.origin}/`) && first && first !== "watch" ? `${u.origin}/${first}/` : `${u.origin}/`;
+  } catch {
+    continue;
+  }
+  if (origin.startsWith("https://web.archive.org")) continue;
+  if (!sites.has(origin)) sites.set(origin, { names: new Map(), n: 0, official: false });
+  const x = sites.get(origin)!;
+  x.n++;
+  const name = str(s.publisher);
+  if (name) x.names.set(name, (x.names.get(name) ?? 0) + 1);
+}
+const nameOf = (x: { names: Map<string, number> }) => [...x.names.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? "";
+const OFFICIAL = /アップフロント|Hello! Project|ハロー！プロジェクト|UP-FRONT|松浦亜弥|橘慶太/;
+const DATA = /MusicBrainz|Wikidata|Discogs|オリコン|ORICON|Billboard|Wikipedia|JASRAC|国立国会図書館/i;
+const li = (test: (u: string, name: string) => boolean) =>
+  [...sites.entries()]
+    .filter(([u, x]) => test(u, nameOf(x)))
+    .sort((a, b) => b[1].n - a[1].n)
+    .map(([u, x]) => `<li><a href="${esc(u)}" rel="nofollow">${esc(nameOf(x) || u)}</a> <span class="small">… ${esc(u)}（出典 ${x.n} 件）</span></li>`)
+    .join("");
+const official = li((u, n) => OFFICIAL.test(n) && !SNS.test(u));
+const sns = li((u) => SNS.test(u));
+const data = li((u, n) => DATA.test(n));
+const origin = Astro.site && Astro.site.hostname !== "localhost" ? new URL(BASE, Astro.site).href : `https://（当サイトの URL）${BASE}`;
+const code = (file: string, w: number, h: number) => `<a href="${origin}"><img src="${origin}${file}" width="${w}" height="${h}" alt="${SITE}"></a>`;
+const banners: [string, number, number, string][] = [
+  ["banner-88x31.png", 88, 31, "88×31（2003）"],
+  ["banner-88x31-2008.png", 88, 31, "88×31（2008）"],
+  ["banner-200x40.png", 200, 40, "200×40（2003）"],
+  ["banner-200x40-2008.png", 200, 40, "200×40（2008）"],
+];
+---
+<Base title="リンク集" current="リンク" description="松浦亜弥に関係するサイトと、当サイトのバナー">
+  <h1 class="page-title">リンク集</h1>
+  <p set:html={T("松浦亜弥さんに関係するサイトと、当サイトが資料に使っているサイトです♪", "松浦亜弥さんに関係するサイトと、当サイトが資料として使っているサイトです。")} />
+  <h2 class="band">公式サイト</h2>
+  <ul class="dotted" set:html={official || "<li>（準備中）</li>"} />
+  <p class="small">※ 当サイトの出典に出てくる公式のサイトです。古いページは、今は見られないこともあります。</p>
+  {sns && <><h2 class="band">SNS・動画</h2><ul class="dotted" set:html={sns} /><p class="small">※ 当サイトの出典に出てくるアカウントです。</p></>}
+  <h2 class="band">資料のサイト</h2>
+  <ul class="dotted" set:html={data || "<li>（準備中）</li>"} />
+  <h2 class="band">ファンサイト</h2>
+  <p set:html={T("（ただいま準備中です… 素敵なファンサイトさんを少しずつ紹介していく予定です♪）", "現在準備中です。")} />
+  <h2 class="band" id="banner">当サイトのバナー</h2>
+  <p set:html={T("リンクしてくださるときは、こちらのバナーをどうぞ☆ お持ち帰りでお願いします！", "リンク用のバナーです。保存してご利用ください。画像への直リンクはご遠慮ください。")} />
+  {banners.map(([f, w, h, label]) => (
+    <div class="banner-item">
+      <p class="small">{label}</p>
+      <img src={`${BASE}${f}`} width={w} height={h} alt={SITE} />
+      <textarea class="code" readonly rows="2" aria-label={`${label} を貼り付ける HTML`}>{code(f, w, h)}</textarea>
+    </div>
+  ))}
+</Base>

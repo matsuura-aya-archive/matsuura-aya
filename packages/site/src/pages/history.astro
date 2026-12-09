@@ -1,0 +1,55 @@
+---
+// HISTORY: 年ごとの活動量の横の棒と、年ごとの表。種類で絞り込める（D-088、#171）
+import Base from "../layouts/Base.astro";
+import { all, str, sungGroup, type D } from "../lib/data.ts";
+import { dot, esc, KIND_RG, link, PERF_KIND, T, whereOf } from "../lib/html.ts";
+
+const MS_KIND: Record<string, string> = { career: "活動", release: "発売", performance: "出演", personal: "私生活", other: "その他" };
+const yearOf = (d: string) => /\d{4}/.exec(d)?.[0] ?? "";
+const key = (d: string) => d.replace(/^\[/, "");
+type Ev = { d: string; cat: "rel" | "live" | "ms"; label: string; html: string };
+// 作品は松浦が歌うものだけ（D-092）。発売の出来事は作品と重なるので出さない
+const evs: Ev[] = [
+  ...all("release-group")
+    .filter((e) => e.data.first_release_date && sungGroup(e.data as D))
+    .map((e) => ({ d: str(e.data.first_release_date), cat: "rel" as const, label: KIND_RG[str(e.data.kind)] ?? "発売", html: `『${link(e.data.id)}』発売` })),
+  ...all("performance")
+    .filter((e) => e.data.date)
+    .map((e) => ({ d: str(e.data.date), cat: "live" as const, label: PERF_KIND[str(e.data.kind)] ?? "公演", html: `${link(e.data.id)}${whereOf(e.data as D) ? `（${esc(whereOf(e.data as D))}）` : ""}` })),
+  ...all("milestone")
+    .filter((e) => e.data.date && e.data.kind !== "release")
+    .map((e) => ({ d: str(e.data.date), cat: "ms" as const, label: MS_KIND[str(e.data.kind)] ?? "出来事", html: link(e.data.id, str(e.data.description).split("。")[0]) })),
+].sort((a, b) => key(a.d).localeCompare(key(b.d)));
+const years = [...new Set(evs.map((e) => yearOf(e.d)))].filter(Boolean).sort();
+const cnt = (y: string, c: string) => evs.filter((e) => yearOf(e.d) === y && e.cat === c).length;
+const max = Math.max(1, ...years.map((y) => cnt(y, "rel") + cnt(y, "live") + cnt(y, "ms")));
+const W = 96 / max;
+const bars = years
+  .map((y) => {
+    const [r, l, m] = [cnt(y, "rel"), cnt(y, "live"), cnt(y, "ms")];
+    return `<tr><th><a href="#y${y}">${y}</a></th><td class="bars"><span class="bar bar-rel" style="width:${r * W}%"></span><span class="bar bar-live" style="width:${l * W}%"></span><span class="bar bar-ms" style="width:${m * W}%"></span></td><td class="num">${r + l + m}</td></tr>`;
+  })
+  .join("");
+const CAT = { rel: "発売", live: "公演・出演", ms: "出来事" };
+const sections = years
+  .map((y) => {
+    const rows = evs
+      .filter((e) => yearOf(e.d) === y)
+      .map((e) => `<tr data-cat="${e.cat}"><td class="date">${esc(dot(e.d) || y)}</td><td><span class="tag tag-${e.cat}">${esc(e.label)}</span></td><td>${e.html}</td></tr>`)
+      .join("");
+    return `<h2 class="band" id="y${y}">${y}年</h2><table class="list hist"><tbody>${rows}</tbody></table><p class="more small"><a href="#top">▲このページの上へ</a></p>`;
+  })
+  .join("");
+const filters = Object.entries(CAT).map(([k, l]) => `<label><input type="checkbox" class="f-cat" value="${k}" checked> ${l}</label>`).join("");
+---
+<Base title="年表" current="年表" description="松浦亜弥の年表: 作品の発売、公演・出演、出来事">
+  <h1 class="page-title" id="top">年表</h1>
+  <p set:html={T("デビューのころから今までの出来事を、年ごとにまとめました♪ 発売・公演・出来事の数を、まずはグラフでどうぞ☆", "デビューから現在までの出来事を、年ごとにまとめています。まずは発売・公演・出来事の件数を、グラフでご覧ください。")} />
+  <h2 class="band">年ごとの活動量</h2>
+  <p class="small legend"><span class="bar bar-rel"></span>発売 <span class="bar bar-live"></span>公演・出演 <span class="bar bar-ms"></span>出来事（年を押すと、その年へ飛びます）</p>
+  <table class="info yearbars"><tbody set:html={bars} /></table>
+  <div class="filters" id="filters" hidden><span>表示する種類：</span><Fragment set:html={filters} /></div>
+  <p class="small" set:html={`年：${years.map((y) => `<a href="#y${y}">${y}</a>`).join(" | ")}`} />
+  <Fragment set:html={sections} />
+  <script is:inline>document.getElementById("filters").hidden=false;document.querySelectorAll(".f-cat").forEach(function(c){c.addEventListener("change",function(){var on={};document.querySelectorAll(".f-cat").forEach(function(x){on[x.value]=x.checked});document.querySelectorAll("tr[data-cat]").forEach(function(r){r.hidden=!on[r.getAttribute("data-cat")]})})});</script>
+</Base>

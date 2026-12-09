@@ -44,12 +44,12 @@ main { min-width: 0; }
 .reading { margin: 0 0 8px; font-size: 13px; }
 .roman { font-family: Verdana, sans-serif; font-size: 12px; }
 .crumb { font-size: 12px; margin: 0 0 6px; }
-.band, .legacy h2 { font-size: 13px; font-weight: bold; margin: 18px 0 6px; padding: 2px 8px; }
-.band::before, .legacy h2::before { content: "■"; margin-right: 4px; }
+.band { font-size: 13px; font-weight: bold; margin: 18px 0 6px; padding: 2px 8px; }
+.band::before { content: "■"; margin-right: 4px; }
 table { border-collapse: collapse; width: 100%; }
-.info th, .info td, .list th, .list td, .legacy table th, .legacy table td { border: 1px solid; padding: 3px 6px; vertical-align: top; text-align: left; }
+.info th, .info td, .list th, .list td { border: 1px solid; padding: 3px 6px; vertical-align: top; text-align: left; }
 .info th { width: 7.5em; white-space: nowrap; font-weight: normal; }
-.list th, .legacy table th { font-size: 12px; white-space: nowrap; }
+.list th { font-size: 12px; white-space: nowrap; }
 .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .date { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .mono { font-family: "Courier New", monospace; white-space: nowrap; }
@@ -137,10 +137,10 @@ table { border-collapse: collapse; width: 100%; }
 .v-ab .mini-banner { background: #fff; color: var(--dark); border: 2px outset var(--main-lt); }
 /* 見出しの帯 */
 /* 表 */
-.v-ab .info th, .v-ab .info td, .v-ab .list th, .v-ab .list td, .v-ab .legacy table th, .v-ab .legacy table td { border: 1px solid var(--line); }
+.v-ab .info th, .v-ab .info td, .v-ab .list th, .v-ab .list td { border: 1px solid var(--line); }
 .v-ab .info th { background: var(--pale); color: var(--dark); }
-.v-ab .list th, .v-ab .legacy table th { background: var(--dark); color: #fff; }
-.v-ab .list tbody tr:nth-child(even) td, .v-ab .legacy table tbody tr:nth-child(even) td { background: var(--pale2); }
+.v-ab .list th { background: var(--dark); color: #fff; }
+.v-ab .list tbody tr:nth-child(even) td { background: var(--pale2); }
 /* リンクと日付の色 */
 .v-ab a:link { color: #0000ff; }
 .v-ab a:visited { color: #800080; }
@@ -154,8 +154,8 @@ table { border-collapse: collapse; width: 100%; }
 .v-ab .site-foot { background: var(--pale); }
 
 /* ---- 今風に見える部分の見直し（#92）。当時の型の候補 ---- */
-.v-ab .band, .v-ab .legacy h2 { background: none; color: var(--main-dk); border: 0; border-bottom: 2px solid var(--main); padding: 0 2px 1px; font-size: 15px; }
-.v-ab .band::before, .v-ab .legacy h2::before { content: "◆"; color: var(--accent); }
+.v-ab .band { background: none; color: var(--main-dk); border: 0; border-bottom: 2px solid var(--main); padding: 0 2px 1px; font-size: 15px; }
+.v-ab .band::before { content: "◆"; color: var(--accent); }
 .v-ab .entrance { display: block; }
 .v-ab .entrance li { border: 0; background: none; padding: 2px 0; }
 .v-ab .entrance li a, .v-ab .entrance li .a { display: inline; font-size: 14px; }
@@ -169,9 +169,9 @@ table { border-collapse: collapse; width: 100%; }
 .v-ab .list tbody th { background: var(--pale); color: var(--dark); font-size: 14px; font-weight: normal; }
 .v-ab .ver { border-color: var(--main-lt); color: var(--main-dk); background: #fff; }
 /* 節の見出しとページの題名は、表のセルに色を敷いた帯 */
-.v-ab .band, .v-ab .legacy h2 { background: var(--main); color: #fff; font-size: 14px; padding: 2px 6px; }
-.v-ab .band::before, .v-ab .legacy h2::before { content: "■"; color: var(--on-dark); margin-right: 4px; }
-.v-ab .band a:link, .v-ab .band a:visited, .v-ab .legacy h2 a:link, .v-ab .legacy h2 a:visited { color: #fff; }
+.v-ab .band { background: var(--main); color: #fff; font-size: 14px; padding: 2px 6px; }
+.v-ab .band::before { content: "■"; color: var(--on-dark); margin-right: 4px; }
+.v-ab .band a:link, .v-ab .band a:visited { color: #fff; }
 .v-ab .page-title { background: var(--dark); color: #fff; text-align: center; padding: 4px 8px; margin: 0 0 8px; }
 .v-ab .side li a::before { content: "■"; color: var(--main-lt); }
 /* カウンターは黒地に緑の数字 */
@@ -205,11 +205,11 @@ table { border-collapse: collapse; width: 100%; }
 .v-f .side-box .mini-banner { margin: 8px auto 4px; }
 .v-f .mid-banner { background: linear-gradient(90deg, var(--p2), var(--p1)); border: 1px solid var(--p3); text-shadow: 0 1px 1px var(--p3); }
 /* 見出し: 節は淡い単色の帯、ページの題名はぼかしの帯 */
-.v-f .band, .v-f .legacy h2 { background: var(--pale); color: var(--p3); border: solid var(--line); border-width: 1px 0; font-size: 14px; padding: 2px 8px; }
-.v-f .band::before, .v-f .legacy h2::before { content: none; }
+.v-f .band { background: var(--pale); color: var(--p3); border: solid var(--line); border-width: 1px 0; font-size: 14px; padding: 2px 8px; }
+.v-f .band::before { content: none; }
 .v-f .page-title { background: linear-gradient(90deg, var(--p2), var(--p1) 45%, #fff); color: #fff; font-size: 18px; padding: 4px 10px; margin: 0 0 8px; text-shadow: 0 0 3px var(--p3), 0 1px 1px var(--p3); }
-.v-f .info th, .v-f .info td, .v-f .list th, .v-f .list td, .v-f .legacy table th, .v-f .legacy table td { border: 1px solid var(--line); }
-.v-f .info th, .v-f .list th, .v-f .legacy table th { background: var(--pale); color: var(--p3); font-weight: normal; }
+.v-f .info th, .v-f .info td, .v-f .list th, .v-f .list td { border: 1px solid var(--line); }
+.v-f .info th, .v-f .list th { background: var(--pale); color: var(--p3); font-weight: normal; }
 .v-f .setlist .sec td { color: var(--p3); background: var(--pale2); }
 .v-f .dated li, .v-f .plain-list li, .v-f .updates li, .v-f .today li, .v-f .results li, .v-f .page-foot { border-color: var(--line); }
 .v-f .entrance { display: block; }
@@ -294,7 +294,7 @@ body.v-ab .t08, body.v-f .t03 { display: none; }
 .v-ab .side-box .since { margin: 6px 4px; }
 .counts { justify-content: space-between; }
 .counts dd { margin: 0; text-align: right; }
-.list td.num, .legacy table td.num { text-align: right; }
+.list td.num { text-align: right; }
 .entrance li a::before { display: inline-block; text-decoration: none; }
 .yearbars .num { width: 3.5em; }
 .yearbars .bars { font-size: 0; vertical-align: middle; }
@@ -339,17 +339,6 @@ body.v-ab .t08, body.v-f .t03 { display: none; }
   html[data-m="k"] .cov td.num:not(:empty)::before { content: ""; }
   html[data-m="k"] .cov .tbar { font-size: 9px; }
 }
-
-/* ===== つなぎのページ（scripts/gen-pages.ts の Markdown。#169〜#171 で当時風のページに移す） ===== */
-.legacy table { border-collapse: collapse; width: 100%; margin: 6px 0; }
-.legacy .aya-fields td:first-child { width: 8em; white-space: nowrap; }
-.legacy .aside { border: 1px solid; padding: 2px 10px; margin: 8px 0; font-size: 13px; }
-.legacy .aside-caution { border-color: #c60; background: #fff6e8; }
-.legacy .aside-tip { border-color: #393; background: #f0fff0; }
-.legacy details { margin: 10px 0; font-size: 13px; }
-.legacy summary { cursor: pointer; }
-.legacy hr { border: 0; border-top: 1px dotted #999; }
-@media (max-width: 640px) { .legacy { overflow-x: auto; } .legacy table { font-size: 12px; } }
 
 /* ---------- 実体のページ（#169） ---------- */
 h3.sub { font-size: 13px; margin: 10px 0 4px; }

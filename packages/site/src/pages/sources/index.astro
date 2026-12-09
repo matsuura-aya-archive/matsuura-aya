@@ -1,0 +1,45 @@
+---
+// SOURCES: 出典を発行元ごとにまとめ、件数・信頼度の内訳・参照の数を出す（D-088、#171）
+import Base from "../../layouts/Base.astro";
+import { all, str, type D } from "../../lib/data.ts";
+import { backrefs } from "../../lib/entity.ts";
+import { dot, esc, link, T } from "../../lib/html.ts";
+import { BASE } from "../../lib/urls.ts";
+
+const src = all("source").map((e) => e.data as D);
+const groups = new Map<string, D[]>();
+for (const s of src) {
+  const k = str(s.publisher) || "（発行元なし）";
+  if (!groups.has(k)) groups.set(k, []);
+  groups.get(k)!.push(s);
+}
+const sorted = [...groups.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], "ja"));
+const rankOf = (l: D[]) =>
+  ["A", "B", "C", "D"]
+    .map((r) => [r, l.filter((s) => s.reliability === r).length] as const)
+    .filter(([, n]) => n)
+    .map(([r, n]) => `<span class="rank rank-${r}">${r}</span> ${n} 件`)
+    .join("　");
+const idx = sorted.map(([k, l], i) => `<a href="#p${i}">${esc(k)}</a>（${l.length}）`).join(" ／ ");
+const secs = sorted
+  .map(([k, l], i) => {
+    const items = l
+      .slice()
+      .sort((a, b) => str(a.title).localeCompare(str(b.title), "ja"))
+      .map((s) => {
+        const ext = s.url ? ` <a href="${esc(s.url)}" rel="nofollow">⇒サイトへ</a>` : "";
+        return `<li><span class="rank rank-${esc(s.reliability)}">${esc(s.reliability)}</span>${link(s.id)}${ext}${s.accessed ? ` <span class="small date">（${dot(s.accessed)} 取得）</span>` : ""} <span class="small">… ${backrefs.get(str(s.id))?.size ?? 0} 件の記録で参照</span></li>`;
+      })
+      .join("");
+    return `<h2 class="band" id="p${i}">${esc(k)}（${l.length} 件）</h2><p class="small">信頼度：${rankOf(l)}</p><ul class="plain-list sources-list">${items}</ul>`;
+  })
+  .join("");
+---
+<Base title="出典" current="出典" description="松浦亜弥 非公式情報アーカイブの出典の一覧（発行元ごと）">
+  <h1 class="page-title">出典</h1>
+  <p set:html={T(`当サイトの記録の、もとになっている資料の一覧です☆ 発行元ごとにまとめてあります。全 ${src.length} 件♪`, `当サイトの記録のもとになっている資料の一覧です。発行元ごとにまとめています（全 ${src.length} 件）。`)} />
+  <p class="small">信頼度の内訳：<Fragment set:html={rankOf(src)} /></p>
+  <p class="small" set:html={idx} />
+  <Fragment set:html={secs} />
+  <p class="small">※ A・B は公式や報道などの確かな出典、C・D は参考程度の出典です。くわしくは<a href={`${BASE}about/#marks`}>このサイトについて</a>を<Fragment set:html={T("どうぞ！", "ご覧ください。")} /></p>
+</Base>

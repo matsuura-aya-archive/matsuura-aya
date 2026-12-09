@@ -1,5 +1,5 @@
 // URL の種類の名前（D-081）。データの ID（`works/addicted`）は変えず、URL だけを読者向けの英語名にする。
-// サイトのページ、scripts/gen-pages.ts、のちの JSON の書き出しは、この表だけを使う
+// サイトのページと、のちの JSON の書き出しは、この表だけを使う
 import { TYPE_DIRS, type EntityType } from "@aya/schema";
 
 const READER_DIR: Partial<Record<EntityType, string>> = {

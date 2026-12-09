@@ -20,7 +20,7 @@ const THEMES = [
   { key: "ab", name: "2003" },
   { key: "f", name: "2008" },
 ];
-// メニューは英語の大文字（D-085）。左は現在地の判定に使う名前。LINK は #171 で足す
+// メニューは英語の大文字（D-085）。左は現在地の判定に使う名前
 const MENU: [string, string, string][] = [
   ["トップ", "", "TOP"],
   ["ディスコグラフィ", "discography/", "DISCOGRAPHY"],
@@ -29,6 +29,7 @@ const MENU: [string, string, string][] = [
   ["年表", "history/", "HISTORY"],
   ["出典", "sources/", "SOURCES"],
   ["網羅", "coverage/", "COVERAGE"],
+  ["リンク", "link/", "LINK"],
   ["サイト", "about/", "ABOUT"],
 ];
 const pageTitle = current === "トップ" ? SITE : `${title} - ${SITE}`;

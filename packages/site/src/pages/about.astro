@@ -1,0 +1,72 @@
+---
+// ABOUT: 説明と断り書き、方針、印の意味、利用条件と連絡先、作り方（D-088、PLAN §9.1、#171）
+import Base from "../layouts/Base.astro";
+import { REPO, T, UNOFFICIAL } from "../lib/html.ts";
+import { BASE } from "../lib/urls.ts";
+
+const issue = (t: string) => `${REPO}/issues/new?template=${t}`;
+---
+<Base title="このサイトについて" current="サイト" description="松浦亜弥 非公式情報アーカイブについて: 方針、印の意味、利用条件、作り方">
+  <h1 class="page-title">このサイトについて</h1>
+  <p set:html={T("当サイトに来てくださって、ありがとうございます♪ 初めての方は、まずこのページを読んでくださいね☆", "当サイトにお越しいただき、ありがとうございます。初めての方は、まずこちらをご一読ください。")} />
+
+  <h2 class="band" id="site">当サイトについて</h2>
+  <p>当サイトは、<strong>松浦亜弥さん</strong>の作品・ライブ・出演を、出典付きで記録している非公式のデータベースです。ひとつひとつの情報に、もとになった資料（出典）を付けています。</p>
+  <p set:html={UNOFFICIAL} />
+  <p>調べものと更新は、主に AI（Anthropic の Claude）が行い、運営者が確かめています。<Fragment set:html={T("間違いがあるかもしれないので、気づいたことがあれば、ぜひ教えてください！", "誤りがあるかもしれませんので、お気づきの点がありましたらお知らせいただけるとうれしいです。")} /></p>
+
+  <h2 class="band" id="words">言葉の使い分け</h2>
+  <table class="info"><tbody>
+    <tr><th>作品</th><td>シングルやアルバムなど、ひとつのタイトルとして出たもの（<a href={`${BASE}discography/`}>DISCOGRAPHY</a>）</td></tr>
+    <tr><th>盤</th><td>作品の初回盤・通常盤・配信など、品番ごとのもの</td></tr>
+    <tr><th>楽曲</th><td>曲そのもの（作詞・作曲）。同じ曲のライブや別のアレンジもひとつの楽曲です（<a href={`${BASE}songs/`}>SONGS</a>）</td></tr>
+    <tr><th>音源</th><td>録音ごとのもの。オリジナル、リミックス、インストゥルメンタルなどを分けています</td></tr>
+    <tr><th>ライブ・出演</th><td>コンサートやテレビなど、1 回ごとの公演と出演（<a href={`${BASE}performances/`}>LIVE</a>）</td></tr>
+  </tbody></table>
+  <p class="small">DISCOGRAPHY と SONGS には、松浦亜弥さん（と、松浦亜弥さんが加わったグループ）が歌う作品と楽曲だけを載せています。合同公演で歌われたほかの歌手の曲にもページがあり、公演や盤のページからたどれます。</p>
+
+  <h2 class="band" id="policy">出典と私生活について</h2>
+  <ul class="dotted">
+    <li>出典のない情報は載せません。資料の本文で確かめられたことだけを書いています。</li>
+    <li>出典は信頼度で A〜D に分けています。A は公式や現物、B は主な報道や音楽のデータベース、C は Wikipedia など、D は出典の分からない話です。</li>
+    <li>資料どうしで内容が食い違うときは、どちらも残して、どちらを採ったかと理由を書いています。</li>
+    <li>私生活は、公式の発表と主な報道にあることだけを載せます。住んでいる場所や、ご家族の個人的な情報は載せません。</li>
+    <li>画像・音声・映像・歌詞は載せません。公式の試聴のプレーヤーは、ボタンを押したときだけ読み込みます。</li>
+  </ul>
+
+  <h2 class="band" id="marks">印の意味と使い方</h2>
+  <table class="info"><tbody>
+    <tr><th><sup class="fn">[1]</sup></th><td>その項目の出典の番号です。押すと、ページの下の出典へ飛びます。</td></tr>
+    <tr><th><span class="st st-unverified">未確認</span></th><td>C・D の出典しかなく、まだ確かめ終わっていない項目です。</td></tr>
+    <tr><th><span class="st st-conflict">食い違いあり</span></th><td>出典によって内容が違い、まだどちらか決めていない項目です。</td></tr>
+    <tr><th><span class="st st-missing">出典なし</span></th><td>出典がまだ付いていない項目です。</td></tr>
+    <tr><th><span class="rank rank-A">A</span></th><td>出典の信頼度（A〜D）です。</td></tr>
+  </tbody></table>
+  <p>印の付いていない項目は、A・B の出典で確かめ終わったもの<Fragment set:html={T("です☆", "です。")} /> 各ページの下に「確認済み ○ / ○ 項目」と出ています。項目ごとの確認状態と出典は、ページの下の「項目ごとの確認状態」で見られます。</p>
+
+  <h2 class="band" id="how">作り方</h2>
+  <ul class="dotted">
+    <li>AI（Claude）が、公式サイトの当時の保存版、現物、データベースなどの出典をもとにデータを作ります。</li>
+    <li>自動の検査で、すべての項目に出典があるか、私生活や権利の決まりを守っているかを確かめます。</li>
+    <li>別の AI が、自動で取り込んだ事実を抜き取りで出典と照合します。</li>
+    <li>出典が弱いものや、私生活に関わるものなどの例外は、運営者が確認してから載せます。</li>
+  </ul>
+  <p>各ページの下の「変更の履歴」に、そのページのデータを変えた変更（GitHub の Pull Request）を新しい順に並べています。「確認」の欄の意味は次のとおりです。</p>
+  <table class="info"><tbody>
+    <tr><th>AI が作成（自動確認）</th><td>AI が作り、自動の検査と判定だけで反映した</td></tr>
+    <tr><th>人が確認済み</th><td>私生活に関わるもの、出典の弱いものなどの例外として、運営者が確認してから反映した</td></tr>
+    <tr><th>記録なし</th><td>判定を記録する仕組みを入れる前の変更</td></tr>
+  </tbody></table>
+
+  <h2 class="band" id="terms">利用条件と連絡先</h2>
+  <ul class="dotted">
+    <li>データは <a href={`${REPO}/blob/main/LICENSE-DATA`}>CC0 1.0</a>（自由に使ってOK、表示も不要）、文章は <a href={`${REPO}/blob/main/LICENSE-CONTENT`}>CC BY 4.0</a>（当サイトの名前を書いてもらえればOK）、プログラムは <a href={`${REPO}/blob/main/LICENSE`}>MIT</a> です。引用した発言は CC0 の対象外です。</li>
+    <li><Fragment set:html={T("当サイトはリンクフリーです♪ ご報告は不要です！", "当サイトはリンクフリーです。ご連絡は不要です。")} /> バナーは<a href={`${BASE}link/#banner`}>リンク集</a>にあります。</li>
+    <li>情報の提供や間違いの報告は、GitHub の Issue で受け付けています（<a href={issue("info.yml")}>情報を提供する</a> ／ <a href={issue("correction.yml")}>誤りを報告する</a>）。各ページの下のリンクから開くと、対象のページが入った状態で始められます。出典（URL、資料名とページなど）を添えてください。</li>
+    <li>ご本人・所属事務所・権利者からの削除や訂正の要請は、Issue ではなく <a href={`${REPO}/blob/main/CONTACT.md`}>連絡の窓口</a>で受け付けます。確認のうえ、ただちに非公開にします。</li>
+  </ul>
+
+  <h2 class="band" id="operator">運営者</h2>
+  <p>GitHub の Organization <a href="https://github.com/matsuura-aya-archive">matsuura-aya-archive</a> が運営しています。運営しているアカウントは <a href="https://github.com/matsuura-aya-archive">matsuura-aya-archive</a> です。データと作り方は、すべて<a href={REPO}>リポジトリ</a>で公開しています。</p>
+  {process.env.AYA_CF_BEACON_TOKEN && <p class="small">アクセスの集計に Cloudflare Web Analytics を使っています（Cookie を使わない集計です）。</p>}
+</Base>
