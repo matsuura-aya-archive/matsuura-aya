@@ -11,7 +11,7 @@ performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people
 setlist:
   - { order: 1, section: main, work: works/all-for-one-one-for-all, note: "出演: V.A." }
   - { order: 2, section: main, work: works/rai-rai-shinfu, note: "出演: V.A." }
-  - { order: 3, section: main, title: "一月一日", note: "出演: V.A." }
+  - { order: 3, section: main, work: works/ichigatsu-tsuitachi, note: "出演: V.A." }
   - { order: 4, section: main, work: works/nichiyobi-whats-going-on, note: "出演: V.A." }
   - { order: 5, section: main, work: works/tokyo-michikusa, note: "出演: V.A." }
   - { order: 6, section: main, work: works/kakumei-chikku-kiss, note: "出演: V.A." }

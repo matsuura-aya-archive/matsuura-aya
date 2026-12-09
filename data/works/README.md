@@ -2,7 +2,7 @@
 
 # 楽曲（works）
 
-松浦が歌った楽曲 193 件（ほかに、松浦が歌っていない楽曲 86 件）。[データの一覧に戻る](../README.md)
+松浦が歌った楽曲 193 件（ほかに、松浦が歌っていない楽曲 92 件）。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -202,7 +202,7 @@
 
 ## 松浦が歌っていない楽曲
 
-86 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
+92 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
 
 | 名前 | 状態 |
 |---|---|
@@ -223,8 +223,10 @@
 | [バラライカ](balalaika.md) | 確認済み |
 | [僕らが生きる MY ASIA](bokura-ga-ikiru-my-asia.md) | 確認済み |
 | [ブギートレイン'03](boogie-train-03.md) | 確認済み |
+| [co・no・mi・chi](co-no-mi-chi.md) | 確認済み |
 | [抱きしめて 抱きしめて](dakishimete-dakishimete.md) | 確認済み |
 | [だって 生きてかなくちゃ](datte-ikitekanakucha.md) | 確認済み |
+| [デビュー！～恋する角には福来る～](debut-koisuru-kado-niwa-fuku-kitaru.md) | 確認済み |
 | [デコボコセブンティーン](dekoboko-seventeen.md) | 確認済み |
 | [エーゲ海に抱かれて](eegekai-ni-dakarete.md) | 確認済み |
 | [笑顔YESヌード](egao-yes-nude.md) | 確認済み |
@@ -235,8 +237,10 @@
 | [ガラスのパンプス](glass-no-pumps.md) | 確認済み |
 | [はぴ☆はぴ サンデー！](hapi-hapi-sunday.md) | 確認済み |
 | [晴れ 雨 のち スキ ♡](hare-ame-nochi-suki.md) | 確認済み |
+| [Hello!のテーマ](hello-no-theme.md) | 確認済み |
 | [人知れず 胸を奏でる 夜の秋](hitoshirezu-mune-wo-kanaderu-yoru-no-aki.md) | 確認済み |
 | [I WISH](i-wish.md) | 確認済み |
+| [一月一日](ichigatsu-tsuitachi.md) | 確認済み |
 | [色っぽい女～SEXY BABY～](iroppoi-onna-sexy-baby.md) | 確認済み |
 | [十年愛](junen-ai.md) | 確認済み |
 | [カッチョイイゼ！JAPAN](kacchoii-ze-japan.md) | 確認済み |
@@ -252,6 +256,7 @@
 | [真夏の光線](manatsu-no-kosen.md) | 確認済み |
 | [マノピアノ](manopiano.md) | 確認済み |
 | [未知なる未来へ](michi-naru-mirai-e.md) | 確認済み |
+| [みんなのたまご](minna-no-tamago.md) | 確認済み |
 | [未来の扉](mirai-no-tobira.md) | 確認済み |
 | [モーニングコーヒー](morning-coffee.md) | 確認済み |
 | [Mr.Moonlight～愛のビッグバンド～](mr-moonlight-ai-no-big-band.md) | 確認済み |
@@ -290,5 +295,6 @@
 | [うらら](urara.md) | 確認済み |
 | [ウソつきあんた](usotsuki-anta.md) | 確認済み |
 | [やる気！IT'S EASY](yaruki-its-easy.md) | 確認済み |
+| [ヤングDAYS!!](young-days.md) | 確認済み |
 | [友情 純情 oh 青春](yujo-junjo-oh-seishun.md) | 確認済み |
 | [夢ならば](yume-naraba.md) | 確認済み |
