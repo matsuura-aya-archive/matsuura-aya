@@ -2,7 +2,7 @@
 
 # 音源（recordings）
 
-439 件。[データの一覧に戻る](../README.md)
+441 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -174,6 +174,8 @@
 | [花いちもんめ](hana-ichi-monme.md) | 確認済み |
 | [ハピネス](happiness.md) | 確認済み |
 | [ハピネス 〜幸福歓迎！〜](happiness-kofuku-kangei.md) | 確認済み |
+| [Happy Night](happy-night.md) | 確認済み |
+| [ハッピーサマーウェディング](happy-summer-wedding.md) | 確認済み |
 | [HAPPY TO GO!](happy-to-go.md) | 確認済み |
 | [晴れ 雨 のち スキ ♡](hare-ame-nochi-suki.md) | 確認済み |
 | [初恋](hatsukoi.md) | 確認済み |

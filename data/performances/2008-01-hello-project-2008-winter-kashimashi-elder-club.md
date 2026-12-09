@@ -27,9 +27,11 @@ setlist:
   - { order: 16, section: main, work: works/sexy-night-wasurerarenai-kare, note: "出演: V.A." }
   - { order: 17, section: main, work: works/akai-freesia, note: "出演: V.A." }
   - { order: 18, section: main, work: works/koisuru-angel-heart, note: "出演: V.A." }
-  - { order: 19, section: main, title: "モーニングメドレー(抱いて HOLD ON ME!～ハッピ－サマーウェディング～Happy Night)", note: "出演: V.A." }
-  - { order: 20, section: main, work: works/hkbn-50010-25, note: "出演: V.A." }
-  - { order: 21, section: main, work: works/michi-naru-mirai-e, note: "出演: V.A." }
+  - { order: 19, section: medley, work: works/daite-hold-on-me, medley: "モーニングメドレー(抱いて HOLD ON ME!～ハッピ－サマーウェディング～Happy Night)", note: "出演: V.A." }
+  - { order: 20, section: medley, work: works/happy-summer-wedding, medley: "モーニングメドレー(抱いて HOLD ON ME!～ハッピ－サマーウェディング～Happy Night)", note: "出演: V.A." }
+  - { order: 21, section: medley, work: works/happy-night, medley: "モーニングメドレー(抱いて HOLD ON ME!～ハッピ－サマーウェディング～Happy Night)", note: "出演: V.A." }
+  - { order: 22, section: main, work: works/hkbn-50010-25, note: "出演: V.A." }
+  - { order: 23, section: main, work: works/michi-naru-mirai-e, note: "出演: V.A." }
 video: [releases/hkbn-50097]
 sources:
   - { ref: sources/up-front-works-hkbn-50097, supports: [kind, tour, performers, setlist_basis, setlist, video, body] }
@@ -37,4 +39,4 @@ sources:
 updated: 2026-12-09
 ---
 
-映像作品（HKBN-50097、Hello! Project 2008 Winter LIVE DVD BOX）の 2 枚目の収録。公式の収録内容に収録日と会場がなく、どの回か分からないので、ツアーの期間の公演として 1 件にした。曲順は章の順で、抜けや入れ替えがありうる。章のうち MC、オープニング、VTR などの曲以外は曲順に入れていない。公式の収録内容の出演がすべて「V.A.」で、歌唱メンバーは分からない。「モーニングメドレー」は公式の章名のまま 1 項目にした。`data/` にない曲は `title` だけで入れた。
+映像作品（HKBN-50097、Hello! Project 2008 Winter LIVE DVD BOX）の 2 枚目の収録。公式の収録内容に収録日と会場がなく、どの回か分からないので、ツアーの期間の公演として 1 件にした。曲順は章の順で、抜けや入れ替えがありうる。章のうち MC、オープニング、VTR などの曲以外は曲順に入れていない。公式の収録内容の出演がすべて「V.A.」で、歌唱メンバーは分からない。メドレーの章は、章名にある曲ごとに分け、`medley` に章名を入れた。`data/` にない曲は `title` だけで入れた。

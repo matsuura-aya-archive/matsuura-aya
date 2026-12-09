@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-987 件。[データの一覧に戻る](../README.md)
+989 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -271,6 +271,7 @@
 | [MusicBrainz: セカンドモーニング（EPCE-5025）](musicbrainz-release-epce-5025.md) |  | B |
 | [MusicBrainz: Magic of Love（EPCE-5028）](musicbrainz-release-epce-5028.md) |  | B |
 | [MusicBrainz: Taiyo & Ciscomoon 1（EPCE-5032）](musicbrainz-release-epce-5032.md) |  | B |
+| [MusicBrainz: ハッピーサマーウェディング（EPCE-5056）](musicbrainz-release-epce-5056.md) |  | B |
 | [MusicBrainz: 乙女 パスタに感動（EPCE-5060）](musicbrainz-release-epce-5060.md) |  | B |
 | [MusicBrainz: ミニモニ。ジャンケンぴょん! / 春夏秋冬だいすっき!（EPCE-5078）](musicbrainz-release-epce-5078.md) |  | B |
 | [MusicBrainz: 情熱行き 未来船（EPCE-5085）](musicbrainz-release-epce-5085.md) |  | B |
@@ -659,6 +660,7 @@
 | [UP-FRONT WORKS: セカンドモーニング（EPCE-5025）](up-front-works-epce-5025.md) |  | A |
 | [UP-FRONT WORKS: Magic of Love（EPCE-5028）](up-front-works-epce-5028.md) |  | A |
 | [UP-FRONT WORKS: TAIYO＆CISCOMOON 1（EPCE-5032）](up-front-works-epce-5032.md) |  | A |
+| [UP-FRONT WORKS: ハッピーサマーウェディング（EPCE-5056）](up-front-works-epce-5056.md) |  | A |
 | [UP-FRONT WORKS: 乙女 パスタに感動（EPCE-5060）](up-front-works-epce-5060.md) |  | A |
 | [UP-FRONT WORKS: ミニモニ。ジャンケンぴょん！/春夏秋冬だいすっき！（EPCE-5078）](up-front-works-epce-5078.md) |  | A |
 | [UP-FRONT WORKS: 情熱行き 未来船（EPCE-5085）](up-front-works-epce-5085.md) |  | A |

@@ -2,7 +2,7 @@
 
 # 作品（release-groups）
 
-356 件。[データの一覧に戻る](../README.md)
+357 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -23,6 +23,7 @@
 | [赤い日記帳](akai-nikkicho.md) | 2000-03-08 | single | 確認済み |
 | [青いスポーツカーの男](aoi-sportscar-no-otoko.md) | 2000-03-08 | single | 確認済み |
 | [黄色いお空で BOOM BOOM BOOM](kiiroi-osora-de-boom-boom-boom.md) | 2000-03-08 | single | 確認済み |
+| [ハッピーサマーウェディング](happy-summer-wedding.md) | 2000-05-17 | single | 確認済み |
 | [乙女 パスタに感動](otome-pasta-ni-kando.md) | 2000-07-05 | single | 確認済み |
 | [ミニモニ。ジャンケンぴょん！/春夏秋冬だいすっき！](mini-moni-janken-pyon-haru-natsu-aki-fuyu-daisukki.md) | 2001-01-17 | single | 確認済み |
 | [ベスト！モーニング娘。1](best-morning-musume-1.md) | 2001-01-31 | best | 確認済み |

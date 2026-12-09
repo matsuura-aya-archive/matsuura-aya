@@ -30,12 +30,13 @@ setlist:
   - { order: 19, section: main, work: works/epce-5191-1, note: "出演: V.A." }
   - { order: 20, section: main, work: works/love-machine, note: "出演: V.A." }
   - { order: 21, section: main, work: works/iroppoi-jirettai, note: "出演: V.A." }
-  - { order: 22, section: main, title: "真夏の光線 ～ ハッピーサマーウェディング", note: "出演: V.A." }
-  - { order: 23, section: main, work: works/osaka-koi-no-uta, note: "出演: V.A." }
-  - { order: 24, section: main, work: works/magic-of-love, note: "出演: V.A." }
-  - { order: 25, section: main, work: works/hkbn-50021-16, note: "出演: V.A." }
-  - { order: 26, section: main, work: works/go-girl-koi-no-victory, note: "出演: V.A." }
-  - { order: 27, section: main, work: works/all-for-one-one-for-all, note: "出演: V.A." }
+  - { order: 22, section: medley, work: works/epde-1033-1, medley: "真夏の光線 ～ ハッピーサマーウェディング", note: "出演: V.A." }
+  - { order: 23, section: medley, work: works/happy-summer-wedding, medley: "真夏の光線 ～ ハッピーサマーウェディング", note: "出演: V.A." }
+  - { order: 24, section: main, work: works/osaka-koi-no-uta, note: "出演: V.A." }
+  - { order: 25, section: main, work: works/magic-of-love, note: "出演: V.A." }
+  - { order: 26, section: main, work: works/hkbn-50021-16, note: "出演: V.A." }
+  - { order: 27, section: main, work: works/go-girl-koi-no-victory, note: "出演: V.A." }
+  - { order: 28, section: main, work: works/all-for-one-one-for-all, note: "出演: V.A." }
 video: [releases/hkbn-50055]
 sources:
   - { ref: sources/up-front-works-hkbn-50055, supports: [kind, tour, performers, setlist_basis, setlist, video, body] }
@@ -43,4 +44,4 @@ sources:
 updated: 2026-12-09
 ---
 
-映像作品（HKBN-50055）の収録。公式の収録内容に収録日と会場がなく、どの回か分からないので、ツアーの期間の公演として 1 件にした。曲順は章の順で、抜けや入れ替えがありうる。章のうち MC、オープニング、メイキングなどの曲以外は曲順に入れていない。公式の収録内容の出演がすべて「V.A.」で、歌唱メンバーは分からない。`data/` にない曲は `title` だけで入れた。
+映像作品（HKBN-50055）の収録。公式の収録内容に収録日と会場がなく、どの回か分からないので、ツアーの期間の公演として 1 件にした。曲順は章の順で、抜けや入れ替えがありうる。章のうち MC、オープニング、メイキングなどの曲以外は曲順に入れていない。公式の収録内容の出演がすべて「V.A.」で、歌唱メンバーは分からない。メドレーの章は、章名にある曲ごとに分け、`medley` に章名を入れた。`data/` にない曲は `title` だけで入れた。
