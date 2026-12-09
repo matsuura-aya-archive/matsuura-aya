@@ -318,6 +318,31 @@ describe("同名の別の実体と ID が重なるとき（STYLE §1）", () => 
   });
 });
 
+describe("章の番号のない映像のディスク", () => {
+  it("ページの順に番号を振り、注意に出す", () => {
+    const single: UfwDetail = {
+      ...ufw,
+      editions: [
+        {
+          name: null,
+          priceExTax: null,
+          discs: [
+            { media: "CD", catalog: "EPCE-9998", groups: [{ heading: "収録内容", tracks: [{ no: 1, title: "曲A", duration: "03:00", credits: [] }] }] },
+            { media: "DVD", catalog: "初回生産限定盤DVD", groups: [{ heading: "", tracks: [{ no: 0, title: "曲A（MV）", duration: null, credits: [] }, { no: 0, title: "メイキング", duration: null, credits: [] }] }] },
+          ],
+        },
+      ],
+    };
+    const plan = planRelease({ ufw: single, mbGroup: null, mbReleases: new Map(), mbLatin: null, existing: new Existing(existingData), today: "2026-12-09" });
+    const rel = plan.create.find((c) => c.id.startsWith("releases/"))!.data;
+    expect(rel.chapters).toEqual([
+      { disc: 2, no: 1, title: "曲A（MV）" },
+      { disc: 2, no: 2, title: "メイキング" },
+    ]);
+    expect(plan.warnings.some((w) => w.includes("章の番号がない"))).toBe(true);
+  });
+});
+
 describe("登録済みの盤のトラックの差し替え（--works）", () => {
   const text = "---\nid: releases/x\ntracks:\n  - { no: 1, title: 曲A }\n  - { no: 2, title: \"曲B, 2\", duration: \"3:00\" }\nupdated: 2026-12-01\n---\n";
   it("曲名だけのトラックを音源に差し替え、updated を直す", () => {

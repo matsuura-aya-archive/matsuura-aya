@@ -643,7 +643,11 @@ export function planRelease(input: ImportInput): ImportPlan {
           tracks.push(rec ? { ...base, recording: rec } : { ...base, title: t.title });
         }
       } else {
-        for (const t of tracksOfDisc) {
+        // 付属の映像のディスクなどで、公式のページに章の番号がないことがある（青春！LOVEランチの初回生産限定盤）。ページの順に番号を振る
+        const unnumbered = tracksOfDisc.some((t) => !(t.no > 0));
+        if (unnumbered) plan.warnings.push(`盤 ${catalog} の映像のディスクは、公式のページに章の番号がないので、ページの順に番号を振った`);
+        for (const [i, t0] of tracksOfDisc.entries()) {
+          const t = unnumbered ? { ...t0, no: i + 1 } : t0;
           const base = multiDisc ? { disc: discNo, no: t.no } : { no: t.no };
           // 公式のページで題名が空の章がある（歌ドキッ！ Vol.9 など）。題名を作らずに飛ばす
           if (!t.title.trim()) {
