@@ -2,7 +2,7 @@
 
 # 人物（people）
 
-234 件。[データの一覧に戻る](../README.md)
+254 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -21,7 +21,10 @@
 | [Danielle Delaunay](danielle-delaunay.md) | 確認済み |
 | [堂珍嘉邦](dochin-yoshikuni.md) | 確認済み |
 | [土肥真生](doi-manao.md) | 確認済み |
+| [海老根祐子](ebine-yuko.md) | 確認済み |
+| [江上浩太郎](egami-kotaro.md) | 確認済み |
 | [藤本美貴](fujimoto-miki.md) | 確認済み |
+| [藤澤慶昌](fujisawa-yoshiaki.md) | 確認済み |
 | [福田明日香](fukuda-asuka.md) | 確認済み |
 | [譜久村聖](fukumura-mizuki.md) | 確認済み |
 | [古屋真](furuya-shin.md) | 確認済み |
@@ -31,6 +34,7 @@
 | [弦一徹](gen-ittetsu.md) | 確認済み |
 | [後藤悦治郎](goto-etsujiro.md) | 確認済み |
 | [後藤真希](goto-maki.md) | 確認済み |
+| [羽場仁志](haba-hitoshi.md) | 確認済み |
 | [羽賀朱音](haga-akane.md) | 確認済み |
 | [萩原舞](hagiwara-mai.md) | 確認済み |
 | [橋本由香利](hashimoto-yukari.md) | 確認済み |
@@ -42,6 +46,7 @@
 | [平田祥一郎](hirata-shoichiro.md) | 確認済み |
 | [本多ルル](honda-ruru.md) | 確認済み |
 | [堀内孝雄](horiuchi-takao.md) | 確認済み |
+| [星野哲郎](hoshino-tetsuro.md) | 確認済み |
 | [兵藤ゆき](hyodo-yuki.md) | 確認済み |
 | [市井紗耶香](ichii-sayaka.md) | 確認済み |
 | [市川淳](ichikawa-jun.md) | 確認済み |
@@ -51,6 +56,7 @@
 | [生田衣梨奈](ikuta-erina.md) | 確認済み |
 | [今井千尋](imai-chihiro.md) | 確認済み |
 | [今井絵理子](imai-eriko.md) | 確認済み |
+| [今井了介](imai-ryosuke.md) | 確認済み |
 | [稲葉貴子](inaba-atsuko.md) | 確認済み |
 | [井上春華](inoue-haruka.md) | 確認済み |
 | [井上赳](inoue-takeshi.md) | 確認済み |
@@ -105,13 +111,16 @@
 | [劉佳慧](liu-jia-hui.md) | 確認済み |
 | [前田有紀](maeda-yuki.md) | 確認済み |
 | [前嶋康明](maejima-yasuaki.md) | 確認済み |
+| [前山田健一](maeyamada-kenichi.md) | 確認済み |
 | [馬飼野康二](makaino-koji.md) | 確認済み |
 | [馬飼野俊一](makaino-shunichi.md) | 確認済み |
 | [牧野真莉愛](makino-maria.md) | 確認済み |
 | [まこと](makoto-sharan-q.md) | 確認済み |
 | [真野恵里菜](mano-erina.md) | 確認済み |
+| [MarioGiuseppeNigro](mario-giuseppe-nigro.md) | 確認済み |
 | [松原憲](matsubara-ken.md) | 確認済み |
 | [松田聖子](matsuda-seiko.md) | 確認済み |
+| [松井 寛](matsui-hiroshi.md) | 確認済み |
 | [松尾和博](matsuo-kazuhiro.md) | 確認済み |
 | [荒井由実](matsutoya-yumi.md) | 確認済み |
 | [松浦亜弥](matsuura-aya.md) | 確認済み |
@@ -122,6 +131,7 @@
 | [みうな](miuna.md) | 確認済み |
 | [三浦徳子](miura-yoshiko.md) | 確認済み |
 | [宮川彬良](miyagawa-akira.md) | 確認済み |
+| [宮永治郎](miyanaga-jiro.md) | 確認済み |
 | [三好絵梨香](miyoshi-erika.md) | 確認済み |
 | [もりちよこ](mori-chiyoko.md) | 確認済み |
 | [森村メラ](morimura-mera.md) | 確認済み |
@@ -134,6 +144,7 @@
 | [村田めぐみ](murata-megumi.md) | 確認済み |
 | [村山達哉](murayama-tatsuya.md) | 確認済み |
 | [武藤聖児](muto-seiji.md) | 確認済み |
+| [永井龍雲](nagai-ryun.md) | 確認済み |
 | [名越由貴夫](nagoshi-yukio.md) | 確認済み |
 | [中島早貴](nakajima-saki.md) | 確認済み |
 | [中野雄太](nakano-yuta.md) | 確認済み |
@@ -169,8 +180,12 @@
 | [酒井ミキオ](sakai-mikio.md) | 確認済み |
 | [坂井紀雄](sakai-norio.md) | 確認済み |
 | [酒井雄二](sakai-yuji.md) | 確認済み |
+| [榊薫人](sakaki-shigeto.md) | 確認済み |
+| [迫茂樹](sako-shigeki.md) | 確認済み |
 | [佐久間誠](sakuma-makoto.md) | 確認済み |
 | [櫻井梨央](sakurai-rio.md) | 確認済み |
+| [桜井鉄太郎](sakurai-tetsutaro.md) | 確認済み |
+| [佐藤純子](sato-junko.md) | 確認済み |
 | [佐藤優樹](sato-masaki.md) | 確認済み |
 | [里田まい](satoda-mai.md) | 確認済み |
 | [澤田由梨](sawada-yuri.md) | 確認済み |
@@ -204,6 +219,7 @@
 | [滝廉太郎](taki-rentarou.md) | 確認済み |
 | [たきのえいじ](takino-eiji.md) | 確認済み |
 | [玉城千春](tamashiro-chiharu.md) | 確認済み |
+| [田中秀典](tanaka-hidenori.md) | 確認済み |
 | [田中直](tanaka-nao.md) | 確認済み |
 | [田中れいな](tanaka-reina.md) | 確認済み |
 | [田中裕二](tanaka-yuji.md) | 確認済み |
@@ -216,6 +232,7 @@
 | [辻希美](tsuji-nozomi.md) | 確認済み |
 | [つんく♂](tsunku.md) | 確認済み |
 | [鶴由雄](tsuru-yoshio.md) | 確認済み |
+| [上田ケンジ](ueda-kenji.md) | 確認済み |
 | [上野圭市](ueno-keiichi.md) | 確認済み |
 | [上杉洋史](uesugi-hiroshi.md) | 確認済み |
 | [梅田えりか](umeda-erika.md) | 確認済み |
@@ -228,9 +245,12 @@
 | [山村哲也](yamamura-tetsuya.md) | 確認済み |
 | [山尾正人](yamao-masato.md) | 確認済み |
 | [山沢大洋](yamasawa-taiyo.md) | 確認済み |
+| [山崎淳](yamazaki-jun.md) | 確認済み |
 | [山﨑愛生](yamazaki-mei.md) | 確認済み |
 | [柳原尋美](yanagihara-hiromi.md) | 確認済み |
 | [柳沢英樹](yanagisawa-hideki.md) | 確認済み |
+| [矢野博康](yano-hiroyasu.md) | 確認済み |
+| [矢野立美](yano-tatsumi.md) | 確認済み |
 | [保田圭](yasuda-kei.md) | 確認済み |
 | [安岡洋一郎](yasuoka-yoichiro.md) | 確認済み |
 | [安岡優](yasuoka-yutaka.md) | 確認済み |

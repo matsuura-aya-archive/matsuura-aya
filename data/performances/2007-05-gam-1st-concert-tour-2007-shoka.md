@@ -15,7 +15,7 @@ setlist:
   - { order: 4, section: main, work: works/hkcn-50053-1-7, performers: [groups/gam] }
   - { order: 5, section: main, work: works/shall-we-love, performers: [groups/gam] }
   - { order: 6, section: main, work: works/epce-5381-1, performers: [groups/gam] }
-  - { order: 7, section: main, title: "シャイニング 愛しき貴方", performers: [groups/gam] }
+  - { order: 7, section: main, work: works/shining-itoshiki-anata, performers: [groups/gam] }
   - { order: 8, section: main, work: works/hkcn-50037-2, performers: [groups/gam] }
   - { order: 9, section: main, work: works/hkcn-50040-1-1, performers: [groups/gam] }
   - { order: 10, section: main, work: works/hkcn-50053-1-4, performers: [groups/gam] }
@@ -23,7 +23,7 @@ setlist:
   - { order: 12, section: main, work: works/hkcn-50053-1-5, performers: [groups/gam] }
   - { order: 13, section: main, work: works/from-that-sky-kaedama-ha-katamende, performers: [groups/gam] }
   - { order: 14, section: main, work: works/hkcn-50053-1-2, performers: [groups/gam] }
-  - { order: 15, section: main, title: "涙GIRL", performers: [groups/gam] }
+  - { order: 15, section: main, work: works/namida-girl, performers: [groups/gam] }
   - { order: 16, section: main, work: works/family, performers: [groups/gam] }
   - { order: 17, section: encore, work: works/h, performers: [groups/gam], note: "公式の収録内容の章名は「…H【ENCORE】」" }
   - { order: 18, section: encore, work: works/thanks, performers: [groups/gam], note: "公式の収録内容の章名は「Thanks!【ENCORE】」" }

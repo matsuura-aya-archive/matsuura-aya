@@ -11,34 +11,34 @@ performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people
 setlist:
   - { order: 1, section: main, work: works/i-wish, performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yaguchi-mari, people/yasuda-kei, people/ishikawa-rika, people/yoshizawa-hitomi, people/konno-asami, people/ogawa-makoto, people/fujimoto-miki] }
   - { order: 2, section: main, work: works/i-know, note: "出演: V.A." }
-  - { order: 3, section: main, title: "十年愛", performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yasuda-kei] }
-  - { order: 4, section: main, title: "スクリーン", performers: [people/abe-natsumi] }
-  - { order: 5, section: main, title: "恋のテレフォンGOAL", performers: [people/abe-natsumi] }
-  - { order: 6, section: main, title: "ラララ-ソソソ", performers: [people/mano-erina] }
-  - { order: 7, section: main, title: "GIVE ME UP", performers: [groups/melon-kinenbi] }
-  - { order: 8, section: main, title: "ケンチャナ 〜大丈夫〜", performers: [people/maeda-yuki] }
-  - { order: 9, section: main, title: "BABY! 恋に KNOCK OUT!", performers: [people/yasuda-kei, people/yoshizawa-hitomi, people/ogawa-makoto] }
+  - { order: 3, section: main, work: works/junen-ai, performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yasuda-kei] }
+  - { order: 4, section: main, work: works/screen, performers: [people/abe-natsumi] }
+  - { order: 5, section: main, work: works/koi-no-telephone-goal, performers: [people/abe-natsumi] }
+  - { order: 6, section: main, work: works/lalala-sososo, performers: [people/mano-erina] }
+  - { order: 7, section: main, work: works/give-me-up, performers: [groups/melon-kinenbi] }
+  - { order: 8, section: main, work: works/kenchana-daijobu, performers: [people/maeda-yuki] }
+  - { order: 9, section: main, work: works/baby-koi-ni-knock-out, performers: [people/yasuda-kei, people/yoshizawa-hitomi, people/ogawa-makoto] }
   - { order: 10, section: main, work: works/100kai-no-kiss, performers: [people/matsuura-aya] }
   - { order: 11, section: main, work: works/yeah-meccha-holiday, performers: [people/matsuura-aya] }
-  - { order: 12, section: main, title: "たんぽぽ", performers: [people/iida-kaori, people/yaguchi-mari, people/ishikawa-rika, people/konno-asami, people/shibata-ayumi] }
-  - { order: 13, section: main, title: "エーゲ海に抱かれて", performers: [people/iida-kaori] }
+  - { order: 12, section: main, work: works/tanpopo-album-version, performers: [people/iida-kaori, people/yaguchi-mari, people/ishikawa-rika, people/konno-asami, people/shibata-ayumi] }
+  - { order: 13, section: main, work: works/eegekai-ni-dakarete, performers: [people/iida-kaori] }
   - { order: 14, section: main, work: works/this-is-unmei, performers: [groups/melon-kinenbi] }
-  - { order: 15, section: main, title: "愛〜スイートルーム〜", performers: [people/ishikawa-rika, people/miyoshi-erika, people/okada-yui] }
+  - { order: 15, section: main, work: works/ai-suite-room, performers: [people/ishikawa-rika, people/miyoshi-erika, people/okada-yui] }
   - { order: 16, section: main, work: works/boogie-train-03, performers: [people/fujimoto-miki] }
-  - { order: 17, section: main, title: "悔し涙 ぽろり", performers: [people/nakazawa-yuko] }
-  - { order: 18, section: main, title: "Magic of Love", performers: [people/inaba-atsuko, people/maeda-yuki] }
-  - { order: 19, section: main, title: "青いスポ－ツカ－の男", performers: [people/iida-kaori, people/yaguchi-mari, people/inaba-atsuko, groups/melon-kinenbi, people/miyoshi-erika, people/okada-yui] }
+  - { order: 17, section: main, work: works/kuyashi-namida-porori, performers: [people/nakazawa-yuko] }
+  - { order: 18, section: main, work: works/magic-of-love, performers: [people/inaba-atsuko, people/maeda-yuki] }
+  - { order: 19, section: main, work: works/aoi-sportscar-no-otoko, performers: [people/iida-kaori, people/yaguchi-mari, people/inaba-atsuko, groups/melon-kinenbi, people/miyoshi-erika, people/okada-yui] }
   - { order: 20, section: main, work: works/thanks, performers: [people/matsuura-aya, people/fujimoto-miki, people/inaba-atsuko, people/maeda-yuki, groups/melon-kinenbi, people/miyoshi-erika, people/okada-yui] }
   - { order: 21, section: main, work: works/kizuna, performers: [people/matsuura-aya, people/fujimoto-miki, people/inaba-atsuko, people/maeda-yuki, groups/melon-kinenbi, people/miyoshi-erika, people/okada-yui] }
-  - { order: 22, section: main, title: "Come Together", performers: [groups/gatas-brilhantes-hp] }
-  - { order: 23, section: main, title: "鳴り始めた恋のBELL", performers: [groups/gatas-brilhantes-hp] }
-  - { order: 24, section: medley, title: "モーニングコーヒー", performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yaguchi-mari, people/yasuda-kei], medley: "モーニングコーヒー→真夏の光線" }
-  - { order: 25, section: medley, title: "真夏の光線", performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yaguchi-mari, people/yasuda-kei], medley: "モーニングコーヒー→真夏の光線" }
-  - { order: 26, section: medley, title: "愛あらば IT'S ALL RIGHT", performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yaguchi-mari, people/yasuda-kei, people/ishikawa-rika, people/yoshizawa-hitomi, people/konno-asami, people/ogawa-makoto, people/fujimoto-miki], medley: "愛あらば IT'S ALL RIGHT→ザ☆ピ〜ス！→LOVEマシーン" }
+  - { order: 22, section: main, work: works/come-together, performers: [groups/gatas-brilhantes-hp] }
+  - { order: 23, section: main, work: works/narihajimeta-koi-no-bell, performers: [groups/gatas-brilhantes-hp] }
+  - { order: 24, section: medley, work: works/morning-coffee, performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yaguchi-mari, people/yasuda-kei], medley: "モーニングコーヒー→真夏の光線" }
+  - { order: 25, section: medley, work: works/manatsu-no-kosen, performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yaguchi-mari, people/yasuda-kei], medley: "モーニングコーヒー→真夏の光線" }
+  - { order: 26, section: medley, work: works/ai-araba-its-all-right, performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yaguchi-mari, people/yasuda-kei, people/ishikawa-rika, people/yoshizawa-hitomi, people/konno-asami, people/ogawa-makoto, people/fujimoto-miki], medley: "愛あらば IT'S ALL RIGHT→ザ☆ピ〜ス！→LOVEマシーン" }
   - { order: 27, section: medley, work: works/the-peace, performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yaguchi-mari, people/yasuda-kei, people/ishikawa-rika, people/yoshizawa-hitomi, people/konno-asami, people/ogawa-makoto, people/fujimoto-miki], medley: "愛あらば IT'S ALL RIGHT→ザ☆ピ〜ス！→LOVEマシーン" }
   - { order: 28, section: medley, work: works/love-machine, performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yaguchi-mari, people/yasuda-kei, people/ishikawa-rika, people/yoshizawa-hitomi, people/konno-asami, people/ogawa-makoto, people/fujimoto-miki], medley: "愛あらば IT'S ALL RIGHT→ザ☆ピ〜ス！→LOVEマシーン" }
-  - { order: 29, section: main, title: "恋する♡エンジェル♡ハート", note: "出演: V.A." }
-  - { order: 30, section: main, title: "Never Forget", note: "出演: V.A." }
+  - { order: 29, section: main, work: works/koisuru-angel-heart, note: "出演: V.A." }
+  - { order: 30, section: main, work: works/never-forget, note: "出演: V.A." }
 video: [releases/hkbn-50108]
 sources:
   - { ref: sources/up-front-works-hkbn-50108, supports: [kind, tour, performers, setlist_basis, setlist, video, body] }
