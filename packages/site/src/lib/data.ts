@@ -2,7 +2,7 @@
 // プレビューは、ブランチから取り出した data/ を AYA_DATA_ROOT、そのコミットを AYA_DATA_REF で指す（ops/vm-lab/aya-preview）
 import { execFileSync } from "node:child_process";
 import { join } from "node:path";
-import { loadDataset, validateDataset, worksSungByMatsuura, type EntityFile, type EntityStatus } from "@aya/schema";
+import { loadDataset, matsuuraAgents, validateDataset, worksSungByMatsuura, type EntityFile, type EntityStatus } from "@aya/schema";
 
 export type D = Record<string, any>;
 
@@ -33,6 +33,32 @@ for (const r of all("release")) {
   if (!releasesOf.has(g)) releasesOf.set(g, []);
   releasesOf.get(g)!.push(r.data);
 }
+/**
+ * 一覧に出す作品（D-077 に合わせる）。名義に松浦かそのグループがいる作品と、松浦かそのグループの名義の音源を収めた作品（V.A. など）。
+ * 合同公演の曲の初出として登録した、ほかの歌手だけの作品は一覧と件数に入れない（ページは作る）
+ */
+const agents = matsuuraAgents(loaded);
+const creditHit = (c: unknown) => (((c as D | undefined)?.parts as D[] | undefined) ?? []).some((p) => agents.has(str(p.ref)));
+/** 映像の章（`performances/x#3`）で、松浦かそのグループが歌っているか（判定は worksSungByMatsuura と同じ） */
+function chapterSung(ref: unknown): boolean {
+  const [base, order] = str(ref).split("#");
+  const p = dataOf(base);
+  const item = ((p?.setlist as D[] | undefined) ?? []).find((s) => String(s.order) === order);
+  if (!item) return false;
+  const sp = (item.performers as string[] | undefined) ?? [];
+  if (sp.length) return sp.some((x) => agents.has(x));
+  const performers = (p!.performers as string[] | undefined) ?? [];
+  return performers.length === 0 || performers.every((x) => agents.has(x));
+}
+export function sungGroup(g: D): boolean {
+  if (creditHit(g.artist_credit)) return true;
+  return (releasesOf.get(str(g.id)) ?? []).some(
+    (r) =>
+      ((r.tracks as D[] | undefined) ?? []).some((t) => creditHit(dataOf(t.recording)?.artist_credit)) ||
+      ((r.chapters as D[] | undefined) ?? []).some((c) => chapterSung(c.performance)),
+  );
+}
+
 export const workOfRecording = (rid: string) => str(dataOf(rid)?.work);
 export const perfsOfWork = new Map<string, D[]>();
 for (const p of all("performance")) {
@@ -48,7 +74,7 @@ for (const p of all("performance")) {
 // ---------- 件数とカウンター ----------
 export const counts: Record<string, number> = {
   楽曲: sungWorks().length,
-  作品: all("release-group").length,
+  作品: all("release-group").filter((e) => sungGroup(e.data as D)).length,
   盤: all("release").length,
   公演: all("performance").length,
   出典: all("source").length,

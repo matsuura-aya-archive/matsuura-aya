@@ -1,0 +1,72 @@
+---
+// 一覧のページ（#170。D-082: 押してすぐの絞り込み・並べ替え・件数）。
+// JavaScript がなくても、既定の並びで全件と年の見出しを読める。絞り込みの欄は JavaScript が動くときだけ出す
+import Base from "../layouts/Base.astro";
+import { esc, T } from "../lib/html.ts";
+import { BASE } from "../lib/urls.ts";
+import type { ListDef } from "../lib/listing.ts";
+
+interface Props {
+  def: ListDef;
+}
+const { def } = Astro.props;
+const total = def.rows.length;
+const first = def.sorts[0]!;
+// 既定の並び（JavaScript の並べ替えと同じ規則）
+const val = (r: (typeof def.rows)[number]) => r.data[first.key] ?? "";
+const sorted = def.rows
+  .map((r, i) => ({ r, i }))
+  .sort((a, b) => {
+    const A = val(a.r), B = val(b.r);
+    const c = first.num ? Number(A) - Number(B) : String(A).localeCompare(String(B), "ja");
+    return (first.desc ? -1 : 1) * (c || a.i - b.i);
+  });
+const withYears = first.key === def.dateKey;
+const titleCol = Math.max(0, def.rows[0]?.cells.findIndex((c) => c.startsWith("<a href")) ?? 0);
+let lastYear = "";
+const body = sorted
+  .map(({ r, i }) => {
+    const y = r.year || "";
+    let head = "";
+    if (withYears && y !== lastYear) {
+      head = `<tr class="sec yr" data-y="${esc(y || "?")}"><td colspan="${def.heads.length}">${y ? `${y}年` : "日付不明"}</td></tr>`;
+      lastYear = y;
+    }
+    const data = Object.entries(r.data).map(([k, v]) => ` data-${k}="${esc(v)}"`).join("");
+    const cells = r.cells.map((c, j) => `<td${j === titleCol ? ' class="title"' : ""}>${c}</td>`).join("");
+    return `${head}<tr class="r" data-i="${i}" data-y="${esc(y || "?")}"${data}>${cells}</tr>`;
+  })
+  .join("");
+// 日付で並べていないとき、見出しは JavaScript が並べ直す。年の見出しが足りない年（並べ替えで別の位置に来る年）は、ここで足しておく
+const years = def.dateKey ? [...new Set(def.rows.map((r) => r.year || "?"))] : [];
+const seen = new Set([...body.matchAll(/class="sec yr" data-y="([^"]*)"/g)].map((m) => m[1]));
+const extra = years.filter((y) => !seen.has(y)).map((y) => `<tr class="sec yr" data-y="${esc(y)}" hidden><td colspan="${def.heads.length}">${y === "?" ? "日付不明" : `${y}年`}</td></tr>`).join("");
+const countTpl = T(`全 ${total} ${def.unit}中、%n ${def.unit}を表示中です♪`, `全 ${total} ${def.unit}中 %n ${def.unit}を表示`);
+const script = `(function(){var L=document.getElementById("list"),tb=L.tBodies[0],rows=[].slice.call(tb.querySelectorAll("tr.r")),H={};[].forEach.call(tb.querySelectorAll("tr.yr"),function(h){H[h.getAttribute("data-y")]=h});
+var F=[].slice.call(document.querySelectorAll("[data-f]")),s=document.getElementById("f-sort"),t=document.getElementById("f-text"),c=document.getElementById("count"),DK=L.getAttribute("data-dk"),T=${JSON.stringify(countTpl)};
+document.getElementById("filters").hidden=false;
+function apply(){var o=s.options[s.selectedIndex],k=o.getAttribute("data-k"),d=o.hasAttribute("data-desc"),nm=o.hasAttribute("data-num"),q=t.value.trim().toLowerCase(),n=0,last=null,yr=k===DK;
+var x=rows.slice().sort(function(a,b){var A=a.getAttribute("data-"+k)||"",B=b.getAttribute("data-"+k)||"",r=nm?(+A)-(+B):A.localeCompare(B,"ja");return(d?-1:1)*(r||a.getAttribute("data-i")-b.getAttribute("data-i"))});
+for(var y in H)H[y].hidden=true;
+x.forEach(function(r){var ok=F.every(function(f){return!f.value||(" "+(r.getAttribute("data-"+f.getAttribute("data-f"))||"")+" ").indexOf(" "+f.value+" ")>=0})&&(!q||r.textContent.toLowerCase().indexOf(q)>=0);r.hidden=!ok;if(ok){n++;var y=r.getAttribute("data-y");if(yr&&y!==last&&H[y]){H[y].hidden=false;tb.appendChild(H[y]);last=y}}tb.appendChild(r)});
+c.innerHTML=T.replace(/%n/g,n)}
+F.concat([s,t]).forEach(function(e){e.addEventListener("input",apply)});apply()})();`;
+---
+<Base title={def.title} current={def.current} description={def.description}>
+  <p class="crumb"><a href={BASE}>トップ</a> &gt; {def.title}</p>
+  <h1 class="page-title">{def.title}</h1>
+  <p set:html={def.lead} />
+  <div class="filters" id="filters" hidden>
+    {def.filters.map((f) => (
+      <label>{f.label} <select data-f={f.key}><option value="">すべて</option>{f.options.map(([v, l]) => <option value={v}>{l}</option>)}</select></label>
+    ))}
+    <label>並び順 <select id="f-sort">{def.sorts.map((s) => <option data-k={s.key} data-desc={s.desc ? "" : undefined} data-num={s.num ? "" : undefined}>{s.label}</option>)}</select></label>
+    <label>絞り込み <input id="f-text" type="search" placeholder="名前の一部を入れてネ" data-ph03="名前の一部を入れてネ" data-ph08="名前の一部" /></label>
+  </div>
+  <p class="count" id="count" set:html={T(`全 ${total} ${def.unit}です♪`, `全 ${total} ${def.unit}`)} />
+  <table class="list" id="list" data-dk={def.dateKey ?? ""}>
+    <thead><tr>{def.heads.map((h) => <th>{h}</th>)}</tr></thead>
+    <tbody set:html={body + extra} />
+  </table>
+  <script is:inline set:html={script} />
+</Base>

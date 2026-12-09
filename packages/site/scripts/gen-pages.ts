@@ -1,51 +1,21 @@
-// 一覧・年表・このサイトについて・網羅率の Markdown を作る（生成物。src/content/docs/ は手で編集しない）。
+// 年表・このサイトについて・網羅率の Markdown を作る（生成物。src/content/docs/ は手で編集しない）。
 // Web の作り直し（ADR 0007）のつなぎ。src/pages/[...slug].astro が当時風の枠に入れて出す。
-// 実体のページは src/pages/ で作る（#169）。ここに残るページは #170・#171 で移し、このファイルは消す
+// 実体のページ（#169）と一覧（#170）は src/pages/ で作る。ここに残る年表・このサイトについて・網羅率は #171 で移し、このファイルは消す
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import {
-  ENTITY_TYPES,
   UNIVERSE_FILES,
   computeCoverage,
   renderCoverage,
   loadDataset,
   validateDataset,
-  worksSungByMatsuura,
   type EntityFile,
-  type EntityStatus,
 } from "@aya/schema";
-import { pathOfId, urlDir, withBase } from "../src/lib/urls.ts";
+import { pathOfId, withBase } from "../src/lib/urls.ts";
 
 const root = join(import.meta.dirname, "../../..");
 const outDir = join(import.meta.dirname, "../src/content/docs");
 
-const TYPE_LABEL: Record<string, string> = {
-  person: "人物",
-  group: "グループ",
-  organization: "組織",
-  work: "楽曲",
-  recording: "音源",
-  "release-group": "作品",
-  release: "盤",
-  tour: "ツアー",
-  performance: "公演",
-  venue: "会場",
-  production: "制作物",
-  appearance: "出演",
-  publication: "出版物",
-  feature: "掲載",
-  award: "受賞",
-  milestone: "マイルストーン",
-  quote: "発言",
-  "cultural-reference": "文化的影響",
-  news: "ニュース",
-  source: "出典",
-};
-const ENTITY_STATE_LABEL: Record<EntityStatus["state"], string> = {
-  verified: "全項目が確認済み",
-  partial: "一部が未確認",
-  unverified: "未確認",
-};
 
 // リポジトリ（運営者の表示、履歴、Issue へのリンク。PLAN §9.1）
 const REPO = "https://github.com/matsuura-aya-archive/matsuura-aya";
@@ -70,12 +40,6 @@ function shortText(v: unknown, max = 60): string {
   return first.length > max ? `${first.slice(0, max - 1)}…` : first;
 }
 
-/** 一覧や参照元で、同じ題名の盤を見分けられるようにする */
-function listTitle(e: EntityFile): string {
-  if (e.data.type !== "release") return titleOf(e);
-  const tag = str(e.data.catalog_number) || valueLabel("format", e.data.format);
-  return tag ? `${titleOf(e)}（${tag}）` : titleOf(e);
-}
 
 /** ページの題名 */
 function titleOf(e: EntityFile): string {
@@ -153,25 +117,6 @@ function frontmatter(title: string, extra: Record<string, unknown> = {}): string
 
 rmSync(outDir, { recursive: true, force: true });
 mkdirSync(outDir, { recursive: true });
-
-// 一覧のページだけを作る（実体のページは src/pages/[dir]/[slug].astro。作品の一覧は src/pages/discography/）
-const sungWorks = worksSungByMatsuura(entities);
-for (const type of ENTITY_TYPES) {
-  if (type === "release-group") continue;
-  const dir = urlDir(type);
-  const all = entities.filter((e) => e.data.type === type).sort((a, b) => listTitle(a).localeCompare(listTitle(b), "ja"));
-  if (all.length === 0) continue;
-  // 楽曲の一覧には、松浦が歌った楽曲だけを載せる。ほかの楽曲のページは作り、公演や盤のページからたどれる（D-077）
-  const list = type === "work" ? all.filter((e) => sungWorks.has(String(e.data.id))) : all;
-  mkdirSync(join(outDir, dir), { recursive: true });
-  let index = frontmatter(TYPE_LABEL[type]!);
-  index += "| 名前 | 確認状態 |\n|---|---|\n";
-  for (const e of list) {
-    const s = statuses.get(String(e.data.id));
-    index += `| [${cell(listTitle(e))}](${href(String(e.data.id))}) | ${s ? ENTITY_STATE_LABEL[s.state] : ""} |\n`;
-  }
-  writeFileSync(join(outDir, dir, "index.md"), index);
-}
 
 // ---- 年表とディスコグラフィ（docs/PLAN.md §9.1） ----
 

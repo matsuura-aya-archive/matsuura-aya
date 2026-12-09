@@ -1,0 +1,13 @@
+---
+// 作品以外の一覧（楽曲、ライブ、人物、盤、音源、ツアー、会場、出典、グループ、出来事など。#170）
+import ListPage from "../../components/ListPage.astro";
+import { listDef, listTypes } from "../../lib/listing.ts";
+import { urlDir } from "../../lib/urls.ts";
+
+export function getStaticPaths() {
+  return listTypes()
+    .filter((t) => t !== "release-group")
+    .map((t) => ({ params: { dir: urlDir(t) }, props: { type: t } }));
+}
+---
+<ListPage def={listDef(Astro.props.type)} />
