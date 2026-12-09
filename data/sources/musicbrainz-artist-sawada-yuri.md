@@ -1,0 +1,15 @@
+---
+id: sources/musicbrainz-artist-sawada-yuri
+type: source
+title: "MusicBrainz: 澤田由梨"
+kind: import
+reliability: B
+url: https://musicbrainz.org/artist/4d68479c-c858-4437-842a-96755e646bf0
+wayback: null
+private_copy: false
+publisher: MusicBrainz
+published: null
+accessed: 2026-12-09
+locator: "名前、外部 ID"
+updated: 2026-12-09
+---

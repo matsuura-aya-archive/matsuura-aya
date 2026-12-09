@@ -2,7 +2,7 @@
 
 # 会場（venues）
 
-122 件。[データの一覧に戻る](../README.md)
+124 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -13,6 +13,7 @@
 | [アルカスSASEBO](arcas-sasebo.md) | 確認済み |
 | [足利市民会館](ashikaga-shimin-kaikan.md) | 確認済み |
 | [びわ湖ホール](biwako-hall.md) | 確認済み |
+| [中京大学文化市民会館 オーロラホール](chukyo-daigaku-bunka-shimin-kaikan-aurora-hall.md) | 確認済み |
 | [COTTON CLUB](cotton-club.md) | 確認済み |
 | [フラミンゴ ジ アルーシャ](flamingo-ji-arusha.md) | 確認済み |
 | [府中の森芸術劇場](fuchu-no-mori-geijutsu-gekijo.md) | 確認済み |
@@ -81,6 +82,7 @@
 | [鳴門市文化会館](naruto-shi-bunka-kaikan.md) | 確認済み |
 | [ＮＨＫホール](nhk-hall.md) | 確認済み |
 | [新潟県民会館](niigata-kenmin-kaikan.md) | 確認済み |
+| [日本武道館](nippon-budokan.md) | 確認済み |
 | [大分グランシア](oita-guranshia.md) | 確認済み |
 | [大分グランシアタ](oita-guranshiata.md) | 確認済み |
 | [大宮ソニックシティ](omiya-sonic-city.md) | 確認済み |

@@ -146,36 +146,36 @@ W7 に、一部の公演時間の訂正の注記がある。回数は訂正後�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2005-01-03〜01-23 | **Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組**（8 日 9 回。松浦は紅組。白組には載っていない） | W47 | A の出典あり |
-| 2005-01-03 | 東京 中野サンプラザ（1 回） | W47 | A の出典あり |
-| 2005-01-04 | 東京 中野サンプラザ（1 回） | W47 | A の出典あり |
-| 2005-01-05 | 東京 中野サンプラザ（2 回） | W47 | A の出典あり |
-| 2005-01-06 | 東京 中野サンプラザ（1 回） | W47 | A の出典あり |
-| 2005-01-15 | 大阪 大阪厚生年金会館 大ホール（1 回） | W47 | A の出典あり |
-| 2005-01-16 | 大阪 大阪厚生年金会館 大ホール（1 回） | W47 | A の出典あり |
-| 2005-01-22 | 愛知 名古屋市民会館 大ホール（1 回） | W47 | A の出典あり |
-| 2005-01-23 | 愛知 名古屋市民会館 大ホール（1 回） | W47 | A の出典あり |
+| 2005-01-03〜01-23 | **Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組**（8 日 9 回。松浦は紅組。白組には載っていない） | W47 | 登録済み `tours/hello-project-2005-winter-a-happy-new-power-akagumi` |
+| 2005-01-03 | 東京 中野サンプラザ（1 回） | W47 | 登録済み `performances/2005-01-03-nakano-sunplaza` |
+| 2005-01-04 | 東京 中野サンプラザ（1 回） | W47 | 登録済み `performances/2005-01-04-nakano-sunplaza` |
+| 2005-01-05 | 東京 中野サンプラザ（2 回） | W47 | 登録済み `performances/2005-01-05-nakano-sunplaza-1`、`performances/2005-01-05-nakano-sunplaza-2` |
+| 2005-01-06 | 東京 中野サンプラザ（1 回） | W47 | 登録済み `performances/2005-01-06-nakano-sunplaza` |
+| 2005-01-15 | 大阪 大阪厚生年金会館 大ホール（1 回） | W47 | 登録済み `performances/2005-01-15-osaka-kosei-nenkin-kaikan` |
+| 2005-01-16 | 大阪 大阪厚生年金会館 大ホール（1 回） | W47 | 登録済み `performances/2005-01-16-osaka-kosei-nenkin-kaikan` |
+| 2005-01-22 | 愛知 名古屋市民会館 大ホール（1 回） | W47 | 登録済み `performances/2005-01-22-nagoya-shimin-kaikan` |
+| 2005-01-23 | 愛知 名古屋市民会館 大ホール（1 回） | W47 | 登録済み `performances/2005-01-23-nagoya-shimin-kaikan` |
 
 ### Hello! Project 2005 Winter オールスターズ大乱舞 ～A HAPPY NEW POWER! 飯田圭織 卒業スペシャル～（2005-01-29〜01-30）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2005-01-29〜01-30 | **Hello! Project 2005 Winter オールスターズ大乱舞**（2 日 4 回。松浦は出演者に載っている。安倍なつみは出演しない） | W48 | A の出典あり |
-| 2005-01-29 | 神奈川 横浜アリーナ（2 回） | W48 | A の出典あり |
-| 2005-01-30 | 神奈川 横浜アリーナ（2 回） | W48 | A の出典あり |
+| 2005-01-29〜01-30 | **Hello! Project 2005 Winter オールスターズ大乱舞**（2 日 4 回。松浦は出演者に載っている。安倍なつみは出演しない） | W48 | 登録済み `tours/hello-project-2005-winter-all-stars-dairanbu` |
+| 2005-01-29 | 神奈川 横浜アリーナ（2 回） | W48 | 登録済み `performances/2005-01-29-yokohama-arena-1`、`performances/2005-01-29-yokohama-arena-2` |
+| 2005-01-30 | 神奈川 横浜アリーナ（2 回） | W48 | 登録済み `performances/2005-01-30-yokohama-arena-1`、`performances/2005-01-30-yokohama-arena-2` |
 
 ### 後浦なつみコンサートツアー2005春「トライアングルエナジー」（2005-04-10〜05-08）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2005-04-10〜05-08 | **後浦なつみコンサートツアー2005春「トライアングルエナジー」**（7 日 14 回。出演は「後浦なつみ」。メンバーに松浦がいるのは `groups/nochiura-natsumi`） | W15 | A の出典あり。映像は `release-groups/hkbn-50053` |
-| 2005-04-10 | 福島 郡山市民文化センター（2 回） | W15 | A の出典あり |
-| 2005-04-17 | 静岡 富士市文化会館 ロゼシアター（2 回） | W15 | A の出典あり |
-| 2005-04-24 | 京都 京都会館 第一ホール（2 回） | W15 | A の出典あり |
-| 2005-04-29 | 東京 中野サンプラザ（2 回） | W15 | A の出典あり |
-| 2005-04-30 | 東京 中野サンプラザ（2 回） | W15 | A の出典あり |
-| 2005-05-01 | 東京 中野サンプラザ（2 回） | W15 | A の出典あり |
-| 2005-05-08 | 大阪 大阪厚生年金会館 大ホール（2 回） | W15 | A の出典あり |
+| 2005-04-10〜05-08 | **後浦なつみコンサートツアー2005春「トライアングルエナジー」**（7 日 14 回。出演は「後浦なつみ」。メンバーに松浦がいるのは `groups/nochiura-natsumi`） | W15 | 登録済み `tours/nochiura-natsumi-concert-tour-2005-haru-triangle-energy`。映像は `release-groups/hkbn-50053`。どの回かは出典になく、日付の範囲の公演 `performances/2005-04-nochiura-natsumi-triangle-energy` に曲順を書いた |
+| 2005-04-10 | 福島 郡山市民文化センター（2 回） | W15 | 登録済み `performances/2005-04-10-koriyama-shimin-bunka-center-1`、`performances/2005-04-10-koriyama-shimin-bunka-center-2` |
+| 2005-04-17 | 静岡 富士市文化会館 ロゼシアター（2 回） | W15 | 登録済み `performances/2005-04-17-fuji-shi-bunka-kaikan-rosetheater-1`、`performances/2005-04-17-fuji-shi-bunka-kaikan-rosetheater-2` |
+| 2005-04-24 | 京都 京都会館 第一ホール（2 回） | W15 | 登録済み `performances/2005-04-24-kyoto-kaikan-daiichi-hall-1`、`performances/2005-04-24-kyoto-kaikan-daiichi-hall-2` |
+| 2005-04-29 | 東京 中野サンプラザ（2 回） | W15 | 登録済み `performances/2005-04-29-nakano-sunplaza-1`、`performances/2005-04-29-nakano-sunplaza-2` |
+| 2005-04-30 | 東京 中野サンプラザ（2 回） | W15 | 登録済み `performances/2005-04-30-nakano-sunplaza-1`、`performances/2005-04-30-nakano-sunplaza-2` |
+| 2005-05-01 | 東京 中野サンプラザ（2 回） | W15 | 登録済み `performances/2005-05-01-nakano-sunplaza-1`、`performances/2005-05-01-nakano-sunplaza-2` |
+| 2005-05-08 | 大阪 大阪厚生年金会館 大ホール（2 回） | W15 | 登録済み `performances/2005-05-08-osaka-kosei-nenkin-kaikan-1`、`performances/2005-05-08-osaka-kosei-nenkin-kaikan-2` |
 
 W15 の表には、郡山、富士、京都の都道府県は書かれていない。上の都道府県は市の名前からつけた。
 
@@ -183,11 +183,11 @@ W15 の表には、郡山、富士、京都の都道府県は書かれていな�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2005-07-10〜07-24 | **Hello! Project 2005 夏の歌謡ショー**（4 日 8 回。松浦は出演者に載っている） | W49 | A の出典あり |
-| 2005-07-10 | 大阪 大阪城ホール（2 回） | W49 | A の出典あり |
-| 2005-07-16 | 愛知 名古屋市総合体育館 レインボーホール（2 回） | W49 | A の出典あり |
-| 2005-07-23 | 東京 国立代々木競技場 第一体育館（2 回） | W49 | A の出典あり |
-| 2005-07-24 | 東京 国立代々木競技場 第一体育館（2 回） | W49 | A の出典あり |
+| 2005-07-10〜07-24 | **Hello! Project 2005 夏の歌謡ショー**（4 日 8 回。松浦は出演者に載っている） | W49 | 登録済み `tours/hello-project-2005-natsu-kayo-show` |
+| 2005-07-10 | 大阪 大阪城ホール（2 回） | W49 | 登録済み `performances/2005-07-10-osaka-jo-hall-1`、`performances/2005-07-10-osaka-jo-hall-2` |
+| 2005-07-16 | 愛知 名古屋市総合体育館 レインボーホール（2 回） | W49 | 登録済み `performances/2005-07-16-nagoya-rainbow-hall-1`、`performances/2005-07-16-nagoya-rainbow-hall-2` |
+| 2005-07-23 | 東京 国立代々木競技場 第一体育館（2 回） | W49 | 登録済み `performances/2005-07-23-yoyogi-daiichi-taiikukan-1`、`performances/2005-07-23-yoyogi-daiichi-taiikukan-2` |
+| 2005-07-24 | 東京 国立代々木競技場 第一体育館（2 回） | W49 | 登録済み `performances/2005-07-24-yoyogi-daiichi-taiikukan-1`、`performances/2005-07-24-yoyogi-daiichi-taiikukan-2` |
 
 2005 年の「ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～」と NEO は単独公演として [performances.md](performances.md) にある（D-066）。
 
@@ -197,23 +197,23 @@ W15 の表には、郡山、富士、京都の都道府県は書かれていな�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2006-01-02〜01-22 | **Hello! Project 2006 Winter ～エルダークラブ～**（6 日 13 回。松浦は出演者に載っている） | W40 | A の出典あり |
-| 2006-01-02 | 大阪 大阪厚生年金会館 大ホール（1 回） | W40 | A の出典あり |
-| 2006-01-03 | 会場が表に書かれていない（前の行の続きなら大阪厚生年金会館 大ホール）（3 回） | W40 | 出典探し |
-| 2006-01-05 | 東京 中野サンプラザ（2 回） | W40 | A の出典あり |
-| 2006-01-06 | 東京 中野サンプラザ（2 回） | W40 | A の出典あり |
-| 2006-01-07 | 東京 中野サンプラザ（3 回） | W40 | A の出典あり |
-| 2006-01-22 | 愛知 名古屋市民会館 大ホール（2 回） | W40 | A の出典あり |
+| 2006-01-02〜01-22 | **Hello! Project 2006 Winter ～エルダークラブ～**（6 日 13 回。松浦は出演者に載っている） | W40 | 登録済み `tours/hello-project-2006-winter-elder-club` |
+| 2006-01-02 | 大阪 大阪厚生年金会館 大ホール（1 回） | W40 | 登録済み `performances/2006-01-02-osaka-kosei-nenkin-kaikan` |
+| 2006-01-03 | 大阪 大阪厚生年金会館 大ホール（3 回）。表の会場の欄が 1 月 2 日の行と結合している（rowspan 4 = 1 月 2 日の 1 回と 1 月 3 日の 3 回）ので、同じ会場と読んだ | W40 | 登録済み `performances/2006-01-03-osaka-kosei-nenkin-kaikan-1`、`performances/2006-01-03-osaka-kosei-nenkin-kaikan-2`、`performances/2006-01-03-osaka-kosei-nenkin-kaikan-3` |
+| 2006-01-05 | 東京 中野サンプラザ（2 回） | W40 | 登録済み `performances/2006-01-05-nakano-sunplaza-1`、`performances/2006-01-05-nakano-sunplaza-2` |
+| 2006-01-06 | 東京 中野サンプラザ（2 回） | W40 | 登録済み `performances/2006-01-06-nakano-sunplaza-1`、`performances/2006-01-06-nakano-sunplaza-2` |
+| 2006-01-07 | 東京 中野サンプラザ（3 回） | W40 | 登録済み `performances/2006-01-07-nakano-sunplaza-1`、`performances/2006-01-07-nakano-sunplaza-2`、`performances/2006-01-07-nakano-sunplaza-3` |
+| 2006-01-22 | 愛知 名古屋市民会館 大ホール（2 回） | W40 | 登録済み `performances/2006-01-22-nagoya-shimin-kaikan-1`、`performances/2006-01-22-nagoya-shimin-kaikan-2` |
 
-1 月 6 日と 7 日の会場も表の書き方が省略で、前の行（1 月 5 日の中野サンプラザ）の続きと読んだ。1 月 3 日だけは、前の行（大阪）の続きか中野に移るのか、表だけでは決まらないので出典探しにした。
+1 月 6 日と 7 日の会場も表の書き方が省略で、前の行（1 月 5 日の中野サンプラザ）の続きと読んだ。1 月 3 日の会場の欄は、HTML で 1 月 2 日の行と結合（rowspan 4 = 1 回 + 3 回）しているので、大阪厚生年金会館 大ホールと読んだ。
 
 ### Hello! Project 2006 Winter ～全員集GO!～（2006-01-28〜01-29）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2006-01-28〜01-29 | **Hello! Project 2006 Winter ～全員集GO!～**（2 日 3 回。松浦は出演者に載っている。中澤裕子は出演しない） | W40 | A の出典あり |
-| 2006-01-28 | 神奈川 横浜アリーナ（1 回） | W40 | A の出典あり |
-| 2006-01-29 | 神奈川 横浜アリーナ（2 回） | W40 | A の出典あり |
+| 2006-01-28〜01-29 | **Hello! Project 2006 Winter ～全員集GO!～**（2 日 3 回。松浦は出演者に載っている。中澤裕子は出演しない） | W40 | 登録済み `tours/hello-project-2006-winter-zenin-shugo` |
+| 2006-01-28 | 神奈川 横浜アリーナ（1 回） | W40 | 登録済み `performances/2006-01-28-yokohama-arena` |
+| 2006-01-29 | 神奈川 横浜アリーナ（2 回） | W40 | 登録済み `performances/2006-01-29-yokohama-arena-1`、`performances/2006-01-29-yokohama-arena-2` |
 
 ## 2007 年
 
@@ -221,9 +221,9 @@ W15 の表には、郡山、富士、京都の都道府県は書かれていな�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2007-01-27〜01-28 | **Hello! Project 2007 Winter ～集結！10th Anniversary～**（2 日 3 回。松浦は出演者に載っている） | W41 | A の出典あり。映像は `release-groups/hello-project-2007-winter-live-dvd-box` |
-| 2007-01-27 | 神奈川 横浜アリーナ（1 回） | W41 | A の出典あり |
-| 2007-01-28 | 神奈川 横浜アリーナ（2 回） | W41 | A の出典あり |
+| 2007-01-27〜01-28 | **Hello! Project 2007 Winter ～集結！10th Anniversary～**（2 日 3 回。松浦は出演者に載っている） | W41 | 登録済み `tours/hello-project-2007-winter-shuketsu-10th-anniversary`、`performances/2007-01-hello-project-2007-winter-shuketsu-10th-anniversary`（映像の曲順）。映像は `release-groups/hello-project-2007-winter-live-dvd-box` |
+| 2007-01-27 | 神奈川 横浜アリーナ（1 回） | W41 | 登録済み `performances/2007-01-27-yokohama-arena` |
+| 2007-01-28 | 神奈川 横浜アリーナ（2 回） | W41 | 登録済み `performances/2007-01-28-yokohama-arena-1`、`performances/2007-01-28-yokohama-arena-2` |
 
 同じ冬の「ワンダフルハーツ 乙女Gocoro」は、出演者に松浦が載っていない（W41 と同じ時期の `list-hello.html` の版。出演はモーニング娘。、美勇伝、辻希美、Berryz工房、℃-ute）。
 
@@ -231,32 +231,32 @@ W15 の表には、郡山、富士、京都の都道府県は書かれていな�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2007-01-05〜01-20 | **Hello! Project 2007 Winter ～エルダークラブ The Celebration～**（5 日 11 回。松浦は出演者に載っている） | W41 | A の出典あり |
-| 2007-01-05 | 東京 中野サンプラザ（1 回） | W41 | A の出典あり |
-| 2007-01-06 | 東京 中野サンプラザ（3 回） | W41 | A の出典あり |
-| 2007-01-07 | 東京 中野サンプラザ（3 回） | W41 | A の出典あり |
-| 2007-01-13 | 大阪 大阪厚生年金会館 大ホール（2 回） | W41 | A の出典あり |
-| 2007-01-20 | 愛知 名古屋市民会館 大ホール（2 回） | W41 | A の出典あり |
+| 2007-01-05〜01-20 | **Hello! Project 2007 Winter ～エルダークラブ The Celebration～**（5 日 11 回。松浦は出演者に載っている） | W41 | 登録済み `tours/hello-project-2007-winter-elder-club-the-celebration`、`performances/2007-01-hello-project-2007-winter-elder-club`（映像の曲順） |
+| 2007-01-05 | 東京 中野サンプラザ（1 回） | W41 | 登録済み `performances/2007-01-05-nakano-sunplaza` |
+| 2007-01-06 | 東京 中野サンプラザ（3 回） | W41 | 登録済み `performances/2007-01-06-nakano-sunplaza-1`、`performances/2007-01-06-nakano-sunplaza-2`、`performances/2007-01-06-nakano-sunplaza-3` |
+| 2007-01-07 | 東京 中野サンプラザ（3 回） | W41 | 登録済み `performances/2007-01-07-nakano-sunplaza-1`、`performances/2007-01-07-nakano-sunplaza-2`、`performances/2007-01-07-nakano-sunplaza-3` |
+| 2007-01-13 | 大阪 大阪厚生年金会館 大ホール（2 回） | W41 | 登録済み `performances/2007-01-13-osaka-kosei-nenkin-kaikan-1`、`performances/2007-01-13-osaka-kosei-nenkin-kaikan-2` |
+| 2007-01-20 | 愛知 名古屋市民会館 大ホール（2 回） | W41 | 登録済み `performances/2007-01-20-nagoya-shimin-kaikan-1`、`performances/2007-01-20-nagoya-shimin-kaikan-2` |
 
 ### GAM 1stコンサートツアー2007初夏 ～グレイト亜弥＆美貴～（2007-05-26〜07-03）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2007-05-26〜07-03 | **GAM 1stコンサートツアー2007初夏 ～グレイト亜弥＆美貴～**（12 日 19 回。出演は GAM（松浦亜弥・藤本美貴）） | W52 | A の出典あり。映像は `release-groups/hkbn-50088`。ユニットは `groups/gam` |
-| 2007-05-26 | 神奈川 ハーモニーホール座間（1 回） | W52 | A の出典あり |
-| 2007-05-27 | 神奈川 ハーモニーホール座間（2 回） | W52 | A の出典あり |
-| 2007-06-02 | 大阪 大阪厚生年金会館 大ホール（1 回） | W52 | A の出典あり |
-| 2007-06-03 | 大阪 大阪厚生年金会館 大ホール（2 回） | W52 | A の出典あり |
-| 2007-06-09 | 東京 中野サンプラザ（2 回） | W52 | A の出典あり |
-| 2007-06-10 | 東京 中野サンプラザ（2 回） | W52 | A の出典あり |
-| 2007-06-16 | 会場が表に書かれていない（2 回） | W52 | 出典探し |
-| 2007-06-23 | 愛知 愛知厚生年金会館（1 回） | W52 | A の出典あり |
-| 2007-06-24 | 愛知 愛知厚生年金会館（2 回） | W52 | A の出典あり |
-| 2007-06-26 | 福岡 Zepp Fukuoka（1 回） | W52 | A の出典あり |
-| 2007-07-01 | 北海道 Zepp Sapporo（2 回） | W52 | A の出典あり |
-| 2007-07-03 | 宮城 Zepp Sendai（1 回） | W52 | A の出典あり |
+| 2007-05-26〜07-03 | **GAM 1stコンサートツアー2007初夏 ～グレイト亜弥＆美貴～**（12 日 19 回。出演は GAM（松浦亜弥・藤本美貴）） | W52 | 登録済み `tours/gam-1st-concert-tour-2007-shoka-great-aya-miki`、`performances/2007-05-gam-1st-concert-tour-2007-shoka`（映像の曲順）。映像は `release-groups/hkbn-50088`。ユニットは `groups/gam` |
+| 2007-05-26 | 神奈川 ハーモニーホール座間（1 回） | W52 | 登録済み `performances/2007-05-26-harmony-hall-zama` |
+| 2007-05-27 | 神奈川 ハーモニーホール座間（2 回） | W52 | 登録済み `performances/2007-05-27-harmony-hall-zama-1`、`performances/2007-05-27-harmony-hall-zama-2` |
+| 2007-06-02 | 大阪 大阪厚生年金会館 大ホール（1 回） | W52 | 登録済み `performances/2007-06-02-osaka-kosei-nenkin-kaikan` |
+| 2007-06-03 | 大阪 大阪厚生年金会館 大ホール（2 回） | W52 | 登録済み `performances/2007-06-03-osaka-kosei-nenkin-kaikan-1`、`performances/2007-06-03-osaka-kosei-nenkin-kaikan-2` |
+| 2007-06-09 | 東京 中野サンプラザ（2 回） | W52 | 登録済み `performances/2007-06-09-nakano-sunplaza-1`、`performances/2007-06-09-nakano-sunplaza-2` |
+| 2007-06-10 | 東京 中野サンプラザ（2 回） | W52 | 登録済み `performances/2007-06-10-nakano-sunplaza-1`、`performances/2007-06-10-nakano-sunplaza-2` |
+| 2007-06-16 | 中野サンプラザ（会場の欄が表の rowspan で前の日から続く。HTML で確かめた）（2 回） | W52 | 登録済み `performances/2007-06-16-nakano-sunplaza-1`、`performances/2007-06-16-nakano-sunplaza-2` |
+| 2007-06-23 | 愛知 愛知厚生年金会館（1 回） | W52 | 登録済み `performances/2007-06-23-aichi-kosei-nenkin-kaikan` |
+| 2007-06-24 | 愛知 愛知厚生年金会館（2 回） | W52 | 登録済み `performances/2007-06-24-aichi-kosei-nenkin-kaikan-1`、`performances/2007-06-24-aichi-kosei-nenkin-kaikan-2` |
+| 2007-06-26 | 福岡 Zepp Fukuoka（1 回） | W52 | 登録済み `performances/2007-06-26-zepp-fukuoka` |
+| 2007-07-01 | 北海道 Zepp Sapporo（2 回） | W52 | 登録済み `performances/2007-07-01-zepp-sapporo-1`、`performances/2007-07-01-zepp-sapporo-2` |
+| 2007-07-03 | 宮城 Zepp Sendai（1 回） | W52 | 登録済み `performances/2007-07-03-zepp-sendai` |
 
-6 月 16 日の行は、会場の欄が省かれている。前の行の続きなら中野サンプラザだが、表だけでは決まらない。
+6 月 16 日の行は、文字に直すと会場の欄が抜けるが、HTML では中野サンプラザの欄（rowspan="6"）が 6/9・6/10・6/16 の 6 行にまたがる。
 
 ## 2008 年
 
@@ -264,26 +264,26 @@ W15 の表には、郡山、富士、京都の都道府県は書かれていな�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2008-01-26〜01-27 | **Hello! Project 2008 Winter ～決定！ハロ☆プロ アワード '08～**（2 日 3 回。松浦は出演者に載っている） | W42 | A の出典あり |
-| 2008-01-26 | 神奈川 横浜アリーナ（1 回） | W42 | A の出典あり |
-| 2008-01-27 | 神奈川 横浜アリーナ（2 回） | W42 | A の出典あり |
+| 2008-01-26〜01-27 | **Hello! Project 2008 Winter ～決定！ハロ☆プロ アワード '08～**（2 日 3 回。松浦は出演者に載っている） | W42 | 登録済み `tours/hello-project-2008-winter-kettei-hello-pro-award-08` |
+| 2008-01-26 | 神奈川 横浜アリーナ（1 回） | W42 | 登録済み `performances/2008-01-26-yokohama-arena` |
+| 2008-01-27 | 神奈川 横浜アリーナ（2 回） | W42 | 登録済み `performances/2008-01-27-yokohama-arena-1`、`performances/2008-01-27-yokohama-arena-2` |
 
 ### Hello! Project 2008 Winter ～かしまし エルダークラブ～（2008-01-05〜01-19）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2008-01-05〜01-19 | **Hello! Project 2008 Winter ～かしまし エルダークラブ～**（5 日 9 回。松浦は出演者に載っている） | W42、W18 | A の出典あり |
-| 2008-01-05 | 東京 中野サンプラザ（1 回） | W42 | A の出典あり |
-| 2008-01-06 | 東京 中野サンプラザ（3 回） | W42 | A の出典あり |
-| 2008-01-07 | 東京 中野サンプラザ（1 回） | W42 | A の出典あり |
-| 2008-01-12 | 愛知 愛知厚生年金会館（2 回） | W42 | A の出典あり |
-| 2008-01-19 | 大阪 大阪厚生年金会館 大ホール（2 回） | W42 | A の出典あり |
+| 2008-01-05〜01-19 | **Hello! Project 2008 Winter ～かしまし エルダークラブ～**（5 日 9 回。松浦は出演者に載っている） | W42、W18 | 登録済み `tours/hello-project-2008-winter-kashimashi-elder-club` |
+| 2008-01-05 | 東京 中野サンプラザ（1 回） | W42 | 登録済み `performances/2008-01-05-nakano-sunplaza` |
+| 2008-01-06 | 東京 中野サンプラザ（3 回） | W42 | 登録済み `performances/2008-01-06-nakano-sunplaza-1`、`performances/2008-01-06-nakano-sunplaza-2`、`performances/2008-01-06-nakano-sunplaza-3` |
+| 2008-01-07 | 東京 中野サンプラザ（1 回） | W42 | 登録済み `performances/2008-01-07-nakano-sunplaza` |
+| 2008-01-12 | 愛知 愛知厚生年金会館（2 回） | W42 | 登録済み `performances/2008-01-12-aichi-kosei-nenkin-kaikan-1`、`performances/2008-01-12-aichi-kosei-nenkin-kaikan-2` |
+| 2008-01-19 | 大阪 大阪厚生年金会館 大ホール（2 回） | W42 | 登録済み `performances/2008-01-19-osaka-kosei-nenkin-kaikan-1`、`performances/2008-01-19-osaka-kosei-nenkin-kaikan-2` |
 
 ### シャ乱Q 結成20周年記念「感謝！ハタチのシャ乱Q みんなでお祝いだ！ 日本武道館フェスティバル ～長いよ～」（2008-12-06）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2008-12-06 | **シャ乱Q 日本武道館フェスティバル ～長いよ～** 東京 日本武道館（13:00 開場、14:00 開演。ゲストに松浦） | W43、W50 | A の出典あり。他者主催のコンサート |
+| 2008-12-06 | **シャ乱Q 日本武道館フェスティバル ～長いよ～** 東京 日本武道館（13:00 開場、14:00 開演。ゲストに松浦） | W43、W50 | 登録済み `tours/sharan-q-nippon-budokan-festival-nagaiyo`、`performances/2008-12-06-nippon-budokan` |
 
 ## 2009 年
 
@@ -291,19 +291,19 @@ W15 の表には、郡山、富士、京都の都道府県は書かれていな�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2009-01-10〜01-24 | **Hello! Project 2009 Winter エルダークラブ公演 ～Thank you for your LOVE！～**（4 日 8 回。松浦は出演者に載っている） | W50、W51 | A の出典あり。映像は `release-groups/hkbn-50108`（同じ冬のワンダフルハーツ公演との 1 作） |
-| 2009-01-10 | 東京 中野サンプラザ（2 回） | W50、W51 | A の出典あり |
-| 2009-01-11 | 会場が表に書かれていない（2 回。問い合わせ先が大阪のキョードーなので、前の行の続きとは決められない） | W50、W51 | 出典探し |
-| 2009-01-17 | 大阪 大阪厚生年金会館 大ホール（2 回） | W50、W51 | A の出典あり |
-| 2009-01-24 | 愛知 中京大学 文化市民会館 オーロラホール（2 回。W51 だけにある） | W51 | A の出典あり |
+| 2009-01-10〜01-24 | **Hello! Project 2009 Winter エルダークラブ公演 ～Thank you for your LOVE！～**（4 日 8 回。松浦は出演者に載っている） | W50、W51 | 登録済み `tours/hello-project-2009-winter-elder-club-thank-you-for-your-love`、`performances/2009-01-hello-project-2009-winter-elder-club`（映像の曲順）。映像は `release-groups/hkbn-50108`（同じ冬のワンダフルハーツ公演との 1 作） |
+| 2009-01-10 | 東京 中野サンプラザ（2 回） | W50、W51 | 登録済み `performances/2009-01-10-nakano-sunplaza-1`、`performances/2009-01-10-nakano-sunplaza-2` |
+| 2009-01-11 | 中野サンプラザ（会場の欄が表の rowspan で前の日から続く。HTML で確かめた）（2 回）。W50 のチケットの問い合わせ先は大阪のキョードーだが、会場の欄は W50、W51 とも 1/10 から続く（W51 の問い合わせ先はオデッセー） | W50、W51 | 登録済み `performances/2009-01-11-nakano-sunplaza-1`、`performances/2009-01-11-nakano-sunplaza-2` |
+| 2009-01-17 | 大阪 大阪厚生年金会館 大ホール（2 回） | W50、W51 | 登録済み `performances/2009-01-17-osaka-kosei-nenkin-kaikan-1`、`performances/2009-01-17-osaka-kosei-nenkin-kaikan-2` |
+| 2009-01-24 | 愛知 中京大学 文化市民会館 オーロラホール（2 回。W51 だけにある） | W51 | 登録済み `performances/2009-01-24-chukyo-daigaku-bunka-shimin-kaikan-aurora-hall-1`、`performances/2009-01-24-chukyo-daigaku-bunka-shimin-kaikan-aurora-hall-2` |
 
 ### Hello! Project 2009 Winter 決定！ハロ☆プロ アワード ’09 ～エルダークラブ卒業記念スペシャル～（2009-01-31〜02-01）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2009-01-31〜02-01 | **Hello! Project 2009 Winter 決定！ハロ☆プロ アワード ’09 ～エルダークラブ卒業記念スペシャル～**（2 日 3 回。松浦は出演者に載っている） | W51 | A の出典あり。映像は `release-groups/hkbn-50112` |
-| 2009-01-31 | 神奈川 横浜アリーナ（1 回） | W51 | A の出典あり |
-| 2009-02-01 | 神奈川 横浜アリーナ（2 回） | W51 | A の出典あり |
+| 2009-01-31〜02-01 | **Hello! Project 2009 Winter 決定！ハロ☆プロ アワード ’09 ～エルダークラブ卒業記念スペシャル～**（2 日 3 回。松浦は出演者に載っている） | W51 | 登録済み `tours/hello-project-2009-winter-kettei-hello-pro-award-09`、`performances/2009-01-hello-project-2009-winter-kettei-hello-pro-award-09`（映像の曲順）。映像は `release-groups/hkbn-50112` |
+| 2009-01-31 | 神奈川 横浜アリーナ（1 回） | W51 | 登録済み `performances/2009-01-31-yokohama-arena` |
+| 2009-02-01 | 神奈川 横浜アリーナ（2 回） | W51 | 登録済み `performances/2009-02-01-yokohama-arena-1`、`performances/2009-02-01-yokohama-arena-2` |
 
 ## 2010 年以降
 
@@ -361,8 +361,8 @@ W1、W3、W4、W9、W10、W11、W13、W15、W18、W40〜W43 は [performances.md
 ## 数の集計と、調べていないこと
 
 - ツアー・イベントの単位: 25 件（うち他者主催のイベント・公演は LIVE954、そんなのアリーナ、シャ乱Q、MELON GREETING、神宮花火、au の 6 件）。運動会 2 件は対象外にした（D-069）
-- 日程の行（2026-12-08）: 登録済みが 6 日分（ONE HAPPY SUMMER DAY。`performances/` は日付の範囲で 1 件）、A の出典ありが 97 行（1 日だけのイベントの行を含む）、出典探しが 6 行（2004-06-14 神宮花火、2004-06 au、2006-01-03、2007-06-16、2009-01-11、MELON GREETING）、出典探し（C のみ）が 0 行
-- 登録済みの映像作品との対応は、`release-groups/` の ID で付けた。公演としての登録（`data/performances/`）は、2002〜2004 年の分（ONE HAPPY SUMMER DAY は日付の範囲で 1 件、ほかは回ごと）が済み、2005 年以降は、まだない
+- 日程の行（2026-12-09）: 2002〜2009 年の行は、下の出典探しの 3 行を除いて登録済み。出典探しが 3 行（2004-06-14 神宮花火、2004-06 au、MELON GREETING）、出典探し（C のみ）が 0 行。2006-01-03、2007-06-16、2009-01-11 は、会場の欄が表の rowspan で前の日から続くと分かったので登録した
+- 登録済みの映像作品との対応は、`release-groups/` の ID で付けた。公演としての登録（`data/performances/`）は、2002〜2009 年の分が済んだ（映像のある公演で収録の回が分からないものは日付の範囲で 1 件、ほかは回ごと）
 - 見ていない: LiveFans など信頼度 C の公演一覧、Wikipedia、雑誌や報道、2001 年の合同公演（保存ページの最初が 2001-08 で、それ以前がない。2001 年春のモーニング娘。のコンサートの映像 `release-groups/epbe-5019` に松浦が参加しているが、公演の日程と出演者の欄は取れていない）、2006〜2008 年の夏の合同公演（スケジュールのページに松浦が載っていない。載らなかったのか、保存されなかったのかは分からない）、2010 年以降のハロプロの公演、DEF.DIVA・ごまっとう・SALT5・三人祭・H.P.オールスターズの単独のライブ（上のページに見当たらない）、ファンクラブのイベント（ハロプロ☆ミーティングなど）
 - 取れなかった: ニュースの見出しの先のページ（神宮花火、au ミュージックプロジェクト）、各公演の個別の出演者の変更（「一部変更となる場合がある」の注記だけ）
 - 扱い（D-069）: 運動会は対象外にして Phase 5 で扱う。ほかの主催の公演（LIVE954、そんなのアリーナ、シャ乱Q）は、公式のページに松浦の出演があるので含める。MELON GREETING は開催の出典が取れるまで出典探し。2003 夏はツアーに結び、回ごとの出演は保留。2004 年 6 月のイベントは詳細が取れるまで出典探し

@@ -2,7 +2,7 @@
 
 # 楽曲（works）
 
-松浦が歌った楽曲 183 件（ほかに、松浦が歌っていない楽曲 25 件）。[データの一覧に戻る](../README.md)
+松浦が歌った楽曲 185 件（ほかに、松浦が歌っていない楽曲 23 件）。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -25,6 +25,7 @@
 | [デート日和](date-biyori.md) | 確認済み |
 | [dearest.](dearest.md) | 確認済み |
 | [ダイアリー](diary.md) | 確認済み |
+| [Do it! Now](do-it-now.md) | 確認済み |
 | [DO YOU LOVE ME？](do-yo-love-me.md) | 確認済み |
 | [ドッキドキ！LOVEメール](dokki-doki-love-mail.md) | 確認済み |
 | [Don't Know Why](dont-know-why.md) | 確認済み |
@@ -90,6 +91,7 @@
 | [奇跡の香りダンス。](kiseki-no-kaori-dance.md) | 確認済み |
 | [きずな](kizuna.md) | 確認済み |
 | [恋してごめんね](koishite-gomen-ne.md) | 確認済み |
+| [香水](kosui.md) | 確認済み |
 | [鎖鎌戦士ザクザクムーンのテーマ](kusarigama-senshi-zakuzaku-moon-no-theme.md) | 確認済み |
 | [LOVE LIKE CRAZY](love-like-crazy.md) | 確認済み |
 | [LOVEマシーン](love-machine.md) | 確認済み |
@@ -192,7 +194,7 @@
 
 ## 松浦が歌っていない楽曲
 
-25 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
+23 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
 
 | 名前 | 状態 |
 |---|---|
@@ -202,11 +204,9 @@
 | [あなたなしでは生きてゆけない](anata-nashi-de-wa-ikite-yukenai.md) | 確認済み |
 | [ブギートレイン'03](boogie-train-03.md) | 確認済み |
 | [デコボコセブンティーン](dekoboko-seventeen.md) | 確認済み |
-| [Do it! Now](do-it-now.md) | 確認済み |
 | [I WISH](i-wish.md) | 確認済み |
 | [色っぽい女～SEXY BABY～](iroppoi-onna-sexy-baby.md) | 確認済み |
 | [かもめの水兵さん](kamome-no-suihei-san.md) | 確認済み |
-| [香水](kosui.md) | 確認済み |
 | [真夏の光線](manatsu-no-kosen.md) | 確認済み |
 | [Mr.Moonlight～愛のビッグバンド～](mr-moonlight-ai-no-big-band.md) | 確認済み |
 | [ムラサキシキブ](murasakishikibu.md) | 確認済み |
