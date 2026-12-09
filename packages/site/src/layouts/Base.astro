@@ -1,0 +1,118 @@
+---
+// 全ページの枠（ADR 0007）。当時の個人サイト風の 2 テーマ（2003・2008）を、同じ HTML と body の class で切り替える（D-086、D-090）
+import "../styles/site.css";
+import { counts, since, updates } from "../lib/data.ts";
+import { counter, dot, esc, REPO, SITE, T, UNOFFICIAL } from "../lib/html.ts";
+import { BASE } from "../lib/urls.ts";
+
+type HeadTag = { tag: string; attrs?: Record<string, string | boolean>; content?: string };
+interface Props {
+  title: string;
+  /** メニューの現在地（MENU の左の名前） */
+  current?: string;
+  description?: string;
+  head?: HeadTag[];
+}
+const { title, current = "", description, head = [] } = Astro.props;
+
+// テーマは 2 つ（D-086）。名前は年の数字、既定は 2003
+const THEMES = [
+  { key: "ab", name: "2003" },
+  { key: "f", name: "2008" },
+];
+// メニューは英語の大文字（D-085）。左は現在地の判定に使う名前。LINK は #171 で足す
+const MENU: [string, string, string][] = [
+  ["トップ", "", "TOP"],
+  ["ディスコグラフィ", "discography/", "DISCOGRAPHY"],
+  ["楽曲", "songs/", "SONGS"],
+  ["ライブ", "performances/", "LIVE"],
+  ["年表", "history/", "HISTORY"],
+  ["出典", "sources/", "SOURCES"],
+  ["網羅", "coverage/", "COVERAGE"],
+  ["サイト", "about/", "ABOUT"],
+];
+const pageTitle = current === "トップ" ? SITE : `${title} - ${SITE}`;
+const themeLinks = THEMES.map((x) => `<a href="#" data-theme="${x.key}">${x.name}</a>`).join(" ");
+const u0 = updates[0];
+const ticker = u0
+  ? T(
+      `☆★ 松浦亜弥さんの非公式データベースへようこそ♪ ★☆　最終更新 ${dot(u0.date)}：${esc(u0.t03)}　☆★ データ（CC0）も文章（CC BY 4.0）も、自由に使ってくださいネ！ ★☆`,
+      `☆ 松浦亜弥 非公式情報アーカイブ ☆　Last update ${dot(u0.date)}：${esc(u0.t08)}　データは CC0、文章は CC BY 4.0 です。ご自由にご利用ください。`,
+    )
+  : UNOFFICIAL;
+const countsList = Object.entries(counts);
+const beacon = process.env.AYA_CF_BEACON_TOKEN;
+---
+<!doctype html>
+<html lang="ja" data-m="k">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{pageTitle}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    {head.map((h) => (h.tag === "script" ? <script is:inline {...h.attrs} set:html={h.content ?? ""} /> : null))}
+    {
+      // Cookie を使わない Cloudflare Web Analytics（D-083）。トークンは公開してよい値で、デプロイのときだけ渡す
+      beacon && <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: beacon })} />
+    }
+  </head>
+  <body class="v-ab">
+    <script is:inline>try{var t=localStorage.getItem("aya-theme");if(t==="ab"||t==="f")document.body.className="v-"+t}catch(e){}</script>
+    <div class="page">
+      <header class="site-head">
+        <div class="logo"><a href={BASE}>{SITE}</a></div>
+        <div class="logo-sub">Matsuura Aya Unofficial Archive</div>
+      </header>
+      <div class="ticker"><span set:html={ticker} /></div>
+      <nav class="topnav" aria-label="メニュー（上）">
+        {MENU.map(([key, p, label]) => <a href={`${BASE}${p}`} class={key === current ? "cur" : undefined}>{label}</a>)}
+      </nav>
+      <div class="cols">
+        <nav class="side" aria-label="メニュー">
+          <div class="side-title">MENU</div>
+          <ul>{MENU.map(([key, p, label]) => <li class={key === current ? "cur" : undefined}><a href={`${BASE}${p}`}>{label}</a></li>)}</ul>
+          <div class="side-box cal-box"><div class="side-title">CALENDAR</div><div id="cal" data-base={BASE}></div></div>
+          <div class="side-box">
+            <div class="side-title">収録件数</div>
+            <dl class="counts">{countsList.map(([k, n]) => <><dt>{k}</dt><dd set:html={counter(n)} /></>)}</dl>
+            <p class="since">Since {dot(since)}</p>
+          </div>
+          <div class="side-box">
+            <div class="mini-banner" title="88×31 のバナー">AYA<br />ARCHIVE</div>
+            <p class="small" set:html={T("当サイトはリンクフリーです♪ ご報告は不要です！", "当サイトはリンクフリーです。ご連絡は不要です。")} />
+          </div>
+          <div class="side-box">
+            <div class="side-title">STYLE</div>
+            <p class="style-switch small" set:html={themeLinks} />
+          </div>
+        </nav>
+        <main>
+          <slot />
+        </main>
+      </div>
+      <nav class="kmenu" aria-label="メニュー（携帯）">
+        <hr />
+        <ul>{MENU.map(([, p, label], i) => <li><a href={`${BASE}${p}`} accesskey={String(i)}>[{i}]{label}</a></li>)}</ul>
+        <p class="small">STYLE: <span set:html={themeLinks} /></p>
+      </nav>
+      <footer class="site-foot">
+        <hr />
+        <p class="foot-counts" set:html={`収録件数 ${countsList.map(([k, n]) => `${k} ${counter(n)}`).join(" ")}　Since ${dot(since)}`} />
+        <p set:html={UNOFFICIAL} />
+        <p>
+          Copyright (C) {new Date().getFullYear()} {SITE}（データは <a href={`${REPO}/blob/main/LICENSE-DATA`}>CC0 1.0</a>、文章は <a href={`${REPO}/blob/main/LICENSE-CONTENT`}>CC BY 4.0</a>、コードは <a href={`${REPO}/blob/main/LICENSE`}>MIT</a>）
+        </p>
+        <p class="small">
+          運営: <a href="https://github.com/matsuura-aya-archive">matsuura-aya-archive</a>（<a href="https://github.com/matsuura-aya-archive">matsuura-aya-archive</a>） ／ <a href={`${REPO}/blob/main/CONTACT.md`}>削除・訂正の要請</a> ／ <a href={REPO}>リポジトリ</a>
+        </p>
+      </footer>
+    </div>
+    <script is:inline>
+      function markTheme(){var t=document.body.className.slice(2);document.querySelectorAll("[data-theme]").forEach(function(a){a.classList.toggle("on",a.getAttribute("data-theme")===t)});document.querySelectorAll("[data-ph03]").forEach(function(x){x.placeholder=x.getAttribute(t==="f"?"data-ph08":"data-ph03")})}
+      markTheme();
+      document.querySelectorAll("[data-theme]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var t=a.getAttribute("data-theme");document.body.className="v-"+t;try{localStorage.setItem("aya-theme",t)}catch(_){}markTheme()})});
+    </script>
+    <script is:inline src={`${BASE}cal.js`}></script>
+  </body>
+</html>

@@ -10,7 +10,7 @@
     "dev": "node scripts/gen-pages.ts && astro dev"
   },
   "dependencies": {
-    "@astrojs/starlight": "0.43.2",
+    "@astrojs/sitemap": "3.7.7",
     "@aya/schema": "workspace:*",
     "astro": "7.4.14"
   },

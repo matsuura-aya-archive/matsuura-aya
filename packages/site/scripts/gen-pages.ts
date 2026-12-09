@@ -1,10 +1,11 @@
-// data/ から Starlight のページを作る（生成物。src/content/docs/ は手で編集しない）
+// data/ から実体のページの Markdown を作る（生成物。src/content/docs/ は手で編集しない）。
+// Web の作り直し（ADR 0007）のつなぎ。src/pages/[...slug].astro が当時風の枠に入れて出す。
+// 当時風に作り直したページ（トップ、ディスコグラフィ、作品）はここでは作らない。残りは #169〜#171 で移し、このファイルは消す
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import {
   ENTITY_TYPES,
-  TYPE_DIRS,
   UNIVERSE_FILES,
   computeCoverage,
   renderCoverage,
@@ -18,6 +19,7 @@ import {
   type FieldState,
   type FieldStatus,
 } from "@aya/schema";
+import { pathOfId, urlDir, withBase } from "../src/lib/urls.ts";
 
 const root = join(import.meta.dirname, "../../..");
 const outDir = join(import.meta.dirname, "../src/content/docs");
@@ -55,7 +57,6 @@ const ENTITY_STATE_LABEL: Record<EntityStatus["state"], string> = {
   partial: "一部が未確認",
   unverified: "未確認",
 };
-const BANNER = "ファンによる非公式の記録であり、本人・所属事務所とは無関係です。";
 
 // リポジトリ（運営者の表示、履歴、Issue へのリンク。PLAN §9.1）
 const REPO = "https://github.com/matsuura-aya-archive/matsuura-aya";
@@ -180,13 +181,9 @@ function titleOf(e: EntityFile): string {
   }
 }
 
-// プレビューはブランチごとのパスで配信するので、リンクに base を付ける（astro.config.mjs と同じ環境変数）
-const BASE = (process.env.AYA_BASE_PATH ?? "/").replace(/\/?$/, "/");
-const link = (path: string) => `${BASE}${path.replace(/^\//, "")}`;
-const href = (id: string) => {
-  const [base, anchor] = id.split("#");
-  return link(`${base}/${anchor ? `#${anchor}` : ""}`);
-};
+// URL は読者向けの名前（D-081。src/lib/urls.ts）。プレビューはブランチごとのパスで配信するので base を付ける
+const link = withBase;
+const href = (id: string) => withBase(pathOfId(id));
 const cell = (s: string) => s.replace(/\|/g, "\\|").replace(/\n/g, " ").replace(/([[\]])/g, "\\$1");
 
 // ---- 表示用の名前（D-014: 項目名を日本語にする） ----
@@ -380,7 +377,7 @@ function entityJsonLd(e: EntityFile): Record<string, unknown> {
 }
 
 function frontmatter(title: string, extra: Record<string, unknown> = {}): string {
-  const fm = { title, banner: { content: BANNER }, ...extra };
+  const fm = { title, ...extra };
   return `---\n${Object.entries(fm)
     .map(([k, v]) => `${k}: ${JSON.stringify(v)}`)
     .join("\n")}\n---\n\n`;
@@ -533,9 +530,9 @@ function renderEntity(e: EntityFile): string {
   } else {
     if (status && status.state !== "verified") {
       const which = status.state === "partial" ? "一部の項目" : "項目";
-      out += `:::caution\n${which}が確認済みではありません。「（未確認）」などの印の付いた項目は、信頼度 A・B の出典でまだ確かめられていません。確かな出典をご存じでしたら、[情報を提供する](${issueUrl("info", id, titleOf(e))})からお知らせください。\n:::\n\n`;
+      out += `<div class="aside aside-caution">\n\n${which}が確認済みではありません。「（未確認）」などの印の付いた項目は、信頼度 A・B の出典でまだ確かめられていません。確かな出典をご存じでしたら、[情報を提供する](${issueUrl("info", id, titleOf(e))})からお知らせください。\n\n</div>\n\n`;
     } else if (status?.physical) {
-      out += `:::tip\n現物で確認済みです。\n:::\n\n`;
+      out += `<div class="aside aside-tip">\n\n現物で確認済みです。\n\n</div>\n\n`;
     }
     let rows = "";
     for (const [k, v] of Object.entries(d)) {
@@ -606,10 +603,12 @@ function renderEntity(e: EntityFile): string {
 rmSync(outDir, { recursive: true, force: true });
 mkdirSync(outDir, { recursive: true });
 
-const counts: string[] = [];
+// 当時風に作り直した種類（src/pages/ にある）は作らない
+const NATIVE_TYPES = new Set(["release-group"]);
 const sungWorks = worksSungByMatsuura(entities);
 for (const type of ENTITY_TYPES) {
-  const dir = TYPE_DIRS[type];
+  if (NATIVE_TYPES.has(type)) continue;
+  const dir = urlDir(type);
   const all = entities.filter((e) => e.data.type === type).sort((a, b) => listTitle(a).localeCompare(listTitle(b), "ja"));
   if (all.length === 0) continue;
   // 楽曲の一覧には、松浦が歌った楽曲だけを載せる。ほかの楽曲のページは作り、公演や盤のページからたどれる（D-077）
@@ -626,8 +625,6 @@ for (const type of ENTITY_TYPES) {
     index += `| [${cell(listTitle(e))}](${href(String(e.data.id))}) | ${s ? ENTITY_STATE_LABEL[s.state] : ""} |\n`;
   }
   writeFileSync(join(outDir, dir, "index.md"), index);
-  const verified = list.filter((e) => statuses.get(String(e.data.id))?.state === "verified").length;
-  counts.push(`| [${TYPE_LABEL[type]}](${link(`${dir}/`)}) | ${list.length} | ${type === "source" ? "—" : verified} |`);
 }
 
 // ---- 年表とディスコグラフィ（docs/PLAN.md §9.1） ----
@@ -669,60 +666,9 @@ const statusMark = (id: string) => (statuses.get(id)?.state === "verified" || !s
     }
     page += `| ${cell(r.date)} | ${r.kind} | ${r.text} |\n`;
   }
-  writeFileSync(join(outDir, "timeline.md"), page);
+  writeFileSync(join(outDir, "history.md"), page);
 }
 
-{
-  const KIND_ORDER = ["single", "digital-single", "album", "ep", "best", "compilation", "video", "other"];
-  const groups = new Map<string, EntityFile[]>();
-  for (const e of entities) {
-    if (e.data.type !== "release-group") continue;
-    const own = ((e.data.artist_credit as { parts?: { ref?: string }[] } | undefined)?.parts ?? []).some((p) => p.ref === "people/matsuura-aya");
-    const k = own ? str(e.data.kind) : "participation";
-    if (!groups.has(k)) groups.set(k, []);
-    groups.get(k)!.push(e);
-  }
-  const releasesOf = new Map<string, EntityFile[]>();
-  for (const e of entities) {
-    if (e.data.type !== "release") continue;
-    const g = str(e.data.release_group);
-    if (!releasesOf.has(g)) releasesOf.set(g, []);
-    releasesOf.get(g)!.push(e);
-  }
-  const LABEL: Record<string, string> = {
-    single: "シングル", "digital-single": "配信シングル", album: "アルバム", ep: "EP", best: "ベスト", compilation: "コンピレーション",
-    video: "映像作品", other: "その他", participation: "共演・参加の作品",
-  };
-  let page = frontmatter("ディスコグラフィ", { description: "ディスコグラフィ: 作品を種類ごとに発売順で並べる" });
-  page += "作品を種類ごとに、初出の日付の順に並べています。番号は、公式や報道が「◯枚目」と書いているものだけです。「共演・参加の作品」は、名義が松浦だけでないもの（共演の名義、ほかの歌手の作品）です。\n";
-  for (const k of [...KIND_ORDER, "participation"]) {
-    const list = groups.get(k);
-    if (!list) continue;
-    list.sort((a, b) => byDate({ key: dateKey(a.data.first_release_date), id: String(a.data.id) }, { key: dateKey(b.data.first_release_date), id: String(b.data.id) }));
-    page += `\n## ${LABEL[k]}\n\n| 番号 | 題名 | 初出 | 盤 |\n|---|---|---|---|\n`;
-    for (const e of list) {
-      const id = String(e.data.id);
-      const rels = (releasesOf.get(id) ?? [])
-        .sort((a, b) => str(a.data.catalog_number).localeCompare(str(b.data.catalog_number)))
-        .map((r) => `[${cell(str(r.data.catalog_number) || valueLabel("format", r.data.format))}](${href(String(r.data.id))})`);
-      const title = k === "participation" ? `${renderArtistCredit(e.data.artist_credit as Record<string, unknown>)}「[${cell(titleOf(e))}](${href(id)})」` : `[${cell(titleOf(e))}](${href(id)})`;
-      page += `| ${k === "participation" ? "" : str(e.data.series_number)} | ${title}${statusMark(id)} | ${cell(fmtDate(e.data.first_release_date))} | ${rels.join("、")} |\n`;
-    }
-  }
-  writeFileSync(join(outDir, "discography.md"), page);
-}
-
-writeFileSync(
-  join(outDir, "index.md"),
-  frontmatter("松浦亜弥 非公式情報アーカイブ", {
-    template: "splash",
-    ...jsonLd({ "@type": "WebSite", name: "松浦亜弥 非公式情報アーカイブ", inLanguage: "ja", publisher: { "@type": "Organization", name: ORG, url: `https://github.com/${ORG}` } }),
-  }) +
-    `松浦亜弥に関する情報を、出典付きで記録しています。\n\n` +
-    `## 収録件数\n\n| 種類 | 件数 | 全項目が確認済み |\n|---|---|---|\n${counts.join("\n")}\n\n` +
-    `「確認済み」は、公式や現物など信頼度 A・B の出典で支えられた項目です。それ以外の項目には「未確認」と表示し、出典を示します。\n\n` +
-    `[年表](${link("timeline/")})　[ディスコグラフィ](${link("discography/")})　[網羅率](${link("coverage/")})　[このサイトについて](${link("about/")})\n`,
-);
 writeFileSync(
   join(outDir, "about.md"),
   frontmatter("このサイトについて") +

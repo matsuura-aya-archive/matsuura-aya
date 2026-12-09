@@ -1,0 +1,32 @@
+---
+// DISCOGRAPHY: 作品の一覧。即時の絞り込み・並べ替え・件数（D-082）。ほかの一覧への広げ方は #170
+import Base from "../../layouts/Base.astro";
+import { all, str, type D } from "../../lib/data.ts";
+import { dot, esc, KIND_RG, link, nameJa, T } from "../../lib/html.ts";
+
+const rows = all("release-group")
+  .map((e) => e.data as D)
+  .sort((a, b) => str(a.first_release_date || "9999").localeCompare(str(b.first_release_date || "9999")))
+  .map((d) => {
+    const chart = (d.chart as D[] | undefined)?.[0];
+    return `<tr data-kind="${esc(d.kind)}" data-date="${esc(d.first_release_date || "9999")}" data-title="${esc(d.name?.kana ?? nameJa(d))}" data-peak="${chart?.peak ?? 999}"><td class="date">${dot(d.first_release_date) || "発売日不明"}</td><td class="kind"><span class="tag tag-${esc(d.kind)}">${KIND_RG[str(d.kind)] ?? esc(d.kind)}</span></td><td class="title">${link(d.id)}</td><td class="num peak">${chart ? `${chart.peak} 位` : ""}</td></tr>`;
+  })
+  .join("");
+const kinds = Object.entries(KIND_RG);
+const countText = T("全 '+rows.length+' 作品中、'+n+' 作品を表示中です♪", "全 '+rows.length+' 作品中 '+n+' 作品を表示");
+---
+<Base title="ディスコグラフィ" current="ディスコグラフィ" description="松浦亜弥のシングル・アルバム・映像作品の一覧">
+  <h1 class="page-title">ディスコグラフィ</h1>
+  <p set:html={T("シングル・アルバム・映像作品の一覧です♪ 題名をクリックすると、盤ごとの品番や収録曲が見られますヨ☆", "シングル・アルバム・映像作品の一覧です。題名をクリックすると、盤ごとの品番や収録曲をご覧いただけます。")} />
+  <div class="filters">
+    <label>種類 <select id="f-kind"><option value="">すべて</option>{kinds.map(([k, l]) => <option value={k}>{l}</option>)}</select></label>
+    <label>並び順 <select id="f-sort"><option value="date">発売日（古い順）</option><option value="date-desc">発売日（新しい順）</option><option value="title">題名（読みの順）</option><option value="peak">オリコン最高位</option></select></label>
+    <label>絞り込み <input id="f-text" type="search" placeholder="題名の一部を入れてネ" data-ph03="題名の一部を入れてネ" data-ph08="題名の一部" /></label>
+  </div>
+  <p class="count" id="count"></p>
+  <table class="list" id="list"><thead><tr><th>発売日</th><th>種類</th><th>題名</th><th>最高位</th></tr></thead><tbody set:html={rows} /></table>
+  <script is:inline set:html={`(function(){var tb=document.querySelector("#list tbody"),rows=[].slice.call(tb.rows),k=document.getElementById("f-kind"),s=document.getElementById("f-sort"),t=document.getElementById("f-text"),c=document.getElementById("count");
+function apply(){var kind=k.value,text=t.value.trim(),n=0;var sorted=rows.slice().sort(function(a,b){var A=a.dataset,B=b.dataset;switch(s.value){case"date-desc":return B.date.localeCompare(A.date);case"title":return A.title.localeCompare(B.title,"ja");case"peak":return (+A.peak)-(+B.peak);default:return A.date.localeCompare(B.date)}});
+sorted.forEach(function(r){var ok=(!kind||r.dataset.kind===kind)&&(!text||r.textContent.indexOf(text)>=0);r.hidden=!ok;if(ok)n++;tb.appendChild(r)});c.innerHTML='${countText}';}
+[k,s,t].forEach(function(x){x.addEventListener("input",apply)});apply();})();`} />
+</Base>

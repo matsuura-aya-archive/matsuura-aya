@@ -1,0 +1,71 @@
+---
+// 作品のページ（D-081 の /discography/）。盤、収録曲、歌われた記録、出典（D-082）
+import Base from "../../layouts/Base.astro";
+import { all, byId, perfsOfWork, releasesOf, slugOf, str, workOfRecording, type D } from "../../lib/data.ts";
+import { creditsLine, dot, esc, FORMAT, KIND_RG, link, nameJa, Notes, pageFoot, titleOf, VERSION, whereOf } from "../../lib/html.ts";
+import { BASE } from "../../lib/urls.ts";
+
+export function getStaticPaths() {
+  return all("release-group").map((e) => ({ params: { slug: slugOf(String(e.data.id)) }, props: { id: String(e.data.id) } }));
+}
+
+const d = byId.get(Astro.props.id)!.data as D;
+const n = new Notes(d);
+const rels = (releasesOf.get(str(d.id)) ?? [])
+  .slice()
+  .sort((a, b) => str(a.release_date || "9999").localeCompare(str(b.release_date || "9999")) || (a.format === "digital" ? 1 : -1));
+const chart = (d.chart as D[] | undefined) ?? [];
+const basic = [
+  ["種類", `${KIND_RG[str(d.kind)] ?? esc(d.kind)}${d.series_number ? `（${d.series_number} 作目）` : ""}`, "kind"],
+  ["名義", esc(d.artist_credit?.text), "artist_credit"],
+  ["発売日", dot(d.first_release_date), "first_release_date"],
+  ...(chart.length ? [["チャート", chart.map((c) => `${esc(c.chart)} 最高 <strong>${c.peak} 位</strong>${c.weeks ? `（登場 ${c.weeks} 週）` : ""}`).join("<br>"), "chart"]] : []),
+]
+  .map(([k, val, key]) => `<tr><th>${k}</th><td>${val}${n.mark(key!)}</td></tr>`)
+  .join("");
+const price = (r: D) => (r.price?.yen ? `${Number(r.price.yen).toLocaleString("ja-JP")}円${r.price.tax === "excluded" ? "（税抜）" : r.price.tax === "included" ? "（税込）" : ""}` : "－");
+const relRows = rels
+  .map(
+    (r) =>
+      `<tr><td><a href="${BASE}editions/${slugOf(str(r.id))}/">${esc(r.edition ?? (r.format === "digital" ? "配信" : "通常盤"))}</a></td><td>${FORMAT[str(r.format)] ?? esc(r.format)}</td><td class="mono${r.catalog_number ? "" : " none"}">${esc(r.catalog_number ?? "－")}</td><td${r.release_date ? "" : ' class="none"'}>${dot(r.release_date) || "－"}</td><td class="num${r.price?.yen ? "" : " none"}">${price(r)}</td></tr>`,
+  )
+  .join("");
+const main = rels.find((r) => r.format !== "digital" && ((r.tracks as D[]) ?? []).length) ?? rels[0];
+const tracks = ((main?.tracks as D[]) ?? [])
+  .map((t) => {
+    const rec = byId.get(str(t.recording))?.data as D | undefined;
+    const work = (rec?.work ? byId.get(str(rec.work))?.data : t.work ? byId.get(str(t.work))?.data : undefined) as D | undefined;
+    const ver = rec?.version && rec.version !== "original" ? `<span class="ver">${esc(rec.version_label ?? VERSION[str(rec.version)] ?? "")}</span>` : "";
+    const title = work ? link(work.id, titleOf(work)) : esc(rec ? nameJa(rec) : t.title ?? t.recording);
+    return `<tr><td class="num">${t.disc && t.disc > 1 ? `${t.disc}-` : ""}${t.no}</td><td>${title} ${ver}<div class="credit">${creditsLine(work, rec)}</div></td><td class="num">${esc(rec?.duration ?? "")}</td></tr>`;
+  })
+  .join("");
+const workIds = new Set(((main?.tracks as D[]) ?? []).map((t) => workOfRecording(str(t.recording)) || str(t.work)).filter(Boolean));
+const lives = [...workIds]
+  .flatMap((w) => (perfsOfWork.get(w) ?? []).map((p) => ({ w, p })))
+  .sort((a, b) => str(a.p.date).localeCompare(str(b.p.date)));
+const liveHtml = lives.map((x) => `<li><span class="date">${dot(x.p.date)}</span> ${link(x.w)} ⇒ ${link(x.p.id)}${whereOf(x.p) ? `（${esc(whereOf(x.p))}）` : ""}</li>`).join("");
+const title = titleOf(d);
+const ld = { "@context": "https://schema.org", "@type": d.kind === "video" ? "CreativeWork" : "MusicAlbum", name: title, alternateName: [d.name?.kana, d.name?.romaji].filter(Boolean), datePublished: d.first_release_date ?? undefined, dateModified: d.updated ?? undefined };
+---
+<Base title={title} current="ディスコグラフィ" description={`${KIND_RG[str(d.kind)] ?? "作品"}: ${title}`} head={[{ tag: "script", attrs: { type: "application/ld+json" }, content: JSON.stringify(ld) }]}>
+  <p class="crumb"><a href={BASE}>トップ</a> &gt; <a href={`${BASE}discography/`}>ディスコグラフィ</a> &gt; {title}</p>
+  <h1 class="page-title">{title}</h1>
+  <p class="reading">{d.name?.kana ?? ""}{d.name?.romaji && <>　<span class="roman">{d.name.romaji}</span></>}</p>
+  <h2 class="band">基本データ</h2>
+  <table class="info" set:html={basic} />
+  {relRows && <>
+    <h2 class="band">発売された盤</h2>
+    <table class="list releases"><thead><tr><th>盤</th><th>形態</th><th>品番</th><th>発売日</th><th>価格</th></tr></thead><tbody set:html={relRows} /></table>
+  </>}
+  {tracks && <>
+    <h2 class="band">収録曲{main?.catalog_number ? `（${main.catalog_number}）` : ""}</h2>
+    <table class="list tracks"><tbody set:html={tracks} /></table>
+  </>}
+  {liveHtml && <>
+    <h2 class="band">ライブ・テレビで歌われた記録</h2>
+    <ul class="dated" set:html={liveHtml} />
+  </>}
+  <Fragment set:html={n.sourcesHtml()} />
+  <Fragment set:html={pageFoot(d, n)} />
+</Base>
