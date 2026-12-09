@@ -44,10 +44,13 @@ function chapterSung(ref: unknown): boolean {
   const [base, order] = str(ref).split("#");
   const p = dataOf(base);
   const item = ((p?.setlist as D[] | undefined) ?? []).find((s) => String(s.order) === order);
-  if (!item) return false;
+  return !!item && itemSung(p!, item);
+}
+/** 公演の曲順の 1 曲を、松浦かそのグループが歌ったか（判定は worksSungByMatsuura と同じ。歌唱メンバーのない項目は、出演者が松浦とそのグループだけの公演に限る） */
+export function itemSung(p: D, item: D): boolean {
   const sp = (item.performers as string[] | undefined) ?? [];
   if (sp.length) return sp.some((x) => agents.has(x));
-  const performers = (p!.performers as string[] | undefined) ?? [];
+  const performers = (p.performers as string[] | undefined) ?? [];
   return performers.length === 0 || performers.every((x) => agents.has(x));
 }
 export function sungGroup(g: D): boolean {
@@ -60,14 +63,21 @@ export function sungGroup(g: D): boolean {
 }
 
 export const workOfRecording = (rid: string) => str(dataOf(rid)?.work);
+/** 楽曲ごとの、曲順に入っている公演（誰が歌ったかを問わない） */
 export const perfsOfWork = new Map<string, D[]>();
+/** 楽曲ごとの、松浦かそのグループが歌った公演（歌唱の記録と統計。#173） */
+export const sungPerfsOfWork = new Map<string, D[]>();
+const push = (m: Map<string, D[]>, k: string, v: D) => {
+  if (!m.has(k)) m.set(k, []);
+  const arr = m.get(k)!;
+  if (!arr.includes(v)) arr.push(v);
+};
 for (const p of all("performance")) {
   for (const s of (p.data.setlist as D[] | undefined) ?? []) {
     const w = str(s.work);
     if (!w) continue;
-    if (!perfsOfWork.has(w)) perfsOfWork.set(w, []);
-    const arr = perfsOfWork.get(w)!;
-    if (!arr.includes(p.data)) arr.push(p.data);
+    push(perfsOfWork, w, p.data);
+    if (itemSung(p.data, s)) push(sungPerfsOfWork, w, p.data);
   }
 }
 
@@ -131,3 +141,7 @@ export const updates: Update[] = (() => {
 })();
 /** 最初のコミットの日（Since） */
 export const since = gitLines(["log", DATA_REF, "--reverse", "--format=%cs"])[0] ?? "";
+
+/** 日付の並べ替え。範囲（`[A..B]`、`A/B`）は始めの日付で、不明は最後（文字の順で比べる。localeCompare は記号を無視するので使わない） */
+export const dateKey = (v: unknown) => /\d{4}(-\d{2}){0,2}/.exec(str(v))?.[0] ?? "9999";
+export const byDate = (a: unknown, b: unknown) => (dateKey(a) < dateKey(b) ? -1 : dateKey(a) > dateKey(b) ? 1 : 0);

@@ -2,7 +2,8 @@
 // 実体のページ（#169。D-081 の URL、D-082 の印と出典、D-083 のプレーヤー、PLAN §9.1）。
 // 作品（/discography/）は discography/[slug].astro にある。ほかの種類はすべてここで作る（他の歌手だけが歌った楽曲も。D-077）
 import Base from "../../layouts/Base.astro";
-import { byId, entities, perfsOfWork, slugOf, str, type D } from "../../lib/data.ts";
+import { byDate, byId, entities, perfsOfWork, slugOf, str, sung, sungPerfsOfWork, type D } from "../../lib/data.ts";
+import { barsTable, byYear, venueMap } from "../../lib/stats.ts";
 import {
   backrefsHtml, basicRows, bodyHtml, chaptersHtml, externalLinks, externalUrls, fieldStatusHtml, groupsOfWork, historyHtml,
   listUrl, pending, playersHtml, readingLine, recordingsOfWork, setlistHtml, tracksHtml, TYPE_LABEL, valueLabel,
@@ -75,13 +76,18 @@ if (isSource) {
     sections.push(["音源", `<ul class="plain-list">${recs.map((r) => `<li>${link(r.id)}${r.version && r.version !== "original" ? ` <span class="ver">${esc(r.version_label ?? valueLabel("version", r.version))}</span>` : ""}${r.duration ? `（${esc(r.duration)}）` : ""}</li>`).join("")}</ul>`]);
     for (const r of recs) shown.add(str(r.id));
   }
-  const perfs = (perfsOfWork.get(id) ?? []).slice().sort((a, b) => str(a.date).localeCompare(str(b.date)));
+  // 松浦が歌った楽曲は松浦（とそのグループ）の歌唱だけ、ほかの歌手の楽曲は曲順に入った公演を数える（#173）
+  const own = sung.has(id);
+  const perfs = ((own ? sungPerfsOfWork : perfsOfWork).get(id) ?? []).slice().sort((a, b) => byDate(a.date, b.date));
   for (const p of perfs) shown.add(str(p.id));
+  const what = own ? "記録のある歌唱" : "公演で歌われた記録";
   const stat = perfs.length
-    ? `<p class="stat">記録のある歌唱 <strong class="big">${perfs.length}</strong> 回（初めて：${dot(perfs[0]!.date)}、最後：${dot(perfs.at(-1)!.date)}）</p>`
+    ? `<p class="stat">${what} <strong class="big">${perfs.length}</strong> 回（初めて：${dot(perfs[0]!.date)}、最後：${dot(perfs.at(-1)!.date)}）</p>`
     : `<p class="small">${T("歌われた記録は、まだ見つかっていません…。", "歌唱の記録は、現在調べ中です。わかり次第、更新します。")}</p>`;
+  const years = perfs.length > 1 ? `<h3 class="sub">年ごとの回数</h3>${barsTable(byYear(perfs.map((p) => p.date)), " 回")}` : "";
   const list = perfs.map((p) => `<li><span class="date">${dot(p.date)}</span> <a href="${BASE}performances/${slugOf(str(p.id))}/">${esc(titleOf(p))}</a>（${esc([PERF_KIND[str(p.kind)], whereOf(p)].filter(Boolean).join("、"))}）</li>`).join("");
-  sections.push(["歌唱の記録", `${stat}<ul class="dated">${list}</ul>`]);
+  const note = own ? `<p class="small">※ 曲順の分かっている公演のうち、松浦亜弥さん（と、松浦亜弥さんの加わったグループ）が歌ったものです。</p>` : "";
+  sections.push([own ? "歌唱の記録" : "公演で歌われた記録", `${stat}${years}${perfs.length ? `<h3 class="sub">公演の一覧</h3>` : ""}<ul class="dated">${list}</ul>${note}`]);
 } else if (type === "performance") {
   basic = basicRows(d, n);
   lead = `${dot(d.date)}　${esc(whereOf(d))}`;
@@ -99,6 +105,10 @@ if (isSource) {
     if (chapters) sections.push(["収録内容（章）", chapters]);
   }
   if (type === "milestone") lead = esc(dot(d.date));
+  if (type === "venue") {
+    const map = venueMap(BASE, id);
+    if (map) sections.push(["地図", map]);
+  }
 }
 
 const body = isSource ? "" : bodyHtml(d, n);

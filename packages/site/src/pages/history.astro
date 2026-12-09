@@ -3,6 +3,7 @@
 import Base from "../layouts/Base.astro";
 import { all, str, sungGroup, type D } from "../lib/data.ts";
 import { dot, esc, KIND_RG, link, PERF_KIND, T, whereOf } from "../lib/html.ts";
+import { BASE } from "../lib/urls.ts";
 
 const MS_KIND: Record<string, string> = { career: "活動", release: "発売", performance: "出演", personal: "私生活", other: "その他" };
 const yearOf = (d: string) => /\d{4}/.exec(d)?.[0] ?? "";
@@ -27,7 +28,7 @@ const W = 96 / max;
 const bars = years
   .map((y) => {
     const [r, l, m] = [cnt(y, "rel"), cnt(y, "live"), cnt(y, "ms")];
-    return `<tr><th><a href="#y${y}">${y}</a></th><td class="bars"><span class="bar bar-rel" style="width:${r * W}%"></span><span class="bar bar-live" style="width:${l * W}%"></span><span class="bar bar-ms" style="width:${m * W}%"></span></td><td class="num">${r + l + m}</td></tr>`;
+    return `<tr data-rel="${r}" data-live="${l}" data-ms="${m}"><th><a href="#y${y}">${y}</a></th><td class="bars"><span class="bar bar-rel" style="width:${r * W}%"></span><span class="bar bar-live" style="width:${l * W}%"></span><span class="bar bar-ms" style="width:${m * W}%"></span></td><td class="num">${r + l + m}</td></tr>`;
   })
   .join("");
 const CAT = { rel: "発売", live: "公演・出演", ms: "出来事" };
@@ -47,7 +48,8 @@ const filters = Object.entries(CAT).map(([k, l]) => `<label><input type="checkbo
   <p set:html={T("デビューのころから今までの出来事を、年ごとにまとめました♪ 発売・公演・出来事の数を、まずはグラフでどうぞ☆", "デビューから現在までの出来事を、年ごとにまとめています。まずは発売・公演・出来事の件数を、グラフでご覧ください。")} />
   <h2 class="band">年ごとの活動量</h2>
   <p class="small legend"><span class="bar bar-rel"></span>発売 <span class="bar bar-live"></span>公演・出演 <span class="bar bar-ms"></span>出来事（年を押すと、その年へ飛びます）</p>
-  <table class="info yearbars"><tbody set:html={bars} /></table>
+  <div class="chart" data-base={BASE} data-stack><table class="info yearbars"><tbody set:html={bars} /></table></div>
+  <script is:inline src={`${BASE}chart.js`}></script>
   <div class="filters" id="filters" hidden><span>表示する種類：</span><Fragment set:html={filters} /></div>
   <p class="small" set:html={`年：${years.map((y) => `<a href="#y${y}">${y}</a>`).join(" | ")}`} />
   <Fragment set:html={sections} />

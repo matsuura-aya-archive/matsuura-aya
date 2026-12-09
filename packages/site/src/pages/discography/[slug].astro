@@ -1,7 +1,7 @@
 ---
 // 作品のページ（D-081 の /discography/）。盤、収録曲、歌われた記録、出典（D-082）
 import Base from "../../layouts/Base.astro";
-import { all, byId, perfsOfWork, releasesOf, slugOf, str, workOfRecording, type D } from "../../lib/data.ts";
+import { all, byDate, byId, releasesOf, slugOf, str, sungPerfsOfWork, workOfRecording, type D } from "../../lib/data.ts";
 import { creditsLine, dot, esc, FORMAT, KIND_RG, link, nameJa, Notes, pageFoot, titleOf, VERSION, whereOf } from "../../lib/html.ts";
 import { BASE } from "../../lib/urls.ts";
 
@@ -42,8 +42,8 @@ const tracks = ((main?.tracks as D[]) ?? [])
   .join("");
 const workIds = new Set(((main?.tracks as D[]) ?? []).map((t) => workOfRecording(str(t.recording)) || str(t.work)).filter(Boolean));
 const lives = [...workIds]
-  .flatMap((w) => (perfsOfWork.get(w) ?? []).map((p) => ({ w, p })))
-  .sort((a, b) => str(a.p.date).localeCompare(str(b.p.date)));
+  .flatMap((w) => (sungPerfsOfWork.get(w) ?? []).map((p) => ({ w, p })))
+  .sort((a, b) => byDate(a.p.date, b.p.date));
 const liveHtml = lives.map((x) => `<li><span class="date">${dot(x.p.date)}</span> ${link(x.w)} ⇒ ${link(x.p.id)}${whereOf(x.p) ? `（${esc(whereOf(x.p))}）` : ""}</li>`).join("");
 const title = titleOf(d);
 const ld = { "@context": "https://schema.org", "@type": d.kind === "video" ? "CreativeWork" : "MusicAlbum", name: title, alternateName: [d.name?.kana, d.name?.romaji].filter(Boolean), datePublished: d.first_release_date ?? undefined, dateModified: d.updated ?? undefined };

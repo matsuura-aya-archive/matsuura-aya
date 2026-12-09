@@ -351,3 +351,15 @@ details { margin: 8px 0; }
 details summary { cursor: pointer; font-size: 13px; }
 .v-ab .player-btn { background: var(--pale); color: var(--dark); border: 1px solid var(--main-lt); }
 .v-f .player-btn { background: var(--p2); color: #fff; border: 1px solid var(--p3); border-radius: 3px; }
+
+/* ---------- 可視化（#173） ---------- */
+.stats { margin: 8px 0; }
+.stats summary { font-size: 13px; font-weight: bold; }
+.yearbars th a { white-space: nowrap; }
+.map { height: 420px; border: 1px solid #ccc; margin: 6px 0; }
+.v-f .map { border-color: var(--line); }
+.v-ab .map { border-color: var(--main-lt); }
+.chart svg { display: block; max-width: 100%; height: auto; margin: 4px 0; }
+.chart svg a:hover rect { opacity: .75; }
+.chart .bar-rel rect { fill: #ff7a00; } .chart .bar-live rect { fill: #0000cc; } .chart .bar-ms rect { fill: #ff3399; }
+.v-f .chart .bar-rel rect { fill: var(--p2); } .v-f .chart .bar-live rect { fill: var(--c2); } .v-f .chart .bar-ms rect { fill: #f5b53d; }

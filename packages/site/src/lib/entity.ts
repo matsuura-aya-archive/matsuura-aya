@@ -2,7 +2,7 @@
 // どの種類も、基本データの表、種類ごとの段（トラック、曲順、章、歌唱の記録など）、出典、関連するページ、変更の履歴の順に出す
 import { execFileSync } from "node:child_process";
 import { ENTITY_TYPES, leaves, REF_RE, type FieldState } from "@aya/schema";
-import { all, byId, entities, REPO_ROOT, statuses, str, workOfRecording, type D } from "./data.ts";
+import { all, byDate, byId, entities, REPO_ROOT, statuses, str, workOfRecording, type D } from "./data.ts";
 import { dot, esc, href, link, nameJa, REPO, T, titleOf } from "./html.ts";
 import type { Notes } from "./html.ts";
 import { urlDir, withBase } from "./urls.ts";
@@ -339,7 +339,7 @@ export function backrefsHtml(id: string, exclude: Set<string> = new Set()): stri
   if (!back.length) return "";
   let out = "";
   for (const type of ENTITY_TYPES) {
-    const group = back.filter((b) => b.type === type).sort((a, b) => (type === "performance" || type === "milestone" ? str(a.date).localeCompare(str(b.date)) : listTitle(a).localeCompare(listTitle(b), "ja")));
+    const group = back.filter((b) => b.type === type).sort((a, b) => (type === "performance" || type === "milestone" ? byDate(a.date, b.date) : listTitle(a).localeCompare(listTitle(b), "ja")));
     if (!group.length) continue;
     const items = group.map((b) => `<li>${link(b.id, listTitle(b))}</li>`).join("");
     const label = `${TYPE_LABEL[type]}（${group.length}）`;

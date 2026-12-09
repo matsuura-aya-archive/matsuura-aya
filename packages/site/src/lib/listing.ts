@@ -1,6 +1,8 @@
 // 一覧のページの中身（#170。D-082: 即時の絞り込み・並べ替え・件数）。
 // 種類ごとに、表の列、行の値（data-*）、絞り込み、並べ替えを決める。描画は components/ListPage.astro
-import { all, byId, perfsOfWork, statuses, str, sung, sungGroup, type D } from "./data.ts";
+import { all, byId, statuses, str, sung, sungGroup, sungPerfsOfWork, type D } from "./data.ts";
+import { liveStats, venueMap } from "./stats.ts";
+import { BASE } from "./urls.ts";
 import { artistCredit, backrefs, groupsOfWork, TYPE_LABEL, valueLabel } from "./entity.ts";
 import { dot, esc, FORMAT, KIND_RG, link, nameJa, PERF_KIND, T, titleOf } from "./html.ts";
 
@@ -24,6 +26,8 @@ export type ListDef = {
   rows: Row[];
   filters: Filter[];
   sorts: Sort[];
+  /** 説明の下、絞り込みの上に出す HTML（統計、地図。#173） */
+  extra?: string;
   /** 日付の並べ替えのキー（年の見出しを出す） */
   dateKey?: string;
 };
@@ -87,7 +91,7 @@ function songs(): ListDef {
         .map((g) => byId.get(g)?.data as D)
         .filter((g) => g?.first_release_date)
         .sort((a, b) => dateKey(a.first_release_date).localeCompare(dateKey(b.first_release_date)))[0];
-      const n = perfsOfWork.get(str(d.id))?.length ?? 0;
+      const n = sungPerfsOfWork.get(str(d.id))?.length ?? 0;
       const credit = ((d.credits as D[]) ?? []).filter((c) => c.role === "lyricist" || c.role === "composer");
       const who = (role: string) => credit.filter((c) => c.role === role).map((c) => esc(c.as ?? nameJa(byId.get(str(c.ref))?.data))).join("、");
       const creditText = [who("lyricist") && `作詞：${who("lyricist")}`, who("composer") && `作曲：${who("composer")}`].filter(Boolean).join("　");
@@ -137,6 +141,7 @@ function performances(): ListDef {
     title: "ライブ", current: "ライブ", description: "松浦亜弥の公演・出演の一覧", unit: "公演",
     lead: T("コンサートやテレビで歌った記録の一覧です☆ 曲順の分かる公演は、曲数も出ていますヨ♪", "コンサートやテレビなどの公演・出演の一覧です。曲順の分かっている公演は、曲数を載せています。"),
     heads: ["日付", "区分", "公演", "会場", "曲順"], rows,
+    extra: liveStats(),
     filters: [{ key: "kind", label: "区分", options: optionsOf(rows, "kind", SHOW_KIND) }, yearFilter(rows), { key: "setlist", label: "曲順", options: [["yes", "あり"], ["no", "なし"]] }],
     sorts: [...BY_DATE, { label: "曲数（多い順）", key: "songs", desc: true, num: true }],
     dateKey: "date",
@@ -245,6 +250,7 @@ const DEFS: Record<string, () => ListDef> = {
       },
       sorts: [BY_TITLE, { label: "公演の数（多い順）", key: "perfs", desc: true, num: true }],
       lead: T("ライブをした会場の一覧です♪", "公演の会場の一覧です。"),
+      extra: venueMap(BASE),
     });
     def.filters = [{ key: "pref", label: "都道府県", options: optionsOf(def.rows, "pref") }];
     return def;
