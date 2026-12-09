@@ -2,7 +2,7 @@
 
 # グループ（groups）
 
-27 件。[データの一覧に戻る](../README.md)
+28 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 種別 | 状態 |
 |---|---|---|
@@ -31,5 +31,6 @@
 | [SALT5](salt5.md) |  | 確認済み |
 | [三人祭](sanninmatsuri.md) |  | 確認済み |
 | [セクシー8](sexy-8.md) |  | 確認済み |
+| [太陽とシスコムーン](taiyo-to-ciscomoon.md) | group | 確認済み |
 | [タンポポ](tanpopo.md) | group | 確認済み |
 | [W](w.md) |  | 確認済み |

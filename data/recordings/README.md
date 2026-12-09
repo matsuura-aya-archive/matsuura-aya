@@ -2,31 +2,44 @@
 
 # 音源（recordings）
 
-237 件。[データの一覧に戻る](../README.md)
+274 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
 | [100回のKISS](100kai-no-kiss.md) | 確認済み |
 | [100回のKISS(Instrumental)](100kai-no-kiss-instrumental.md) | 確認済み |
 | [Addicted](addicted.md) | 確認済み |
+| [愛の意味を教えて！](ai-no-imi-wo-oshiete.md) | 確認済み |
+| [愛の意味を教えて！(Instrumental)](ai-no-imi-wo-oshiete-instrumental.md) | 確認済み |
 | [愛子とのぼるのバラード](aiko-to-noboru-no-ballad.md) | 確認済み |
 | [逢いたくて](aitakute.md) | 確認済み |
+| [赤いフリージア](akai-freesia.md) | 確認済み |
+| [赤いフリージア(Instrumental)](akai-freesia-instrumental.md) | 確認済み |
 | [ALL FOR ONE & ONE FOR ALL!](all-for-one-one-for-all.md) | 確認済み |
 | [ALL FOR ONE & ONE FOR ALL!(Instrumental)](all-for-one-one-for-all-instrumental.md) | 確認済み |
+| [あなたなしでは生きてゆけない](anata-nashi-de-wa-ikite-yukenai.md) | 確認済み |
+| [あなたなしでは生きてゆけない(FUNKY remix)](anata-nashi-de-wa-ikite-yukenai-funky-remix.md) | 確認済み |
+| [あなたなしでは生きてゆけない(Instrumental)](anata-nashi-de-wa-ikite-yukenai-instrumental.md) | 確認済み |
 | [あなたに逢いたくて～Missing You～](anata-ni-aitakute-missing-you.md) | 確認済み |
 | [あなたに出逢えて](anata-ni-deaete.md) | 確認済み |
 | [あなたの彼女](anata-no-kanojo.md) | 確認済み |
 | [beautiful day](beautiful-day.md) | 確認済み |
 | [blue bird](blue-bird.md) | 確認済み |
 | [僕らの野原は焼け野原](bokura-no-nohara-wa-yakenohara.md) | 確認済み |
+| [ブギートレイン'03](boogie-train-03.md) | 確認済み |
+| [ブギートレイン'03(Instrumental)](boogie-train-03-instrumental.md) | 確認済み |
 | [boomboomboom](boomboomboom.md) | 確認済み |
 | [チョコレート魂](chocolate-damashii.md) | 確認済み |
 | [チョコレート魂(Instrumental)](chocolate-damashii-instrumental.md) | 確認済み |
 | [中央改札](chuo-kaisatsu.md) | 確認済み |
 | [Click you Link me](click-you-link-me.md) | 確認済み |
+| [抱いてHOLD ON ME!](daite-hold-on-me.md) | 確認済み |
+| [抱いてHOLD ON ME!(Instrumental)](daite-hold-on-me-instrumental.md) | 確認済み |
+| [抱いてHOLD ON ME! (「モーニング刑事」 Version)](daite-hold-on-me-morning-keiji-version.md) | 確認済み |
 | [デート日和](date-biyori.md) | 確認済み |
 | [dearest.](dearest.md) | 確認済み |
 | [dearest.](dearest-click-you-link-me.md) | 確認済み |
+| [デコボコセブンティーン](dekoboko-seventeen.md) | 確認済み |
 | [ダイアリー](diary.md) | 確認済み |
 | [DO YOU LOVE ME？](do-yo-love-me.md) | 確認済み |
 | [ドッキドキ！LOVEメール](dokki-doki-love-mail.md) | 確認済み |
@@ -67,6 +80,11 @@
 | [Feel Your Groove](feel-your-groove-click-you-link-me.md) | 確認済み |
 | [From That Sky～替え玉は硬メンで～](from-that-sky-kaedama-ha-katamende.md) | 確認済み |
 | [ふたり大阪](futari-osaka.md) | 確認済み |
+| [ガタメキラ](gatamekira.md) | 確認済み |
+| [ガタメキラ digital gigolo remix remixed by PISTON NISHIZAWA](gatamekira-digital-gigolo-remix.md) | 確認済み |
+| [ガタメキラ GTS more energy remix remixed by SATOSHI HIDAKA from GTS appears coutesy of AVEX INC.](gatamekira-gts-more-energy-remix.md) | 確認済み |
+| [ガタメキラinstrumental](gatamekira-instrumental.md) | 確認済み |
+| [ガタメキラ(ZYX Ver.)](gatamekira-zyx-ver.md) | 確認済み |
 | [ガツン](gatsun.md) | 確認済み |
 | [GET UP!ラッパー](get-up-rapper.md) | 確認済み |
 | [GET UP!ラッパー(Instrumental)](get-up-rapper-instrumental.md) | 確認済み |
@@ -117,9 +135,16 @@
 | [きずな](kizuna.md) | 確認済み |
 | [きずな(Instrumental)](kizuna-instrumental.md) | 確認済み |
 | [恋してごめんね](koishite-gomen-ne.md) | 確認済み |
+| [香水](kosui.md) | 確認済み |
+| [香水(Hard Flavor Remix)](kosui-hard-flavor-remix.md) | 確認済み |
+| [香水(Instrumental)](kosui-instrumental.md) | 確認済み |
 | [鎖鎌戦士ザクザクムーンのテーマ](kusarigama-senshi-zakuzaku-moon-no-theme.md) | 確認済み |
 | [LOVE LIKE CRAZY](love-like-crazy.md) | 確認済み |
 | [LOVE LIKE CRAZY(Smooth Jazzy Remix)](love-like-crazy-smooth-jazzy-remix.md) | 確認済み |
+| [LOVEマシーン](love-machine.md) | 確認済み |
+| [LOVEマシーン(Early Unison Version)](love-machine-early-unison-version.md) | 確認済み |
+| [LOVEマシーン(ハワイアン Version)](love-machine-hawaiian-version.md) | 確認済み |
+| [LOVEマシーン (Instrumental)](love-machine-instrumental.md) | 確認済み |
 | [LOVE涙色](love-namidairo.md) | 確認済み |
 | [LOVE涙色(Instrumental)](love-namidairo-instrumental.md) | 確認済み |
 | [LOVE涙色](love-namidairo-naked-songs.md) | 確認済み |
@@ -140,9 +165,12 @@
 | [根の歌](ne-no-uta.md) | 確認済み |
 | [ね〜え？](nee.md) | 確認済み |
 | [ね〜え？(Instrumental)](nee-instrumental.md) | 確認済み |
+| [肉体は正直なEROS](nikutai-wa-shojiki-na-eros.md) | 確認済み |
+| [肉体は正直なEROS(Instrumental)](nikutai-wa-shojiki-na-eros-instrumental.md) | 確認済み |
 | [お出かけスカーレット(Jazz Version)](odekake-scarlet-jazz-version.md) | 確認済み |
 | [OH! BE MY FRIEND](oh-be-my-friend.md) | 確認済み |
 | [想いあふれて](omoi-afurete.md) | 確認済み |
+| [One Night in Beijing (北京一夜)](one-night-in-beijing-chen-bobby.md) | 確認済み |
 | [only one](only-one.md) | 確認済み |
 | [女 Day by Day](onna-day-by-day.md) | 確認済み |
 | [女の友情問題](onna-no-yujo-mondai.md) | 確認済み |
@@ -175,8 +203,13 @@
 | [ラッパと娘](rappa-to-musume.md) | 確認済み |
 | [Ready Go!](ready-go.md) | 確認済み |
 | [レスキュー！レスキュー！](rescue-rescue.md) | 確認済み |
+| [ロボキッス](robokiss.md) | 確認済み |
+| [ロボキッス(Instrumental)](robokiss-instrumental.md) | 確認済み |
+| [ロボキッス(次世代 Remix)](robokiss-jisedai-remix.md) | 確認済み |
 | [Rock My Body](rock-my-body.md) | 確認済み |
 | [S君](s-kun.md) | 確認済み |
+| [さぁ！ 恋人になろう](saa-koibito-ni-naro.md) | 確認済み |
+| [さぁ！ 恋人になろう(Instrumental)](saa-koibito-ni-naro-instrumental.md) | 確認済み |
 | [さようなら](sayonara.md) | 確認済み |
 | [さようなら(Instrumental)](sayonara-instrumental.md) | 確認済み |
 | [SHALL WE LOVE？](shall-we-love.md) | 確認済み |
@@ -217,12 +250,16 @@
 | [The Difference](the-difference.md) | 確認済み |
 | [THE LAST NIGHT](the-last-night.md) | 確認済み |
 | [THE LAST NIGHT(Instrumental)](the-last-night-instrumental.md) | 確認済み |
+| [This is 運命](this-is-unmei.md) | 確認済み |
+| [This is 運命(Instrumental)](this-is-unmei-instrumental.md) | 確認済み |
 | [灯台](todai.md) | 確認済み |
 | [トロピカ〜ル恋して〜る](tropical-koishiteru.md) | 確認済み |
 | [トロピカ〜ル恋して〜る(Instrumental)](tropical-koishiteru-instrumental.md) | 確認済み |
 | [トロピカ～ル恋して～る](tropical-koishiteru-naked-songs.md) | 確認済み |
 | [つまんないよ…](tsumannai-yo.md) | 確認済み |
 | [宇宙でLa Ta Ta](uchu-de-la-ta-ta.md) | 確認済み |
+| [浮気なハニーパイ](uwaki-na-honey-pie.md) | 確認済み |
+| [浮気なハニーパイ(Instrumental)](uwaki-na-honey-pie-instrumental.md) | 確認済み |
 | [渡良瀬橋](watarasebashi.md) | 確認済み |
 | [渡良瀬橋](watarasebashi-click-you-link-me.md) | 確認済み |
 | [渡良瀬橋(Instrumental)](watarasebashi-instrumental.md) | 確認済み |

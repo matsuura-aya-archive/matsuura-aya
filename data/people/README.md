@@ -2,7 +2,7 @@
 
 # 人物（people）
 
-208 件。[データの一覧に戻る](../README.md)
+216 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -17,6 +17,7 @@
 | [あさみ](asami.md) | 確認済み |
 | [アヤカ](ayaka.md) | 確認済み |
 | [Chelsea Ching](chelsea-ching.md) | 確認済み |
+| [陳昇](chen-bobby.md) | 確認済み |
 | [Danielle Delaunay](danielle-delaunay.md) | 確認済み |
 | [堂珍嘉邦](dochin-yoshikuni.md) | 確認済み |
 | [土肥真生](doi-manao.md) | 確認済み |
@@ -37,6 +38,7 @@
 | [平家みちよ](heike-michiyo.md) | 確認済み |
 | [Ray Hildebrand](hildebrand-ray.md) | 確認済み |
 | [平田祥一郎](hirata-shoichiro.md) | 確認済み |
+| [本多ルル](honda-ruru.md) | 確認済み |
 | [市井紗耶香](ichii-sayaka.md) | 確認済み |
 | [市川淳](ichikawa-jun.md) | 確認済み |
 | [飯田圭織](iida-kaori.md) | 確認済み |
@@ -76,6 +78,7 @@
 | [小林梓](kobayashi-azusa.md) | 確認済み |
 | [小林建樹](kobayashi-tateki.md) | 確認済み |
 | [小島久政](kojima-hisamasa.md) | 確認済み |
+| [小湊美和](kominato-miwa.md) | 確認済み |
 | [コモリタミノル](komorita-minoru.md) | 確認済み |
 | [小西貴雄](konishi-takao.md) | 確認済み |
 | [小西康陽](konishi-yasuharu.md) | 確認済み |
@@ -91,11 +94,13 @@
 | [久住小春](kusumi-koharu.md) | 確認済み |
 | [Lehua Sandbo](lehua-sandbo.md) | 確認済み |
 | [リンリン](lin-lin.md) | 確認済み |
+| [劉佳慧](liu-jia-hui.md) | 確認済み |
 | [前田有紀](maeda-yuki.md) | 確認済み |
 | [前嶋康明](maejima-yasuaki.md) | 確認済み |
 | [馬飼野康二](makaino-koji.md) | 確認済み |
 | [馬飼野俊一](makaino-shunichi.md) | 確認済み |
 | [牧野真莉愛](makino-maria.md) | 確認済み |
+| [松原憲](matsubara-ken.md) | 確認済み |
 | [松田聖子](matsuda-seiko.md) | 確認済み |
 | [松尾和博](matsuo-kazuhiro.md) | 確認済み |
 | [荒井由実](matsutoya-yumi.md) | 確認済み |
@@ -160,6 +165,8 @@
 | [柴田あゆみ](shibata-ayumi.md) | 確認済み |
 | [清水佐紀](shimizu-saki.md) | 確認済み |
 | [新堂敦士](shindo-atsushi.md) | 確認済み |
+| [信田美帆](shinoda-miho.md) | 確認済み |
+| [SHO-1](sho-1.md) | 確認済み |
 | [須藤茉麻](sudou-maasa.md) | 確認済み |
 | [スガシカオ](suga-shikao.md) | 確認済み |
 | [菅谷梨沙子](sugaya-risako.md) | 確認済み |
@@ -185,6 +192,7 @@
 | [田中裕二](tanaka-yuji.md) | 確認済み |
 | [谷村新司](tanimura-shinji.md) | 確認済み |
 | [谷村有美](tanimura-yumi.md) | 確認済み |
+| [team124](team124.md) | 確認済み |
 | [寺島尚彦](terashima-naohiko.md) | 確認済み |
 | [徳永千奈美](tokunaga-chinami.md) | 確認済み |
 | [嗣永桃子](tsugunaga-momoko.md) | 確認済み |

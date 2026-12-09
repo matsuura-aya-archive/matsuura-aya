@@ -13,7 +13,7 @@ setlist:
   - { order: 3, section: main, work: works/shine-more, performers: [people/matsuura-aya] }
   - { order: 4, title: あややメドレー, section: medley, performers: [people/matsuura-aya, groups/country-musume], note: "メドレーの中の曲は公式の収録内容にない。公式の収録内容の歌唱は「松浦亜弥 in カントリー娘。」" }
   - { order: 5, section: main, work: works/iroppoi-onna-sexy-baby, performers: [groups/country-musume] }
-  - { order: 6, title: 浮気なハニーパイ, section: main, performers: [groups/country-musume] }
+  - { order: 6, work: works/uwaki-na-honey-pie, section: main, performers: [groups/country-musume] }
   - { order: 7, section: main, work: works/nee, performers: [people/matsuura-aya] }
   - { order: 8, section: main, work: works/love-namidairo, performers: [people/matsuura-aya] }
   - { order: 9, section: main, work: works/hajimete-kuchibiru-wo-kasaneta-yoru, performers: [people/matsuura-aya] }

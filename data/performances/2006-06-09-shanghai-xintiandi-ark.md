@@ -18,7 +18,7 @@ setlist:
   - { order: 9, section: main, work: works/i-know, performers: [people/matsuura-aya] }
   - { order: 10, section: main, work: works/yeah-meccha-holiday, performers: [people/matsuura-aya] }
   - { order: 11, section: main, work: works/hyacinth, performers: [people/matsuura-aya, people/tanimura-shinji], note: "公式の収録内容の曲名は「風信子(ヒヤシンス)」。公式の収録内容の出演は「松浦亜弥/GUEST:谷村 新司」" }
-  - { order: 12, title: One Night In Beijing, section: main, performers: [people/matsuura-aya], note: "公式の収録内容の作詞・作曲は陳昇、劉佳恵。ハロー！プロジェクト公式のディスコグラフィーの曲名は「北京の夜」" }
+  - { order: 12, work: works/one-night-in-beijing, section: main, performers: [people/matsuura-aya], note: "ハロー！プロジェクト公式のディスコグラフィーの曲名は「北京の夜」" }
   - { order: 13, section: main, work: works/kiseki-no-kaori-dance, performers: [people/matsuura-aya] }
   - { order: 14, section: main, work: works/momoiro-kataomoi, performers: [people/matsuura-aya] }
   - { order: 15, section: main, work: works/ki-ga-tsukeba-anata, performers: [people/matsuura-aya] }

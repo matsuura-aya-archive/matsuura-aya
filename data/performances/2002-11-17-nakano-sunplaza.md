@@ -12,13 +12,13 @@ setlist:
   - { order: 1, section: main, work: works/the-bigaku, performers: [people/matsuura-aya] }
   - { order: 2, section: main, work: works/tropical-koishiteru, performers: [people/matsuura-aya] }
   - { order: 3, section: main, work: works/tsumannai-yo, performers: [people/matsuura-aya] }
-  - { order: 4, title: ガタメキラ, section: main, performers: [people/matsuura-aya, people/inaba-atsuko, groups/melon-kinenbi], note: "未登録の楽曲のため曲名だけ。公式の収録内容では出演は松浦亜弥・稲葉貴子・メロン記念日。" }
+  - { order: 4, section: main, work: works/gatamekira, performers: [people/matsuura-aya, people/inaba-atsuko, groups/melon-kinenbi], note: "公式の収録内容では出演は松浦亜弥・稲葉貴子・メロン記念日。" }
   - { order: 5, section: main, work: works/sogen-no-hito, performers: [people/matsuura-aya] }
   - { order: 6, section: main, work: works/100kai-no-kiss, performers: [people/matsuura-aya] }
   - { order: 7, section: main, work: works/oshare, performers: [people/matsuura-aya] }
   - { order: 8, section: main, work: works/oo-joshi-kosei-no-shucho, performers: [people/matsuura-aya] }
-  - { order: 9, title: 香水, section: main, performers: [groups/melon-kinenbi], note: "未登録の楽曲のため曲名だけ。" }
-  - { order: 10, title: さぁ！ 恋人になろう, section: main, performers: [groups/melon-kinenbi], note: "未登録の楽曲のため曲名だけ。" }
+  - { order: 9, section: main, work: works/kosui, performers: [groups/melon-kinenbi] }
+  - { order: 10, section: main, work: works/saa-koibito-ni-naro, performers: [groups/melon-kinenbi] }
   - { order: 11, section: main, work: works/watashi-no-sugoi-hoho, performers: [people/matsuura-aya] }
   - { order: 12, section: main, work: works/i-know, performers: [people/matsuura-aya] }
   - { order: 13, section: main, work: works/hajimete-kuchibiru-wo-kasaneta-yoru, performers: [people/matsuura-aya] }

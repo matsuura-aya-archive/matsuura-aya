@@ -10,22 +10,22 @@ setlist_basis: video
 setlist:
   - { order: 1, section: main, work: works/yeah-meccha-holiday, performers: [people/matsuura-aya, groups/w, groups/melon-kinenbi] }
   - { order: 2, section: main, work: works/the-peace, performers: [people/matsuura-aya, groups/w, groups/melon-kinenbi] }
-  - { order: 3, title: ロボキッス, section: main, performers: [groups/w, people/matsuura-aya] }
-  - { order: 4, title: 愛の意味を教えて！, section: main, performers: [groups/w] }
-  - { order: 5, title: デコボコセブンティーン, section: main, performers: [groups/w] }
-  - { order: 6, title: 抱いてHOLD ON ME!, section: main, performers: [people/matsuura-aya, people/tsuji-nozomi, people/saito-hitomi, people/murata-megumi] }
-  - { order: 7, title: ブギートレイン'03, section: main, performers: [people/kago-ai] }
-  - { order: 8, title: 肉体は正直なEROS, section: main, performers: [groups/melon-kinenbi, people/matsuura-aya] }
-  - { order: 9, title: 赤いフリージア, section: main, performers: [groups/melon-kinenbi] }
-  - { order: 10, title: This is 運命, section: main, performers: [groups/melon-kinenbi] }
+  - { order: 3, work: works/robokiss, section: main, performers: [groups/w, people/matsuura-aya] }
+  - { order: 4, work: works/ai-no-imi-wo-oshiete, section: main, performers: [groups/w] }
+  - { order: 5, work: works/dekoboko-seventeen, section: main, performers: [groups/w] }
+  - { order: 6, work: works/daite-hold-on-me, section: main, performers: [people/matsuura-aya, people/tsuji-nozomi, people/saito-hitomi, people/murata-megumi] }
+  - { order: 7, work: works/boogie-train-03, section: main, performers: [people/kago-ai] }
+  - { order: 8, section: main, work: works/nikutai-wa-shojiki-na-eros, performers: [groups/melon-kinenbi, people/matsuura-aya] }
+  - { order: 9, section: main, work: works/akai-freesia, performers: [groups/melon-kinenbi] }
+  - { order: 10, section: main, work: works/this-is-unmei, performers: [groups/melon-kinenbi] }
   - { order: 11, section: main, work: works/nee, performers: [people/tsuji-nozomi] }
-  - { order: 12, title: あなたなしでは生きてゆけない, section: main, performers: [people/kago-ai, people/shibata-ayumi, people/otani-masae] }
+  - { order: 12, work: works/anata-nashi-de-wa-ikite-yukenai, section: main, performers: [people/kago-ai, people/shibata-ayumi, people/otani-masae] }
   - { order: 13, section: main, work: works/zutto-suki-de-ii-desu-ka, performers: [people/matsuura-aya] }
   - { order: 14, section: main, work: works/love-namidairo, performers: [people/matsuura-aya] }
   - { order: 15, section: main, work: works/momoiro-kataomoi, performers: [people/matsuura-aya, groups/w], note: "公式の収録内容の歌唱は「松浦亜弥 with W」" }
   - { order: 16, section: main, work: works/the-bigaku, performers: [people/matsuura-aya, groups/melon-kinenbi], note: "公式の収録内容の歌唱は「松浦亜弥 with メロン記念日」" }
-  - { order: 17, title: 浮気なハニーパイ, section: main, performers: [people/matsuura-aya, groups/w, groups/melon-kinenbi] }
-  - { order: 18, title: LOVEマシーン, section: encore, performers: [people/matsuura-aya, groups/w, groups/melon-kinenbi] }
+  - { order: 17, work: works/uwaki-na-honey-pie, section: main, performers: [people/matsuura-aya, groups/w, groups/melon-kinenbi] }
+  - { order: 18, work: works/love-machine, section: encore, performers: [people/matsuura-aya, groups/w, groups/melon-kinenbi] }
   - { order: 19, section: encore, work: works/egao-ni-namida, performers: [people/matsuura-aya, groups/w, groups/melon-kinenbi], note: "公式の収録内容の曲名は「笑顔に涙〜THANK YOU! DEAR MY FRIENDS〜」" }
   - { order: 20, section: encore, work: works/dokki-doki-love-mail, performers: [people/matsuura-aya, groups/w, groups/melon-kinenbi], note: "公式の収録内容の曲名は「ドッキドキ！LOVEメール 〜アカペラバージョン〜」" }
   - { order: 21, section: encore, work: works/all-for-one-one-for-all, performers: [people/matsuura-aya, groups/w, groups/melon-kinenbi] }

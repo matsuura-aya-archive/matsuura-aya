@@ -15,10 +15,10 @@ setlist:
   - { order: 5, section: main, work: works/watarasebashi, performers: [people/matsuura-aya] }
   - { order: 6, section: main, work: works/navi-ga-kowareta-ojisama-love-chance, performers: [people/matsuura-aya] }
   - { order: 7, section: main, work: works/kiseki-no-kaori-dance, performers: [groups/melon-kinenbi] }
-  - { order: 8, title: 赤いフリージア, section: main, performers: [groups/melon-kinenbi] }
+  - { order: 8, section: main, work: works/akai-freesia, performers: [groups/melon-kinenbi] }
   - { order: 9, section: main, work: works/dokki-doki-love-mail, performers: [people/matsuura-aya, groups/melon-kinenbi], note: "公式の収録内容の曲名は「ドッキドキ！LOVEメール(ゴスペルversion)」" }
-  - { order: 10, title: 肉体は正直なEROS, section: main, performers: [groups/melon-kinenbi] }
-  - { order: 11, title: This is 運命, section: main, performers: [groups/melon-kinenbi] }
+  - { order: 10, section: main, work: works/nikutai-wa-shojiki-na-eros, performers: [groups/melon-kinenbi] }
+  - { order: 11, section: main, work: works/this-is-unmei, performers: [groups/melon-kinenbi] }
   - { order: 12, section: main, work: works/epce-5337-1, performers: [people/matsuura-aya, groups/melon-kinenbi], note: "公式の収録内容の歌唱は「松浦亜弥(withメロン記念日)」" }
   - { order: 13, section: main, work: works/momoiro-kataomoi, performers: [people/matsuura-aya] }
   - { order: 14, section: main, work: works/love-namidairo, performers: [people/matsuura-aya] }
