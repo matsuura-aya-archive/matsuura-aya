@@ -5,7 +5,7 @@ title: "MusicBrainz: 7AIR"
 kind: import
 reliability: B
 url: https://musicbrainz.org/artist/656205b4-d8ea-4ca2-81b3-190f2dadba31
-wayback: null
+wayback: https://web.archive.org/web/20261209190359/https://musicbrainz.org/__meb_verify
 private_copy: true
 publisher: MusicBrainz
 published: null

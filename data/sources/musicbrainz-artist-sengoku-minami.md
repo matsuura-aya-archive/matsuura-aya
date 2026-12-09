@@ -6,7 +6,7 @@ kind: import
 reliability: B
 url: https://musicbrainz.org/artist/3eeb32df-bec1-4521-bcd3-9a87526f8de3
 wayback: null
-private_copy: false
+private_copy: true
 publisher: MusicBrainz
 published: null
 accessed: 2026-12-09

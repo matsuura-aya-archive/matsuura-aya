@@ -5,7 +5,7 @@ title: "MusicBrainz: Buono!"
 kind: import
 reliability: B
 url: https://musicbrainz.org/artist/cae0e51e-4af0-48b4-ac00-209ba1e83bcc
-wayback: null
+wayback: https://web.archive.org/web/20261209190613/https://musicbrainz.org/__meb_verify
 private_copy: true
 publisher: MusicBrainz
 published: null

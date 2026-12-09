@@ -5,7 +5,7 @@ title: "MusicBrainz: 青色7"
 kind: import
 reliability: B
 url: https://musicbrainz.org/artist/b77357b8-06eb-4372-b32e-d4fb238dc6db
-wayback: null
+wayback: https://web.archive.org/web/20261209190445/https://musicbrainz.org/__meb_verify
 private_copy: true
 publisher: MusicBrainz
 published: null

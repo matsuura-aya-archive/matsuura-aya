@@ -5,8 +5,8 @@ title: "高知県立県民文化ホール 公式サイト トップページ"
 kind: web
 reliability: A
 url: https://www.kkb-hall.jp/
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261209190328/https://www.kkb-hall.jp/
+private_copy: true
 publisher: 高知県立県民文化ホール
 published: null
 accessed: 2026-12-09

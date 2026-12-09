@@ -5,8 +5,8 @@ title: "MusicBrainz: はたけ"
 kind: import
 reliability: B
 url: https://musicbrainz.org/artist/61e83c01-f33e-44c6-b59c-1c665d426ca0
-wayback: null
-private_copy: false
+wayback: https://web.archive.org/web/20261209190746/https://musicbrainz.org/__meb_verify
+private_copy: true
 publisher: MusicBrainz
 published: null
 accessed: 2026-12-09

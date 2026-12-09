@@ -5,7 +5,7 @@ title: "MusicBrainz: ミニモニ。"
 kind: import
 reliability: B
 url: https://musicbrainz.org/artist/0ce302fe-c064-4bf1-8247-a827a4c68a44
-wayback: null
+wayback: https://web.archive.org/web/20261209191339/https://musicbrainz.org/__meb_verify
 private_copy: true
 publisher: MusicBrainz
 published: null

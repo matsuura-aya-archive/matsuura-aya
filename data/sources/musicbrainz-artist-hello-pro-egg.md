@@ -5,7 +5,7 @@ title: "MusicBrainz: ハロプロエッグ"
 kind: import
 reliability: B
 url: https://musicbrainz.org/artist/f11ac719-c950-44d9-8325-7385eb549893
-wayback: null
+wayback: https://web.archive.org/web/20261209190837/https://musicbrainz.org/__meb_verify
 private_copy: true
 publisher: MusicBrainz
 published: null

@@ -5,7 +5,7 @@ title: "MusicBrainz: あぁ!"
 kind: import
 reliability: B
 url: https://musicbrainz.org/artist/7330c7e3-92a3-41ec-9e9a-54b504eb6e34
-wayback: null
+wayback: https://web.archive.org/web/20261209190429/https://musicbrainz.org/__meb_verify
 private_copy: true
 publisher: MusicBrainz
 published: null

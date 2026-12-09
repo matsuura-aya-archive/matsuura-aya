@@ -5,7 +5,7 @@ title: "MusicBrainz: ハロー!プロジェクト・キッズ"
 kind: import
 reliability: B
 url: https://musicbrainz.org/artist/04214604-cb9f-41b7-9d30-5ae1bfeec5fe
-wayback: null
+wayback: https://web.archive.org/web/20261209190850/https://musicbrainz.org/__meb_verify
 private_copy: true
 publisher: MusicBrainz
 published: null

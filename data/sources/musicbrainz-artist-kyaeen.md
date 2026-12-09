@@ -5,7 +5,7 @@ title: "MusicBrainz: キャイ〜ン"
 kind: import
 reliability: B
 url: https://musicbrainz.org/artist/391a59d5-5a0f-473d-8ea1-439b67f0195e
-wayback: null
+wayback: https://web.archive.org/web/20261209191219/https://musicbrainz.org/__meb_verify
 private_copy: true
 publisher: MusicBrainz
 published: null
