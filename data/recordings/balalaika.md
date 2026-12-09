@@ -10,10 +10,11 @@ duration: "3:37"
 artist_credit:
   text: 月島きらり starring 久住小春
   parts:
-    - { as: 月島きらり starring 久住小春 }
+    - { ref: people/kusumi-koharu, as: 月島きらり starring 久住小春 }
 credits:
   - { role: arranger, ref: people/sako-shigeki, as: 迫茂樹 }
 sources:
+  - { ref: sources/musicbrainz-artist-tsukishima-kirari, supports: [artist_credit] }
   - { ref: sources/up-front-works-epce-5427, supports: [ name, work, version, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-epce-5427, supports: [ duration ] }
 updated: 2026-12-09

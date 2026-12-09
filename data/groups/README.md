@@ -2,7 +2,7 @@
 
 # グループ（groups）
 
-38 件。[データの一覧に戻る](../README.md)
+43 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 種別 | 状態 |
 |---|---|---|
@@ -33,9 +33,14 @@
 | [ミニモニ姫。](minimoni-hime.md) |  | 確認済み |
 | [美勇伝](miyuden.md) | group | 確認済み |
 | [モーニング娘。](morning-musume.md) | group | 確認済み |
+| [モーニング娘。おとめ組](morning-musume-otome-gumi.md) |  | 確認済み |
+| [モーニング娘。さくら組](morning-musume-sakura-gumi.md) |  | 確認済み |
 | [後浦なつみ](nochiura-natsumi.md) |  | 確認済み |
 | [おどる♡11](odoru-11.md) |  | 確認済み |
+| [音楽ガッタス](ongaku-gatas.md) |  | 確認済み |
+| [プッチモニ](petitmoni.md) |  | 確認済み |
 | [THE ポッシボー](possible.md) |  | 確認済み |
+| [プリプリピンク](puripuri-pink.md) |  | 確認済み |
 | [SALT5](salt5.md) |  | 確認済み |
 | [三人祭](sanninmatsuri.md) |  | 確認済み |
 | [セクシー8](sexy-8.md) |  | 確認済み |

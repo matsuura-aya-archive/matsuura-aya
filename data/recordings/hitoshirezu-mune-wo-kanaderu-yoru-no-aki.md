@@ -10,7 +10,7 @@ duration: "5:00"
 artist_credit:
   text: プリプリピンク
   parts:
-    - { as: プリプリピンク }
+    - { ref: groups/puripuri-pink, as: プリプリピンク }
 credits:
   - { role: arranger, ref: people/maejima-yasuaki, as: 前嶋康明 }
 conflicts:

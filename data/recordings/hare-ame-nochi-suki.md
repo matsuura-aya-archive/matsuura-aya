@@ -10,7 +10,7 @@ duration: "4:41"
 artist_credit:
   text: モーニング娘。さくら組
   parts:
-    - { as: モーニング娘。さくら組 }
+    - { ref: groups/morning-musume-sakura-gumi, as: モーニング娘。さくら組 }
 credits:
   - { role: arranger, ref: people/suzuki-hideyuki-daichi, as: 鈴木Daichi秀行 }
 conflicts:

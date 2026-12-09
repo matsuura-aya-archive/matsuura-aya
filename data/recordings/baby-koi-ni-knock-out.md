@@ -10,7 +10,7 @@ duration: "4:02"
 artist_credit:
   text: プッチモニ
   parts:
-    - { as: プッチモニ }
+    - { ref: groups/petitmoni, as: プッチモニ }
 credits:
   - { role: arranger, ref: people/konishi-takao, as: 小西貴雄 }
 conflicts:

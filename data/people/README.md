@@ -2,7 +2,7 @@
 
 # 人物（people）
 
-254 件。[データの一覧に戻る](../README.md)
+255 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -144,6 +144,7 @@
 | [村田めぐみ](murata-megumi.md) | 確認済み |
 | [村山達哉](murayama-tatsuya.md) | 確認済み |
 | [武藤聖児](muto-seiji.md) | 確認済み |
+| [武藤水華](mutou-mika.md) | 確認済み |
 | [永井龍雲](nagai-ryun.md) | 確認済み |
 | [名越由貴夫](nagoshi-yukio.md) | 確認済み |
 | [中島早貴](nakajima-saki.md) | 確認済み |

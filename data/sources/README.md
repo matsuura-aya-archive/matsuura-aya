@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-781 件。[データの一覧に戻る](../README.md)
+788 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -215,11 +215,17 @@
 | [MusicBrainz: 三好絵梨香](musicbrainz-artist-miyoshi-erika.md) |  | B |
 | [MusicBrainz: 美勇伝](musicbrainz-artist-miyuden.md) |  | B |
 | [MusicBrainz: モーニング娘。](musicbrainz-artist-morning-musume.md) |  | B |
+| [MusicBrainz: モーニング娘。おとめ組](musicbrainz-artist-morning-musume-otome-gumi.md) |  | B |
+| [MusicBrainz: モーニング娘。さくら組](musicbrainz-artist-morning-musume-sakura-gumi.md) |  | B |
 | [MusicBrainz: 村上愛](musicbrainz-artist-murakami-ai.md) |  | B |
+| [MusicBrainz: 武藤水華](musicbrainz-artist-mutou-mika.md) |  | B |
 | [MusicBrainz: 後浦なつみ](musicbrainz-artist-nochiura-natsumi.md) |  | B |
 | [MusicBrainz: 能登有沙](musicbrainz-artist-noto-arisa.md) |  | B |
 | [MusicBrainz: おどる♡11](musicbrainz-artist-odoru-11.md) |  | B |
 | [MusicBrainz: 岡田唯](musicbrainz-artist-okada-yui.md) |  | B |
+| [MusicBrainz: 音楽ガッタス](musicbrainz-artist-ongaku-gatas.md) |  | B |
+| [MusicBrainz: プッチモニ](musicbrainz-artist-petitmoni.md) |  | B |
+| [MusicBrainz: プリプリピンク](musicbrainz-artist-puripuri-pink.md) |  | B |
 | [MusicBrainz: SALT5](musicbrainz-artist-salt5.md) |  | B |
 | [MusicBrainz: 三人祭](musicbrainz-artist-sanninmatsuri.md) |  | B |
 | [MusicBrainz: 澤田由梨](musicbrainz-artist-sawada-yuri.md) |  | B |
@@ -230,6 +236,7 @@
 | [MusicBrainz: たいせい](musicbrainz-artist-taisei-sharan-q.md) |  | B |
 | [MusicBrainz: 太陽とシスコムーン](musicbrainz-artist-taiyo-to-ciscomoon.md) |  | B |
 | [MusicBrainz: タンポポ](musicbrainz-artist-tanpopo.md) |  | B |
+| [MusicBrainz: 月島きらり](musicbrainz-artist-tsukishima-kirari.md) |  | B |
 | [MusicBrainz: W](musicbrainz-artist-w.md) |  | B |
 | [MusicBrainz: 矢口真里](musicbrainz-artist-yaguchi-mari.md) |  | B |
 | [MusicBrainz: 山川豊](musicbrainz-artist-yamakawa-yutaka.md) |  | B |

@@ -10,7 +10,7 @@ duration: "4:36"
 artist_credit:
   text: 音楽ガッタス
   parts:
-    - { as: 音楽ガッタス }
+    - { ref: groups/ongaku-gatas, as: 音楽ガッタス }
 credits:
   - { role: arranger, ref: people/suzuki-shunsuke, as: 鈴木俊介 }
 conflicts:

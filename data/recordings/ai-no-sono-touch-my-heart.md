@@ -10,7 +10,7 @@ duration: "4:19"
 artist_credit:
   text: モーニング娘。おとめ組
   parts:
-    - { as: モーニング娘。おとめ組 }
+    - { ref: groups/morning-musume-otome-gumi, as: モーニング娘。おとめ組 }
 credits:
   - { role: arranger, ref: people/suzuki-shunsuke, as: 鈴木俊介 }
 conflicts:

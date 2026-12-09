@@ -7,7 +7,7 @@ kind: single
 artist_credit:
   text: プッチモニ
   parts:
-    - { as: プッチモニ }
+    - { ref: groups/petitmoni, as: プッチモニ }
 first_release_date: 2001-02-28
 sources:
   - { ref: sources/up-front-works-epce-5093, supports: [ name, kind, artist_credit, first_release_date ] }

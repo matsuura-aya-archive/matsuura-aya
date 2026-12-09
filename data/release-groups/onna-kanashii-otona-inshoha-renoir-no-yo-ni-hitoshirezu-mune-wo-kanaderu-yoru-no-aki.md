@@ -9,7 +9,7 @@ artist_credit:
   parts:
     - { as: セクシーオトナジャン, join: / }
     - { as: エレジーズ, join: / }
-    - { as: プリプリピンク }
+    - { ref: groups/puripuri-pink, as: プリプリピンク }
 first_release_date: 2005-06-22
 sources:
   - { ref: sources/up-front-works-epce-5369, supports: [ name, kind, artist_credit, first_release_date ] }
