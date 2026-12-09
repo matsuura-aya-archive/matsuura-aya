@@ -266,6 +266,8 @@ export interface PlannedEntity {
 export interface ImportPlan {
   create: PlannedEntity[];
   reuse: { id: string; why: string }[];
+  /** 登録済みの盤で、曲名だけのトラックを音源に差し替えるもの（--works。#160） */
+  trackUpdates: { release: string; disc: number | null; no: number; title: string; recording: string }[];
   warnings: string[];
 }
 
@@ -281,6 +283,8 @@ export interface ImportInput {
   today: string;
   /** 一覧（年ごとの JSON）の品番。個別のページに品番がないときに使う */
   listCatalogs?: string[];
+  /** 松浦が歌っていなくても、楽曲と音源まで作る曲の題名（公演で歌われた他の歌手の曲。PLAN §5.3、#160） */
+  extraWorks?: string[];
 }
 
 /** 名前が既存の人物・グループと一致すれば、その ID */
@@ -356,7 +360,8 @@ function supportsOf(data: Record<string, unknown>, keys: string[]): string[] {
 
 export function planRelease(input: ImportInput): ImportPlan {
   const { ufw, mbGroup, mbReleases, mbLatin, existing, today } = input;
-  const plan: ImportPlan = { create: [], reuse: [], warnings: [] };
+  const extraWorks = new Set((input.extraWorks ?? []).map(normTitle));
+  const plan: ImportPlan = { create: [], reuse: [], trackUpdates: [], warnings: [] };
   const planned = new Map<string, PlannedEntity>();
   const put = (id: string, data: Record<string, unknown>) => {
     const e = { id, data: { id, ...data, updated: today } };
@@ -576,17 +581,37 @@ export function planRelease(input: ImportInput): ImportPlan {
       return;
     }
     const releaseId = existing.findByCatalog(catalog) ?? `releases/${catalog.toLowerCase()}`;
-    if (existing.has(releaseId)) {
-      plan.reuse.push({ id: releaseId, why: `盤 ${catalog} は登録済み` });
-      return;
-    }
     const mb = mbReleases.get(catalog.toUpperCase()) ?? null;
-    if (!mb) plan.warnings.push(`MusicBrainz に盤 ${catalog} がない（JAN・長さの照合なし）`);
-    const mbSource = mb ? mbSourceOf(catalog, mb) : null;
-
     const audio = edition.discs.filter((d) => !VIDEO_MEDIA.has(d.media.toUpperCase()));
     const video = edition.discs.filter((d) => VIDEO_MEDIA.has(d.media.toUpperCase()));
     const multiDisc = edition.discs.length > 1;
+    if (existing.has(releaseId)) {
+      plan.reuse.push({ id: releaseId, why: `盤 ${catalog} は登録済み` });
+      // --works の曲が曲名だけのトラックなら、楽曲と音源を作ってトラックを差し替える
+      if (extraWorks.size === 0) return;
+      const current = (existing.byId.get(releaseId)!.data.tracks as { disc?: number | null; no: number; title?: string }[] | undefined) ?? [];
+      const mbSource = mb ? mbSourceOf(catalog, mb) : null;
+      edition.discs.forEach((disc, di) => {
+        if (!audio.includes(disc)) return;
+        const discNo = di + 1;
+        const mbMedium = mb?.media.filter((m) => !/DVD|Blu-ray|VHS/i.test(m.format ?? ""))[audio.indexOf(disc)] ?? null;
+        const latinMedium = mbLatin?.media.filter((m) => !/DVD|Blu-ray|VHS/i.test(m.format ?? ""))[audio.indexOf(disc)] ?? null;
+        for (const t of disc.groups.flatMap((g) => g.tracks)) {
+          if (!extraWorks.has(normTitle(t.title))) continue;
+          const cur = current.find((c) => c.no === t.no && (c.disc ?? 1) === (multiDisc ? discNo : 1));
+          if (!cur?.title) continue;
+          let mbTrack = mbMedium?.tracks.find((x) => x.position === t.no) ?? null;
+          if (mbTrack && !mbTrack.works.length && normTitle(mbTrack.title) !== normTitle(t.title)) mbTrack = null;
+          const latinTitle = latinMedium?.tracks.find((x) => x.position === t.no)?.title ?? null;
+          const rec = recordingFor(t, mbTrack, latinTitle, mbSource, `${catalog.toLowerCase()}-${multiDisc ? `${discNo}-` : ""}${t.no}`);
+          if (rec) plan.trackUpdates.push({ release: releaseId, disc: multiDisc ? discNo : null, no: t.no, title: t.title, recording: rec });
+        }
+      });
+      return;
+    }
+    if (!mb) plan.warnings.push(`MusicBrainz に盤 ${catalog} がない（JAN・長さの照合なし）`);
+    const mbSource = mb ? mbSourceOf(catalog, mb) : null;
+
     const tracks: Record<string, unknown>[] = [];
     const chapters: Record<string, unknown>[] = [];
     edition.discs.forEach((disc, di) => {
@@ -604,7 +629,8 @@ export function planRelease(input: ImportInput): ImportPlan {
           // 松浦が歌っていない曲は、トラックの曲名だけにする（docs/PLAN.md §5.3）。松浦がいるユニットの曲は松浦の曲と同じに扱う（D-053）
           const sing = singer(t);
           const fallbackSlug = `${catalog.toLowerCase()}-${multiDisc ? `${discNo}-` : ""}${t.no}`;
-          const rec = sing && !existing.singsWithMatsuura(sing) ? null : recordingFor(t, mbTrack, latinTitle, mbSource, fallbackSlug);
+          const wanted = !sing || existing.singsWithMatsuura(sing) || extraWorks.has(normTitle(t.title));
+          const rec = wanted ? recordingFor(t, mbTrack, latinTitle, mbSource, fallbackSlug) : null;
           const base = multiDisc ? { disc: discNo, no: t.no } : { no: t.no };
           tracks.push(rec ? { ...base, recording: rec } : { ...base, title: t.title });
         }
@@ -680,4 +706,17 @@ export async function mbForCatalogs(
     return { group: g, releases, latin };
   }
   return { group: null, releases: new Map(), latin: null };
+}
+
+/**
+ * 登録済みの盤のファイルで、曲名だけのトラック（`{ no: N, title: … }`）を音源に差し替える（--works。#160）。
+ * 当たる行がなければ null
+ */
+export function applyTrackUpdate(text: string, u: { disc: number | null; no: number; recording: string }, today: string): string | null {
+  const head = u.disc ? `disc: ${u.disc}, no: ${u.no}, ` : `no: ${u.no}, `;
+  const lines = text.split("\n");
+  const i = lines.findIndex((l) => /^\s*- \{ /.test(l) && l.includes(`{ ${head}title: `));
+  if (i < 0) return null;
+  lines[i] = lines[i]!.replace(/title: (?:"[^"]*"|[^,}]*?)(?=,| \})/, `recording: ${u.recording}`);
+  return lines.join("\n").replace(/^updated: .*$/m, `updated: ${today}`);
 }

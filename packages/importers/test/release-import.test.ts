@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { parseEntityText, validateDataset, type EntityFile } from "@aya/schema";
 import {
+  applyTrackUpdate,
   artistCredit,
   Existing,
   dropLongVowels,
@@ -247,6 +248,49 @@ describe("別の録音と、ローマ字のない作品", () => {
     expect(srcs.find((x) => x.ref.startsWith("sources/musicbrainz"))!.supports).toContain("version");
     expect(srcs.find((x) => x.ref.startsWith("sources/up-front"))!.supports).not.toContain("version");
     expect(byId["works/epce-5440-2"]).toMatchObject({ name: { ja: "新しい曲" } });
+  });
+});
+
+describe("他の歌手の盤（--works）", () => {
+  const other = [
+    { label: "作詞", value: "つんく" },
+    { label: "歌", value: "ほかの歌手" },
+  ];
+  const single: UfwDetail = {
+    ...ufw,
+    title: "他の曲",
+    artist: "ほかの歌手",
+    headCatalogs: [],
+    editions: [{ name: null, priceExTax: null, discs: [{ media: "CD", catalog: "EPCE-9999", groups: [{ heading: "収録内容", tracks: [{ no: 1, title: "他の曲", duration: "03:00", credits: other }, { no: 2, title: "カップリング", duration: "03:00", credits: other }] }] }] }],
+  };
+  const run = (extraWorks?: string[]) =>
+    planRelease({ ufw: single, mbGroup: null, mbReleases: new Map(), mbLatin: null, existing: new Existing(existingData), today: "2026-12-09", extraWorks });
+
+  it("松浦が歌っていない曲は、既定では曲名だけにする", () => {
+    const rel = run().create.find((c) => c.id.startsWith("releases/"))!.data;
+    expect(rel.tracks).toEqual([{ no: 1, title: "他の曲" }, { no: 2, title: "カップリング" }]);
+  });
+
+  it("--works に挙げた曲だけ、楽曲と音源まで作る", () => {
+    const plan = run(["他の曲"]);
+    const rel = plan.create.find((c) => c.id.startsWith("releases/"))!.data;
+    const tracks = rel.tracks as { no: number; recording?: string; title?: string }[];
+    expect(tracks[0]!.recording).toBeTruthy();
+    expect(tracks[1]).toEqual({ no: 2, title: "カップリング" });
+    expect(plan.create.some((c) => c.id.startsWith("works/") && (c.data.name as { ja: string }).ja === "他の曲")).toBe(true);
+  });
+});
+
+describe("登録済みの盤のトラックの差し替え（--works）", () => {
+  const text = "---\nid: releases/x\ntracks:\n  - { no: 1, title: 曲A }\n  - { no: 2, title: \"曲B, 2\", duration: \"3:00\" }\nupdated: 2026-12-01\n---\n";
+  it("曲名だけのトラックを音源に差し替え、updated を直す", () => {
+    const out = applyTrackUpdate(text, { disc: null, no: 2, recording: "recordings/b" }, "2026-12-09")!;
+    expect(out).toContain('  - { no: 2, recording: recordings/b, duration: "3:00" }');
+    expect(out).toContain("  - { no: 1, title: 曲A }");
+    expect(out).toContain("updated: 2026-12-09");
+  });
+  it("当たる行がなければ null", () => {
+    expect(applyTrackUpdate(text, { disc: 2, no: 1, recording: "recordings/a" }, "2026-12-09")).toBeNull();
   });
 });
 

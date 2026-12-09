@@ -48,6 +48,22 @@ export async function artistReleaseGroups(artistMbid: string, options: FetchOpti
   return out;
 }
 
+/** 品番で盤を探し、その盤の作品（release group）を返す。松浦の名義でない盤（他の歌手の楽曲、PLAN §5.3）に使う */
+export async function releaseGroupsByCatalog(catalogs: string[], options: FetchOptions = {}): Promise<MbReleaseGroup[]> {
+  const out = new Map<string, MbReleaseGroup>();
+  for (const c of catalogs) {
+    const res = await fetchJson<{ releases?: { "catalog-number"?: string; "label-info"?: { "catalog-number"?: string }[]; "release-group"?: RawReleaseGroup }[] }>(
+      `${MB_API}/release?query=${encodeURIComponent(`catno:"${c}"`)}&limit=10&fmt=json`,
+      options,
+    );
+    for (const r of res.releases ?? []) {
+      const nos = (r["label-info"] ?? []).map((l) => l["catalog-number"]?.toUpperCase());
+      if (r["release-group"] && nos.includes(c.toUpperCase())) out.set(r["release-group"].id, parseReleaseGroup(r["release-group"]));
+    }
+  }
+  return [...out.values()];
+}
+
 export const mbUrl = (kind: string, mbid: string) => `https://musicbrainz.org/${kind}/${mbid}`;
 
 export interface MbRelease {

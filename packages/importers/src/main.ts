@@ -1,13 +1,13 @@
 #!/usr/bin/env node
 // 外部の一覧からの取り込み（docs/PLAN.md §10.1 の import-musicbrainz の下ごしらえ）
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
-import { loadDataset, validateDataset } from "@aya/schema";
-import { Existing, mbForCatalogs, planRelease } from "./release-import.ts";
+import { loadDataset, parseEntityText, validateDataset } from "@aya/schema";
+import { Existing, applyTrackUpdate, mbForCatalogs, planRelease } from "./release-import.ts";
 import { writeEntity } from "./write.ts";
 import { archiveSources } from "./archive-run.ts";
-import { MATSUURA_MBID, artistReleaseGroups, releaseGroupReleases, trackArtistReleases } from "./musicbrainz.ts";
+import { MATSUURA_MBID, artistReleaseGroups, releaseGroupReleases, releaseGroupsByCatalog, trackArtistReleases } from "./musicbrainz.ts";
 import { upfrontDetail, upfrontReleases } from "./upfront.ts";
 import { attachRegistered, attachWikipedia, creditHasName, mergeUniverse, renderParticipations, renderUniverse, renderUnits, type Registered, type UnitUniverse } from "./universe.ts";
 import { MATSUURA_QID, performerWorks } from "./wikidata.ts";
@@ -49,9 +49,11 @@ const USAGE = `使い方: pnpm aya-import <コマンド> [--refresh]
   upfront-details  公式の松浦のリリースの個別のページをすべて取り（非公開領域のキャッシュに置く）、
                    読めたディスク・曲数と、読めなかったページを表示する。--json で読んだ内容を出す
 
-  release <公式の番号|URL> [--dry-run]
+  release <公式の番号|URL> [--dry-run] [--works <題名>,<題名>]
                    公式の個別のページ（https://up-front-works.jp/release/<番号>/）から、作品・盤・音源・楽曲・出典を
-                   data/ に作る。既にある実体は上書きせず参照する。書いた後に aya validate と同じ検査をする
+                   data/ に作る。既にある実体は上書きせず参照する。書いた後に aya validate と同じ検査をする。
+                   松浦が歌っていない曲はトラックの曲名だけにする。--works に挙げた曲は、松浦が歌っていなくても
+                   楽曲と音源まで作る（公演で歌われた他の歌手の曲。PLAN §5.3）
 
   archive-sources [--limit 件数] [--write] [--max-minutes 分]
                    出典の非公開の写しと Wayback の保存を作る（PLAN §6.2）。--write で data/sources/ の
@@ -195,7 +197,7 @@ async function upfrontDetails(refresh: boolean, json: boolean): Promise<number> 
   return 0;
 }
 
-async function importRelease(arg: string | undefined, refresh: boolean, dryRun: boolean): Promise<number> {
+async function importRelease(arg: string | undefined, refresh: boolean, dryRun: boolean, extraWorks: string[] = []): Promise<number> {
   if (!arg) {
     console.error("aya-import release <公式の番号|URL>");
     return 2;
@@ -208,7 +210,9 @@ async function importRelease(arg: string | undefined, refresh: boolean, dryRun: 
   const ufw = await upfrontDetail(url, { refresh });
   const catalogs = [...ufw.editions.flatMap((e) => e.discs.map((d) => d.catalog)), ...ufw.headCatalogs];
   const groups = await artistReleaseGroups(MATSUURA_MBID, { refresh });
-  const mb = await mbForCatalogs(groups, catalogs, { refresh });
+  let mb = await mbForCatalogs(groups, catalogs, { refresh });
+  // 松浦の名義でない盤（他の歌手の楽曲を取り込むとき）は、品番で MusicBrainz の作品を探す
+  if (!mb.group) mb = await mbForCatalogs(await releaseGroupsByCatalog(catalogs, { refresh }), catalogs, { refresh });
   const { entities } = loadDataset(root);
   const plan = planRelease({
     ufw,
@@ -217,13 +221,28 @@ async function importRelease(arg: string | undefined, refresh: boolean, dryRun: 
     mbLatin: mb.latin,
     existing: new Existing(entities),
     today: today(),
+    extraWorks,
   });
   for (const r of plan.reuse) console.log(`参照: ${r.id}（${r.why}）`);
   for (const c of plan.create) console.log(`${dryRun ? "作る予定" : "作る"}: data/${c.id}.md`);
+  for (const u of plan.trackUpdates) console.log(`${dryRun ? "差し替える予定" : "差し替える"}: data/${u.release}.md の ${u.disc ? `${u.disc}-` : ""}${u.no}（${u.title}）→ ${u.recording}`);
   for (const w of plan.warnings) console.error(`注意: ${w}`);
   if (dryRun) return 0;
+  // 登録済みの盤のトラックの差し替え（--works）
+  const updated = new Map<string, string>();
+  for (const u of plan.trackUpdates) {
+    const file = join(root, "data", `${u.release}.md`);
+    const next = applyTrackUpdate(updated.get(file) ?? readFileSync(file, "utf8"), u, today());
+    if (next) updated.set(file, next);
+    else console.error(`注意: data/${u.release}.md に ${u.no} 番の曲名だけのトラックが見つからない`);
+  }
   // 書く前に、既存のデータと合わせて検査する
-  const after = [...entities, ...plan.create.map((c) => ({ file: `data/${c.id}.md`, data: c.data }))];
+  const changed = new Set([...updated.keys()].map((f) => f.slice(root.length + 1)));
+  const after = [
+    ...entities.filter((e) => !changed.has(e.file)),
+    ...[...updated].map(([f, text]) => ({ file: f.slice(root.length + 1), data: parseOrThrow(text) })),
+    ...plan.create.map((c) => ({ file: `data/${c.id}.md`, data: c.data })),
+  ];
   const errors = validateDataset(after).issues.filter((i) => i.level === "error");
   if (errors.length > 0) {
     for (const e of errors) console.error(`誤り: ${e.file}: ${e.message}`);
@@ -231,8 +250,15 @@ async function importRelease(arg: string | undefined, refresh: boolean, dryRun: 
     return 1;
   }
   for (const c of plan.create) writeEntity(root, c.id, c.data);
-  console.log(`${plan.create.length} 件を書いた`);
+  for (const [f, text] of updated) writeFileSync(f, text);
+  console.log(`${plan.create.length} 件を書き、${updated.size} 件の盤のトラックを差し替えた`);
   return 0;
+}
+
+function parseOrThrow(text: string): Record<string, unknown> {
+  const parsed = parseEntityText(text);
+  if ("error" in parsed) throw new Error(parsed.error);
+  return parsed.data;
 }
 
 /** 公式の松浦のリリースをすべて、発売日の順に計画する。--dry-run なら書かずに、作るもの・止まったもの・注意を数える */
@@ -331,7 +357,7 @@ async function waybackFetch(prefix: string | undefined, match: string | undefine
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
-  options: { refresh: { type: "boolean" }, json: { type: "boolean" }, "dry-run": { type: "boolean" }, only: { type: "string" }, help: { type: "boolean" }, limit: { type: "string", default: "10" }, write: { type: "boolean" }, match: { type: "string" }, grep: { type: "string" }, versions: { type: "boolean" }, "max-minutes": { type: "string" } },
+  options: { refresh: { type: "boolean" }, json: { type: "boolean" }, "dry-run": { type: "boolean" }, only: { type: "string" }, help: { type: "boolean" }, limit: { type: "string", default: "10" }, write: { type: "boolean" }, match: { type: "string" }, grep: { type: "string" }, versions: { type: "boolean" }, "max-minutes": { type: "string" }, works: { type: "string" } },
 });
 const [cmd] = positionals;
 if (values.help || !cmd) {
@@ -349,7 +375,7 @@ switch (cmd) {
     process.exitCode = await universeUnits(values.refresh ?? false);
     break;
   case "release":
-    process.exitCode = await importRelease(positionals[1], values.refresh ?? false, values["dry-run"] ?? false);
+    process.exitCode = await importRelease(positionals[1], values.refresh ?? false, values["dry-run"] ?? false, values.works?.split(",").map((s) => s.trim()).filter(Boolean));
     break;
   case "release-all":
     process.exitCode = await importAll(values.refresh ?? false, values["dry-run"] ?? false, values.only);
