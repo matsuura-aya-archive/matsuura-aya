@@ -2,12 +2,13 @@
 
 # 公演・出演（performances）
 
-612 件。[データの一覧に戻る](../README.md)
+617 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
 | [第52回NHK紅白歌合戦](2001-12-31-nhk-hall.md) | 2001-12-31 | tv | 確認済み |
 | [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-02-nakano-sunplaza.md) | 2002-01-02 | concert | 確認済み |
+| [ハロー！プロジェクト2002～今年もすごいぞ！～](2002-01-hello-project-2002-kotoshi-mo-sugoizo.md) | [2002-01-02..2002-02-10] | concert | 確認済み |
 | [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-03-nakano-sunplaza-1.md) | 2002-01-03 | concert | 確認済み |
 | [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-03-nakano-sunplaza-2.md) | 2002-01-03 | concert | 確認済み |
 | [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-03-nakano-sunplaza-3.md) | 2002-01-03 | concert | 確認済み |
@@ -91,6 +92,7 @@
 | [松浦亜弥コンサートツアー2002秋“Yeah!めっちゃライブ”、名古屋国際会議場 センチュリーホール](2002-12-07-nagoya-kokusai-kaigijo-century-hall-2.md) | 2002-12-07 | concert | 確認済み |
 | [第53回NHK紅白歌合戦](2002-12-31-nhk-hall.md) | 2002-12-31 | tv | 確認済み |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-02-nakano-sunplaza.md) | 2003-01-02 | concert | 確認済み |
+| [Hello! Project 2003 Winter ～楽しんじゃってます～](2003-01-hello-project-2003-winter-tanoshinjattemasu.md) | [2003-01-02..2003-01-26] | concert | 確認済み |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-03-nakano-sunplaza-1.md) | 2003-01-03 | concert | 確認済み |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-03-nakano-sunplaza-2.md) | 2003-01-03 | concert | 確認済み |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-03-nakano-sunplaza-3.md) | 2003-01-03 | concert | 確認済み |
@@ -158,6 +160,7 @@
 | [松浦亜弥コンサートツアー2003春～松リングPINK～、東京国際フォーラム](2003-07-02-tokyo-kokusai-forum.md) | 2003-07-02 | concert | 確認済み |
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、名古屋市総合体育館 レインボーホール](2003-07-19-nagoya-rainbow-hall-1.md) | 2003-07-19 | concert | 確認済み |
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、名古屋市総合体育館 レインボーホール](2003-07-19-nagoya-rainbow-hall-2.md) | 2003-07-19 | concert | 確認済み |
+| [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～](2003-07-hello-project-2003-natsu-bikkuri-summer.md) | [2003-07-19..2003-08-03] | concert | 確認済み |
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、名古屋市総合体育館 レインボーホール](2003-07-20-nagoya-rainbow-hall-1.md) | 2003-07-20 | concert | 確認済み |
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、名古屋市総合体育館 レインボーホール](2003-07-20-nagoya-rainbow-hall-2.md) | 2003-07-20 | concert | 確認済み |
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、国立代々木競技場 第一体育館](2003-07-26-yoyogi-daiichi-taiikukan-1.md) | 2003-07-26 | concert | 確認済み |
@@ -223,6 +226,7 @@
 | [松浦亜弥コンサートツアー2003秋～あややヒットパレード！～、名古屋国際会議場 センチュリーホール](2003-12-07-nagoya-kokusai-kaigijo-century-hall-2.md) | 2003-12-07 | concert | 確認済み |
 | [第54回NHK紅白歌合戦](2003-12-31-nhk-hall.md) | 2003-12-31 | tv | 確認済み |
 | [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-03-nakano-sunplaza.md) | 2004-01-03 | concert | 確認済み |
+| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～](2004-01-hello-project-2004-winter-cmon-dance-world.md) | [2004-01-03..2004-01-25] | concert | 確認済み |
 | [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-04-nakano-sunplaza-1.md) | 2004-01-04 | concert | 確認済み |
 | [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-04-nakano-sunplaza-2.md) | 2004-01-04 | concert | 確認済み |
 | [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-04-nakano-sunplaza-3.md) | 2004-01-04 | concert | 確認済み |
@@ -273,6 +277,7 @@
 | [松浦亜弥コンサートツアー2004春～私と私とあなた～、名古屋市民会館](2004-06-27-nagoya-shimin-kaikan-2.md) | 2004-06-27 | concert | 確認済み |
 | [Hello! Project 2004 SUMMER ～夏のドーン！～、名古屋市総合体育館 レインボーホール](2004-07-17-nagoya-rainbow-hall-1.md) | 2004-07-17 | concert | 確認済み |
 | [Hello! Project 2004 SUMMER ～夏のドーン！～、名古屋市総合体育館 レインボーホール](2004-07-17-nagoya-rainbow-hall-2.md) | 2004-07-17 | concert | 確認済み |
+| [Hello! Project 2004 SUMMER ～夏のドーン！～](2004-07-hello-project-2004-summer-natsu-no-don.md) | [2004-07-17..2004-08-01] | concert | 確認済み |
 | [Hello! Project 2004 SUMMER ～夏のドーン！～、名古屋市総合体育館 レインボーホール](2004-07-18-nagoya-rainbow-hall-1.md) | 2004-07-18 | concert | 確認済み |
 | [Hello! Project 2004 SUMMER ～夏のドーン！～、名古屋市総合体育館 レインボーホール](2004-07-18-nagoya-rainbow-hall-2.md) | 2004-07-18 | concert | 確認済み |
 | [Hello! Project 2004 SUMMER ～夏のドーン！～、大阪城ホール](2004-07-24-osaka-jo-hall-1.md) | 2004-07-24 | concert | 確認済み |

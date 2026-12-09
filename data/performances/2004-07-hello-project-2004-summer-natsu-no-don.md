@@ -1,0 +1,48 @@
+---
+id: performances/2004-07-hello-project-2004-summer-natsu-no-don
+type: performance
+kind: concert
+tour: tours/hello-project-2004-summer-natsu-no-don
+# 映像作品に収めた回。どの回かは出典で分からない（D-011）
+date: "[2004-07-17..2004-08-01]"
+venue: null
+setlist_basis: video
+performers: [groups/morning-musume, people/nakazawa-yuko, people/abe-natsumi, people/yasuda-kei, people/goto-maki, people/inaba-atsuko, people/matsuura-aya, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, groups/hello-project-kids, groups/berryz-kobo, groups/w, people/ayaka, people/umeda-erika, people/murakami-megumi, people/yajima-maimi, people/suzuki-airi, people/nakajima-saki, people/okai-chisato, people/hagiwara-mai, people/iida-kaori, people/konno-asami, people/fujimoto-miki]
+setlist:
+  - { order: 1, section: main, work: works/good-bye-natsuo, performers: [people/matsuura-aya, groups/hello-project-kids] }
+  - { order: 2, section: main, work: works/your-song-seishun-sensei, performers: [people/matsuura-aya] }
+  - { order: 3, section: main, work: works/kiseki-no-kaori-dance, performers: [people/matsuura-aya] }
+  - { order: 4, section: main, title: "さあ、早速盛り上げて 行こか～！！", performers: [groups/melon-kinenbi] }
+  - { order: 5, section: main, title: "涙の太陽", performers: [groups/melon-kinenbi] }
+  - { order: 6, section: main, title: "淋しい熱帯魚", performers: [groups/w, people/yasuda-kei, people/inaba-atsuko, people/ayaka] }
+  - { order: 7, section: main, title: "乙女 パスタに感動", performers: [people/umeda-erika, people/murakami-megumi, people/yajima-maimi, people/suzuki-airi, people/nakajima-saki, people/okai-chisato, people/hagiwara-mai] }
+  - { order: 8, section: main, title: "ドアの向こうでBellが鳴ってた", performers: [people/iida-kaori] }
+  - { order: 9, section: main, title: "さらさらの川", performers: [people/maeda-yuki] }
+  - { order: 10, section: main, work: works/datte-ikitekanakucha, performers: [people/abe-natsumi] }
+  - { order: 11, section: main, work: works/hare-ame-nochi-suki, performers: [people/abe-natsumi] }
+  - { order: 12, section: main, work: works/koi-no-telephone-goal, performers: [people/abe-natsumi] }
+  - { order: 13, section: main, title: "DO MY BEST", performers: [people/nakazawa-yuko] }
+  - { order: 14, section: main, work: works/shining-itoshiki-anata, performers: [groups/country-musume, people/konno-asami, people/fujimoto-miki] }
+  - { order: 15, section: main, title: "サウスポー", performers: [groups/w] }
+  - { order: 16, section: main, title: "あぁ いいな！", performers: [groups/w, groups/berryz-kobo] }
+  - { order: 17, section: main, work: works/te-wo-nigitte-arukitai, performers: [people/goto-maki, groups/hello-project-kids] }
+  - { order: 18, section: main, title: "横浜蜃気楼", performers: [people/goto-maki] }
+  - { order: 19, section: main, work: works/genshoku-gal-hade-ni-yukube, performers: [people/goto-maki, groups/hello-project-kids] }
+  - { order: 20, section: main, title: "ファイティングポーズはダテじゃない！", performers: [groups/berryz-kobo] }
+  - { order: 21, section: main, title: "ハピネス～幸福歓迎！～", performers: [groups/berryz-kobo] }
+  - { order: 22, section: main, title: "ピリリと行こう！", performers: [groups/berryz-kobo] }
+  - { order: 23, section: main, title: "女子かしまし物語", performers: [groups/morning-musume] }
+  - { order: 24, section: main, title: "浪漫 ～MY DEAR BOY～", performers: [groups/morning-musume] }
+  - { order: 25, section: main, work: works/ai-araba-its-all-right, performers: [groups/morning-musume] }
+  - { order: 26, section: main, work: works/renai-revolution-21, performers: [groups/morning-musume] }
+  - { order: 27, section: main, work: works/i-wish, performers: [groups/morning-musume] }
+  - { order: 28, section: main, work: works/yeah-meccha-holiday, performers: [groups/morning-musume, people/nakazawa-yuko, people/abe-natsumi, people/yasuda-kei, people/goto-maki, people/inaba-atsuko, people/matsuura-aya, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, groups/hello-project-kids, groups/berryz-kobo, groups/w, people/ayaka, people/umeda-erika, people/murakami-megumi, people/yajima-maimi, people/suzuki-airi, people/nakajima-saki, people/okai-chisato, people/hagiwara-mai, people/iida-kaori, people/konno-asami, people/fujimoto-miki] }
+  - { order: 29, section: main, title: "Go Girl ～恋のヴィクトリー～", note: "出演: V.A." }
+video: [releases/hkbn-50046]
+sources:
+  - { ref: sources/up-front-works-hkbn-50046, supports: [kind, tour, performers, setlist_basis, setlist, video, body] }
+  - { ref: sources/helloproject-information-tour-20040503, supports: [date, performers] }
+updated: 2026-12-09
+---
+
+映像作品（HKBN-50046）の収録。公式の収録内容に収録日と会場がなく、どの回か分からないので、ツアーの期間の公演として 1 件にした。曲順は章の順で、抜けや入れ替えがありうる。章のうち MC、オープニング、エンディング、おまけ映像などの曲以外は曲順に入れていない。公式の収録内容の出演が「V.A.」の章は歌唱メンバーが分からず、`data/` にない組・ユニットだけの曲は歌唱メンバーを空にして `note` に出演を残した。

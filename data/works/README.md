@@ -2,7 +2,7 @@
 
 # 楽曲（works）
 
-松浦が歌った楽曲 193 件（ほかに、松浦が歌っていない楽曲 92 件）。[データの一覧に戻る](../README.md)
+松浦が歌った楽曲 195 件（ほかに、松浦が歌っていない楽曲 90 件）。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -105,6 +105,7 @@
 | [MERRY X'MAS FOR YOU](merry-xmas-for-you.md) | 確認済み |
 | [♡桃色片想い♡](momoiro-kataomoi.md) | 確認済み |
 | [元彼](motokare.md) | 確認済み |
+| [Mr.Moonlight～愛のビッグバンド～](mr-moonlight-ai-no-big-band.md) | 確認済み |
 | [紫の月](murusaki-no-tsuki.md) | 確認済み |
 | [紫の月(Jazz Version)](murusaki-no-tsuki-jazz-version.md) | 確認済み |
 | [涙GIRL](namida-girl.md) | 確認済み |
@@ -149,6 +150,7 @@
 | [スカボロー・フェア](pkcp-5035-8.md) | 確認済み |
 | [ラッパと娘](rappa-to-musume.md) | 確認済み |
 | [Ready Go!](ready-go.md) | 確認済み |
+| [恋愛レボリューション21](renai-revolution-21.md) | 確認済み |
 | [レスキュー！レスキュー！](rescue-rescue.md) | 確認済み |
 | [ロボキッス](robokiss.md) | 確認済み |
 | [Rock My Body](rock-my-body.md) | 確認済み |
@@ -202,7 +204,7 @@
 
 ## 松浦が歌っていない楽曲
 
-92 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
+90 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
 
 | 名前 | 状態 |
 |---|---|
@@ -259,7 +261,6 @@
 | [みんなのたまご](minna-no-tamago.md) | 確認済み |
 | [未来の扉](mirai-no-tobira.md) | 確認済み |
 | [モーニングコーヒー](morning-coffee.md) | 確認済み |
-| [Mr.Moonlight～愛のビッグバンド～](mr-moonlight-ai-no-big-band.md) | 確認済み |
 | [胸さわぎスカーレット](munasawagi-scarlet.md) | 確認済み |
 | [ムラサキシキブ](murasakishikibu.md) | 確認済み |
 | [泣いちゃうかも](naichau-kamo.md) | 確認済み |
@@ -274,7 +275,6 @@
 | [男友達](otoko-tomodachi.md) | 確認済み |
 | [Papillon](papillon.md) | 確認済み |
 | [来来！「幸福」](rai-rai-shinfu.md) | 確認済み |
-| [恋愛レボリューション21](renai-revolution-21.md) | 確認済み |
 | [リゾナント ブルー](resonant-blue.md) | 確認済み |
 | [ロマンティック 浮かれモード](romantic-ukare-mode.md) | 確認済み |
 | [さぁ！ 恋人になろう](saa-koibito-ni-naro.md) | 確認済み |

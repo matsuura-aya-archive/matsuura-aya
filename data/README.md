@@ -12,7 +12,7 @@
 | [release-groups](release-groups/README.md) | 作品 | 279 |
 | [releases](releases/README.md) | 盤 | 388 |
 | [tours](tours/README.md) | ツアー | 45 |
-| [performances](performances/README.md) | 公演・出演 | 612 |
+| [performances](performances/README.md) | 公演・出演 | 617 |
 | [venues](venues/README.md) | 会場 | 123 |
 | [productions](productions/README.md) | 番組・作品 | 21 |
 | [milestones](milestones/README.md) | 年表 | 78 |
