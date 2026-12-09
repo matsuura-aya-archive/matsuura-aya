@@ -137,8 +137,8 @@
 | [松浦亜弥コンサートツアー2003春～松リングPINK～、大宮ソニックシティ](2003-05-18-omiya-sonic-city-1.md) | 2003-05-18 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2003春～松リングPINK～、大宮ソニックシティ](2003-05-18-omiya-sonic-city-2.md) | 2003-05-18 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2003春～松リングPINK～、香川県民ホール](2003-05-24-kagawa-kenmin-hall.md) | 2003-05-24 | concert | 確認済み |
-| [松浦亜弥コンサートツアー2003春～松リングPINK～、高知県民文化ホール](2003-05-25-kochi-kenmin-bunka-hall-1.md) | 2003-05-25 | concert | 確認済み |
-| [松浦亜弥コンサートツアー2003春～松リングPINK～、高知県民文化ホール](2003-05-25-kochi-kenmin-bunka-hall-2.md) | 2003-05-25 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2003春～松リングPINK～、高知県立県民文化ホール](2003-05-25-kochi-kenmin-bunka-hall-1.md) | 2003-05-25 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2003春～松リングPINK～、高知県立県民文化ホール](2003-05-25-kochi-kenmin-bunka-hall-2.md) | 2003-05-25 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2003春～松リングPINK～、福岡サンパレス](2003-05-27-fukuoka-sunpalace.md) | 2003-05-27 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2003春～松リングPINK～、名古屋国際会議場 センチュリーホール](2003-05-31-nagoya-kokusai-kaigijo-century-hall-1.md) | 2003-05-31 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2003春～松リングPINK～、名古屋国際会議場 センチュリーホール](2003-05-31-nagoya-kokusai-kaigijo-century-hall-2.md) | 2003-05-31 | concert | 確認済み |

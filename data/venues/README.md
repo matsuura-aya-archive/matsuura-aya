@@ -2,7 +2,7 @@
 
 # 会場（venues）
 
-124 件。[データの一覧に戻る](../README.md)
+123 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -52,7 +52,6 @@
 | [北上市文化交流センター さくらホール](kitakami-shi-bunka-koryu-center-sakura-hall.md) | 確認済み |
 | [神戸国際会館 こくさいホール](kobe-kokusai-kaikan-kokusai-hall.md) | 確認済み |
 | [神戸ポートピアホール](kobe-portopia-hall.md) | 確認済み |
-| [高知県民文化ホール](kochi-kenmin-bunka-hall.md) | 確認済み |
 | [高知県立県民文化ホール](kochi-kenritsu-kenmin-bunka-hall.md) | 確認済み |
 | [郡山市民文化センター](koriyama-shimin-bunka-center.md) | 確認済み |
 | [熊谷会館](kumagaya-kaikan.md) | 確認済み |

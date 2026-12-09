@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-794 件。[データの一覧に戻る](../README.md)
+795 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -182,6 +182,7 @@
 | [紀伊國屋書店ウェブストア: アイドルをさがせ!ヒストリー2 ～ハロプロメンバー総出演!～（HKBN-53005）](kinokuniya-dsg-10-4942463828455.md) |  | C |
 | [紀伊國屋書店ウェブストア: アイドルをさがせ!ヒストリー3 ～ハロプロメンバー総出演!～（HKBN-53006）](kinokuniya-dsg-10-4942463828462.md) |  | C |
 | [紀伊國屋書店ウェブストア: Hello! Project 2002 -ONE HAPPY SUMMER DAY-（HKBN-53008）](kinokuniya-dsg-10-4942463828486.md) |  | C |
+| [高知県立県民文化ホール 公式サイト トップページ](kkb-hall-top-20261209.md) |  | A |
 | [さだまさし オフィシャルサイト: さだまさしトリビュート さだのうた](masasingtown-discography-4489.md) |  | A |
 | [MusicBrainz: 爆笑問題](musicbrainz-artist-bakushomondai.md) |  | B |
 | [MusicBrainz: Berryz工房](musicbrainz-artist-berryz-kobo.md) |  | B |
