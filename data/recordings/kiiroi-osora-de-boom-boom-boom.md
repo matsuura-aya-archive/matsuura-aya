@@ -10,7 +10,7 @@ duration: "4:31"
 artist_credit:
   text: 黄色5
   parts:
-    - { as: 黄色5 }
+    - { ref: groups/kiiro-5, as: 黄色5 }
 credits:
   - { role: arranger, ref: people/kono-shin, as: 河野伸 }
 conflicts:

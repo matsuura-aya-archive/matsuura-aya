@@ -10,7 +10,7 @@ duration: "4:52"
 artist_credit:
   text: ZYX
   parts:
-    - { as: ZYX }
+    - { ref: groups/zyx, as: ZYX }
 credits:
   - { role: arranger, ref: people/sho-1, as: SHO-1 }
 conflicts:
@@ -23,5 +23,5 @@ conflicts:
 sources:
   - { ref: sources/up-front-works-pkcp-5025, supports: [ name, work, version, version_label, duration, artist_credit, credits ] }
   - { ref: sources/musicbrainz-release-pkcp-5025, supports: [ duration ] }
-updated: 2026-12-08
+updated: 2026-12-09
 ---

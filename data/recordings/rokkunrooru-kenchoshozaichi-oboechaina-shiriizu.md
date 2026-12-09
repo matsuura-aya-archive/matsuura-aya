@@ -10,7 +10,7 @@ duration: "2:36"
 artist_credit:
   text: ミニモニ。
   parts:
-    - { as: ミニモニ。 }
+    - { ref: groups/minimoni, as: ミニモニ。 }
 credits:
   - { role: arranger, ref: people/takahashi-yuichi, as: 高橋諭一 }
 sources:

@@ -10,7 +10,7 @@ duration: "3:47"
 artist_credit:
   text: 11WATER
   parts:
-    - { as: 11WATER }
+    - { ref: groups/11water, as: 11WATER }
 credits:
   - { role: arranger, ref: people/takahashi-yuichi, as: 高橋諭一 }
 conflicts:

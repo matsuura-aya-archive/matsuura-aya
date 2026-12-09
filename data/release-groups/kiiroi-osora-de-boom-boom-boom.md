@@ -7,7 +7,7 @@ kind: single
 artist_credit:
   text: 黄色5
   parts:
-    - { as: 黄色5 }
+    - { ref: groups/kiiro-5, as: 黄色5 }
 first_release_date: 2000-03-08
 sources:
   - { ref: sources/up-front-works-epde-1071, supports: [ name, kind, artist_credit, first_release_date ] }

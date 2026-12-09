@@ -2,7 +2,7 @@
 
 # 人物（people）
 
-269 件。[データの一覧に戻る](../README.md)
+270 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -184,6 +184,7 @@
 | [popY](popy.md) | 確認済み |
 | [りんね](rinne.md) | 確認済み |
 | [さだまさし](sada-masashi.md) | 確認済み |
+| [佐保明梨](saho-akari.md) | 確認済み |
 | [さいとう大三](saito-daizo.md) | 確認済み |
 | [斉藤英夫](saito-hideo.md) | 確認済み |
 | [斉藤瞳](saito-hitomi.md) | 確認済み |

@@ -10,7 +10,7 @@ duration: "4:25"
 artist_credit:
   text: 青色7
   parts:
-    - { as: 青色7 }
+    - { ref: groups/aoiro-7, as: 青色7 }
 credits:
   - { role: arranger, ref: people/matsubara-ken, as: 松原憲 }
 conflicts:

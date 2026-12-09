@@ -9,15 +9,15 @@ venue: null
 setlist_basis: video
 performers: [groups/morning-musume, people/nakazawa-yuko, people/heike-michiyo, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, people/matsuura-aya, people/inaba-atsuko, people/ishii-rika, people/fujimoto-miki, people/ishikawa-rika, people/goto-maki, people/satoda-mai, groups/petitmoni, groups/tanpopo, groups/sanninmatsuri]
 setlist:
-  - { order: 1, section: main, work: works/dancing-natsu-matsuri, note: "出演: 10人祭" }
-  - { order: 2, section: main, work: works/summer-reggae-rainbow, note: "出演: 7人祭" }
+  - { order: 1, section: main, work: works/dancing-natsu-matsuri, performers: [groups/juninmatsuri] }
+  - { order: 2, section: main, work: works/summer-reggae-rainbow, performers: [groups/shichininmatsuri] }
   - { order: 3, section: main, work: works/epce-5111-1, performers: [groups/sanninmatsuri] }
   - { order: 4, section: main, work: works/pkcp-5003-8, performers: [groups/morning-musume, people/nakazawa-yuko, people/heike-michiyo, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, people/matsuura-aya, people/inaba-atsuko, people/ishii-rika, people/fujimoto-miki, people/ishikawa-rika, people/goto-maki, people/satoda-mai, groups/petitmoni, groups/tanpopo, groups/sanninmatsuri] }
   - { order: 5, section: main, work: works/propose, performers: [people/heike-michiyo] }
   - { order: 6, section: main, title: "契り", performers: [people/maeda-yuki] }
   - { order: 7, section: main, work: works/koibito-wa-kokoro-no-oendan, performers: [groups/country-musume, people/ishikawa-rika] }
   - { order: 8, section: main, work: works/afurechau-be-in-love, performers: [people/goto-maki] }
-  - { order: 9, section: main, work: works/mini-moni-hinamatsuri, note: "出演: ミニモニ。" }
+  - { order: 9, section: main, work: works/mini-moni-hinamatsuri, performers: [groups/minimoni] }
   - { order: 10, section: main, work: works/mikan-no-hana-saku-oka, performers: [people/inaba-atsuko, people/ishii-rika, people/fujimoto-miki, people/satoda-mai] }
   - { order: 11, section: main, work: works/lets-do-dai-hakken, performers: [people/fujimoto-miki] }
   - { order: 12, section: main, work: works/futarigurashi, performers: [people/nakazawa-yuko] }

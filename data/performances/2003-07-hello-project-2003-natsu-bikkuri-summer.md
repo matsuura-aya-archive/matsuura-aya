@@ -10,21 +10,21 @@ setlist_basis: video
 performers: [people/matsuura-aya, groups/salt5, people/goto-maki, groups/hello-project-kids, people/nakazawa-yuko, groups/country-musume, people/konno-asami, people/fujimoto-miki, people/inaba-atsuko, groups/coconuts-musume, people/maeda-yuki, people/abe-natsumi, groups/melon-kinenbi, groups/morning-musume]
 setlist:
   - { order: 1, section: main, work: works/get-up-rapper, performers: [groups/salt5] }
-  - { order: 2, section: main, work: works/kowarenai-ai-ga-hoshii-no, note: "出演: 7AIR" }
-  - { order: 3, section: main, work: works/be-all-right, note: "出演: 11WATER" }
+  - { order: 2, section: main, work: works/kowarenai-ai-ga-hoshii-no, performers: [groups/7air] }
+  - { order: 3, section: main, work: works/be-all-right, performers: [groups/11water] }
   - { order: 4, section: main, work: works/ware-wa-uminoko, note: "出演: Hello! Project" }
   - { order: 5, section: main, work: works/uwasa-no-sexy-guy, performers: [people/goto-maki] }
   - { order: 6, section: main, work: works/scramble, performers: [people/goto-maki] }
   - { order: 7, section: main, work: works/te-wo-nigitte-arukitai, performers: [people/goto-maki, groups/hello-project-kids] }
   - { order: 8, section: main, work: works/get-along-with-you, performers: [people/nakazawa-yuko, groups/hello-project-kids] }
-  - { order: 9, section: main, work: works/iku-zyx-fly-high, note: "出演: ZYX" }
+  - { order: 9, section: main, work: works/iku-zyx-fly-high, performers: [groups/zyx] }
   - { order: 10, section: main, work: works/uwaki-na-honey-pie, performers: [groups/country-musume, people/konno-asami, people/fujimoto-miki] }
   - { order: 11, section: main, work: works/uchu-de-la-ta-ta, performers: [people/inaba-atsuko, groups/coconuts-musume] }
   - { order: 12, section: main, work: works/tokyo-kirigirisu, performers: [people/maeda-yuki] }
   - { order: 13, section: main, work: works/22sai-no-watashi, performers: [people/abe-natsumi] }
-  - { order: 14, section: main, work: works/sexy-night-wasurerarenai-kare, note: "出演: ROMANS" }
-  - { order: 15, section: main, work: works/rokkunrooru-kenchoshozaichi-oboechaina-shiriizu, note: "出演: ミニモニ。" }
-  - { order: 16, section: main, work: works/mini-moni-counting-song-bath-version, note: "出演: ミニモニ。" }
+  - { order: 14, section: main, work: works/sexy-night-wasurerarenai-kare, performers: [groups/romans] }
+  - { order: 15, section: main, work: works/rokkunrooru-kenchoshozaichi-oboechaina-shiriizu, performers: [groups/minimoni] }
+  - { order: 16, section: main, work: works/mini-moni-counting-song-bath-version, performers: [groups/minimoni] }
   - { order: 17, section: main, work: works/chance-of-love, performers: [groups/melon-kinenbi] }
   - { order: 18, section: main, work: works/akai-freesia, performers: [groups/melon-kinenbi] }
   - { order: 19, section: main, work: works/saa-koibito-ni-naro, performers: [groups/melon-kinenbi] }

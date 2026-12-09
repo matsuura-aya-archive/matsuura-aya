@@ -10,7 +10,7 @@ duration: "3:51"
 artist_credit:
   text: 10人祭
   parts:
-    - { as: 10人祭 }
+    - { ref: groups/juninmatsuri, as: 10人祭 }
 credits:
   - { role: arranger, ref: people/konishi-takao, as: 小西貴雄 }
 sources:

@@ -2,7 +2,7 @@
 
 # 音源（recordings）
 
-405 件。[データの一覧に戻る](../README.md)
+406 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -111,6 +111,7 @@
 | [Feel Your Groove](feel-your-groove.md) | 確認済み |
 | [Feel Your Groove](feel-your-groove-click-you-link-me.md) | 確認済み |
 | [ファイティングポーズはダテじゃない！](fighting-pose-wa-date-ja-nai.md) | 確認済み |
+| [FIRST KISS](first-kiss.md) | 確認済み |
 | [FOREVER LOVE](forever-love.md) | 確認済み |
 | [From That Sky～替え玉は硬メンで～](from-that-sky-kaedama-ha-katamende.md) | 確認済み |
 | [ふるさと](furusato.md) | 確認済み |

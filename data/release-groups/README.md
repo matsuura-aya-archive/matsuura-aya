@@ -2,7 +2,7 @@
 
 # 作品（release-groups）
 
-325 件。[データの一覧に戻る](../README.md)
+326 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -133,6 +133,7 @@
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～](hkvn-50035.md) | 2003-10-08 | other | 確認済み |
 | [CRAZY ABOUT YOU](crazy-about-you.md) | 2003-10-16 | single | 確認済み |
 | [ハロー！プロジェクト ラジオドラマ vol.2](epce-5244.md) | 2003-10-29 | album | 確認済み |
+| [FIRST KISS](first-kiss-2003.md) | 2003-10-29 | single | 確認済み |
 | [Go Girl 〜恋のヴィクトリー〜](go-girl-koi-no-victory.md) | 2003-11-06 | single | 確認済み |
 | [先輩 〜LOVE AGAIN〜](senpai-love-again.md) | 2003-11-12 | single | 確認済み |
 | [原色GAL 派手に行くべ！](genshoku-gal-hade-ni-yukube.md) | 2003-11-27 | single | 確認済み |

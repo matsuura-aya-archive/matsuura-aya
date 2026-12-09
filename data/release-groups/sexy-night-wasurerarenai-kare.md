@@ -7,7 +7,7 @@ kind: single
 artist_credit:
   text: ROMANS
   parts:
-    - { as: ROMANS }
+    - { ref: groups/romans, as: ROMANS }
 first_release_date: 2003-08-20
 sources:
   - { ref: sources/up-front-works-epce-5230, supports: [ name, kind, artist_credit, first_release_date ] }

@@ -7,9 +7,9 @@ kind: single
 artist_credit:
   text: ZYX
   parts:
-    - { as: ZYX }
+    - { ref: groups/zyx, as: ZYX }
 first_release_date: 2003-08-06
 sources:
   - { ref: sources/up-front-works-pkcp-5025, supports: [ name, kind, artist_credit, first_release_date ] }
-updated: 2026-12-08
+updated: 2026-12-09
 ---

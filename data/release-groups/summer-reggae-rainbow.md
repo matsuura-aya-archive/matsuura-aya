@@ -7,7 +7,7 @@ kind: single
 artist_credit:
   text: 7人祭
   parts:
-    - { as: 7人祭 }
+    - { ref: groups/shichininmatsuri, as: 7人祭 }
 first_release_date: 2001-07-04
 sources:
   - { ref: sources/up-front-works-epce-5112, supports: [ name, kind, artist_credit, first_release_date ] }

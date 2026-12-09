@@ -10,7 +10,7 @@ duration: "5:03"
 artist_credit:
   text: ZYX
   parts:
-    - { as: ZYX }
+    - { ref: groups/zyx, as: ZYX }
 credits:
   - { role: arranger, ref: people/kono-shin, as: 河野伸 }
 conflicts:

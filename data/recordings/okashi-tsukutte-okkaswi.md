@@ -10,7 +10,7 @@ duration: "3:57"
 artist_credit:
   text: ミニモニ。
   parts:
-    - { as: ミニモニ。 }
+    - { ref: groups/minimoni, as: ミニモニ。 }
 credits:
   - { role: arranger, ref: people/watanabe-cher, as: 渡部チェル }
 conflicts:

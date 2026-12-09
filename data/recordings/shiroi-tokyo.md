@@ -10,7 +10,7 @@ duration: "4:09"
 artist_credit:
   text: ZYX
   parts:
-    - { as: ZYX }
+    - { ref: groups/zyx, as: ZYX }
 credits:
   - { role: arranger, ref: people/hirata-shoichiro, as: 平田祥一郎 }
 conflicts:

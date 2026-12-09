@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-900 件。[データの一覧に戻る](../README.md)
+915 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -184,6 +184,10 @@
 | [紀伊國屋書店ウェブストア: Hello! Project 2002 -ONE HAPPY SUMMER DAY-（HKBN-53008）](kinokuniya-dsg-10-4942463828486.md) |  | C |
 | [高知県立県民文化ホール 公式サイト トップページ](kkb-hall-top-20261209.md) |  | A |
 | [さだまさし オフィシャルサイト: さだまさしトリビュート さだのうた](masasingtown-discography-4489.md) |  | A |
+| [MusicBrainz: 11WATER](musicbrainz-artist-11water.md) |  | B |
+| [MusicBrainz: 7AIR](musicbrainz-artist-7air.md) |  | B |
+| [MusicBrainz: あぁ!](musicbrainz-artist-aa.md) |  | B |
+| [MusicBrainz: 青色7](musicbrainz-artist-aoiro-7.md) |  | B |
 | [MusicBrainz: 爆笑問題](musicbrainz-artist-bakushomondai.md) |  | B |
 | [MusicBrainz: Berryz工房](musicbrainz-artist-berryz-kobo.md) |  | B |
 | [MusicBrainz: Buono!](musicbrainz-artist-buono.md) |  | B |
@@ -197,14 +201,18 @@
 | [MusicBrainz: ごまっとう](musicbrainz-artist-gomattou.md) |  | B |
 | [MusicBrainz: ゴスペラーズ](musicbrainz-artist-gospellers.md) |  | B |
 | [MusicBrainz: はたけ](musicbrainz-artist-hatake-sharan-q.md) |  | B |
+| [MusicBrainz: 平家みちよ](musicbrainz-artist-heike-michiyo.md) |  | B |
 | [MusicBrainz: ハロプロエッグ](musicbrainz-artist-hello-pro-egg.md) |  | B |
 | [MusicBrainz: ハロー!プロジェクト・キッズ](musicbrainz-artist-hello-project-kids.md) |  | B |
 | [MusicBrainz: 堀内孝雄](musicbrainz-artist-horiuchi-takao.md) |  | B |
 | [MusicBrainz: H.P.オールスターズ](musicbrainz-artist-hp-all-stars.md) |  | B |
 | [MusicBrainz: 伊集院光](musicbrainz-artist-ijuin-hikaru.md) |  | B |
 | [MusicBrainz: 今井絵理子](musicbrainz-artist-imai-eriko.md) |  | B |
+| [MusicBrainz: 稲葉貴子](musicbrainz-artist-inaba-atsuko.md) |  | B |
 | [MusicBrainz: 石井里佳](musicbrainz-artist-ishii-rika.md) |  | B |
+| [MusicBrainz: 10人祭](musicbrainz-artist-juninmatsuri.md) |  | B |
 | [MusicBrainz: 加藤紀子](musicbrainz-artist-kato-noriko.md) |  | B |
+| [MusicBrainz: 黄色5](musicbrainz-artist-kiiro-5.md) |  | B |
 | [MusicBrainz: 是永美記](musicbrainz-artist-korenaga-miki.md) |  | B |
 | [MusicBrainz: 小堺一機](musicbrainz-artist-kosakai-kazuki.md) |  | B |
 | [MusicBrainz: 黒沢健一](musicbrainz-artist-kurosawa-kenichi.md) |  | B |
@@ -213,6 +221,7 @@
 | [MusicBrainz: 真野恵里菜](musicbrainz-artist-mano-erina.md) |  | B |
 | [MusicBrainz: 松浦亜弥（アーティスト）](musicbrainz-artist-matsuura-aya.md) |  | B |
 | [MusicBrainz: メロン記念日](musicbrainz-artist-melon-kinenbi.md) |  | B |
+| [MusicBrainz: ミニモニ。](musicbrainz-artist-minimoni.md) |  | B |
 | [MusicBrainz: 三好絵梨香](musicbrainz-artist-miyoshi-erika.md) |  | B |
 | [MusicBrainz: 美勇伝](musicbrainz-artist-miyuden.md) |  | B |
 | [MusicBrainz: モーニング娘。](musicbrainz-artist-morning-musume.md) |  | B |
@@ -227,11 +236,14 @@
 | [MusicBrainz: 音楽ガッタス](musicbrainz-artist-ongaku-gatas.md) |  | B |
 | [MusicBrainz: プッチモニ](musicbrainz-artist-petitmoni.md) |  | B |
 | [MusicBrainz: プリプリピンク](musicbrainz-artist-puripuri-pink.md) |  | B |
+| [MusicBrainz: ROMANS](musicbrainz-artist-romans.md) |  | B |
+| [MusicBrainz: 佐保明梨](musicbrainz-artist-saho-akari.md) |  | B |
 | [MusicBrainz: SALT5](musicbrainz-artist-salt5.md) |  | B |
 | [MusicBrainz: 三人祭](musicbrainz-artist-sanninmatsuri.md) |  | B |
 | [MusicBrainz: 澤田由梨](musicbrainz-artist-sawada-yuri.md) |  | B |
 | [MusicBrainz: 仙石みなみ](musicbrainz-artist-sengoku-minami.md) |  | B |
 | [MusicBrainz: シャ乱Q](musicbrainz-artist-sharan-q.md) |  | B |
+| [MusicBrainz: 7人祭](musicbrainz-artist-shichininmatsuri.md) |  | B |
 | [MusicBrainz: しゅう](musicbrainz-artist-shu-sharan-q.md) |  | B |
 | [MusicBrainz: しゅごキャラエッグ!](musicbrainz-artist-shugo-chara-egg.md) |  | B |
 | [MusicBrainz: たいせい](musicbrainz-artist-taisei-sharan-q.md) |  | B |
@@ -241,6 +253,7 @@
 | [MusicBrainz: W](musicbrainz-artist-w.md) |  | B |
 | [MusicBrainz: 矢口真里](musicbrainz-artist-yaguchi-mari.md) |  | B |
 | [MusicBrainz: 山川豊](musicbrainz-artist-yamakawa-yutaka.md) |  | B |
+| [MusicBrainz: ZYX](musicbrainz-artist-zyx.md) |  | B |
 | [MusicBrainz: ドッキドキ! LOVEメール（録音）](musicbrainz-recording-dokki-doki-love-mail.md) |  | B |
 | [MusicBrainz: ドッキドキ! LOVEメール (instrumental)（録音）](musicbrainz-recording-dokki-doki-love-mail-instrumental.md) |  | B |
 | [MusicBrainz: 待ち合わせ（録音）](musicbrainz-recording-machiawase.md) |  | B |
@@ -445,6 +458,7 @@
 | [MusicBrainz: 行くZYX! FLY HIGH（PKCP-5025）](musicbrainz-release-pkcp-5025.md) |  | B |
 | [MusicBrainz: 抱いてよ! PLEASE GO ON（PKCP-5026）](musicbrainz-release-pkcp-5026.md) |  | B |
 | [MusicBrainz: 抱いてよ! PLEASE GO ON（PKCP-5027）](musicbrainz-release-pkcp-5027.md) |  | B |
+| [MusicBrainz: FIRST KISS（PKCP-5030）](musicbrainz-release-pkcp-5030.md) |  | B |
 | [MusicBrainz: 原色GAL 派手に行くべ!（PKCP-5031）](musicbrainz-release-pkcp-5031.md) |  | B |
 | [MusicBrainz: 原色GAL 派手に行くべ!（PKCP-5032）](musicbrainz-release-pkcp-5032.md) |  | B |
 | [MusicBrainz: 白いTOKYO（PKCP-5033）](musicbrainz-release-pkcp-5033.md) |  | B |
@@ -801,6 +815,7 @@
 | [UP-FRONT WORKS: スクランブル（PKCP-5022）](up-front-works-pkcp-5022.md) |  | A |
 | [UP-FRONT WORKS: 行くZYX! FLY HIGH（PKCP-5025）](up-front-works-pkcp-5025.md) |  | A |
 | [UP-FRONT WORKS: 抱いてよ！ PLEASE GO ON（PKCP-5026）](up-front-works-pkcp-5026.md) |  | A |
+| [UP-FRONT WORKS: FIRST KISS（PKCP-5030）](up-front-works-pkcp-5030.md) |  | A |
 | [UP-FRONT WORKS: 原色GAL 派手に行くべ！（PKCP-5031）](up-front-works-pkcp-5031.md) |  | A |
 | [UP-FRONT WORKS: 白いTOKYO（PKCP-5033）](up-front-works-pkcp-5033.md) |  | A |
 | [UP-FRONT WORKS: FS5 卒業（PKCP-5035）](up-front-works-pkcp-5035.md) |  | A |

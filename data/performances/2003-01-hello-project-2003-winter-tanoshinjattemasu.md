@@ -21,7 +21,7 @@ setlist:
   - { order: 10, section: main, work: works/pkcp-5013-1, performers: [people/inaba-atsuko, people/iida-kaori, people/abe-natsumi, people/yasuda-kei, people/matsuura-aya] }
   - { order: 11, section: main, work: works/mr-moonlight-ai-no-big-band, performers: [groups/coconuts-musume], note: "ハワイアン Version" }
   - { order: 12, section: main, work: works/bye-bye-saigo-no-yoru, performers: [groups/country-musume, people/ishikawa-rika] }
-  - { order: 13, section: main, work: works/okashi-tsukutte-okkaswi, note: "出演: ミニモニ。" }
+  - { order: 13, section: main, work: works/okashi-tsukutte-okkaswi, performers: [groups/minimoni] }
   - { order: 14, section: main, work: works/sogen-no-hito, performers: [people/matsuura-aya] }
   - { order: 15, section: main, work: works/yeah-meccha-holiday, performers: [people/matsuura-aya] }
   - { order: 16, section: main, work: works/the-bigaku, performers: [people/matsuura-aya] }

@@ -10,7 +10,8 @@ duration: "3:33"
 artist_credit:
   text: カントリー娘。に石川梨華(モーニング娘。)
   parts:
-    - { as: カントリー娘。に石川梨華(モーニング娘。) }
+    - { ref: groups/country-musume, as: カントリー娘。, join: に }
+    - { ref: people/ishikawa-rika, as: 石川梨華(モーニング娘。) }
 credits:
   - { role: arranger, ref: people/sakai-mikio, as: 酒井ミキオ }
 conflicts:

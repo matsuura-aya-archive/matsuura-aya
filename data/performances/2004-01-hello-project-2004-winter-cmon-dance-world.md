@@ -15,13 +15,13 @@ setlist:
   - { order: 4, section: main, work: works/uwasa-no-sexy-guy, performers: [people/goto-maki] }
   - { order: 5, section: main, work: works/daite-yo-please-go-on, performers: [people/goto-maki] }
   - { order: 6, section: main, work: works/genshoku-gal-hade-ni-yukube, performers: [people/goto-maki] }
-  - { order: 7, section: main, title: "FIRST KISS", note: "出演: あぁ！" }
+  - { order: 7, section: main, work: works/first-kiss, performers: [groups/aa] }
   - { order: 8, section: main, work: works/senpai-love-again, performers: [groups/country-musume, people/konno-asami, people/fujimoto-miki] }
   - { order: 9, section: main, work: works/kiiroi-osora-de-boom-boom-boom, performers: [people/inaba-atsuko, groups/coconuts-musume] }
   - { order: 10, section: main, work: works/sarasara-no-kawa, performers: [people/maeda-yuki] }
   - { order: 11, section: main, work: works/eegekai-ni-dakarete, performers: [people/iida-kaori] }
-  - { order: 12, section: main, work: works/shiroi-tokyo, note: "出演: ZYX" }
-  - { order: 13, section: main, work: works/crazy-about-you, note: "出演: ミニモニ。" }
+  - { order: 12, section: main, work: works/shiroi-tokyo, performers: [groups/zyx] }
+  - { order: 13, section: main, work: works/crazy-about-you, performers: [groups/minimoni] }
   - { order: 14, section: main, work: works/genki-no-nai-hi-no-komoriuta, performers: [people/nakazawa-yuko] }
   - { order: 15, section: main, work: works/mi-da-ra-matenro, performers: [groups/melon-kinenbi] }
   - { order: 16, section: main, work: works/kawaii-kare, performers: [groups/melon-kinenbi] }

@@ -10,7 +10,7 @@ duration: "3:13"
 artist_credit:
   text: ミニモニ。
   parts:
-    - { as: ミニモニ。 }
+    - { ref: groups/minimoni, as: ミニモニ。 }
 credits:
   - { role: arranger, ref: people/tanaka-nao, as: 田中直 }
 conflicts:

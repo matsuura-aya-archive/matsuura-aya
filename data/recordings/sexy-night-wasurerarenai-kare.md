@@ -10,7 +10,7 @@ duration: "4:52"
 artist_credit:
   text: ROMANS
   parts:
-    - { as: ROMANS }
+    - { ref: groups/romans, as: ROMANS }
 credits:
   - { role: arranger, ref: people/akira, as: AKIRA }
 conflicts:

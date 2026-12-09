@@ -10,7 +10,7 @@ duration: "3:44"
 artist_credit:
   text: 7AIR
   parts:
-    - { as: 7AIR }
+    - { ref: groups/7air, as: 7AIR }
 credits:
   - { role: arranger, ref: people/suzuki-hideyuki-daichi, as: 鈴木Daichi秀行 }
 conflicts:

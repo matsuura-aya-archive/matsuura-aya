@@ -10,7 +10,7 @@ duration: "3:39"
 artist_credit:
   text: ミニモニ。
   parts:
-    - { as: ミニモニ。 }
+    - { ref: groups/minimoni, as: ミニモニ。 }
 credits:
   - { role: arranger, ref: people/konishi-takao, as: 小西貴雄 }
 conflicts:

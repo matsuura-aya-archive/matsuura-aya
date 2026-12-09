@@ -7,7 +7,7 @@ kind: single
 artist_credit:
   text: 青色7
   parts:
-    - { as: 青色7 }
+    - { ref: groups/aoiro-7, as: 青色7 }
 first_release_date: 2000-03-08
 sources:
   - { ref: sources/up-front-works-epde-1072, supports: [ name, kind, artist_credit, first_release_date ] }

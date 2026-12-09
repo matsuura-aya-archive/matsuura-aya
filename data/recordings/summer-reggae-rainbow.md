@@ -10,7 +10,7 @@ duration: "4:52"
 artist_credit:
   text: 7人祭
   parts:
-    - { as: 7人祭 }
+    - { ref: groups/shichininmatsuri, as: 7人祭 }
 credits:
   - { role: arranger, ref: people/hasie, as: hasie }
 conflicts:
