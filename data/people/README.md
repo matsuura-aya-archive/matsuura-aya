@@ -2,7 +2,7 @@
 
 # 人物（people）
 
-270 件。[データの一覧に戻る](../README.md)
+279 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -33,6 +33,7 @@
 | [GAKU-MC](gaku-mc.md) | 確認済み |
 | [garamonn](garamonn.md) | 確認済み |
 | [弦一徹](gen-ittetsu.md) | 確認済み |
+| [弦哲也](gen-tetsuya.md) | 確認済み |
 | [後藤悦治郎](goto-etsujiro.md) | 確認済み |
 | [後藤真希](goto-maki.md) | 確認済み |
 | [羽場仁志](haba-hitoshi.md) | 確認済み |
@@ -44,6 +45,7 @@
 | [服部良一](hattori-ryoichi.md) | 確認済み |
 | [服部隆之](hattori-takayuki.md) | 確認済み |
 | [平家みちよ](heike-michiyo.md) | 確認済み |
+| [her0ism](her0ism.md) | 確認済み |
 | [Ray Hildebrand](hildebrand-ray.md) | 確認済み |
 | [平田祥一郎](hirata-shoichiro.md) | 確認済み |
 | [本多ルル](honda-ruru.md) | 確認済み |
@@ -52,6 +54,7 @@
 | [兵藤ゆき](hyodo-yuki.md) | 確認済み |
 | [市井紗耶香](ichii-sayaka.md) | 確認済み |
 | [市川淳](ichikawa-jun.md) | 確認済み |
+| [家原正樹](iehara-masaki.md) | 確認済み |
 | [飯田圭織](iida-kaori.md) | 確認済み |
 | [飯窪春菜](iikubo-haruna.md) | 確認済み |
 | [伊集院光](ijuin-hikaru.md) | 確認済み |
@@ -72,6 +75,7 @@
 | [石川さゆり](ishikawa-sayuri.md) | 確認済み |
 | [石村舞波](ishimura-maiha.md) | 確認済み |
 | [五木ひろし](itsuki-hiroshi.md) | 確認済み |
+| [岩里祐穂](iwasato-yuho.md) | 確認済み |
 | [JesseHarris](jesse-harris.md) | 確認済み |
 | [ジュンジュン](jun-jun.md) | 確認済み |
 | [加賀楓](kaga-kaede.md) | 確認済み |
@@ -99,6 +103,7 @@
 | [小西貴雄](konishi-takao.md) | 確認済み |
 | [小西康陽](konishi-yasuharu.md) | 確認済み |
 | [紺野あさ美](konno-asami.md) | 確認済み |
+| [紺野あずさ](konno-azusa.md) | 確認済み |
 | [河野伸](kono-shin.md) | 確認済み |
 | [是永美記](korenaga-miki.md) | 確認済み |
 | [小堺一機](kosakai-kazuki.md) | 確認済み |
@@ -110,6 +115,7 @@
 | [黒沢薫](kurosawa-kaoru.md) | 確認済み |
 | [黒沢健一](kurosawa-kenichi.md) | 確認済み |
 | [久住小春](kusumi-koharu.md) | 確認済み |
+| [久和カノン](kuwa-kanon.md) | 確認済み |
 | [Lehua Sandbo](lehua-sandbo.md) | 確認済み |
 | [リンリン](lin-lin.md) | 確認済み |
 | [劉佳慧](liu-jia-hui.md) | 確認済み |
@@ -161,10 +167,12 @@
 | [夏焼雅](natsuyaki-miyabi.md) | 確認済み |
 | [新垣里沙](niigaki-risa.md) | 確認済み |
 | [西田昌史](nishida-masafumi.md) | 確認済み |
+| [西川進](nishikawa-susumu.md) | 確認済み |
 | [野口雨情](noguchi-ujo.md) | 確認済み |
 | [野中美希](nonaka-miki.md) | 確認済み |
 | [能登有沙](noto-arisa.md) | 確認済み |
 | [小田さくら](oda-sakura.md) | 確認済み |
+| [織田哲郎](oda-tetsuro.md) | 確認済み |
 | [尾形春水](ogata-haruna.md) | 確認済み |
 | [小川麻琴](ogawa-makoto.md) | 確認済み |
 | [小倉良](ogura-ryo.md) | 確認済み |
@@ -231,6 +239,7 @@
 | [滝廉太郎](taki-rentarou.md) | 確認済み |
 | [たきのえいじ](takino-eiji.md) | 確認済み |
 | [玉城千春](tamashiro-chiharu.md) | 確認済み |
+| [田村信二](tamura-shinji.md) | 確認済み |
 | [田中秀典](tanaka-hidenori.md) | 確認済み |
 | [田中直](tanaka-nao.md) | 確認済み |
 | [田中れいな](tanaka-reina.md) | 確認済み |

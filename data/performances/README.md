@@ -2,7 +2,7 @@
 
 # 公演・出演（performances）
 
-617 件。[データの一覧に戻る](../README.md)
+621 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -338,6 +338,7 @@
 | [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、名古屋市民会館](2005-01-23-nagoya-shimin-kaikan.md) | 2005-01-23 | concert | 確認済み |
 | [Hello! Project 2005 Winter オールスターズ大乱舞 ～A HAPPY NEW POWER! 飯田圭織 卒業スペシャル～、横浜アリーナ](2005-01-29-yokohama-arena-1.md) | 2005-01-29 | concert | 確認済み |
 | [Hello! Project 2005 Winter オールスターズ大乱舞 ～A HAPPY NEW POWER! 飯田圭織 卒業スペシャル～、横浜アリーナ](2005-01-29-yokohama-arena-2.md) | 2005-01-29 | concert | 確認済み |
+| [Hello! Project 2005 Winter オールスターズ大乱舞 ～A HAPPY NEW POWER! 飯田圭織 卒業スペシャル～](2005-01-hello-project-2005-winter-all-stars-dairanbu.md) | [2005-01-29..2005-01-30] | concert | 確認済み |
 | [Hello! Project 2005 Winter オールスターズ大乱舞 ～A HAPPY NEW POWER! 飯田圭織 卒業スペシャル～、横浜アリーナ](2005-01-30-yokohama-arena-1.md) | 2005-01-30 | concert | 確認済み |
 | [Hello! Project 2005 Winter オールスターズ大乱舞 ～A HAPPY NEW POWER! 飯田圭織 卒業スペシャル～、横浜アリーナ](2005-01-30-yokohama-arena-2.md) | 2005-01-30 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2005春 101回目のKISS～HAND IN HAND～、ハーモニーホール座間](2005-02-25-harmony-hall-zama-1.md) | 2005-02-25 | concert | 確認済み |
@@ -401,6 +402,7 @@
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、びわ湖ホール](2005-06-26-biwako-hall-2.md) | 2005-06-26 | concert | 確認済み |
 | [Hello! Project 2005 夏の歌謡ショー ―'05 セレクション！コレクション！―、大阪城ホール](2005-07-10-osaka-jo-hall-1.md) | 2005-07-10 | concert | 確認済み |
 | [Hello! Project 2005 夏の歌謡ショー ―'05 セレクション！コレクション！―、大阪城ホール](2005-07-10-osaka-jo-hall-2.md) | 2005-07-10 | concert | 確認済み |
+| [Hello! Project 2005 夏の歌謡ショー ―'05 セレクション！コレクション！―](2005-07-hello-project-2005-natsu-kayo-show.md) | [2005-07-10..2005-07-24] | concert | 確認済み |
 | [Hello! Project 2005 夏の歌謡ショー ―'05 セレクション！コレクション！―、名古屋市総合体育館 レインボーホール](2005-07-16-nagoya-rainbow-hall-1.md) | 2005-07-16 | concert | 確認済み |
 | [Hello! Project 2005 夏の歌謡ショー ―'05 セレクション！コレクション！―、名古屋市総合体育館 レインボーホール](2005-07-16-nagoya-rainbow-hall-2.md) | 2005-07-16 | concert | 確認済み |
 | [Hello! Project 2005 夏の歌謡ショー ―'05 セレクション！コレクション！―、国立代々木競技場 第一体育館](2005-07-23-yoyogi-daiichi-taiikukan-1.md) | 2005-07-23 | concert | 確認済み |
@@ -553,6 +555,7 @@
 | [松浦亜弥 X'masディナーショー2007、リーガロイヤルホテル タワーウイング 光琳の間](2007-12-23-rihga-royal-hotel-osaka-tower-wing-korin-no-ma-2.md) | 2007-12-23 | concert | 確認済み |
 | [松浦亜弥 X'masディナーショー2007、ウェスティンナゴヤキャッスル 天守の間](2007-12-25-westin-nagoya-castle-tenshu-no-ma.md) | 2007-12-25 | concert | 確認済み |
 | [Hello! Project 2008 Winter ～かしまし エルダークラブ～、中野サンプラザ](2008-01-05-nakano-sunplaza.md) | 2008-01-05 | concert | 確認済み |
+| [Hello! Project 2008 Winter ～かしまし エルダークラブ～](2008-01-hello-project-2008-winter-kashimashi-elder-club.md) | [2008-01-05..2008-01-19] | concert | 確認済み |
 | [Hello! Project 2008 Winter ～かしまし エルダークラブ～、中野サンプラザ](2008-01-06-nakano-sunplaza-1.md) | 2008-01-06 | concert | 確認済み |
 | [Hello! Project 2008 Winter ～かしまし エルダークラブ～、中野サンプラザ](2008-01-06-nakano-sunplaza-2.md) | 2008-01-06 | concert | 確認済み |
 | [Hello! Project 2008 Winter ～かしまし エルダークラブ～、中野サンプラザ](2008-01-06-nakano-sunplaza-3.md) | 2008-01-06 | concert | 確認済み |
@@ -562,6 +565,7 @@
 | [Hello! Project 2008 Winter ～かしまし エルダークラブ～、大阪厚生年金会館](2008-01-19-osaka-kosei-nenkin-kaikan-1.md) | 2008-01-19 | concert | 確認済み |
 | [Hello! Project 2008 Winter ～かしまし エルダークラブ～、大阪厚生年金会館](2008-01-19-osaka-kosei-nenkin-kaikan-2.md) | 2008-01-19 | concert | 確認済み |
 | [Hello! Project 2008 Winter ～決定！ハロ☆プロ アワード '08～、横浜アリーナ](2008-01-26-yokohama-arena.md) | 2008-01-26 | concert | 確認済み |
+| [Hello! Project 2008 Winter ～決定！ハロ☆プロ アワード '08～](2008-01-hello-project-2008-winter-kettei-hello-pro-award-08.md) | [2008-01-26..2008-01-27] | concert | 確認済み |
 | [Hello! Project 2008 Winter ～決定！ハロ☆プロ アワード '08～、横浜アリーナ](2008-01-27-yokohama-arena-1.md) | 2008-01-27 | concert | 確認済み |
 | [Hello! Project 2008 Winter ～決定！ハロ☆プロ アワード '08～、横浜アリーナ](2008-01-27-yokohama-arena-2.md) | 2008-01-27 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2008春 『AYA The Witch』、ハーモニーホール座間](2008-05-24-harmony-hall-zama-1.md) | 2008-05-24 | concert | 確認済み |

@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-915 件。[データの一覧に戻る](../README.md)
+984 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -268,11 +268,14 @@
 | [MusicBrainz: プラン・ダムール 〜愛がいっぱい〜（EPCE-2031）](musicbrainz-release-epce-2031.md) |  | B |
 | [MusicBrainz: ファーストタイム（EPCE-5002）](musicbrainz-release-epce-5002.md) |  | B |
 | [MusicBrainz: TANPOPO 1（EPCE-5017）](musicbrainz-release-epce-5017.md) |  | B |
+| [MusicBrainz: セカンドモーニング（EPCE-5025）](musicbrainz-release-epce-5025.md) |  | B |
 | [MusicBrainz: Magic of Love（EPCE-5028）](musicbrainz-release-epce-5028.md) |  | B |
 | [MusicBrainz: Taiyo & Ciscomoon 1（EPCE-5032）](musicbrainz-release-epce-5032.md) |  | B |
 | [MusicBrainz: 乙女 パスタに感動（EPCE-5060）](musicbrainz-release-epce-5060.md) |  | B |
+| [MusicBrainz: ミニモニ。ジャンケンぴょん! / 春夏秋冬だいすっき!（EPCE-5078）](musicbrainz-release-epce-5078.md) |  | B |
 | [MusicBrainz: 情熱行き 未来船（EPCE-5085）](musicbrainz-release-epce-5085.md) |  | B |
 | [MusicBrainz: ベスト! モーニング娘。1（EPCE-5089）](musicbrainz-release-epce-5089.md) |  | B |
+| [MusicBrainz: 恋をしちゃいました!（EPCE-5091）](musicbrainz-release-epce-5091.md) |  | B |
 | [MusicBrainz: 悔し涙ぽろり（EPCE-5092）](musicbrainz-release-epce-5092.md) |  | B |
 | [MusicBrainz: BABY! 恋にKNOCK OUT!（EPCE-5093）](musicbrainz-release-epce-5093.md) |  | B |
 | [MusicBrainz: ドッキドキ! LOVEメール（EPCE-5096）](musicbrainz-release-epce-5096.md) |  | B |
@@ -360,17 +363,25 @@
 | [MusicBrainz: 渡良瀬橋（EPCE-5332）](musicbrainz-release-epce-5332.md) |  | B |
 | [MusicBrainz: 渡良瀬橋（EPCE-5333）](musicbrainz-release-epce-5333.md) |  | B |
 | [MusicBrainz: プッチベスト5（EPCE-5340）](musicbrainz-release-epce-5340.md) |  | B |
+| [MusicBrainz: THE マンパワー!!!（EPCE-5348）](musicbrainz-release-epce-5348.md) |  | B |
+| [MusicBrainz: THE マンパワー!!!（EPCE-5349）](musicbrainz-release-epce-5349.md) |  | B |
 | [MusicBrainz: 肉体は正直なEROS（EPCE-5351）](musicbrainz-release-epce-5351.md) |  | B |
 | [MusicBrainz: ずっと 好きでいいですか（EPCE-5353）](musicbrainz-release-epce-5353.md) |  | B |
 | [MusicBrainz: ずっと 好きでいいですか（EPCE-5354）](musicbrainz-release-epce-5354.md) |  | B |
 | [MusicBrainz: 2nd W（EPCE-5355）](musicbrainz-release-epce-5355.md) |  | B |
 | [MusicBrainz: 松浦亜弥ベスト1（EPCE-5362）](musicbrainz-release-epce-5362.md) |  | B |
+| [MusicBrainz: 大阪 恋の歌（EPCE-5364）](musicbrainz-release-epce-5364.md) |  | B |
+| [MusicBrainz: 大阪 恋の歌（EPCE-5365）](musicbrainz-release-epce-5365.md) |  | B |
 | [MusicBrainz: 愛の意味を教えて!（EPCE-5368）](musicbrainz-release-epce-5368.md) |  | B |
 | [MusicBrainz: オンナ、哀しい、オトナ / 印象派 ルノアールのように / 人知れず 胸を奏でる 夜の秋（EPCE-5369）](musicbrainz-release-epce-5369.md) |  | B |
 | [MusicBrainz: オンナ、哀しい、オトナ / 印象派 ルノアールのように / 人知れず 胸を奏でる 夜の秋（EPCE-5370）](musicbrainz-release-epce-5370.md) |  | B |
+| [MusicBrainz: 色っぽい じれったい（EPCE-5371）](musicbrainz-release-epce-5371.md) |  | B |
+| [MusicBrainz: 色っぽい じれったい（EPCE-5372）](musicbrainz-release-epce-5372.md) |  | B |
 | [MusicBrainz: 気がつけば あなた（EPCE-5376）](musicbrainz-release-epce-5376.md) |  | B |
 | [MusicBrainz: 気がつけば あなた（EPCE-5378）](musicbrainz-release-epce-5378.md) |  | B |
 | [MusicBrainz: 砂を噛むように...NAMIDA（EPCE-5385）](musicbrainz-release-epce-5385.md) |  | B |
+| [MusicBrainz: レインボー7（EPCE-5387）](musicbrainz-release-epce-5387.md) |  | B |
+| [MusicBrainz: レインボー7（EPCE-5388）](musicbrainz-release-epce-5388.md) |  | B |
 | [MusicBrainz: カントリー娘。大全集②（EPCE-5421）](musicbrainz-release-epce-5421.md) |  | B |
 | [MusicBrainz: うらら（EPCE-5423）](musicbrainz-release-epce-5423.md) |  | B |
 | [MusicBrainz: バラライカ（EPCE-5427）](musicbrainz-release-epce-5427.md) |  | B |
@@ -393,7 +404,20 @@
 | [MusicBrainz: 鳴り始めた恋のBELL（EPCE-5492）](musicbrainz-release-epce-5492.md) |  | B |
 | [MusicBrainz: 鳴り始めた恋のBELL（EPCE-5494）](musicbrainz-release-epce-5494.md) |  | B |
 | [MusicBrainz: 笑顔（EPCE-5495）](musicbrainz-release-epce-5495.md) |  | B |
+| [MusicBrainz: お願い魅惑のターゲット 〜マンゴープリン mix〜（EPCE-5496）](musicbrainz-release-epce-5496.md) |  | B |
+| [MusicBrainz: だんな様（EPCE-5500）](musicbrainz-release-epce-5500.md) |  | B |
 | [MusicBrainz: ダブル レインボウ（EPCE-5501）](musicbrainz-release-epce-5501.md) |  | B |
+| [MusicBrainz: 都会っ子 純情（EPCE-5502）](musicbrainz-release-epce-5502.md) |  | B |
+| [MusicBrainz: 都会っ子 純情（EPCE-5504）](musicbrainz-release-epce-5504.md) |  | B |
+| [MusicBrainz: チャンス!（EPCE-5510）](musicbrainz-release-epce-5510.md) |  | B |
+| [MusicBrainz: チャンス!（EPCE-5511）](musicbrainz-release-epce-5511.md) |  | B |
+| [MusicBrainz: みかん（EPCE-5514）](musicbrainz-release-epce-5514.md) |  | B |
+| [MusicBrainz: みかん（EPCE-5516）](musicbrainz-release-epce-5516.md) |  | B |
+| [MusicBrainz: みかん（EPCE-5517）](musicbrainz-release-epce-5517.md) |  | B |
+| [MusicBrainz: やったろうぜ!（EPCE-5523）](musicbrainz-release-epce-5523.md) |  | B |
+| [MusicBrainz: やったろうぜ!（EPCE-5525）](musicbrainz-release-epce-5525.md) |  | B |
+| [MusicBrainz: LALALA 幸せの歌（EPCE-5531）](musicbrainz-release-epce-5531.md) |  | B |
+| [MusicBrainz: LALALA 幸せの歌（EPCE-5533）](musicbrainz-release-epce-5533.md) |  | B |
 | [MusicBrainz: リゾナント ブルー（EPCE-5540）](musicbrainz-release-epce-5540.md) |  | B |
 | [MusicBrainz: リゾナント ブルー（EPCE-5542）](musicbrainz-release-epce-5542.md) |  | B |
 | [MusicBrainz: リゾナント ブルー（EPCE-5544）](musicbrainz-release-epce-5544.md) |  | B |
@@ -426,9 +450,14 @@
 | [MusicBrainz: ふるさと（EPDE-1044）](musicbrainz-release-epde-1044.md) |  | B |
 | [MusicBrainz: 宇宙でLa Ta Ta（EPDE-1047）](musicbrainz-release-epde-1047.md) |  | B |
 | [MusicBrainz: LOVEマシーン（EPDE-1052）](musicbrainz-release-epde-1052.md) |  | B |
+| [MusicBrainz: ちょこっとLOVE（EPDE-1063）](musicbrainz-release-epde-1063.md) |  | B |
 | [MusicBrainz: 黄色いお空でBOOM BOOM BOOM（EPDE-1071）](musicbrainz-release-epde-1071.md) |  | B |
 | [MusicBrainz: 青いスポーツカーの男（EPDE-1072）](musicbrainz-release-epde-1072.md) |  | B |
+| [MusicBrainz: 赤い日記帳（EPDE-1073）](musicbrainz-release-epde-1073.md) |  | B |
 | [MusicBrainz: アメリカンポップス＆スタンダード〜テネシーワルツ〜（FKCX-5041）](musicbrainz-release-f7702bf3.md) |  | B |
+| [MusicBrainz: Hello!Project 2005 Winter オールスターズ大乱舞 〜A HAPPY NEW POWER!飯田圭織 卒業スペシャル〜（HKBN-50050）](musicbrainz-release-hkbn-50050.md) |  | B |
+| [MusicBrainz: Hello!Project 2008 Winter LIVE DVD BOX（HKBN-50097）](musicbrainz-release-hkbn-50097.md) |  | B |
+| [MusicBrainz: Hello!Project 2008 Winter 〜決定!ハロ☆プロ アワード’08〜（HKBN-50101）](musicbrainz-release-hkbn-50101.md) |  | B |
 | [MusicBrainz: Hello!Project 2002〜今年もすごいぞ!〜（HKBN-53004）](musicbrainz-release-hkbn-53004.md) |  | B |
 | [MusicBrainz: 会えない長い日曜日（HKCN-50001）](musicbrainz-release-hkcn-50001.md) |  | B |
 | [MusicBrainz: ロマンティック 浮かれモード（HKCN-50004）](musicbrainz-release-hkcn-50004.md) |  | B |
@@ -445,8 +474,11 @@
 | [MusicBrainz: 夢ならば（HKCN-50026）](musicbrainz-release-hkcn-50026.md) |  | B |
 | [MusicBrainz: 2nd〜染みわたる想い〜（HKCN-50034）](musicbrainz-release-hkcn-50034.md) |  | B |
 | [MusicBrainz: 甘すぎた果実（HKCN-50038）](musicbrainz-release-hkcn-50038.md) |  | B |
+| [MusicBrainz: 息を重ねましょう（HKCN-50060）](musicbrainz-release-hkcn-50060.md) |  | B |
+| [MusicBrainz: 16歳の恋なんて（HKCN-50061）](musicbrainz-release-hkcn-50061.md) |  | B |
 | [MusicBrainz: スクリーン（HKCN-50067）](musicbrainz-release-hkcn-50067.md) |  | B |
 | [MusicBrainz: お前の涙を俺にくれ（PKCP-2023）](musicbrainz-release-pkcp-2023.md) |  | B |
+| [MusicBrainz: 相愛太鼓（PKCP-2028）](musicbrainz-release-pkcp-2028.md) |  | B |
 | [MusicBrainz: ケンチャナ〜大丈夫〜（PKCP-2043）](musicbrainz-release-pkcp-2043.md) |  | B |
 | [MusicBrainz: ザ・童謡ポップス2 春のうた集（PKCP-5003）](musicbrainz-release-pkcp-5003.md) |  | B |
 | [MusicBrainz: ザ・童謡ポップス3 夏のうた集（PKCP-5005）](musicbrainz-release-pkcp-5005.md) |  | B |
@@ -473,6 +505,10 @@
 | [MusicBrainz: さよなら「友達にはなりたくないの」（PKCP-5047）](musicbrainz-release-pkcp-5047.md) |  | B |
 | [MusicBrainz: 3rd ステーション（PKCP-5049）](musicbrainz-release-pkcp-5049.md) |  | B |
 | [MusicBrainz: カッチョイイゼ! JAPAN（PKCP-5050）](musicbrainz-release-pkcp-5050.md) |  | B |
+| [MusicBrainz: スッペシャル ジェネレ〜ション（PKCP-5051）](musicbrainz-release-pkcp-5051.md) |  | B |
+| [MusicBrainz: スッピンと涙。（PKCP-5054）](musicbrainz-release-pkcp-5054.md) |  | B |
+| [MusicBrainz: ひとりじめ（PKCP-5055）](musicbrainz-release-pkcp-5055.md) |  | B |
+| [MusicBrainz: 21時までのシンデレラ（PKCP-5056）](musicbrainz-release-pkcp-5056.md) |  | B |
 | [MusicBrainz: スイートルームナンバー１（PKCP-5059）](musicbrainz-release-pkcp-5059.md) |  | B |
 | [MusicBrainz: スッペシャル! ベストミニ 〜2.5枚目の彼〜（PKCP-5062）](musicbrainz-release-pkcp-5062.md) |  | B |
 | [MusicBrainz: ガラスのパンプス（PKCP-5066）](musicbrainz-release-pkcp-5066.md) |  | B |
@@ -482,6 +518,10 @@
 | [MusicBrainz: 胸さわぎスカーレット（PKCP-5074）](musicbrainz-release-pkcp-5074.md) |  | B |
 | [MusicBrainz: 恋する♡エンジェル♡ハート（PKCP-5085）](musicbrainz-release-pkcp-5085.md) |  | B |
 | [MusicBrainz: 恋する♡エンジェル♡ハート（PKCP-5087）](musicbrainz-release-pkcp-5087.md) |  | B |
+| [MusicBrainz: じゃじゃ馬パラダイス（PKCP-5097）](musicbrainz-release-pkcp-5097.md) |  | B |
+| [MusicBrainz: じゃじゃ馬パラダイス（PKCP-5099）](musicbrainz-release-pkcp-5099.md) |  | B |
+| [MusicBrainz: 付き合ってるのに片思い（PKCP-5106）](musicbrainz-release-pkcp-5106.md) |  | B |
+| [MusicBrainz: 付き合ってるのに片思い（PKCP-5108）](musicbrainz-release-pkcp-5108.md) |  | B |
 | [MusicBrainz: MADAYADE（PKCP-5127）](musicbrainz-release-pkcp-5127.md) |  | B |
 | [MusicBrainz: MADAYADE（PKCP-5129）](musicbrainz-release-pkcp-5129.md) |  | B |
 | [MusicBrainz: Berryz工房 スッペシャル ベスト Vol. 1（PKCP-5130）](musicbrainz-release-pkcp-5130.md) |  | B |
@@ -614,11 +654,14 @@
 | [UP-FRONT WORKS: プラン・ダムール ～愛がいっぱい～（EPCE-2031）](up-front-works-epce-2031.md) |  | A |
 | [UP-FRONT WORKS: ファーストタイム（EPCE-5002）](up-front-works-epce-5002.md) |  | A |
 | [UP-FRONT WORKS: TANPOPO 1（EPCE-5017）](up-front-works-epce-5017.md) |  | A |
+| [UP-FRONT WORKS: セカンドモーニング（EPCE-5025）](up-front-works-epce-5025.md) |  | A |
 | [UP-FRONT WORKS: Magic of Love（EPCE-5028）](up-front-works-epce-5028.md) |  | A |
 | [UP-FRONT WORKS: TAIYO＆CISCOMOON 1（EPCE-5032）](up-front-works-epce-5032.md) |  | A |
 | [UP-FRONT WORKS: 乙女 パスタに感動（EPCE-5060）](up-front-works-epce-5060.md) |  | A |
+| [UP-FRONT WORKS: ミニモニ。ジャンケンぴょん！/春夏秋冬だいすっき！（EPCE-5078）](up-front-works-epce-5078.md) |  | A |
 | [UP-FRONT WORKS: 情熱行き 未来船（EPCE-5085）](up-front-works-epce-5085.md) |  | A |
 | [UP-FRONT WORKS: ベスト！モーニング娘。1（EPCE-5089）](up-front-works-epce-5089.md) |  | A |
+| [UP-FRONT WORKS: 恋をしちゃいました！（EPCE-5091）](up-front-works-epce-5091.md) |  | A |
 | [UP-FRONT WORKS: 悔し涙 ぽろり（EPCE-5092）](up-front-works-epce-5092.md) |  | A |
 | [UP-FRONT WORKS: BABY！ 恋に KNOCK OUT！（EPCE-5093）](up-front-works-epce-5093.md) |  | A |
 | [UP-FRONT WORKS: ドッキドキ！LOVEメール（EPCE-5096）](up-front-works-epce-5096.md) |  | A |
@@ -700,16 +743,20 @@
 | [UP-FRONT WORKS: 恋愛戦隊シツレンジャー（EPCE-5337）](up-front-works-epce-5337.md) |  | A |
 | [UP-FRONT WORKS: プッチベスト 5（EPCE-5340）](up-front-works-epce-5340.md) |  | A |
 | [UP-FRONT WORKS: ALL FOR ONE & ONE FOR ALL!（EPCE-5343）](up-front-works-epce-5343.md) |  | A |
+| [UP-FRONT WORKS: THE マンパワー!!!（EPCE-5348）](up-front-works-epce-5348.md) |  | A |
 | [UP-FRONT WORKS: 肉体は正直なEROS（EPCE-5351）](up-front-works-epce-5351.md) |  | A |
 | [UP-FRONT WORKS: ずっと 好きでいいですか（EPCE-5353）](up-front-works-epce-5353.md) |  | A |
 | [UP-FRONT WORKS: 2nd W（EPCE-5355）](up-front-works-epce-5355.md) |  | A |
 | [UP-FRONT WORKS: 松浦亜弥ベスト1（EPCE-5362）](up-front-works-epce-5362.md) |  | A |
+| [UP-FRONT WORKS: 大阪 恋の歌（EPCE-5364）](up-front-works-epce-5364.md) |  | A |
 | [UP-FRONT WORKS: 愛の意味を教えて！（EPCE-5368）](up-front-works-epce-5368.md) |  | A |
 | [UP-FRONT WORKS: オンナ、哀しい、オトナ/印象派 ルノアールのように/人知れず 胸を奏でる 夜の秋（EPCE-5369）](up-front-works-epce-5369.md) |  | A |
+| [UP-FRONT WORKS: 色っぽい じれったい（EPCE-5371）](up-front-works-epce-5371.md) |  | A |
 | [UP-FRONT WORKS: 気がつけば あなた（EPCE-5376）](up-front-works-epce-5376.md) |  | A |
 | [UP-FRONT WORKS: 好きすぎて バカみたい（EPCE-5381）](up-front-works-epce-5381.md) |  | A |
 | [UP-FRONT WORKS: プッチベスト 6（EPCE-5383）](up-front-works-epce-5383.md) |  | A |
 | [UP-FRONT WORKS: 砂を噛むように…NAMIDA（EPCE-5385）](up-front-works-epce-5385.md) |  | A |
+| [UP-FRONT WORKS: レインボー7（EPCE-5387）](up-front-works-epce-5387.md) |  | A |
 | [UP-FRONT WORKS: 「リボンの騎士 ザ・ミュージカル」ソング・セレクション（EPCE-5415）](up-front-works-epce-5415.md) |  | A |
 | [UP-FRONT WORKS: ハロー！プロジェクト ラジオドラマ大阪編 Vol.4（EPCE-5419）](up-front-works-epce-5419.md) |  | A |
 | [UP-FRONT WORKS: カントリー娘。大全集②（EPCE-5421）](up-front-works-epce-5421.md) |  | A |
@@ -725,8 +772,15 @@
 | [UP-FRONT WORKS: 愛しき悪友へ（EPCE-5489）](up-front-works-epce-5489.md) |  | A |
 | [UP-FRONT WORKS: 鳴り始めた恋のBELL（EPCE-5492）](up-front-works-epce-5492.md) |  | A |
 | [UP-FRONT WORKS: 笑顔（EPCE-5495）](up-front-works-epce-5495.md) |  | A |
+| [UP-FRONT WORKS: お願い魅惑のターゲット（EPCE-5496）](up-front-works-epce-5496.md) |  | A |
+| [UP-FRONT WORKS: だんな様（EPCE-5500）](up-front-works-epce-5500.md) |  | A |
 | [UP-FRONT WORKS: ダブル レインボウ（EPCE-5501）](up-front-works-epce-5501.md) |  | A |
+| [UP-FRONT WORKS: 都会っ子 純情（EPCE-5502）](up-front-works-epce-5502.md) |  | A |
+| [UP-FRONT WORKS: チャンス！（EPCE-5510）](up-front-works-epce-5510.md) |  | A |
+| [UP-FRONT WORKS: みかん（EPCE-5514）](up-front-works-epce-5514.md) |  | A |
+| [UP-FRONT WORKS: やったろうぜ！（EPCE-5523）](up-front-works-epce-5523.md) |  | A |
 | [UP-FRONT WORKS: プッチベスト 8（EPCE-5527）](up-front-works-epce-5527.md) |  | A |
+| [UP-FRONT WORKS: LALALA 幸せの歌（EPCE-5531）](up-front-works-epce-5531.md) |  | A |
 | [UP-FRONT WORKS: リゾナント ブルー（EPCE-5540）](up-front-works-epce-5540.md) |  | A |
 | [UP-FRONT WORKS: 涙の色（EPCE-5553）](up-front-works-epce-5553.md) |  | A |
 | [UP-FRONT WORKS: きずな（EPCE-5558）](up-front-works-epce-5558.md) |  | A |
@@ -754,8 +808,10 @@
 | [UP-FRONT WORKS: ふるさと（EPDE-1044）](up-front-works-epde-1044.md) |  | A |
 | [UP-FRONT WORKS: 宇宙でLa Ta Ta（EPDE-1047）](up-front-works-epde-1047.md) |  | A |
 | [UP-FRONT WORKS: LOVEマシーン（EPDE-1052）](up-front-works-epde-1052.md) |  | A |
+| [UP-FRONT WORKS: ちょこっとLOVE（EPDE-1063）](up-front-works-epde-1063.md) |  | A |
 | [UP-FRONT WORKS: 黄色いお空で BOOM BOOM BOOM（EPDE-1071）](up-front-works-epde-1071.md) |  | A |
 | [UP-FRONT WORKS: 青いスポーツカーの男（EPDE-1072）](up-front-works-epde-1072.md) |  | A |
+| [UP-FRONT WORKS: 赤い日記帳（EPDE-1073）](up-front-works-epde-1073.md) |  | A |
 | [UP-FRONT WORKS: ライブレボリューション21 春〜大阪城ホール最終日〜（EPVE-5019）](up-front-works-epve-5019.md) |  | A |
 | [UP-FRONT WORKS: ライブレボリューション21 春〜大阪城ホール最終日〜（EPXE-3003）](up-front-works-epxe-3003.md) |  | A |
 | [UP-FRONT WORKS: Hello! Project COUNTDOWN PARTY 2013 〜 GOOD BYE & HELLO ! 〜（EPXE-5047）](up-front-works-epxe-5047.md) |  | A |
@@ -769,13 +825,17 @@
 | [UP-FRONT WORKS: Hello! Project 2003夏～よっしゃ！ビックリサマー！！～（HKBN-50035）](up-front-works-hkbn-50035.md) |  | A |
 | [UP-FRONT WORKS: Hello! Project 2004 Winter～C'MON!ダンスワールド～（HKBN-50039）](up-front-works-hkbn-50039.md) |  | A |
 | [UP-FRONT WORKS: Hello! Project 2004 summer～夏のド～ン！～（HKBN-50046）](up-front-works-hkbn-50046.md) |  | A |
+| [UP-FRONT WORKS: Hello! Project 2005 Winter オールスターズ大乱舞～A HAPPY NEW POWER ! 飯田圭織 卒業スペシャル～（HKBN-50050）](up-front-works-hkbn-50050.md) |  | A |
 | [UP-FRONT WORKS: 後浦なつみコンサートツアー★2005★ 春 トライアングルエナジー（HKBN-50053）](up-front-works-hkbn-50053.md) |  | A |
+| [UP-FRONT WORKS: Hello! Project 2005 夏の歌謡ショー -'05 セレクション！コレクション！-（HKBN-50055）](up-front-works-hkbn-50055.md) |  | A |
 | [UP-FRONT WORKS: アロハロ！安倍なつみDVD（HKBN-50058）](up-front-works-hkbn-50058.md) |  | A |
 | [UP-FRONT WORKS: シングルV「Thanks!」（HKBN-50073）](up-front-works-hkbn-50073.md) |  | A |
 | [UP-FRONT WORKS: シングルV「メロディーズ」（HKBN-50074）](up-front-works-hkbn-50074.md) |  | A |
 | [UP-FRONT WORKS: シングルV「LU LU LU」（HKBN-50080）](up-front-works-hkbn-50080.md) |  | A |
 | [UP-FRONT WORKS: Hello! Project 2007 Winter LIVE DVD BOX（HKBN-50081）](up-front-works-hkbn-50081.md) |  | A |
 | [UP-FRONT WORKS: 1stコンサートツアー2007初夏 ～グレイト亜弥＆美貴～（HKBN-50088）](up-front-works-hkbn-50088.md) |  | A |
+| [UP-FRONT WORKS: Hello! Project 2008 Winter LIVE DVD BOX（HKBN-50097）](up-front-works-hkbn-50097.md) |  | A |
+| [UP-FRONT WORKS: Hello! Project 2008 Winter～決定！ハロ☆プロ アワード'08～（HKBN-50101）](up-front-works-hkbn-50101.md) |  | A |
 | [UP-FRONT WORKS: Hello! Project 2009 Winter ワンダフルハーツ公演 ～ 革命元年 ～/エルダークラブ公演～Thank you for your LOVE！～（HKBN-50108）](up-front-works-hkbn-50108.md) |  | A |
 | [UP-FRONT WORKS: Hello! Project 2009 Winter 決定！ハロ☆プロ アワード ’09～エルダークラブ卒業記念スペシャル～（HKBN-50112）](up-front-works-hkbn-50112.md) |  | A |
 | [UP-FRONT WORKS: 会えない長い日曜日（HKCN-50001）](up-front-works-hkcn-50001.md) |  | A |
@@ -792,6 +852,8 @@
 | [UP-FRONT WORKS: メロディーズ（HKCN-50040）](up-front-works-hkcn-50040.md) |  | A |
 | [UP-FRONT WORKS: LU LU LU（HKCN-50046）](up-front-works-hkcn-50046.md) |  | A |
 | [UP-FRONT WORKS: 1stGAM～甘い誘惑～（HKCN-50053）](up-front-works-hkcn-50053.md) |  | A |
+| [UP-FRONT WORKS: 息を重ねましょう（HKCN-50060）](up-front-works-hkcn-50060.md) |  | A |
+| [UP-FRONT WORKS: 16歳の恋なんて（HKCN-50061）](up-front-works-hkcn-50061.md) |  | A |
 | [UP-FRONT WORKS: スクリーン（HKCN-50067）](up-front-works-hkcn-50067.md) |  | A |
 | [UP-FRONT WORKS: アイドルをさがせ！ヒストリーPart3～ハロプロメンバー総出演！～（HKVN-10011）](up-front-works-hkvn-10011.md) |  | A |
 | [UP-FRONT WORKS: アイドルをさがせ！ヒストリーPart5～ハロプロメンバー総出演！～（HKVN-10016）](up-front-works-hkvn-10016.md) |  | A |
@@ -801,6 +863,7 @@
 | [UP-FRONT WORKS: あたらしい どうよう（PKBP-5006）](up-front-works-pkbp-5006.md) |  | A |
 | [UP-FRONT WORKS: 万才！フットサル（PKBP-5032）](up-front-works-pkbp-5032.md) |  | A |
 | [UP-FRONT WORKS: お前の涙を俺にくれ（PKCP-2023）](up-front-works-pkcp-2023.md) |  | A |
+| [UP-FRONT WORKS: 相愛太鼓（PKCP-2028）](up-front-works-pkcp-2028.md) |  | A |
 | [UP-FRONT WORKS: ケンチャナ ～大丈夫～（PKCP-2043）](up-front-works-pkcp-2043.md) |  | A |
 | [UP-FRONT WORKS: ザ・童謡ポップス①クリスマスと冬のうた集（PKCP-5001）](up-front-works-pkcp-5001.md) |  | A |
 | [UP-FRONT WORKS: ザ・童謡ポップス②春のうた集（PKCP-5003）](up-front-works-pkcp-5003.md) |  | A |
@@ -828,6 +891,10 @@
 | [UP-FRONT WORKS: さよなら「友達にはなりたくないの」（PKCP-5046）](up-front-works-pkcp-5046.md) |  | A |
 | [UP-FRONT WORKS: 3rdステーション（PKCP-5049）](up-front-works-pkcp-5049.md) |  | A |
 | [UP-FRONT WORKS: カッチョイイゼ！JAPAN（PKCP-5050）](up-front-works-pkcp-5050.md) |  | A |
+| [UP-FRONT WORKS: スッペシャル ジェネレ〜ション（PKCP-5051）](up-front-works-pkcp-5051.md) |  | A |
+| [UP-FRONT WORKS: スッピンと涙。（PKCP-5054）](up-front-works-pkcp-5054.md) |  | A |
+| [UP-FRONT WORKS: ひとりじめ（PKCP-5055）](up-front-works-pkcp-5055.md) |  | A |
+| [UP-FRONT WORKS: 21時までのシンデレラ（PKCP-5056）](up-front-works-pkcp-5056.md) |  | A |
 | [UP-FRONT WORKS: スイートルームナンバー1（PKCP-5059）](up-front-works-pkcp-5059.md) |  | A |
 | [UP-FRONT WORKS: スッペシャル！ベストミニ 〜2、5枚目の彼〜（PKCP-5062）](up-front-works-pkcp-5062.md) |  | A |
 | [UP-FRONT WORKS: ガラスのパンプス（PKCP-5066）](up-front-works-pkcp-5066.md) |  | A |
@@ -835,6 +902,8 @@
 | [UP-FRONT WORKS: 愛すクリ～ムとMyプリン（PKCP-5073）](up-front-works-pkcp-5073.md) |  | A |
 | [UP-FRONT WORKS: 胸さわぎスカーレット（PKCP-5074）](up-front-works-pkcp-5074.md) |  | A |
 | [UP-FRONT WORKS: 恋する♡エンジェル♡ハート（PKCP-5085）](up-front-works-pkcp-5085.md) |  | A |
+| [UP-FRONT WORKS: じゃじゃ馬パラダイス（PKCP-5097）](up-front-works-pkcp-5097.md) |  | A |
+| [UP-FRONT WORKS: 付き合ってるのに片思い（PKCP-5106）](up-front-works-pkcp-5106.md) |  | A |
 | [UP-FRONT WORKS: MADAYADE（PKCP-5127）](up-front-works-pkcp-5127.md) |  | A |
 | [UP-FRONT WORKS: Berryz工房 スッペシャル ベスト Vol.1（PKCP-5130）](up-front-works-pkcp-5130.md) |  | A |
 | [UP-FRONT WORKS: 抱きしめて 抱きしめて（PKCP-5133）](up-front-works-pkcp-5133.md) |  | A |

@@ -2,16 +2,19 @@
 
 # 音源（recordings）
 
-406 件。[データの一覧に戻る](../README.md)
+438 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
 | [100回のKISS](100kai-no-kiss.md) | 確認済み |
 | [100回のKISS(Instrumental)](100kai-no-kiss-instrumental.md) | 確認済み |
+| [16歳の恋なんて](16sai-no-koi-nante.md) | 確認済み |
+| [21時までのシンデレラ](21ji-made-no-cinderella.md) | 確認済み |
 | [22歳の私](22sai-no-watashi.md) | 確認済み |
 | [あぁ いいな！](aa-ii-na.md) | 確認済み |
 | [Addicted](addicted.md) | 確認済み |
 | [溢れちゃう．．．BE IN LOVE](afurechau-be-in-love.md) | 確認済み |
+| [相愛太鼓](ai-ai-daiko.md) | 確認済み |
 | [愛あらば IT'S ALL RIGHT](ai-araba-its-all-right.md) | 確認済み |
 | [愛のバカやろう](ai-no-bakayaro.md) | 確認済み |
 | [愛の意味を教えて！](ai-no-imi-wo-oshiete.md) | 確認済み |
@@ -23,6 +26,7 @@
 | [逢いたくて](aitakute.md) | 確認済み |
 | [赤いフリージア](akai-freesia.md) | 確認済み |
 | [赤いフリージア(Instrumental)](akai-freesia-instrumental.md) | 確認済み |
+| [赤い日記帳](akai-nikkicho.md) | 確認済み |
 | [ALL FOR ONE & ONE FOR ALL!](all-for-one-one-for-all.md) | 確認済み |
 | [ALL FOR ONE & ONE FOR ALL!(Instrumental)](all-for-one-one-for-all-instrumental.md) | 確認済み |
 | [甘すぎた果実](amasugita-kajitsu.md) | 確認済み |
@@ -34,6 +38,7 @@
 | [あなたに出逢えて](anata-ni-deaete.md) | 確認済み |
 | [あなたの彼女](anata-no-kanojo.md) | 確認済み |
 | [青いスポーツカーの男](aoi-sportscar-no-otoko.md) | 確認済み |
+| [青空がいつまでも続くような未来であれ！](aozora-ga-itsumademo-tsuzuku-yo-na-mirai-de-are.md) | 確認済み |
 | [歩いてる](aruiteru.md) | 確認済み |
 | [AS FOR ONE DAY](as-for-one-day.md) | 確認済み |
 | [BABY! 恋に KNOCK OUT!](baby-koi-ni-knock-out.md) | 確認済み |
@@ -44,13 +49,16 @@
 | [blue bird](blue-bird.md) | 確認済み |
 | [僕らが生きる MY ASIA](bokura-ga-ikiru-my-asia.md) | 確認済み |
 | [僕らの野原は焼け野原](bokura-no-nohara-wa-yakenohara.md) | 確認済み |
+| [ボン キュッ！ボン キュッ！BOMB GIRL](bonkyu-bonkyu-bomb-girl.md) | 確認済み |
 | [ブギートレイン'03](boogie-train-03.md) | 確認済み |
 | [ブギートレイン'03(Instrumental)](boogie-train-03-instrumental.md) | 確認済み |
 | [boomboomboom](boomboomboom.md) | 確認済み |
 | [BYE BYE 最後の夜](bye-bye-saigo-no-yoru.md) | 確認済み |
+| [チャンス！](chance.md) | 確認済み |
 | [チャンス of LOVE](chance-of-love.md) | 確認済み |
 | [チョコレート魂](chocolate-damashii.md) | 確認済み |
 | [チョコレート魂(Instrumental)](chocolate-damashii-instrumental.md) | 確認済み |
+| [ちょこっとLOVE](chokotto-love.md) | 確認済み |
 | [中央改札](chuo-kaisatsu.md) | 確認済み |
 | [Click you Link me](click-you-link-me.md) | 確認済み |
 | [Come Together](come-together.md) | 確認済み |
@@ -61,6 +69,7 @@
 | [抱いてよ！ PLEASE GO ON](daite-yo-please-go-on.md) | 確認済み |
 | [抱きしめて 抱きしめて](dakishimete-dakishimete.md) | 確認済み |
 | [ダンシング！夏祭り](dancing-natsu-matsuri.md) | 確認済み |
+| [だんな様](danna-sama.md) | 確認済み |
 | [デート日和](date-biyori.md) | 確認済み |
 | [だって 生きてかなくちゃ](datte-ikitekanakucha.md) | 確認済み |
 | [dearest.](dearest.md) | 確認済み |
@@ -84,6 +93,7 @@
 | [笑顔YESヌード](egao-yes-nude.md) | 確認済み |
 | [映画館があるからさ！](eigakan-ga-arukaresa.md) | 確認済み |
 | [エコのワルツ](eko-no-warutsu.md) | 確認済み |
+| [ENDLESS LOVE〜I Love You More〜](endless-love-i-love-yo-more.md) | 確認済み |
 | [遠距離の恋愛](enkyori-no-renai.md) | 確認済み |
 | [遠慮はなしよ！](enryo-wa-nashi-yo.md) | 確認済み |
 | [チュッ！夏パ〜ティ](epce-5111-1.md) | 確認済み |
@@ -151,6 +161,7 @@
 | [ひとり](hitori.md) | 確認済み |
 | [ひとり](hitori-click-you-link-me.md) | 確認済み |
 | [ひとり(single version)](hitori-single-version.md) | 確認済み |
+| [ひとりじめ](hitorijime.md) | 確認済み |
 | [人知れず 胸を奏でる 夜の秋](hitoshirezu-mune-wo-kanaderu-yoru-no-aki.md) | 確認済み |
 | [蜃気楼ロマンス](hkcn-50037-2.md) | 確認済み |
 | [メロディーズ](hkcn-50040-1-1.md) | 確認済み |
@@ -168,9 +179,13 @@
 | [I know](i-know.md) | 確認済み |
 | [I know](i-know-naked-songs.md) | 確認済み |
 | [I LOVE YOUの続き](i-love-yo-no-tsuzuki.md) | 確認済み |
+| [息を重ねましょう](iki-wo-kasanemasho.md) | 確認済み |
 | [行くZYX! FLY HIGH](iku-zyx-fly-high.md) | 確認済み |
 | [今はレットイットビー](ima-wa-let-it-be.md) | 確認済み |
+| [印象派 ルノアールのように](inshoha-renoir-no-yo-ni.md) | 確認済み |
+| [色っぽい じれったい](iroppoi-jirettai.md) | 確認済み |
 | [いやよ、スカパー！なしじゃ。](iyayo-sukapa-nashija.md) | 確認済み |
+| [じゃじゃ馬パラダイス](jaja-uma-paradise.md) | 確認済み |
 | [情熱行き 未来船](jonetsu-yuki-miraisen.md) | 確認済み |
 | [女子かしまし物語](joshi-kashimashi-monogatari.md) | 確認済み |
 | [十年愛](junen-ai.md) | 確認済み |
@@ -193,6 +208,7 @@
 | [きずな](kizuna.md) | 確認済み |
 | [きずな(Instrumental)](kizuna-instrumental.md) | 確認済み |
 | [恋のテレフォンGOAL](koi-no-telephone-goal.md) | 確認済み |
+| [恋をしちゃいました！](koi-wo-shichaimashita.md) | 確認済み |
 | [恋人は心の応援団](koibito-wa-kokoro-no-oendan.md) | 確認済み |
 | [恋してごめんね](koishite-gomen-ne.md) | 確認済み |
 | [恋する♡エンジェル♡ハート](koisuru-angel-heart.md) | 確認済み |
@@ -203,6 +219,7 @@
 | [壊れない愛がほしいの](kowarenai-ai-ga-hoshii-no.md) | 確認済み |
 | [鎖鎌戦士ザクザクムーンのテーマ](kusarigama-senshi-zakuzaku-moon-no-theme.md) | 確認済み |
 | [悔し涙 ぽろり](kuyashi-namida-porori.md) | 確認済み |
+| [LALALA 幸せの歌](lalala-shiawase-no-uta.md) | 確認済み |
 | [ラララーソソソ](lalala-sososo.md) | 確認済み |
 | [Let's Do 大発見！](lets-do-dai-hakken.md) | 確認済み |
 | [LOVE LIKE CRAZY](love-like-crazy.md) | 確認済み |
@@ -214,6 +231,7 @@
 | [LOVE涙色](love-namidairo.md) | 確認済み |
 | [LOVE涙色(Instrumental)](love-namidairo-instrumental.md) | 確認済み |
 | [LOVE涙色](love-namidairo-naked-songs.md) | 確認済み |
+| [ラヴ＆ピィ〜ス！HEROがやって来たっ。](love-peace-hero-ga-yattekita.md) | 確認済み |
 | [LOVE TRAIN](love-train.md) | 確認済み |
 | [LU LU LU](lu-lu-lu.md) | 確認済み |
 | [LU LU LU(Instrumental)](lu-lu-lu-instrumental.md) | 確認済み |
@@ -226,9 +244,11 @@
 | [MERRY X'MAS FOR YOU(holly night version)](merry-xmas-for-you-holly-night-version.md) | 確認済み |
 | [MI DA RA 摩天楼](mi-da-ra-matenro.md) | 確認済み |
 | [未知なる未来へ](michi-naru-mirai-e.md) | 確認済み |
+| [みかん](mikan.md) | 確認済み |
 | [みかんの花咲く丘](mikan-no-hana-saku-oka.md) | 確認済み |
 | [ミニモ二。数え歌～お風呂ば～じょん～](mini-moni-counting-song-bath-version.md) | 確認済み |
 | [ミニモニ。ひなまつり！](mini-moni-hinamatsuri.md) | 確認済み |
+| [ミニモニ。ジャンケンぴょん！](mini-moni-janken-pyon.md) | 確認済み |
 | [未来の扉](mirai-no-tobira.md) | 確認済み |
 | [♡桃色片想い♡](momoiro-kataomoi.md) | 確認済み |
 | [♡桃色片想い♡(Instrumental)](momoiro-kataomoi-instrumental.md) | 確認済み |
@@ -262,14 +282,18 @@
 | [想いあふれて](omoi-afurete.md) | 確認済み |
 | [One Night in Beijing (北京一夜)](one-night-in-beijing-chen-bobby.md) | 確認済み |
 | [お願い魅惑のターゲット](onegai-miwaku-no-target.md) | 確認済み |
+| [お願い魅惑のターゲット オリジナルnew ver.](onegai-miwaku-no-target-original-new-ver.md) | 確認済み |
 | [only one](only-one.md) | 確認済み |
 | [女 Day by Day](onna-day-by-day.md) | 確認済み |
+| [オンナ、哀しい、オトナ](onna-kanashii-otona.md) | 確認済み |
 | [女の友情問題](onna-no-yujo-mondai.md) | 確認済み |
 | [○○-女子校生の主張-](oo-joshi-kosei-no-shucho.md) | 確認済み |
 | [オリジナル人生](original-jinsei.md) | 確認済み |
+| [大阪 恋の歌](osaka-koi-no-uta.md) | 確認済み |
 | [オシャレ！](oshare.md) | 確認済み |
 | [オシャレ！](oshare-naked-songs.md) | 確認済み |
 | [男友達](otoko-tomodachi.md) | 確認済み |
+| [乙女の心理学](otome-no-shinrigaku.md) | 確認済み |
 | [乙女 パスタに感動](otome-pasta-ni-kando.md) | 確認済み |
 | [Papillon](papillon.md) | 確認済み |
 | [ピリリと行こう！](piriri-to-yuko.md) | 確認済み |
@@ -300,6 +324,7 @@
 | [来来！「幸福」](rai-rai-shinfu.md) | 確認済み |
 | [ラッパと娘](rappa-to-musume.md) | 確認済み |
 | [Ready Go!](ready-go.md) | 確認済み |
+| [恋愛♥ライダー](renai-rider.md) | 確認済み |
 | [レスキュー！レスキュー！](rescue-rescue.md) | 確認済み |
 | [リゾナント ブルー](resonant-blue.md) | 確認済み |
 | [ロボキッス](robokiss.md) | 確認済み |
@@ -350,6 +375,7 @@
 | [SOME BOYS! TOUCH](some-boys-touch.md) | 確認済み |
 | [ソウルメイト](soulmate.md) | 確認済み |
 | [サウスポー](southpaw.md) | 確認済み |
+| [スッペシャル ジェネレ〜ション](special-generation.md) | 確認済み |
 | [Subject:さようなら](subject-sayonara.md) | 確認済み |
 | [Subject：さようなら](subject-sayonara-takeuchi-mariya.md) | 確認済み |
 | [すけだち テーマ（１幕Ver.）](sukedachi-theme-1.md) | 確認済み |
@@ -361,6 +387,7 @@
 | [砂を噛むように…NAMIDA](suna-wo-kamu-yo-ni-namida-click-you-link-me.md) | 確認済み |
 | [砂を噛むように…NAMIDA(Instrumental)](suna-wo-kamu-yo-ni-namida-instrumental.md) | 確認済み |
 | [砂を噛むように…NAMIDA](suna-wo-kamu-yo-ni-namida-naked-songs.md) | 確認済み |
+| [スッピンと涙。](suppin-to-namida.md) | 確認済み |
 | [たんぽぽ](tanpopo-album-version.md) | 確認済み |
 | [手を握って歩きたい](te-wo-nigitte-arukitai.md) | 確認済み |
 | [天才！LET'S GO あややム](tensai-lets-go-ayayamu.md) | 確認済み |
@@ -372,14 +399,17 @@
 | [The Difference](the-difference.md) | 確認済み |
 | [THE LAST NIGHT](the-last-night.md) | 確認済み |
 | [THE LAST NIGHT(Instrumental)](the-last-night-instrumental.md) | 確認済み |
+| [THE マンパワー！！！](the-manpower.md) | 確認済み |
 | [This is 運命](this-is-unmei.md) | 確認済み |
 | [This is 運命(Instrumental)](this-is-unmei-instrumental.md) | 確認済み |
 | [灯台](todai.md) | 確認済み |
+| [都会っ子 純情](tokaikko-junjo.md) | 確認済み |
 | [東京きりぎりす](tokyo-kirigirisu.md) | 確認済み |
 | [東京みちくさ](tokyo-michikusa.md) | 確認済み |
 | [トロピカ〜ル恋して〜る](tropical-koishiteru.md) | 確認済み |
 | [トロピカ〜ル恋して〜る(Instrumental)](tropical-koishiteru-instrumental.md) | 確認済み |
 | [トロピカ～ル恋して～る](tropical-koishiteru-naked-songs.md) | 確認済み |
+| [付き合ってるのに片思い](tsukiatteru-no-ni-kataomoi.md) | 確認済み |
 | [つまんないよ…](tsumannai-yo.md) | 確認済み |
 | [宇宙でLa Ta Ta](uchu-de-la-ta-ta.md) | 確認済み |
 | [うらら](urara.md) | 確認済み |
@@ -395,6 +425,7 @@
 | [私の予定](watashi-no-yotei.md) | 確認済み |
 | [私と私と私](watashi-to-watashi-to-watashi.md) | 確認済み |
 | [WOW WOW WOW](wow-wow-wow.md) | 確認済み |
+| [やったろうぜ！](yattaroze.md) | 確認済み |
 | [Yeah!めっちゃホリディ](yeah-meccha-holiday.md) | 確認済み |
 | [Yeah!めっちゃホリディ(HIGH TUNED mix)](yeah-meccha-holiday-high-tuned-mix.md) | 確認済み |
 | [Yeah!めっちゃホリディ(Instrumental)](yeah-meccha-holiday-instrumental.md) | 確認済み |
@@ -409,6 +440,7 @@
 | [友情 純情 oh 青春](yujo-junjo-oh-seishun.md) | 確認済み |
 | [夢](yume.md) | 確認済み |
 | [夢ならば](yume-naraba.md) | 確認済み |
+| [夢の中](yume-no-naka.md) | 確認済み |
 | [絶対解ける問題 X＝♥](zettai-tokeru-mondai-x.md) | 確認済み |
 | [ずっと 好きでいいですか](zutto-suki-de-ii-desu-ka.md) | 確認済み |
 | [ずっと 好きでいいですか(Instrumental)](zutto-suki-de-ii-desu-ka-instrumental.md) | 確認済み |
