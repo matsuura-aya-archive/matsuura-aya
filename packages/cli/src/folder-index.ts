@@ -2,7 +2,7 @@
 // GitHub と Obsidian で、フォルダを開いたときに一覧が見えるようにする。生成物なので手で書かない
 import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { DIR_TO_TYPE, TYPE_DIRS, type EntityDir, type EntityStatus, type EntityType, type ValidationResult } from "@aya/schema";
+import { DIR_TO_TYPE, TYPE_DIRS, worksSungByMatsuura, type EntityDir, type EntityStatus, type EntityType, type ValidationResult } from "@aya/schema";
 
 export const INDEX_FILE = "README.md";
 
@@ -108,6 +108,7 @@ export function buildFolderIndexes(result: ValidationResult): Map<string, string
     byDir.get(dir)!.push(e.data);
   }
 
+  const sung = worksSungByMatsuura(dataset.entities);
   const out = new Map<string, string>();
   const top: string[] = [HEADER, "", "# データ", "", "| フォルダ | 内容 | 件数 |", "|---|---|---|"];
   for (const dir of Object.values(TYPE_DIRS)) {
@@ -132,25 +133,40 @@ export function buildFolderIndexes(result: ValidationResult): Map<string, string
     const extraHead = rows.find((r) => r.extra)?.extra?.head;
     const hasState = type !== "source";
 
+    // 楽曲は、松浦が歌ったものだけを一覧にする。ほかの歌手だけが歌った楽曲は、別の節に分ける（D-077）
+    const others = dir === "works" ? rows.filter((r) => !sung.has(r.id)) : [];
     const head = ["名前", ...(hasDate ? ["日付"] : []), ...(extraHead ? [extraHead] : []), ...(hasState ? ["状態"] : [])];
     const lines = [
       HEADER,
       "",
       `# ${DIR_LABEL[dir]}（${dir}）`,
       "",
-      `${items.length} 件。[データの一覧に戻る](../${INDEX_FILE})`,
+      `${dir === "works" ? `松浦が歌った楽曲 ${items.length - others.length} 件（ほかに、松浦が歌っていない楽曲 ${others.length} 件）` : `${items.length} 件`}。[データの一覧に戻る](../${INDEX_FILE})`,
       "",
       `| ${head.join(" | ")} |`,
       `|${head.map(() => "---").join("|")}|`,
     ];
-    for (const r of rows) {
+    const row = (r: (typeof rows)[number]) => {
       const cells = [
         `[${linkText(r.label)}](${r.slug}.md)`,
         ...(hasDate ? [cell(r.date ?? "")] : []),
         ...(extraHead ? [cell(r.extra?.value ?? "")] : []),
         ...(hasState ? [r.state ? STATE_LABEL[r.state] : ""] : []),
       ];
-      lines.push(`| ${cells.join(" | ")} |`);
+      return `| ${cells.join(" | ")} |`;
+    };
+    for (const r of rows) if (!others.includes(r)) lines.push(row(r));
+    if (others.length > 0) {
+      lines.push(
+        "",
+        "## 松浦が歌っていない楽曲",
+        "",
+        `${others.length} 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。`,
+        "",
+        `| ${head.join(" | ")} |`,
+        `|${head.map(() => "---").join("|")}|`,
+        ...others.map(row),
+      );
     }
     out.set(`data/${dir}/${INDEX_FILE}`, `${lines.join("\n")}\n`);
   }

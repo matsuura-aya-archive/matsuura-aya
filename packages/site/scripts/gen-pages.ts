@@ -12,6 +12,7 @@ import {
   loadDataset,
   validateDataset,
   REF_RE,
+  worksSungByMatsuura,
   type EntityFile,
   type EntityStatus,
   type FieldState,
@@ -606,12 +607,15 @@ rmSync(outDir, { recursive: true, force: true });
 mkdirSync(outDir, { recursive: true });
 
 const counts: string[] = [];
+const sungWorks = worksSungByMatsuura(entities);
 for (const type of ENTITY_TYPES) {
   const dir = TYPE_DIRS[type];
-  const list = entities.filter((e) => e.data.type === type).sort((a, b) => listTitle(a).localeCompare(listTitle(b), "ja"));
-  if (list.length === 0) continue;
+  const all = entities.filter((e) => e.data.type === type).sort((a, b) => listTitle(a).localeCompare(listTitle(b), "ja"));
+  if (all.length === 0) continue;
+  // 楽曲の一覧には、松浦が歌った楽曲だけを載せる。ほかの楽曲のページは作り、公演や盤のページからたどれる（D-077）
+  const list = type === "work" ? all.filter((e) => sungWorks.has(String(e.data.id))) : all;
   mkdirSync(join(outDir, dir), { recursive: true });
-  for (const e of list) {
+  for (const e of all) {
     const slug = String(e.data.id).split("/")[1];
     writeFileSync(join(outDir, dir, `${slug}.md`), renderEntity(e));
   }

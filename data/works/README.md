@@ -2,26 +2,21 @@
 
 # 楽曲（works）
 
-208 件。[データの一覧に戻る](../README.md)
+松浦が歌った楽曲 183 件（ほかに、松浦が歌っていない楽曲 25 件）。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
 | [100回のKISS](100kai-no-kiss.md) | 確認済み |
 | [Addicted](addicted.md) | 確認済み |
-| [愛の意味を教えて！](ai-no-imi-wo-oshiete.md) | 確認済み |
 | [愛子とのぼるのバラード](aiko-to-noboru-no-ballad.md) | 確認済み |
-| [アイ〜ン！ダンスの唄](ain-dance-no-uta.md) | 確認済み |
 | [逢いたくて](aitakute.md) | 確認済み |
-| [赤いフリージア](akai-freesia.md) | 確認済み |
 | [ALL FOR ONE & ONE FOR ALL!](all-for-one-one-for-all.md) | 確認済み |
-| [あなたなしでは生きてゆけない](anata-nashi-de-wa-ikite-yukenai.md) | 確認済み |
 | [あなたに逢いたくて～Missing You～](anata-ni-aitakute-missing-you.md) | 確認済み |
 | [あなたに出逢えて](anata-ni-deaete.md) | 確認済み |
 | [あなたの彼女](anata-no-kanojo.md) | 確認済み |
 | [beautiful day](beautiful-day.md) | 確認済み |
 | [blue bird](blue-bird.md) | 確認済み |
 | [僕らの野原は焼け野原](bokura-no-nohara-wa-yakenohara.md) | 確認済み |
-| [ブギートレイン'03](boogie-train-03.md) | 確認済み |
 | [boomboomboom](boomboomboom.md) | 確認済み |
 | [チョコレート魂](chocolate-damashii.md) | 確認済み |
 | [中央改札](chuo-kaisatsu.md) | 確認済み |
@@ -29,9 +24,7 @@
 | [抱いてHOLD ON ME!](daite-hold-on-me.md) | 確認済み |
 | [デート日和](date-biyori.md) | 確認済み |
 | [dearest.](dearest.md) | 確認済み |
-| [デコボコセブンティーン](dekoboko-seventeen.md) | 確認済み |
 | [ダイアリー](diary.md) | 確認済み |
-| [Do it! Now](do-it-now.md) | 確認済み |
 | [DO YOU LOVE ME？](do-yo-love-me.md) | 確認済み |
 | [ドッキドキ！LOVEメール](dokki-doki-love-mail.md) | 確認済み |
 | [Don't Know Why](dont-know-why.md) | 確認済み |
@@ -86,11 +79,8 @@
 | [風信子](hyacinth.md) | 確認済み |
 | [I know](i-know.md) | 確認済み |
 | [I LOVE YOUの続き](i-love-yo-no-tsuzuki.md) | 確認済み |
-| [I WISH](i-wish.md) | 確認済み |
 | [今はレットイットビー](ima-wa-let-it-be.md) | 確認済み |
-| [色っぽい女～SEXY BABY～](iroppoi-onna-sexy-baby.md) | 確認済み |
 | [いやよ、スカパー！なしじゃ。](iyayo-sukapa-nashija.md) | 確認済み |
-| [かもめの水兵さん](kamome-no-suihei-san.md) | 確認済み |
 | [可能性の道](kanosei-no-michi.md) | 確認済み |
 | [神崎ひかるのテーマ](kanzaki-hikaru-no-theme.md) | 確認済み |
 | [飾りじゃないのよ涙は](kazari-ja-nai-no-yo-namida-wa.md) | 確認済み |
@@ -100,7 +90,6 @@
 | [奇跡の香りダンス。](kiseki-no-kaori-dance.md) | 確認済み |
 | [きずな](kizuna.md) | 確認済み |
 | [恋してごめんね](koishite-gomen-ne.md) | 確認済み |
-| [香水](kosui.md) | 確認済み |
 | [鎖鎌戦士ザクザクムーンのテーマ](kusarigama-senshi-zakuzaku-moon-no-theme.md) | 確認済み |
 | [LOVE LIKE CRAZY](love-like-crazy.md) | 確認済み |
 | [LOVEマシーン](love-machine.md) | 確認済み |
@@ -108,18 +97,13 @@
 | [LOVE TRAIN](love-train.md) | 確認済み |
 | [LU LU LU](lu-lu-lu.md) | 確認済み |
 | [待ち合わせ](machiawase.md) | 確認済み |
-| [真夏の光線](manatsu-no-kosen.md) | 確認済み |
 | [MERRY X'MAS FOR YOU](merry-xmas-for-you.md) | 確認済み |
 | [♡桃色片想い♡](momoiro-kataomoi.md) | 確認済み |
 | [元彼](motokare.md) | 確認済み |
-| [Mr.Moonlight～愛のビッグバンド～](mr-moonlight-ai-no-big-band.md) | 確認済み |
-| [ムラサキシキブ](murasakishikibu.md) | 確認済み |
 | [紫の月](murusaki-no-tsuki.md) | 確認済み |
 | [紫の月(Jazz Version)](murusaki-no-tsuki-jazz-version.md) | 確認済み |
 | [涙のわけ](namida-no-wake.md) | 確認済み |
 | [七回歌うといいことがある歌](nanakai-utau-to-ii-koto-ga-aru-uta.md) | 確認済み |
-| [夏の思い出](natsu-no-omoide.md) | 確認済み |
-| [夏の夜はデインジャー！](natsu-no-yoru-wa-dainja.md) | 確認済み |
 | [ナビが壊れた王子様(LOVE CHANCE)](navi-ga-kowareta-ojisama-love-chance.md) | 確認済み |
 | [根の歌](ne-no-uta.md) | 確認済み |
 | [ね〜え？](nee.md) | 確認済み |
@@ -158,16 +142,12 @@
 | [スカボロー・フェア](pkcp-5035-8.md) | 確認済み |
 | [ラッパと娘](rappa-to-musume.md) | 確認済み |
 | [Ready Go!](ready-go.md) | 確認済み |
-| [恋愛レボリューション21](renai-revolution-21.md) | 確認済み |
 | [レスキュー！レスキュー！](rescue-rescue.md) | 確認済み |
 | [ロボキッス](robokiss.md) | 確認済み |
 | [Rock My Body](rock-my-body.md) | 確認済み |
 | [S君](s-kun.md) | 確認済み |
-| [さぁ！ 恋人になろう](saa-koibito-ni-naro.md) | 確認済み |
 | [さようなら](sayonara.md) | 確認済み |
 | [SHALL WE LOVE？](shall-we-love.md) | 確認済み |
-| [幸せビーム！好き好きビーム！](shiawase-beam-suki-suki-beam.md) | 確認済み |
-| [幸せですか？](shiawase-desuka.md) | 確認済み |
 | [幸せきょうりゅう音頭](shiawase-kyoryu-ondo.md) | 確認済み |
 | [SHINE MORE](shine-more.md) | 確認済み |
 | [シャイニング デイ](shining-day.md) | 確認済み |
@@ -181,7 +161,6 @@
 | [草原の人](sogen-no-hito.md) | 確認済み |
 | [草原の人(Piano & Strings Version)](sogen-no-hito-piano-and-strings-version.md) | 確認済み |
 | [草原の人(Piano Solo)](sogen-no-hito-piano-solo.md) | 確認済み |
-| [そっと口づけて ギュッと抱きしめて](sotto-kuchizukete-gyutto-dakishimete.md) | 確認済み |
 | [ソウルメイト](soulmate.md) | 確認済み |
 | [Subject:さようなら](subject-sayonara.md) | 確認済み |
 | [すけだち テーマ](sukedachi-theme.md) | 確認済み |
@@ -192,10 +171,7 @@
 | [The Difference](the-difference.md) | 確認済み |
 | [THE LAST NIGHT](the-last-night.md) | 確認済み |
 | [ザ☆ピ～ス！](the-peace.md) | 確認済み |
-| [This is 運命](this-is-unmei.md) | 確認済み |
 | [灯台](todai.md) | 確認済み |
-| [東京美人](tokyo-bijin.md) | 確認済み |
-| [東京、宵街草。](tokyo-yoimachigusa.md) | 確認済み |
 | [トロピカ〜ル恋して〜る](tropical-koishiteru.md) | 確認済み |
 | [つまんないよ…](tsumannai-yo.md) | 確認済み |
 | [宇宙でLa Ta Ta](uchu-de-la-ta-ta.md) | 確認済み |
@@ -204,7 +180,6 @@
 | [私のすごい方法](watashi-no-sugoi-hoho.md) | 確認済み |
 | [私の予定](watashi-no-yotei.md) | 確認済み |
 | [私と私と私](watashi-to-watashi-to-watashi.md) | 確認済み |
-| [やる気！IT'S EASY](yaruki-its-easy.md) | 確認済み |
 | [Yeah!めっちゃホリディ](yeah-meccha-holiday.md) | 確認済み |
 | [YOKOHAMA SING A SONG](yokohama-sing-a-song.md) | 確認済み |
 | [YOKOHAMA SING A SONG(Jazz Version)](yokohama-sing-a-song-jazz-version.md) | 確認済み |
@@ -214,3 +189,35 @@
 | [夢](yume.md) | 確認済み |
 | [絶対解ける問題 X＝♥](zettai-tokeru-mondai-x.md) | 確認済み |
 | [ずっと 好きでいいですか](zutto-suki-de-ii-desu-ka.md) | 確認済み |
+
+## 松浦が歌っていない楽曲
+
+25 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
+
+| 名前 | 状態 |
+|---|---|
+| [愛の意味を教えて！](ai-no-imi-wo-oshiete.md) | 確認済み |
+| [アイ〜ン！ダンスの唄](ain-dance-no-uta.md) | 確認済み |
+| [赤いフリージア](akai-freesia.md) | 確認済み |
+| [あなたなしでは生きてゆけない](anata-nashi-de-wa-ikite-yukenai.md) | 確認済み |
+| [ブギートレイン'03](boogie-train-03.md) | 確認済み |
+| [デコボコセブンティーン](dekoboko-seventeen.md) | 確認済み |
+| [Do it! Now](do-it-now.md) | 確認済み |
+| [I WISH](i-wish.md) | 確認済み |
+| [色っぽい女～SEXY BABY～](iroppoi-onna-sexy-baby.md) | 確認済み |
+| [かもめの水兵さん](kamome-no-suihei-san.md) | 確認済み |
+| [香水](kosui.md) | 確認済み |
+| [真夏の光線](manatsu-no-kosen.md) | 確認済み |
+| [Mr.Moonlight～愛のビッグバンド～](mr-moonlight-ai-no-big-band.md) | 確認済み |
+| [ムラサキシキブ](murasakishikibu.md) | 確認済み |
+| [夏の思い出](natsu-no-omoide.md) | 確認済み |
+| [夏の夜はデインジャー！](natsu-no-yoru-wa-dainja.md) | 確認済み |
+| [恋愛レボリューション21](renai-revolution-21.md) | 確認済み |
+| [さぁ！ 恋人になろう](saa-koibito-ni-naro.md) | 確認済み |
+| [幸せビーム！好き好きビーム！](shiawase-beam-suki-suki-beam.md) | 確認済み |
+| [幸せですか？](shiawase-desuka.md) | 確認済み |
+| [そっと口づけて ギュッと抱きしめて](sotto-kuchizukete-gyutto-dakishimete.md) | 確認済み |
+| [This is 運命](this-is-unmei.md) | 確認済み |
+| [東京美人](tokyo-bijin.md) | 確認済み |
+| [東京、宵街草。](tokyo-yoimachigusa.md) | 確認済み |
+| [やる気！IT'S EASY](yaruki-its-easy.md) | 確認済み |
