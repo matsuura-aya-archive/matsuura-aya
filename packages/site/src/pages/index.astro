@@ -4,7 +4,8 @@ import Base from "../layouts/Base.astro";
 import { counts, updates } from "../lib/data.ts";
 import { dated } from "../lib/dated.ts";
 import { dot, esc, REPO, SITE, T } from "../lib/html.ts";
-import { BASE } from "../lib/urls.ts";
+import { CC0, entityId, WEBSITE_ID } from "../lib/jsonld.ts";
+import { BASE, SITE_URL } from "../lib/urls.ts";
 
 const datedWithBase = dated.map((x) => ({ ...x, u: BASE + x.u }));
 const upd = updates
@@ -22,7 +23,18 @@ const others: [string, string][] = [
   ["people/", "人物"], ["groups/", "グループ"], ["organizations/", "会社・団体"], ["productions/", "番組・舞台"], ["editions/", "盤"], ["recordings/", "音源"],
   ["tours/", "ツアー"], ["venues/", "会場"], ["milestones/", "出来事"],
 ];
-const ld = { "@context": "https://schema.org", "@type": "WebSite", name: SITE, inLanguage: "ja", publisher: { "@type": "Organization", name: "matsuura-aya-archive", url: "https://github.com/matsuura-aya-archive" } };
+const ld = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": WEBSITE_ID,
+  url: SITE_URL,
+  name: SITE,
+  inLanguage: "ja",
+  license: CC0,
+  about: { "@id": entityId("people/matsuura-aya") },
+  publisher: { "@type": "Organization", name: "matsuura-aya-archive", url: "https://github.com/matsuura-aya-archive" },
+  potentialAction: { "@type": "SearchAction", target: `${SITE_URL}search/?q={search_term_string}`, "query-input": "required name=search_term_string" },
+};
 const noHit = T("見つかりませんでした(>_<) 別の言葉でも探してみてください！", "該当するものは見つかりませんでした。キーワードを変えて、もう一度お試しください。");
 const todayHead = T("♪", "。");
 const todayNone = T("今日の出来事は、まだ見つかっていません…。近い日の出来事はこちら！", "今日の出来事は、まだ登録されていません。近い日の出来事です。");

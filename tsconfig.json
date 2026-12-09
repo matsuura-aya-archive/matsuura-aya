@@ -18,7 +18,8 @@
   "include": [
     "packages/*/src",
     "packages/*/test",
-    "packages/*/scripts"
+    "packages/*/scripts",
+    "packages/site/worker"
   ],
   "exclude": [
     "packages/site/src"

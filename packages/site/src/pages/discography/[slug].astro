@@ -4,6 +4,7 @@ import Base from "../../layouts/Base.astro";
 import { all, byDate, byId, releasesOf, slugOf, str, sungPerfsOfWork, workOfRecording, type D } from "../../lib/data.ts";
 import { creditsLine, dot, esc, FORMAT, KIND_RG, link, nameJa, Notes, pageFoot, titleOf, VERSION, whereOf } from "../../lib/html.ts";
 import { BASE } from "../../lib/urls.ts";
+import { entityHead } from "../../lib/jsonld.ts";
 
 export function getStaticPaths() {
   return all("release-group").map((e) => ({ params: { slug: slugOf(String(e.data.id)) }, props: { id: String(e.data.id) } }));
@@ -46,9 +47,8 @@ const lives = [...workIds]
   .sort((a, b) => byDate(a.p.date, b.p.date));
 const liveHtml = lives.map((x) => `<li><span class="date">${dot(x.p.date)}</span> ${link(x.w)} ⇒ ${link(x.p.id)}${whereOf(x.p) ? `（${esc(whereOf(x.p))}）` : ""}</li>`).join("");
 const title = titleOf(d);
-const ld = { "@context": "https://schema.org", "@type": d.kind === "video" ? "CreativeWork" : "MusicAlbum", name: title, alternateName: [d.name?.kana, d.name?.romaji].filter(Boolean), datePublished: d.first_release_date ?? undefined, dateModified: d.updated ?? undefined };
 ---
-<Base title={title} current="ディスコグラフィ" description={`${KIND_RG[str(d.kind)] ?? "作品"}: ${title}`} head={[{ tag: "script", attrs: { type: "application/ld+json" }, content: JSON.stringify(ld) }]}>
+<Base title={title} current="ディスコグラフィ" description={`${KIND_RG[str(d.kind)] ?? "作品"}: ${title}`} head={entityHead(d)}>
   <p class="crumb"><a href={BASE}>トップ</a> &gt; <a href={`${BASE}discography/`}>ディスコグラフィ</a> &gt; {title}</p>
   <h1 class="page-title">{title}</h1>
   <p class="reading">{d.name?.kana ?? ""}{d.name?.romaji && <>　<span class="roman">{d.name.romaji}</span></>}</p>

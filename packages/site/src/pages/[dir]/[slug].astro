@@ -4,8 +4,9 @@
 import Base from "../../layouts/Base.astro";
 import { byDate, byId, entities, perfsOfWork, slugOf, str, sung, sungPerfsOfWork, type D } from "../../lib/data.ts";
 import { barsTable, byYear, venueMap } from "../../lib/stats.ts";
+import { entityHead } from "../../lib/jsonld.ts";
 import {
-  backrefsHtml, basicRows, bodyHtml, chaptersHtml, externalLinks, externalUrls, fieldStatusHtml, groupsOfWork, historyHtml,
+  backrefsHtml, basicRows, bodyHtml, chaptersHtml, externalLinks, fieldStatusHtml, groupsOfWork, historyHtml,
   listUrl, pending, playersHtml, readingLine, recordingsOfWork, setlistHtml, tracksHtml, TYPE_LABEL, valueLabel,
 } from "../../lib/entity.ts";
 import { dot, esc, KIND_RG, link, Notes, PERF_KIND, pageFoot, T, titleOf, whereOf } from "../../lib/html.ts";
@@ -17,12 +18,6 @@ export function getStaticPaths() {
     .map((e) => ({ params: { dir: urlDir(String(e.data.type)), slug: slugOf(String(e.data.id)) }, props: { id: String(e.data.id) } }));
 }
 
-const SCHEMA_TYPE: Record<string, string> = {
-  person: "Person", group: "MusicGroup", organization: "Organization", work: "MusicComposition", recording: "MusicRecording",
-  release: "MusicRelease", tour: "EventSeries", performance: "MusicEvent", venue: "Place", production: "CreativeWork",
-  appearance: "Event", publication: "CreativeWork", feature: "Article", award: "Thing", milestone: "Event", quote: "Quotation",
-  "cultural-reference": "CreativeWork", news: "NewsArticle", source: "CreativeWork",
-};
 // 一覧のページの名前（メニューと合わせる）と、メニューで光らせる項目
 const LIST: Record<string, [string, string]> = {
   work: ["楽曲", "楽曲"], performance: ["ライブ", "ライブ"], source: ["出典", "出典"], milestone: ["年表", "年表"],
@@ -116,17 +111,9 @@ const ext = externalLinks(d);
 const aliases = (d.aliases as string[] | undefined) ?? [];
 const reading = isSource ? "" : readingLine(d, n);
 const back = backrefsHtml(id, shown);
-const ld: D = { "@context": "https://schema.org", "@type": SCHEMA_TYPE[type] ?? "Thing", name: title };
-const alt = [d.name?.kana, d.name?.romaji, d.name?.en, ...aliases].filter(Boolean);
-if (alt.length) ld.alternateName = alt;
-const sameAs = externalUrls(d);
-if (sameAs.length) ld.sameAs = sameAs;
-if (isSource && d.url) ld.url = d.url;
-if (type === "performance" && d.date) ld.startDate = d.date;
-if (d.updated) ld.dateModified = d.updated;
 const description = `${TYPE_LABEL[type] ?? ""}：${title}${type === "performance" ? `（${dot(d.date)}、${whereOf(d)}）` : ""}`;
 ---
-<Base title={title} current={current} description={description} head={[{ tag: "script", attrs: { type: "application/ld+json" }, content: JSON.stringify(ld) }]}>
+<Base title={title} current={current} description={description} head={entityHead(d)}>
   <p class="crumb"><a href={BASE}>トップ</a> &gt; <a href={listUrl(type)}>{listName}</a> &gt; {title}</p>
   <h1 class="page-title">{title}</h1>
   {(reading || lead) && <p class="reading" set:html={[lead, reading].filter(Boolean).join("　")} />}

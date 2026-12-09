@@ -1,10 +1,13 @@
-// Cloudflare Workers の静的アセットとして配信する（docs/PLAN.md §9.1、#80）。
+// Cloudflare Workers で配信する（docs/PLAN.md §9.1、#80）。静的アセットを先に探し、ないときだけ Worker（worker/index.ts）が動く。
+// Worker は実体ごとの JSON と Markdown（/api/v1/…）を返す（#174。D-079、D-081）。
 // デプロイは .github/workflows/deploy.yml が行う。手順は ops/cloudflare/README.md
 {
   "name": "matsuura-aya",
+  "main": "worker/index.ts",
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
   },

@@ -26,3 +26,10 @@ export function pathOfId(id: string): string {
 /** サイトの base（プレビューはブランチごとのパスで配る。astro.config.mjs と同じ環境変数） */
 export const BASE = (process.env.AYA_BASE_PATH ?? "/").replace(/\/?$/, "/");
 export const withBase = (path: string) => `${BASE}${path.replace(/^\//, "")}`;
+
+/** 公開の URL（JSON-LD の @id、llms.txt など。astro.config.mjs の site と同じ環境変数） */
+export const SITE_URL = new URL(BASE, process.env.AYA_SITE_URL ?? "http://localhost").href;
+export const absUrl = (path: string) => new URL(path.replace(/^\//, ""), SITE_URL).href;
+
+/** 機械向けの JSON と Markdown の URL（`/api/v1/works/addicted.json`。内部 ID のパスに固定。D-081） */
+export const apiUrl = (id: string, ext: "json" | "md") => withBase(`api/v1/${id}.${ext}`);

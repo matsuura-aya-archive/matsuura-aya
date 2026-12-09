@@ -52,7 +52,8 @@ const beacon = process.env.AYA_CF_BEACON_TOKEN;
     <title>{pageTitle}</title>
     {description && <meta name="description" content={description} />}
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
-    {head.map((h) => (h.tag === "script" ? <script is:inline {...h.attrs} set:html={h.content ?? ""} /> : null))}
+    <link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/" />
+    {head.map((h) => (h.tag === "script" ? <script is:inline {...h.attrs} set:html={h.content ?? ""} /> : h.tag === "link" ? <link {...h.attrs} /> : null))}
     {
       // Cookie を使わない Cloudflare Web Analytics（D-083）。トークンは公開してよい値で、デプロイのときだけ渡す
       beacon && <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: beacon })} />

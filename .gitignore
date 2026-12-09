@@ -17,3 +17,4 @@ __pycache__/
 .obsidian/plugins/
 .obsidian/community-plugins.json
 .obsidian/cache
+.wrangler/
