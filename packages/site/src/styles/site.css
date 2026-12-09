@@ -299,7 +299,8 @@ body.v-ab .t08, body.v-f .t03 { display: none; }
 .yearbars .num { width: 3.5em; }
 .yearbars .bars { font-size: 0; vertical-align: middle; }
 .kind, .hist td:nth-child(2) { white-space: nowrap; }
-.sources a, .date { white-space: nowrap; }
+.sources a[rel], .date { white-space: nowrap; }
+.sources { overflow-wrap: anywhere; }
 @media (prefers-reduced-motion: reduce) {
   .ticker > span { animation: none; padding-left: 8px; }
   .new { animation: none; }
@@ -349,3 +350,15 @@ body.v-ab .t08, body.v-f .t03 { display: none; }
 .legacy summary { cursor: pointer; }
 .legacy hr { border: 0; border-top: 1px dotted #999; }
 @media (max-width: 640px) { .legacy { overflow-x: auto; } .legacy table { font-size: 12px; } }
+
+/* ---------- 実体のページ（#169） ---------- */
+h3.sub { font-size: 13px; margin: 10px 0 4px; }
+.player { margin: 8px 0; }
+.player-btn { font: inherit; font-size: 13px; padding: 3px 10px; cursor: pointer; }
+.player-frame { display: block; width: 100%; max-width: 660px; border: 0; margin: 4px 0; }
+.player-video { aspect-ratio: 16 / 9; height: auto; }
+.memo p { margin: 6px 0; }
+details { margin: 8px 0; }
+details summary { cursor: pointer; font-size: 13px; }
+.v-ab .player-btn { background: var(--pale); color: var(--dark); border: 1px solid var(--main-lt); }
+.v-f .player-btn { background: var(--p2); color: #fff; border: 1px solid var(--p3); border-radius: 3px; }

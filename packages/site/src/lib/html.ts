@@ -52,7 +52,15 @@ export function titleOf(d: D): string {
     return d.name ? nameJa(d) : tour ? nameJa(tour) : "公演";
   }
   if (d.type === "source") return str(d.title);
-  return nameJa(d);
+  if (d.name || d.title) return nameJa(d);
+  // 名前のない種類は、日付と内容の最初の文から作る
+  const short = (v: unknown) => {
+    const first = str(v).split("。")[0]!;
+    return first.length > 40 ? `${first.slice(0, 39)}…` : first;
+  };
+  if (d.type === "milestone") return short(d.description) || str(d.id);
+  if (d.type === "quote" || d.type === "news") return `${dot(str(d.date).replace(/\?$/, ""))} ${short(d.summary)}`.trim();
+  return str(d.id);
 }
 
 /** 公演の会場と回（同じ日の昼夜を見分ける） */
@@ -118,8 +126,16 @@ export class Notes {
 /** ページの下: 確認済みの割合、最終更新、履歴、誤りの報告（PLAN §9.1） */
 export function pageFoot(d: D, n: Notes): string {
   const file = byId.get(str(d.id))?.file;
-  const q = new URLSearchParams({ template: "correction.yml", title: `誤りの報告: ${titleOf(d)}`, target: str(d.id) });
-  return `<div class="page-foot"><p>${n.rate()} ／ 最終更新 ${dot(d.updated)} ／ <a href="${REPO}/commits/main/${esc(file)}">このページの更新履歴</a> ／ <a href="${esc(`${REPO}/issues/new?${q}`)}">${T("間違いを見つけたら教えてください！", "間違いがありましたらお知らせください")}</a></p></div>`;
+  const issue = (template: string, title: string) => esc(`${REPO}/issues/new?${new URLSearchParams({ template, title: `${title}: ${titleOf(d)}`, target: str(d.id) })}`);
+  const parts = [
+    n.rate(),
+    d.updated ? `最終更新 ${dot(d.updated)}` : "",
+    `<a href="${REPO}/commits/main/${esc(file)}">このページの更新履歴</a>`,
+    `<a href="${REPO}/blob/main/${esc(file)}">データ</a>`,
+    `<a href="${issue("info.yml", "情報の提供")}">${T("情報をお持ちの方はぜひ！", "情報を提供する")}</a>`,
+    `<a href="${issue("correction.yml", "誤りの報告")}">${T("間違いを見つけたら教えてください！", "間違いがありましたらお知らせください")}</a>`,
+  ];
+  return `<div class="page-foot"><p>${parts.filter(Boolean).join(" ／ ")}</p></div>`;
 }
 
 export function creditsLine(work: D | undefined, rec: D | undefined): string {

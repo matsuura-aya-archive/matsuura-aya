@@ -1,0 +1,138 @@
+---
+// 実体のページ（#169。D-081 の URL、D-082 の印と出典、D-083 のプレーヤー、PLAN §9.1）。
+// 作品（/discography/）は discography/[slug].astro にある。ほかの種類はすべてここで作る（他の歌手だけが歌った楽曲も。D-077）
+import Base from "../../layouts/Base.astro";
+import { byId, entities, perfsOfWork, slugOf, str, type D } from "../../lib/data.ts";
+import {
+  backrefsHtml, basicRows, bodyHtml, chaptersHtml, externalLinks, externalUrls, fieldStatusHtml, groupsOfWork, historyHtml,
+  listUrl, pending, playersHtml, readingLine, recordingsOfWork, setlistHtml, tracksHtml, TYPE_LABEL, valueLabel,
+} from "../../lib/entity.ts";
+import { dot, esc, KIND_RG, link, Notes, PERF_KIND, pageFoot, T, titleOf, whereOf } from "../../lib/html.ts";
+import { BASE, urlDir } from "../../lib/urls.ts";
+
+export function getStaticPaths() {
+  return entities
+    .filter((e) => e.data.type !== "release-group")
+    .map((e) => ({ params: { dir: urlDir(String(e.data.type)), slug: slugOf(String(e.data.id)) }, props: { id: String(e.data.id) } }));
+}
+
+const SCHEMA_TYPE: Record<string, string> = {
+  person: "Person", group: "MusicGroup", organization: "Organization", work: "MusicComposition", recording: "MusicRecording",
+  release: "MusicRelease", tour: "EventSeries", performance: "MusicEvent", venue: "Place", production: "CreativeWork",
+  appearance: "Event", publication: "CreativeWork", feature: "Article", award: "Thing", milestone: "Event", quote: "Quotation",
+  "cultural-reference": "CreativeWork", news: "NewsArticle", source: "CreativeWork",
+};
+// 一覧のページの名前（メニューと合わせる）と、メニューで光らせる項目
+const LIST: Record<string, [string, string]> = {
+  work: ["楽曲", "楽曲"], performance: ["ライブ", "ライブ"], source: ["出典", "出典"], milestone: ["年表", "年表"],
+};
+// 出典のページで見せる項目と順（D-051。private_copy は出さない）
+const SOURCE_FIELDS: [string, string][] = [
+  ["kind", "種類"], ["reliability", "信頼度"], ["d_reason", "信頼度 D の理由"], ["url", "URL"], ["wayback", "Wayback"],
+  ["publisher", "発行元"], ["published", "日付"], ["accessed", "取得日"], ["item", "資料"], ["locator", "箇所"],
+];
+const SOURCE_KIND: Record<string, string> = { web: "Web", x: "X", physical: "現物", library: "図書館の資料", streaming: "配信", import: "データベースからの取り込み" };
+
+const e = byId.get(Astro.props.id)!;
+const d = e.data as D;
+const id = str(d.id);
+const type = str(d.type);
+const n = new Notes(d);
+const title = titleOf(d);
+const [listName, current] = LIST[type] ?? [TYPE_LABEL[type] ?? type, ""];
+const isSource = type === "source";
+
+// 種類ごとの段。[見出し, HTML]。空の段は出さない
+const sections: [string, string][] = [];
+const shown = new Set<string>(); // 段で見せたので「関連するページ」から外すもの
+let basic = "";
+let lead = "";
+let player = "";
+
+if (isSource) {
+  basic = SOURCE_FIELDS.filter(([k]) => d[k] !== null && d[k] !== undefined && d[k] !== "")
+    .map(([k, label]) => {
+      const v = d[k];
+      const cell = k === "kind" ? esc(SOURCE_KIND[str(v)] ?? v) : k === "url" || k === "wayback" ? `<a href="${esc(v)}" rel="nofollow">${esc(v)}</a>` : k === "published" || k === "accessed" ? dot(v) : esc(v);
+      return `<tr><th>${label}</th><td>${cell}</td></tr>`;
+    })
+    .join("");
+} else if (type === "work") {
+  basic = basicRows(d, n, new Set(["credits"]));
+  const credits = ((d.credits as D[]) ?? []).map((c) => `<tr><th>${esc(valueLabel("role", c.role))}</th><td>${c.ref ? link(c.ref, str(c.as) || undefined) : esc(c.as)}${n.mark(`credits[${str(c.role)}]`)}</td></tr>`).join("");
+  sections.push(["クレジット", `<table class="info">${credits || `<tr><td>${pending()}</td></tr>`}</table>`]);
+  const recs = (recordingsOfWork.get(id) ?? []).slice().sort((a, b) => (a.version === "original" ? -1 : 0) - (b.version === "original" ? -1 : 0));
+  const withStream = recs.find((r) => r.streaming && r.version === "original") ?? recs.find((r) => r.streaming);
+  player = playersHtml(withStream?.streaming);
+  const groups = [...(groupsOfWork.get(id) ?? [])]
+    .map((g) => byId.get(g)?.data as D)
+    .filter(Boolean)
+    .sort((a, b) => str(a.first_release_date).localeCompare(str(b.first_release_date)))
+    .map((g) => `<li><span class="date">${dot(g.first_release_date)}</span> <span class="tag tag-${esc(g.kind)}">${KIND_RG[str(g.kind)] ?? ""}</span> ${link(g.id)}</li>`)
+    .join("");
+  sections.push(["収録された作品", `<ul class="dated">${groups || `<li>${pending()}</li>`}</ul>`]);
+  if (recs.length) {
+    sections.push(["音源", `<ul class="plain-list">${recs.map((r) => `<li>${link(r.id)}${r.version && r.version !== "original" ? ` <span class="ver">${esc(r.version_label ?? valueLabel("version", r.version))}</span>` : ""}${r.duration ? `（${esc(r.duration)}）` : ""}</li>`).join("")}</ul>`]);
+    for (const r of recs) shown.add(str(r.id));
+  }
+  const perfs = (perfsOfWork.get(id) ?? []).slice().sort((a, b) => str(a.date).localeCompare(str(b.date)));
+  for (const p of perfs) shown.add(str(p.id));
+  const stat = perfs.length
+    ? `<p class="stat">記録のある歌唱 <strong class="big">${perfs.length}</strong> 回（初めて：${dot(perfs[0]!.date)}、最後：${dot(perfs.at(-1)!.date)}）</p>`
+    : `<p class="small">${T("歌われた記録は、まだ見つかっていません…。", "歌唱の記録は、現在調べ中です。わかり次第、更新します。")}</p>`;
+  const list = perfs.map((p) => `<li><span class="date">${dot(p.date)}</span> <a href="${BASE}performances/${slugOf(str(p.id))}/">${esc(titleOf(p))}</a>（${esc([PERF_KIND[str(p.kind)], whereOf(p)].filter(Boolean).join("、"))}）</li>`).join("");
+  sections.push(["歌唱の記録", `${stat}<ul class="dated">${list}</ul>`]);
+} else if (type === "performance") {
+  basic = basicRows(d, n);
+  lead = `${dot(d.date)}　${esc(whereOf(d))}`;
+  const basis = d.setlist_basis ? `<p class="small">曲順の根拠：${esc(valueLabel("setlist_basis", d.setlist_basis))}${n.mark("setlist_basis")}</p>` : "";
+  const table = setlistHtml(d, n);
+  sections.push([`曲順`, table ? basis + table : `<p>${T("曲順は、まだ調べ中です…。分かり次第UPします！", "曲順は現在調べ中です。わかり次第、更新します。")}</p>`]);
+} else {
+  basic = basicRows(d, n);
+  if (type === "release" || type === "recording") player = playersHtml(d.streaming);
+  if (type === "release") {
+    lead = [d.edition, d.catalog_number].filter(Boolean).map(esc).join("　");
+    const tracks = tracksHtml(d, n);
+    if (tracks) sections.push([`収録曲${(d.tracks as D[]).length ? `（${(d.tracks as D[]).length} 曲）` : ""}`, tracks]);
+    const chapters = chaptersHtml(d, n);
+    if (chapters) sections.push(["収録内容（章）", chapters]);
+  }
+  if (type === "milestone") lead = esc(dot(d.date));
+}
+
+const body = isSource ? "" : bodyHtml(d, n);
+const ext = externalLinks(d);
+const aliases = (d.aliases as string[] | undefined) ?? [];
+const reading = isSource ? "" : readingLine(d, n);
+const back = backrefsHtml(id, shown);
+const ld: D = { "@context": "https://schema.org", "@type": SCHEMA_TYPE[type] ?? "Thing", name: title };
+const alt = [d.name?.kana, d.name?.romaji, d.name?.en, ...aliases].filter(Boolean);
+if (alt.length) ld.alternateName = alt;
+const sameAs = externalUrls(d);
+if (sameAs.length) ld.sameAs = sameAs;
+if (isSource && d.url) ld.url = d.url;
+if (type === "performance" && d.date) ld.startDate = d.date;
+if (d.updated) ld.dateModified = d.updated;
+const description = `${TYPE_LABEL[type] ?? ""}：${title}${type === "performance" ? `（${dot(d.date)}、${whereOf(d)}）` : ""}`;
+---
+<Base title={title} current={current} description={description} head={[{ tag: "script", attrs: { type: "application/ld+json" }, content: JSON.stringify(ld) }]}>
+  <p class="crumb"><a href={BASE}>トップ</a> &gt; <a href={listUrl(type)}>{listName}</a> &gt; {title}</p>
+  <h1 class="page-title">{title}</h1>
+  {(reading || lead) && <p class="reading" set:html={[lead, reading].filter(Boolean).join("　")} />}
+  {aliases.length > 0 && <p class="small">別の表記：{aliases.join("、")}</p>}
+  {(basic || !sections.length) && <>
+    <h2 class="band">{isSource ? "出典の情報" : "基本データ"}</h2>
+    <table class="info" set:html={basic || `<tr><td>${pending()}</td></tr>`} />
+  </>}
+  {ext && <p class="small">外部のデータベース：<Fragment set:html={ext} /></p>}
+  {player && <Fragment set:html={player} />}
+  {player && <script is:inline>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".player-btn");if(!b)return;var f=document.createElement("iframe"),h=+b.getAttribute("data-h");f.src=b.getAttribute("data-src");f.title="プレーヤー";f.loading="lazy";f.allow="autoplay *; encrypted-media *; fullscreen *";f.setAttribute("allowfullscreen","");f.className=h?"player-frame":"player-frame player-video";if(h)f.height=h;b.parentNode.replaceChild(f,b)})</script>}
+  {sections.map(([h, html]) => <><h2 class="band">{h}</h2><Fragment set:html={html} /></>)}
+  {body && <><h2 class="band">メモ</h2><div class="memo" set:html={body} /></>}
+  <Fragment set:html={n.sourcesHtml()} />
+  {back && <><h2 class="band">{isSource ? "この出典を使う記録" : "関連するページ"}</h2><Fragment set:html={back} /></>}
+  {!isSource && <Fragment set:html={fieldStatusHtml(id)} />}
+  <Fragment set:html={historyHtml(e.file)} />
+  <Fragment set:html={pageFoot(d, n)} />
+</Base>
