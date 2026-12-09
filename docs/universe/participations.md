@@ -72,13 +72,13 @@ PLAN §5.8 の「全件」のうち、名義に松浦もユニットもない作
 | プッチベスト 8 DVD | DVD | 2007-12-12 |  |  | [EPBE-5272](https://up-front-works.jp/release/396/) |  |  |  | `release-groups/epbe-5272` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | プッチベスト8 | Album + Compilation | 2007-12-12 | 2007-12-12 |  | [EPCE-5527](https://up-front-works.jp/release/678/) | [8ad080c7](https://musicbrainz.org/release-group/8ad080c7-ce7b-3336-bbd9-edc0948930ea) |  |  | `release-groups/epce-5527` |  |
 | 歌ドキッ！ Vol.9 | DVD | 2008-04-09 |  |  | [EPBE-5285](https://up-front-works.jp/release/404/) |  |  |  | `release-groups/epbe-5285` | MusicBrainz の松浦の作品にない（品番で結べない） |
-| さだのうた | Album |  | 2008-10-22 |  |  | [d5bf0cb1](https://musicbrainz.org/release-group/d5bf0cb1-3eb7-36dc-89f0-0171246d4e0a) |  |  | `release-groups/sada-no-uta` |  |
-| 男と女 -TWO HEARTS TWO VOICES- | Album |  | 2008-11-19 |  |  | [c6caccfb](https://musicbrainz.org/release-group/c6caccfb-89d4-4e8b-8938-8b9fb549811f) |  |  | `release-groups/otoko-to-onna-two-hearts-two-voices` |  |
+| さだのうた | Album |  | 2008-10-22 |  |  | [d5bf0cb1](https://musicbrainz.org/release-group/d5bf0cb1-3eb7-36dc-89f0-0171246d4e0a) |  |  | `release-groups/frca-1198` |  |
+| 男と女 -TWO HEARTS TWO VOICES- | Album |  | 2008-11-19 |  |  | [c6caccfb](https://musicbrainz.org/release-group/c6caccfb-89d4-4e8b-8938-8b9fb549811f) |  |  | `release-groups/uicz-4187` |  |
 | ハロー！プロジェクトシャッフルユニット メガベスト | CDアルバム | 2008-12-10 |  |  | [EPCE-5602](https://up-front-works.jp/release/709/) |  |  |  | `release-groups/epce-5602` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | ハロー！プロジェクトスペシャルユニット メガベスト | CDアルバム | 2008-12-10 |  |  | [EPCE-5604](https://up-front-works.jp/release/711/) |  |  |  | `release-groups/epce-5604` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | プッチベスト 9 DVD | DVD | 2008-12-10 |  |  | [EPBE-5312](https://up-front-works.jp/release/423/) |  |  |  | `release-groups/epbe-5312` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | プッチベスト9 | Album + Compilation | 2008-12-10 | 2008-12-10 |  | [EPCE-5590](https://up-front-works.jp/release/708/) | [482b6c6c](https://musicbrainz.org/release-group/482b6c6c-e994-335f-93a5-94075b0affed) |  |  | `release-groups/epce-5590` |  |
-| アメリカンポップス＆スタンダード〜テネシーワルツ〜 | Album |  | 2009-02-25 |  |  | [3ee5ec6d](https://musicbrainz.org/release-group/3ee5ec6d-0e36-402b-833d-23af178f5696) |  |  | `release-groups/american-pops-and-standard-tennessee-waltz` |  |
+| アメリカンポップス＆スタンダード〜テネシーワルツ〜 | Album |  | 2009-02-25 |  |  | [3ee5ec6d](https://musicbrainz.org/release-group/3ee5ec6d-0e36-402b-833d-23af178f5696) |  |  | `release-groups/fkcx-5041` |  |
 | Hello! Project 2009 Winter ワンダフルハーツ公演 ～ 革命元年 ～/エルダークラブ公演～Thank you for your LOVE！～ | DVD | 2009-03-25 |  |  | [HKBN-50108](https://up-front-works.jp/release/4290/) |  |  |  | `release-groups/hkbn-50108` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | Hello! Project 2009 Winter 決定！ハロ☆プロ アワード ’09～エルダークラブ卒業記念スペシャル～ | DVD | 2009-04-15 |  |  | [HKBN-50112](https://up-front-works.jp/release/4292/) |  |  |  | `release-groups/hkbn-50112` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | プッチベスト10 | Album + Compilation | 2009-12-02 | 2009-12-02 |  | [EPCE-5677](https://up-front-works.jp/release/760/)、[EPBE-5364](https://up-front-works.jp/release/451/) | [d6b6c8bd](https://musicbrainz.org/release-group/d6b6c8bd-d33d-40de-b02a-ecfe0249b0d2) |  |  | `release-groups/epce-5677` |  |

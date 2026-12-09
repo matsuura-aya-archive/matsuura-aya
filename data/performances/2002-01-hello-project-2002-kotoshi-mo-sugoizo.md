@@ -18,7 +18,7 @@ setlist:
   - { order: 7, section: main, work: works/koibito-wa-kokoro-no-oendan, performers: [groups/country-musume, people/ishikawa-rika] }
   - { order: 8, section: main, work: works/afurechau-be-in-love, performers: [people/goto-maki] }
   - { order: 9, section: main, work: works/mini-moni-hinamatsuri, performers: [groups/minimoni] }
-  - { order: 10, section: main, work: works/mikan-no-hana-saku-oka, performers: [people/inaba-atsuko, people/ishii-rika, people/fujimoto-miki, people/satoda-mai] }
+  - { order: 10, section: main, work: works/pkcp-5003-6, performers: [people/inaba-atsuko, people/ishii-rika, people/fujimoto-miki, people/satoda-mai] }
   - { order: 11, section: main, work: works/lets-do-dai-hakken, performers: [people/fujimoto-miki] }
   - { order: 12, section: main, work: works/futarigurashi, performers: [people/nakazawa-yuko] }
   - { order: 13, section: main, work: works/jonetsu-yuki-miraisen, performers: [groups/coconuts-musume] }

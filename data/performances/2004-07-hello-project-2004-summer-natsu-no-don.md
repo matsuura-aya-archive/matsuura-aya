@@ -9,7 +9,7 @@ venue: null
 setlist_basis: video
 performers: [groups/morning-musume, people/nakazawa-yuko, people/abe-natsumi, people/yasuda-kei, people/goto-maki, people/inaba-atsuko, people/matsuura-aya, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, groups/hello-project-kids, groups/berryz-kobo, groups/w, people/ayaka, people/umeda-erika, people/murakami-megumi, people/yajima-maimi, people/suzuki-airi, people/nakajima-saki, people/okai-chisato, people/hagiwara-mai, people/iida-kaori, people/konno-asami, people/fujimoto-miki]
 setlist:
-  - { order: 1, section: main, work: works/good-bye-natsuo, performers: [people/matsuura-aya, groups/hello-project-kids] }
+  - { order: 1, section: main, work: works/epce-5216-1, performers: [people/matsuura-aya, groups/hello-project-kids] }
   - { order: 2, section: main, work: works/your-song-seishun-sensei, performers: [people/matsuura-aya] }
   - { order: 3, section: main, work: works/kiseki-no-kaori-dance, performers: [people/matsuura-aya] }
   - { order: 4, section: main, work: works/saa-sassoku-moriagete-iko-ka, performers: [groups/melon-kinenbi] }
@@ -36,7 +36,7 @@ setlist:
   - { order: 25, section: main, work: works/ai-araba-its-all-right, performers: [groups/morning-musume] }
   - { order: 26, section: main, work: works/renai-revolution-21, performers: [groups/morning-musume] }
   - { order: 27, section: main, work: works/i-wish, performers: [groups/morning-musume] }
-  - { order: 28, section: main, work: works/yeah-meccha-holiday, performers: [groups/morning-musume, people/nakazawa-yuko, people/abe-natsumi, people/yasuda-kei, people/goto-maki, people/inaba-atsuko, people/matsuura-aya, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, groups/hello-project-kids, groups/berryz-kobo, groups/w, people/ayaka, people/umeda-erika, people/murakami-megumi, people/yajima-maimi, people/suzuki-airi, people/nakajima-saki, people/okai-chisato, people/hagiwara-mai, people/iida-kaori, people/konno-asami, people/fujimoto-miki] }
+  - { order: 28, section: main, work: works/epce-5158-1, performers: [groups/morning-musume, people/nakazawa-yuko, people/abe-natsumi, people/yasuda-kei, people/goto-maki, people/inaba-atsuko, people/matsuura-aya, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, groups/hello-project-kids, groups/berryz-kobo, groups/w, people/ayaka, people/umeda-erika, people/murakami-megumi, people/yajima-maimi, people/suzuki-airi, people/nakajima-saki, people/okai-chisato, people/hagiwara-mai, people/iida-kaori, people/konno-asami, people/fujimoto-miki] }
   - { order: 29, section: main, work: works/go-girl-koi-no-victory, note: "出演: V.A." }
 video: [releases/hkbn-50046]
 sources:

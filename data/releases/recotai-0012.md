@@ -12,7 +12,7 @@ release_date: 2024-11-03
 price: null
 label: null
 tracks:
-  - { no: 1, recording: recordings/love-namidairo }
+  - { no: 1, recording: recordings/epce-5117-1 }
   - { no: 2, recording: recordings/oo-joshi-kosei-no-shucho }
 sources:
   - { ref: sources/oricon-prof-266867-products, supports: [name, jan, release_date] }

@@ -8,9 +8,9 @@ format: digital
 catalog_number: null
 release_date: null
 tracks:
-  - { no: 1, recording: recordings/the-bigaku }
+  - { no: 1, recording: recordings/epce-5176-1 }
   - { no: 2, recording: recordings/i-know }
-  - { no: 3, recording: recordings/the-bigaku-instrumental }
+  - { no: 3, recording: recordings/epce-5176-3 }
 streaming: { apple_music: https://music.apple.com/jp/album/the-%E7%BE%8E%E5%AD%A6-ep/205711259 }
 sources:
   - { ref: sources/itunes-lookup-80269133, supports: [name, release_group, edition, format, tracks, streaming] }

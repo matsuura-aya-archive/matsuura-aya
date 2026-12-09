@@ -27,9 +27,9 @@ setlist:
   - { order: 16, section: main, work: works/kawaii-kare, performers: [groups/melon-kinenbi] }
   - { order: 17, section: main, work: works/kiseki-no-kaori-dance, performers: [people/matsuura-aya] }
   - { order: 18, section: main, work: works/the-last-night, performers: [people/matsuura-aya] }
-  - { order: 19, section: main, work: works/good-bye-natsuo, performers: [people/matsuura-aya] }
+  - { order: 19, section: main, work: works/epce-5216-1, performers: [people/matsuura-aya] }
   - { order: 20, section: main, work: works/ai-araba-its-all-right, performers: [groups/morning-musume] }
-  - { order: 21, section: main, work: works/shabondama, performers: [groups/morning-musume] }
+  - { order: 21, section: main, work: works/pkcp-5003-13, performers: [groups/morning-musume] }
   - { order: 22, section: main, work: works/the-peace, performers: [groups/morning-musume] }
   - { order: 23, section: main, work: works/soda-were-alive, performers: [groups/morning-musume] }
   - { order: 24, section: main, work: works/22sai-no-watashi, performers: [people/abe-natsumi] }

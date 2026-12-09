@@ -8,9 +8,9 @@ format: digital
 catalog_number: null
 release_date: null
 tracks:
-  - { no: 1, recording: recordings/yeah-meccha-holiday }
+  - { no: 1, recording: recordings/epce-5158-1 }
   - { no: 2, recording: recordings/tsumannai-yo }
-  - { no: 3, recording: recordings/yeah-meccha-holiday-instrumental }
+  - { no: 3, recording: recordings/epce-5158-3 }
 streaming: { apple_music: https://music.apple.com/jp/album/yeah-%E3%82%81%E3%81%A3%E3%81%A1%E3%82%83%E3%83%9B%E3%83%AA%E3%83%87%E3%82%A3-ep/187181271 }
 sources:
   - { ref: sources/itunes-lookup-80269133, supports: [name, release_group, edition, format, tracks, streaming] }

@@ -8,9 +8,9 @@ format: digital
 catalog_number: null
 release_date: null
 tracks:
-  - { no: 1, recording: recordings/tropical-koishiteru }
+  - { no: 1, recording: recordings/epce-5105-1 }
   - { no: 2, recording: recordings/yugure }
-  - { no: 3, recording: recordings/tropical-koishiteru-instrumental }
+  - { no: 3, recording: recordings/epce-5105-3 }
 streaming: { apple_music: https://music.apple.com/jp/album/%E3%83%88%E3%83%AD%E3%83%94%E3%82%AB-%E3%83%AB%E6%81%8B%E3%81%97%E3%81%A6-%E3%82%8B-ep/187155181 }
 sources:
   - { ref: sources/itunes-lookup-80269133, supports: [name, release_group, edition, format, tracks, streaming] }

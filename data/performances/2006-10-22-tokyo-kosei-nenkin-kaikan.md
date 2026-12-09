@@ -12,8 +12,8 @@ setlist:
   - { order: 2, section: main, work: works/watarasebashi, performers: [people/matsuura-aya] }
   - { order: 3, section: main, work: works/ki-ga-tsukeba-anata, performers: [people/matsuura-aya] }
   - { order: 4, title: BRASS Act., section: main, performers: [people/matsuura-aya], note: "公式の収録内容の章名。曲かどうかは出典にない" }
-  - { order: 5, section: main, work: works/the-bigaku, performers: [people/matsuura-aya] }
-  - { order: 6, section: main, work: works/good-bye-natsuo, performers: [people/matsuura-aya] }
+  - { order: 5, section: main, work: works/epce-5176-1, performers: [people/matsuura-aya] }
+  - { order: 6, section: main, work: works/epce-5216-1, performers: [people/matsuura-aya] }
   - { order: 7, section: main, work: works/navi-ga-kowareta-ojisama-love-chance, performers: [people/matsuura-aya] }
   - { order: 8, section: main, work: works/uchu-de-la-ta-ta, performers: [people/matsuura-aya] }
   - { order: 9, section: main, work: works/thanks, performers: [people/matsuura-aya] }

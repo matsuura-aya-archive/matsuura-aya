@@ -11,7 +11,7 @@ performers: [groups/morning-musume, people/nakazawa-yuko, people/yasuda-kei, peo
 setlist:
   - { order: 1, section: main, work: works/dekkai-uchu-ni-ai-ga-aru, note: "出演: V.A." }
   - { order: 2, section: main, work: works/the-peace, note: "出演: V.A." }
-  - { order: 3, section: main, work: works/yeah-meccha-holiday, note: "出演: V.A." }
+  - { order: 3, section: main, work: works/epce-5158-1, note: "出演: V.A." }
   - { order: 4, section: main, work: works/the-manpower, note: "出演: V.A." }
   - { order: 5, section: main, work: works/robokiss, note: "出演: V.A." }
   - { order: 6, section: main, work: works/kacchoii-ze-japan, note: "出演: V.A." }
@@ -20,7 +20,7 @@ setlist:
   - { order: 9, section: main, work: works/mini-moni-janken-pyon, note: "出演: V.A." }
   - { order: 10, section: main, work: works/ai-no-sono-touch-my-heart, note: "出演: V.A." }
   - { order: 11, section: main, work: works/akai-nikkicho, note: "出演: V.A." }
-  - { order: 12, section: main, work: works/momoiro-kataomoi, note: "出演: V.A." }
+  - { order: 12, section: main, work: works/epce-5141-1, note: "出演: V.A." }
   - { order: 13, section: main, work: works/koi-no-telephone-goal, note: "出演: V.A." }
   - { order: 14, section: main, work: works/genshoku-gal-hade-ni-yukube, note: "出演: V.A." }
   - { order: 15, section: main, work: works/watarasebashi, note: "出演: V.A." }

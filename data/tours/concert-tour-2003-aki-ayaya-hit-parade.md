@@ -6,7 +6,7 @@ aliases: [あややヒットパレード]
 kind: solo
 period: { from: 2003-08-30, to: 2003-12-07 }
 performers: [people/matsuura-aya]
-video: [release-groups/concert-tour-2003-aki-ayaya-hit-parade]
+video: [release-groups/epbe-5108]
 sources:
   - { ref: sources/helloproject-matsuuraaya-discography-20040409, supports: [name, kind, period, performers, video] }
   - { ref: sources/helloproject-information-tour-20030806, supports: [period] }

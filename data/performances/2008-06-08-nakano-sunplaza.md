@@ -22,11 +22,11 @@ setlist:
   - { order: 12, section: main, work: works/double-rainbow, performers: [people/matsuura-aya] }
   - { order: 13, section: main, work: works/koishite-gomen-ne, performers: [people/matsuura-aya] }
   - { order: 14, section: main, work: works/kiseki-no-kaori-dance, performers: [people/matsuura-aya] }
-  - { order: 15, section: main, work: works/the-bigaku, performers: [people/matsuura-aya] }
-  - { order: 16, section: main, work: works/yeah-meccha-holiday, performers: [people/matsuura-aya] }
-  - { order: 17, section: encore, work: works/love-namidairo, performers: [people/matsuura-aya] }
+  - { order: 15, section: main, work: works/epce-5176-1, performers: [people/matsuura-aya] }
+  - { order: 16, section: main, work: works/epce-5158-1, performers: [people/matsuura-aya] }
+  - { order: 17, section: encore, work: works/epce-5117-1, performers: [people/matsuura-aya] }
   - { order: 18, section: encore, work: works/kanosei-no-michi, performers: [people/matsuura-aya] }
-  - { order: 19, section: encore, work: works/egao-ni-namida, performers: [people/matsuura-aya], note: "公式の収録内容の曲名は「笑顔に涙〜THANK YOU! DEAR MY FRIENDS〜」" }
+  - { order: 19, section: encore, work: works/epce-5136-6, performers: [people/matsuura-aya], note: "公式の収録内容の曲名は「笑顔に涙〜THANK YOU! DEAR MY FRIENDS〜」" }
 video: [releases/epbe-5303]
 sources:
   - { ref: sources/up-front-works-epbe-5303, supports: [setlist_basis, setlist, performers] }

@@ -8,15 +8,15 @@ format: digital
 catalog_number: null
 release_date: null
 tracks:
-  - { no: 1, recording: recordings/good-bye-natsuo }
-  - { no: 2, recording: recordings/get-up-rapper-version }
+  - { no: 1, recording: recordings/epce-5216-1 }
+  - { no: 2, recording: recordings/epce-5259-2 }
   - { no: 3, recording: recordings/kanosei-no-michi }
-  - { no: 4, recording: recordings/nee }
+  - { no: 4, recording: recordings/epce-5203-1 }
   - { no: 5, recording: recordings/original-jinsei }
   - { no: 6, recording: recordings/koishite-gomen-ne }
   - { no: 7, recording: recordings/the-last-night }
   - { no: 8, recording: recordings/watashi-to-watashi-to-watashi }
-  - { no: 9, recording: recordings/yeah-meccha-holiday-high-tuned-mix }
+  - { no: 9, recording: recordings/epce-5259-9 }
   - { no: 10, recording: recordings/namida-no-wake }
   - { no: 11, recording: recordings/love-train }
 streaming: { apple_music: https://music.apple.com/jp/album/x3/195403942 }

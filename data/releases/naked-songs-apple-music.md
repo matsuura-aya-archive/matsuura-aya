@@ -14,9 +14,9 @@ tracks:
   - { no: 4, recording: recordings/oshare-naked-songs }
   - { no: 5, recording: recordings/i-know-naked-songs }
   - { no: 6, recording: recordings/hajimete-kuchibiru-wo-kasaneta-yoru-naked-songs }
-  - { no: 7, recording: recordings/love-namidairo-naked-songs }
+  - { no: 7, recording: recordings/epce-5440-1-7 }
   - { no: 8, recording: recordings/dokki-doki-love-mail-naked-songs }
-  - { no: 9, recording: recordings/tropical-koishiteru-naked-songs }
+  - { no: 9, recording: recordings/epce-5440-1-9 }
   - { no: 10, recording: recordings/dont-know-why }
   - { no: 11, recording: recordings/suna-wo-kamu-yo-ni-namida-naked-songs }
   - { no: 12, recording: recordings/dearest }

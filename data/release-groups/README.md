@@ -97,7 +97,7 @@
 | [赤いフリージア](akai-freesia.md) | 2003-01-29 | single | 確認済み |
 | [T・W・O](t-w-o.md) | 2003-01-29 | album | 確認済み |
 | [ブギートレイン'03](boogie-train-03.md) | 2003-02-05 | single | 確認済み |
-| [仔犬ダンの物語 オリジナルサウンドトラック](koinu-dan-no-monogatari-original-soundtrack.md) | 2003-02-14 | album | 確認済み |
+| [仔犬ダンの物語 オリジナルサウンドトラック](epce-5197.md) | 2003-02-14 | album | 確認済み |
 | [Yeah！ めっちゃライブ at 中野サンプラザ](epbe-5061.md) | 2003-02-19 | video | 確認済み |
 | [アロハロ！松浦亜弥DVD](epbe-5062.md) | 2003-02-26 | video | 確認済み |
 | [MIKI①](miki-1.md) | 2003-02-26 | album | 確認済み |
@@ -151,8 +151,8 @@
 | [愛あらば IT'S ALL RIGHT](ai-araba-its-all-right.md) | 2004-01-21 | single | 確認済み |
 | [シングルV「奇跡の香りダンス。」](epbe-5107.md) | 2004-01-21 | video | 確認済み |
 | [奇跡の香りダンス。](kiseki-no-kaori-dance.md) | 2004-01-28 | single | 確認済み |
-| [コンサートツアー2003秋 あややヒットパレード！](concert-tour-2003-aki-ayaya-hit-parade.md) | 2004-02-04 | video | 確認済み |
 | [エーゲ海に抱かれて](eegekai-ni-dakarete.md) | 2004-02-04 | single | 確認済み |
+| [コンサートツアー2003秋 あややヒットパレード！](epbe-5108.md) | 2004-02-04 | video | 確認済み |
 | [元気のない日の子守唄/長良川の晴れ](genki-no-nai-hi-no-komoriuta-nagaragawa-no-hare.md) | 2004-02-11 | single | 確認済み |
 | [FS5 卒業](pkcp-5035.md) | 2004-02-25 | album | 確認済み |
 | [あなたなしでは生きてゆけない](anata-nashi-de-wa-ikite-yukenai.md) | 2004-03-03 | single | 確認済み |
@@ -281,8 +281,8 @@
 | [つんく♂ベスト作品集（上）「シャ乱Ｑ～モーニング娘。」](qwct-10014.md) | 2007-09-26 | compilation | 確認済み |
 | [だんな様](danna-sama.md) | 2007-10-10 | single | 確認済み |
 | [ダブル レインボウ](double-rainbow.md) | 2007-10-10 | album | 確認済み |
-| [服部良一～生誕100周年記念トリビュート・アルバム～](hattori-ryoichi-tribute.md) | 2007-10-17 | compilation | 確認済み |
 | [都会っ子 純情](tokaikko-junjo.md) | 2007-10-17 | single | 確認済み |
+| [服部良一～生誕100周年記念トリビュート・アルバム～](upci-1071.md) | 2007-10-17 | compilation | 確認済み |
 | [歌ドキッ！ Vol.5](epbe-5267.md) | 2007-10-24 | video | 確認済み |
 | [歌ドキッ！ Vol.6](epbe-5268.md) | 2007-10-24 | video | 確認済み |
 | [息を重ねましょう](iki-wo-kasanemasho.md) | 2007-10-24 | single | 確認済み |
@@ -304,12 +304,12 @@
 | [リゾナント ブルー](resonant-blue.md) | 2008-04-16 | single | 確認済み |
 | [涙の色](namida-no-iro.md) | 2008-04-23 | single | 確認済み |
 | [きずな](kizuna.md) | 2008-05-21 | single | 確認済み |
-| [マノピアノ](manopiano.md) | 2008-06-29 | single | 確認済み |
+| [マノピアノ](tgcs-5025.md) | 2008-06-29 | single | 確認済み |
 | [Come Together](come-together.md) | 2008-09-10 | single | 確認済み |
 | [松浦亜弥コンサートツアー2008春 『AYA The Witch』](epbe-5303.md) | 2008-09-24 | video | 確認済み |
-| [さだまさしトリビュート さだのうた](sada-no-uta.md) | 2008-10-22 | compilation | 確認済み |
+| [さだまさしトリビュート さだのうた](frca-1198.md) | 2008-10-22 | compilation | 確認済み |
 | [MADAYADE](madayade.md) | 2008-11-05 | single | 確認済み |
-| [男と女 -TWO HEARTS TWO VOICES-](otoko-to-onna-two-hearts-two-voices.md) | 2008-11-19 | album | 確認済み |
+| [男と女 -TWO HEARTS TWO VOICES-](uicz-4187.md) | 2008-11-19 | album | 確認済み |
 | [FOREVER LOVE](forever-love.md) | 2008-11-26 | single | 確認済み |
 | [スクリーン](screen.md) | 2008-12-03 | single | 確認済み |
 | [カントリー娘。 メガベスト](country-musume-mega-best.md) | 2008-12-10 | best | 確認済み |
@@ -319,15 +319,15 @@
 | [ハロー！プロジェクトスペシャルユニット メガベスト](epce-5604.md) | 2008-12-10 | album | 確認済み |
 | [MEGA MELON](mega-melon.md) | 2008-12-10 | best | 確認済み |
 | [太陽とシスコムーン/T&Cボンバー メガベスト](taiyo-to-ciscomoon-t-c-bomber-mega-best.md) | 2008-12-10 | best | 確認済み |
-| [ラララ-ソソソ](lalala-sososo.md) | 2008-12-13 | single | 確認済み |
+| [ラララ-ソソソ](tgcs-5086.md) | 2008-12-13 | single | 確認済み |
 | [Berryz工房 スッペシャル ベスト Vol.1](berryz-kobo-special-best-vol-1.md) | 2009-01-14 | best | 確認済み |
 | [想いあふれて](omoi-afurete.md) | 2009-01-21 | album | 確認済み |
-| [はぴ☆はぴ サンデー！](hapi-hapi-sunday.md) | 2009-02-04 | single | 確認済み |
+| [はぴ☆はぴ サンデー！](epce-5615.md) | 2009-02-04 | single | 確認済み |
 | [チョコレート魂](chocolate-damashii.md) | 2009-02-11 | single | 確認済み |
 | [泣いちゃうかも](naichau-kamo.md) | 2009-02-18 | single | 確認済み |
-| [アメリカンポップス＆スタンダード ～テネシーワルツ～](american-pops-and-standard-tennessee-waltz.md) | 2009-02-25 | album | 確認済み |
 | [シングルV「チョコレート魂」](epbe-5320.md) | 2009-02-25 | video | 確認済み |
-| [ケンチャナ ～大丈夫～](kenchana-daijobu.md) | 2009-02-25 | single | 確認済み |
+| [アメリカンポップス＆スタンダード ～テネシーワルツ～](fkcx-5041.md) | 2009-02-25 | album | 確認済み |
+| [ケンチャナ ～大丈夫～](pkcp-2043.md) | 2009-02-25 | single | 確認済み |
 | [抱きしめて 抱きしめて](dakishimete-dakishimete.md) | 2009-03-11 | single | 確認済み |
 | [プラチナ 9 DISC](platinum-9-disc.md) | 2009-03-18 | album | 確認済み |
 | [Hello! Project 2009 Winter ワンダフルハーツ公演 ～ 革命元年 ～/エルダークラブ公演～Thank you for your LOVE！～](hkbn-50108.md) | 2009-03-25 | video | 確認済み |
@@ -337,7 +337,7 @@
 | [プッチベスト 10](epce-5677.md) | 2009-12-02 | album | 確認済み |
 | [松浦亜弥コンサートツアー2009秋 ～想いあふれて～](epbe-5365.md) | 2009-12-23 | video | 確認済み |
 | [TOHOKU RAKUTEN GOLDEN EAGLES 5TH ANNIVERSARY “SONGS of RAKUTEN EAGLES”](ufcw-1005.md) | 2009-12-23 | album | 確認済み |
-| [根の歌](ne-no-uta.md) | 2010 | single | 確認済み |
+| [根の歌](umck-5303.md) | 2010 | single | 確認済み |
 | [Love こいコンピ](pkcp-5158.md) | 2010-06-02 | album | 確認済み |
 | [Tears なみだコンピ](pkcp-5159.md) | 2010-06-02 | album | 確認済み |
 | [Click you Link me](click-you-link-me.md) | 2010-11-24 | album | 確認済み |

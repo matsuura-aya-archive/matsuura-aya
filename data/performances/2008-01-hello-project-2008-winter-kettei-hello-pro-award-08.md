@@ -31,7 +31,7 @@ setlist:
   - { order: 20, section: main, work: works/tokaikko-junjo, note: "出演: V.A." }
   - { order: 21, section: main, work: works/special-generation, note: "出演: V.A." }
   - { order: 22, section: main, work: works/narihajimeta-koi-no-bell, note: "出演: V.A." }
-  - { order: 23, section: main, work: works/yeah-meccha-holiday, note: "出演: V.A." }
+  - { order: 23, section: main, work: works/epce-5158-1, note: "出演: V.A." }
   - { order: 24, section: main, work: works/love-peace-hero-ga-yattekita, note: "出演: V.A." }
   - { order: 25, section: main, work: works/bonkyu-bonkyu-bomb-girl, note: "出演: V.A." }
   - { order: 26, section: main, work: works/koisuru-angel-heart, note: "出演: V.A." }

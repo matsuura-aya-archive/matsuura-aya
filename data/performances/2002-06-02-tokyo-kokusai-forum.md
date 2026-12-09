@@ -9,10 +9,10 @@ setlist_basis: video
 performers: [people/matsuura-aya, people/heike-michiyo]
 # 映像作品の題に「2002.6.02 at 東京国際フォーラム」とあり、曲順は章の並びから取る
 setlist:
-  - { order: 1, section: main, work: works/momoiro-kataomoi, performers: [people/matsuura-aya] }
+  - { order: 1, section: main, work: works/epce-5141-1, performers: [people/matsuura-aya] }
   - { order: 2, section: main, work: works/oshare, performers: [people/matsuura-aya] }
   - { order: 3, section: main, work: works/machiawase, performers: [people/matsuura-aya] }
-  - { order: 4, section: main, work: works/yeah-meccha-holiday, performers: [people/matsuura-aya] }
+  - { order: 4, section: main, work: works/epce-5158-1, performers: [people/matsuura-aya] }
   - { order: 5, section: main, work: works/so-ieba, performers: [people/matsuura-aya] }
   - { order: 6, section: main, work: works/s-kun, performers: [people/matsuura-aya] }
   - { order: 7, section: main, work: works/murasakishikibu, performers: [people/heike-michiyo] }
@@ -21,10 +21,10 @@ setlist:
   - { order: 10, section: main, work: works/dokki-doki-love-mail, performers: [people/matsuura-aya] }
   - { order: 11, section: main, work: works/zettai-tokeru-mondai-x, performers: [people/matsuura-aya] }
   - { order: 12, section: main, work: works/100kai-no-kiss, performers: [people/matsuura-aya] }
-  - { order: 13, section: main, work: works/tropical-koishiteru, performers: [people/matsuura-aya] }
-  - { order: 14, section: main, work: works/love-namidairo, performers: [people/matsuura-aya] }
+  - { order: 13, section: main, work: works/epce-5105-1, performers: [people/matsuura-aya] }
+  - { order: 14, section: main, work: works/epce-5117-1, performers: [people/matsuura-aya] }
   - { order: 15, section: main, work: works/hajimete-kuchibiru-wo-kasaneta-yoru, performers: [people/matsuura-aya] }
-  - { order: 16, section: main, work: works/egao-ni-namida, performers: [people/matsuura-aya] }
+  - { order: 16, section: main, work: works/epce-5136-6, performers: [people/matsuura-aya] }
 video: [releases/epbe-5039]
 sources:
   - { ref: sources/billboard-japan-goods-86968, supports: [kind, date, venue, performers, video] }

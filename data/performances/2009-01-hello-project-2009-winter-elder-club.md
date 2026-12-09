@@ -14,12 +14,12 @@ setlist:
   - { order: 3, section: main, work: works/junen-ai, performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yasuda-kei] }
   - { order: 4, section: main, work: works/screen, performers: [people/abe-natsumi] }
   - { order: 5, section: main, work: works/koi-no-telephone-goal, performers: [people/abe-natsumi] }
-  - { order: 6, section: main, work: works/lalala-sososo, performers: [people/mano-erina] }
+  - { order: 6, section: main, work: works/tgcs-5086-1, performers: [people/mano-erina] }
   - { order: 7, section: main, work: works/give-me-up, performers: [groups/melon-kinenbi] }
-  - { order: 8, section: main, work: works/kenchana-daijobu, performers: [people/maeda-yuki] }
+  - { order: 8, section: main, work: works/pkcp-2043-1, performers: [people/maeda-yuki] }
   - { order: 9, section: main, work: works/baby-koi-ni-knock-out, performers: [people/yasuda-kei, people/yoshizawa-hitomi, people/ogawa-makoto] }
   - { order: 10, section: main, work: works/100kai-no-kiss, performers: [people/matsuura-aya] }
-  - { order: 11, section: main, work: works/yeah-meccha-holiday, performers: [people/matsuura-aya] }
+  - { order: 11, section: main, work: works/epce-5158-1, performers: [people/matsuura-aya] }
   - { order: 12, section: main, work: works/tanpopo-album-version, performers: [people/iida-kaori, people/yaguchi-mari, people/ishikawa-rika, people/konno-asami, people/shibata-ayumi] }
   - { order: 13, section: main, work: works/eegekai-ni-dakarete, performers: [people/iida-kaori] }
   - { order: 14, section: main, work: works/this-is-unmei, performers: [groups/melon-kinenbi] }
@@ -33,7 +33,7 @@ setlist:
   - { order: 22, section: main, work: works/come-together, performers: [groups/gatas-brilhantes-hp] }
   - { order: 23, section: main, work: works/narihajimeta-koi-no-bell, performers: [groups/gatas-brilhantes-hp] }
   - { order: 24, section: medley, work: works/morning-coffee, performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yaguchi-mari, people/yasuda-kei], medley: "モーニングコーヒー→真夏の光線" }
-  - { order: 25, section: medley, work: works/manatsu-no-kosen, performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yaguchi-mari, people/yasuda-kei], medley: "モーニングコーヒー→真夏の光線" }
+  - { order: 25, section: medley, work: works/epde-1033-1, performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yaguchi-mari, people/yasuda-kei], medley: "モーニングコーヒー→真夏の光線" }
   - { order: 26, section: medley, work: works/ai-araba-its-all-right, performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yaguchi-mari, people/yasuda-kei, people/ishikawa-rika, people/yoshizawa-hitomi, people/konno-asami, people/ogawa-makoto, people/fujimoto-miki], medley: "愛あらば IT'S ALL RIGHT→ザ☆ピ〜ス！→LOVEマシーン" }
   - { order: 27, section: medley, work: works/the-peace, performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yaguchi-mari, people/yasuda-kei, people/ishikawa-rika, people/yoshizawa-hitomi, people/konno-asami, people/ogawa-makoto, people/fujimoto-miki], medley: "愛あらば IT'S ALL RIGHT→ザ☆ピ〜ス！→LOVEマシーン" }
   - { order: 28, section: medley, work: works/love-machine, performers: [people/nakazawa-yuko, people/iida-kaori, people/abe-natsumi, people/yaguchi-mari, people/yasuda-kei, people/ishikawa-rika, people/yoshizawa-hitomi, people/konno-asami, people/ogawa-makoto, people/fujimoto-miki], medley: "愛あらば IT'S ALL RIGHT→ザ☆ピ〜ス！→LOVEマシーン" }

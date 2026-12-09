@@ -50,7 +50,7 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。`pnpm ay
 | ×3 | Album | 2004-01-01 | 2004-01-01 | 2004-01-01 | [EPCE-5259](https://up-front-works.jp/release/2741/) | [27a5ba9d](https://musicbrainz.org/release-group/27a5ba9d-0ec8-329e-a0cb-f0fa34f16e24) | [Q3052593](https://www.wikidata.org/wiki/Q3052593) | オリジナル・アルバム | `release-groups/x3` |  |
 | シングルV「奇跡の香りダンス。」 | DVDシングルV | 2004-01-21 |  |  | [EPBE-5107](https://up-front-works.jp/release/2700/) |  |  | DVD/VHS（シングル） | `release-groups/epbe-5107` | MusicBrainz の松浦の作品にない（品番で結べない）、Wikipedia の日付（2004-01-28）が違う |
 | 奇跡の香りダンス。 | Single | 2004-01-28 | 2004-01-28 | 2004-01-28 | [EPCE-5262](https://up-front-works.jp/release/2742/) | [11f39387](https://musicbrainz.org/release-group/11f39387-f1a4-3776-8056-7aa6a219e5ad) | [Q3052373](https://www.wikidata.org/wiki/Q3052373) | シングル | `release-groups/kiseki-no-kaori-dance` |  |
-| コンサートツアー2003秋 あややヒットパレード！ | DVD | 2004-02-04 |  |  | [EPBE-5108](https://up-front-works.jp/release/2701/) |  |  | DVD/VHS（コンサート） | `release-groups/concert-tour-2003-aki-ayaya-hit-parade` | MusicBrainz の松浦の作品にない（品番で結べない） |
+| コンサートツアー2003秋 あややヒットパレード！ | DVD | 2004-02-04 |  |  | [EPBE-5108](https://up-front-works.jp/release/2701/) |  |  | DVD/VHS（コンサート） | `release-groups/epbe-5108` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | FS5〜卒業〜（「なごり雪」「スカボロー・フェア」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/pkcp-5035` |  |
 | 風信子 (ヒヤシンス) | Single | 2004-03-10 | 2004-03-10 | 2004-03-10 | [EPCE-5278](https://up-front-works.jp/release/2744/) | [b40d9885](https://musicbrainz.org/release-group/b40d9885-b35e-3857-8607-7e73cedd8155) | [Q3053052](https://www.wikidata.org/wiki/Q3053052) | シングル | `release-groups/hyacinth` |  |
 | 松浦亜弥 シングルVクリップス② | DVD | 2004-04-14 |  |  | [EPBE-5113](https://up-front-works.jp/release/2702/) |  |  | DVD/VHS（シングル） | `release-groups/epbe-5113` | MusicBrainz の松浦の作品にない（品番で結べない） |
@@ -83,21 +83,21 @@ PLAN §5.8 の「全件」のうち、MusicBrainz と Wikidata の分。`pnpm ay
 | 松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』 | DVD | 2007-01-17 |  |  | [EPBE-5225](https://up-front-works.jp/release/2716/) |  |  | DVD/VHS（コンサート） | `release-groups/epbe-5225` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | 笑顔 | Single | 2007-08-29 | 2007-08-29 | 2007-08-29 | [EPCE-5495](https://up-front-works.jp/release/2758/) | [5b920762](https://musicbrainz.org/release-group/5b920762-8d67-367f-bb69-062522f59fc6) | [Q3049120](https://www.wikidata.org/wiki/Q3049120) | シングル | `release-groups/egao` |  |
 | シングルV「笑顔」 | DVDシングルV | 2007-09-12 |  |  | [EPBE-5261](https://up-front-works.jp/release/2717/) |  |  | DVD/VHS（シングル） | `release-groups/epbe-5261` | MusicBrainz の松浦の作品にない（品番で結べない） |
-| 服部良一 〜生誕100周年記念トリビュート・アルバム〜（日野皓正のトランペット演奏で「ラッパと娘」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/hattori-ryoichi-tribute` |  |
+| 服部良一 〜生誕100周年記念トリビュート・アルバム〜（日野皓正のトランペット演奏で「ラッパと娘」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/upci-1071` |  |
 | AYA The Witch | Other + Live | 2008-09-24 | 2008 |  | [EPBE-5303](https://up-front-works.jp/release/2720/) | [99cd32ce](https://musicbrainz.org/release-group/99cd32ce-e623-41a4-8657-46aa371e50ec) |  | DVD/VHS（コンサート） | `release-groups/epbe-5303` |  |
 | 松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～ | DVD | 2008-01-23 |  |  | [EPBE-5279](https://up-front-works.jp/release/2718/) |  |  | DVD/VHS（コンサート） | `release-groups/epbe-5279` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | きずな | Single | 2008-05-21 | 2008-05-21 | 2008-05-21 | [EPCE-5558](https://up-front-works.jp/release/2760/)、[EPBE-5293](https://up-front-works.jp/release/2719/) | [7c2887f9](https://musicbrainz.org/release-group/7c2887f9-5855-398c-8378-caa62c17c09d) | [Q2705817](https://www.wikidata.org/wiki/Q2705817) | シングル、DVD/VHS（シングル） | `release-groups/kizuna` |  |
-| さだまさしトリビュート さだのうた（「道化師のソネット」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/sada-no-uta` |  |
-| 男と女 -TWO HEARTS TWO VOICES-（「あなたに逢いたくて」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/otoko-to-onna-two-hearts-two-voices` |  |
+| さだまさしトリビュート さだのうた（「道化師のソネット」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/frca-1198` |  |
+| 男と女 -TWO HEARTS TWO VOICES-（「あなたに逢いたくて」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/uicz-4187` |  |
 | プッチベスト9（「花いちもんめ」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/epce-5590` |  |
 | 想いあふれて | Album | 2009-01-21 | 2009-01-21 | 2009 | [EPCE-5611](https://up-front-works.jp/release/2761/) | [fcb03424](https://musicbrainz.org/release-group/fcb03424-7176-312e-b0af-059428661171) | [Q3352105](https://www.wikidata.org/wiki/Q3352105) | オリジナル・アルバム | `release-groups/omoi-afurete` |  |
 | チョコレート魂 | Single | 2009-02-11 | 2009-02-11 | 2009-02-11 | [EPCE-5617](https://up-front-works.jp/release/2762/) | [9cb4e20c](https://musicbrainz.org/release-group/9cb4e20c-1cf1-37dc-aab2-8b0207f98f36) | [Q2964292](https://www.wikidata.org/wiki/Q2964292) | シングル | `release-groups/chocolate-damashii` |  |
-| アメリカンポップス&スタンダード 〜テネシーワルツ〜（「ヘイ・ポーラ」（原題・Hey! Paula -1962-）） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/american-pops-and-standard-tennessee-waltz` |  |
+| アメリカンポップス&スタンダード 〜テネシーワルツ〜（「ヘイ・ポーラ」（原題・Hey! Paula -1962-）） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/fkcx-5041` |  |
 | シングルV「チョコレート魂」 | DVDシングルV | 2009-02-25 |  |  | [EPBE-5320](https://up-front-works.jp/release/2721/) |  |  | DVD/VHS（シングル） | `release-groups/epbe-5320` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | Many Happy Returns（「飾りじゃないのよ涙は」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/many-happy-returns` |  |
 | 松浦亜弥コンサートツアー2009秋 ～想いあふれて～ | DVD | 2009-12-23 |  |  | [EPBE-5365](https://up-front-works.jp/release/2722/) |  |  | DVD/VHS（コンサート） | `release-groups/epbe-5365` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | Click you Link me | Album | 2010-11-24 | 2010-11-24 | 2010 | [EPCE-5732](https://up-front-works.jp/release/2763/) | [4d34e403](https://musicbrainz.org/release-group/4d34e403-74cc-4e6a-b919-db2ebc2fddf5) | [Q2979019](https://www.wikidata.org/wiki/Q2979019) | 企画アルバム | `release-groups/click-you-link-me` |  |
-| 根の歌（シングル）（「根の歌」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/ne-no-uta` |  |
+| 根の歌（シングル）（「根の歌」） | その他参加作品 |  |  |  |  |  |  | その他参加作品 | `release-groups/umck-5303` |  |
 | ふたり大阪 | Single |  | 2011-03-30 |  |  | [b906823d](https://musicbrainz.org/release-group/b906823d-0de1-4c74-9ce9-e4942edb657f) |  | その他参加作品 | `release-groups/futari-osaka-digital` | Wikipedia の日付（2011-03-18）が違う |
 | 松浦亜弥 10TH ANNIVERSARY BEST | Album + Compilation | 2011-12-21 | 2011-12-21 | 2011-12-21 | [EPCE-5831](https://up-front-works.jp/release/2764/) | [6a3a278c](https://musicbrainz.org/release-group/6a3a278c-30ca-442f-a1f4-826064a5be62) | [Q2874833](https://www.wikidata.org/wiki/Q2874833) | ベスト・アルバム | `release-groups/aya-matsuura-10th-anniversary-best` |  |
 | 松浦亜弥 ラグジュアリー・クリスマス・ナイト 2013 at COTTON CLUB | BD | 2015-02-11 |  |  | [EPXE-5061](https://up-front-works.jp/release/4056/) |  |  | Blu-ray（コンサート） | `release-groups/epxe-5061` | MusicBrainz の松浦の作品にない（品番で結べない） |

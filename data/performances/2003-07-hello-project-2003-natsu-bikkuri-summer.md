@@ -9,7 +9,7 @@ venue: null
 setlist_basis: video
 performers: [people/matsuura-aya, groups/salt5, people/goto-maki, groups/hello-project-kids, people/nakazawa-yuko, groups/country-musume, people/konno-asami, people/fujimoto-miki, people/inaba-atsuko, groups/coconuts-musume, people/maeda-yuki, people/abe-natsumi, groups/melon-kinenbi, groups/morning-musume]
 setlist:
-  - { order: 1, section: main, work: works/get-up-rapper, performers: [groups/salt5] }
+  - { order: 1, section: main, work: works/epce-5221-2, performers: [groups/salt5] }
   - { order: 2, section: main, work: works/kowarenai-ai-ga-hoshii-no, performers: [groups/7air] }
   - { order: 3, section: main, work: works/be-all-right, performers: [groups/11water] }
   - { order: 4, section: main, work: works/ware-wa-uminoko, note: "出演: Hello! Project" }
@@ -28,11 +28,11 @@ setlist:
   - { order: 17, section: main, work: works/chance-of-love, performers: [groups/melon-kinenbi] }
   - { order: 18, section: main, work: works/akai-freesia, performers: [groups/melon-kinenbi] }
   - { order: 19, section: main, work: works/saa-koibito-ni-naro, performers: [groups/melon-kinenbi] }
-  - { order: 20, section: main, work: works/good-bye-natsuo, performers: [people/matsuura-aya] }
-  - { order: 21, section: main, work: works/nee, performers: [people/matsuura-aya] }
-  - { order: 22, section: main, work: works/love-namidairo, performers: [people/matsuura-aya, groups/hello-project-kids] }
-  - { order: 23, section: main, work: works/yeah-meccha-holiday, performers: [people/matsuura-aya] }
-  - { order: 24, section: main, work: works/shabondama, performers: [groups/morning-musume] }
+  - { order: 20, section: main, work: works/epce-5216-1, performers: [people/matsuura-aya] }
+  - { order: 21, section: main, work: works/epce-5203-1, performers: [people/matsuura-aya] }
+  - { order: 22, section: main, work: works/epce-5117-1, performers: [people/matsuura-aya, groups/hello-project-kids] }
+  - { order: 23, section: main, work: works/epce-5158-1, performers: [people/matsuura-aya] }
+  - { order: 24, section: main, work: works/pkcp-5003-13, performers: [groups/morning-musume] }
   - { order: 25, section: main, work: works/koko-ni-iru-ze, performers: [groups/morning-musume] }
   - { order: 26, section: main, work: works/do-it-now, performers: [groups/morning-musume] }
   - { order: 27, section: main, work: works/as-for-one-day, performers: [groups/morning-musume] }

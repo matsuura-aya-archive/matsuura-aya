@@ -27,7 +27,7 @@ setlist:
   - { order: 16, section: main, work: works/kuyashi-namida-porori, note: "出演: V.A." }
   - { order: 17, section: main, work: works/inshoha-renoir-no-yo-ni, note: "出演: V.A." }
   - { order: 18, section: main, work: works/zutto-suki-de-ii-desu-ka, note: "出演: V.A." }
-  - { order: 19, section: main, work: works/sogen-no-hito, note: "出演: V.A." }
+  - { order: 19, section: main, work: works/epce-5191-1, note: "出演: V.A." }
   - { order: 20, section: main, work: works/love-machine, note: "出演: V.A." }
   - { order: 21, section: main, work: works/iroppoi-jirettai, note: "出演: V.A." }
   - { order: 22, section: main, title: "真夏の光線 ～ ハッピーサマーウェディング", note: "出演: V.A." }

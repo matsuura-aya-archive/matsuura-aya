@@ -17,16 +17,16 @@ setlist:
   - { order: 3, section: main, work: works/uchu-de-la-ta-ta, performers: [people/matsuura-aya, people/inaba-atsuko] }
   - { order: 4, section: main, work: works/100kai-no-kiss, performers: [people/matsuura-aya] }
   - { order: 5, section: main, work: works/diary, performers: [people/matsuura-aya] }
-  - { order: 6, section: main, work: works/good-bye-natsuo, performers: [people/matsuura-aya] }
+  - { order: 6, section: main, work: works/epce-5216-1, performers: [people/matsuura-aya] }
   - { order: 7, section: main, work: works/motokare, performers: [people/matsuura-aya] }
-  - { order: 8, section: main, work: works/momoiro-kataomoi, performers: [people/matsuura-aya] }
+  - { order: 8, section: main, work: works/epce-5141-1, performers: [people/matsuura-aya] }
   - { order: 9, section: main, work: works/from-that-sky-kaedama-ha-katamende, performers: [people/matsuura-aya] }
   - { order: 10, section: main, work: works/dokki-doki-love-mail, performers: [people/matsuura-aya] }
   - { order: 11, section: main, work: works/shall-we-love, performers: [people/matsuura-aya], note: "公式の収録内容の曲名は「SHALL WE LOVE？(松浦Version)」" }
-  - { order: 12, section: main, work: works/the-bigaku, performers: [people/matsuura-aya] }
-  - { order: 13, section: main, work: works/love-namidairo, performers: [people/matsuura-aya] }
-  - { order: 14, section: main, work: works/yeah-meccha-holiday, performers: [people/matsuura-aya] }
-  - { order: 15, section: main, work: works/sogen-no-hito, performers: [people/matsuura-aya] }
+  - { order: 12, section: main, work: works/epce-5176-1, performers: [people/matsuura-aya] }
+  - { order: 13, section: main, work: works/epce-5117-1, performers: [people/matsuura-aya] }
+  - { order: 14, section: main, work: works/epce-5158-1, performers: [people/matsuura-aya] }
+  - { order: 15, section: main, work: works/epce-5191-1, performers: [people/matsuura-aya] }
   - { order: 16, section: main, work: works/i-know, performers: [people/matsuura-aya] }
 video: [releases/epbe-5089]
 conflicts:

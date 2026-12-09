@@ -124,7 +124,7 @@ W8 には、東京国際フォーラムの 6/28 公演の情報は誤りだっ�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2003-08-30〜12-07 | **コンサートツアー2003秋 ～あややヒットパレード！～**（31 公演（三田祭の特別編を含む）） | W10、W11 | 登録済み `tours/concert-tour-2003-aki-ayaya-hit-parade`。映像は `release-groups/concert-tour-2003-aki-ayaya-hit-parade` |
+| 2003-08-30〜12-07 | **コンサートツアー2003秋 ～あややヒットパレード！～**（31 公演（三田祭の特別編を含む）） | W10、W11 | 登録済み `tours/concert-tour-2003-aki-ayaya-hit-parade`。映像は `release-groups/epbe-5108` |
 | 2003-08-30 | 埼玉 三郷市文化会館 | W10 | 登録済み `performances/2003-08-30-misato-shimin-bunka-kaikan-1`、`performances/2003-08-30-misato-shimin-bunka-kaikan-2` |
 | 2003-09-04 | 静岡 アクトシティ浜松 | W10 | 登録済み `performances/2003-09-04-act-city-hamamatsu` |
 | 2003-09-06 | 大阪 大阪厚生年金会館・大ホール | W10 | 登録済み `performances/2003-09-06-osaka-kosei-nenkin-kaikan-1`、`performances/2003-09-06-osaka-kosei-nenkin-kaikan-2` |

@@ -8,12 +8,12 @@ format: digital
 catalog_number: null
 release_date: null
 tracks:
-  - { no: 1, recording: recordings/love-namidairo }
+  - { no: 1, recording: recordings/epce-5117-1 }
   - { no: 2, recording: recordings/100kai-no-kiss }
   - { no: 3, recording: recordings/zettai-tokeru-mondai-x }
-  - { no: 4, recording: recordings/egao-ni-namida }
-  - { no: 5, recording: recordings/momoiro-kataomoi }
-  - { no: 6, recording: recordings/yeah-meccha-holiday }
+  - { no: 4, recording: recordings/epce-5136-6 }
+  - { no: 5, recording: recordings/epce-5141-1 }
+  - { no: 6, recording: recordings/epce-5158-1 }
   - { no: 7, recording: recordings/kanosei-no-michi }
   - { no: 8, recording: recordings/ki-ga-tsukeba-anata }
   - { no: 9, recording: recordings/happiness }
