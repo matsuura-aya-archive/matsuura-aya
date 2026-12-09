@@ -9,6 +9,7 @@ import {
   romajiFromSortName,
   romajiOfArtist,
   entityToMarkdown,
+  freeId,
   mss,
   mssFromMs,
   planRelease,
@@ -278,6 +279,42 @@ describe("他の歌手の盤（--works）", () => {
     expect(tracks[0]!.recording).toBeTruthy();
     expect(tracks[1]).toEqual({ no: 2, title: "カップリング" });
     expect(plan.create.some((c) => c.id.startsWith("works/") && (c.data.name as { ja: string }).ja === "他の曲")).toBe(true);
+  });
+});
+
+describe("同名の別の実体と ID が重なるとき（STYLE §1）", () => {
+  it("発売の年を付け、それも重なれば品番を付ける", () => {
+    const ex = new Existing([...existingData, file("works/a", { type: "work", name: { ja: "A" } }), file("works/b", { type: "work", name: { ja: "B" } }), file("works/b-2003", { type: "work", name: { ja: "B2" } })]);
+    expect(freeId(ex, "works/new", "2003-10-29", "pkcp-5030-1")).toBe("works/new");
+    expect(freeId(ex, "works/a", "2003-10-29", "pkcp-5030-1")).toBe("works/a-2003");
+    expect(freeId(ex, "works/b", "2003-10-29", "pkcp-5030-1")).toBe("works/b-pkcp-5030-1");
+  });
+
+  it("作品と楽曲の ID が松浦の別の作品・楽曲と重なっても止まらず、区別子を付けて作る", () => {
+    const other = [
+      { label: "作詞", value: "つんく" },
+      { label: "歌", value: "ほかの歌手" },
+    ];
+    const single: UfwDetail = {
+      ...ufw,
+      title: "FIRST KISS",
+      artist: "ほかの歌手",
+      date: "2003-10-29",
+      headCatalogs: [],
+      editions: [{ name: null, priceExTax: null, discs: [{ media: "CD", catalog: "PKCP-5030", groups: [{ heading: "収録内容", tracks: [{ no: 1, title: "FIRST KISS", duration: "03:00", credits: other }] }] }] }],
+    };
+    const ex = new Existing([
+      ...existingData,
+      file("release-groups/first-kiss", { type: "release-group", name: { ja: "ファースト KISS" } }),
+      file("works/first-kiss", { type: "work", name: { ja: "ファースト KISS" } }),
+    ]);
+    const plan = planRelease({ ufw: single, mbGroup: null, mbReleases: new Map(), mbLatin: null, existing: ex, today: "2026-12-09", extraWorks: ["FIRST KISS"] });
+    const ids = plan.create.map((c) => c.id);
+    expect(ids).toContain("release-groups/first-kiss-2003");
+    expect(ids).toContain("works/first-kiss-2003");
+    const rel = plan.create.find((c) => c.id.startsWith("releases/"))!.data;
+    expect((rel.tracks as { recording?: string }[])[0]!.recording).toBe("recordings/first-kiss-2003");
+    expect(plan.warnings.some((w) => w.includes("区別子"))).toBe(true);
   });
 });
 

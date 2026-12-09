@@ -358,6 +358,17 @@ function supportsOf(data: Record<string, unknown>, keys: string[]): string[] {
   });
 }
 
+/**
+ * 同名の別の実体と ID が重なるとき、区別子を付けた空いている ID（STYLE §1）。
+ * 発売の年（`-2003`）を付け、それでも重なれば品番（楽曲は品番とトラックの番号）を付ける
+ */
+export function freeId(existing: Pick<Existing, "has">, id: string, date: string | null, catalog: string): string {
+  if (!existing.has(id)) return id;
+  const year = date?.slice(0, 4);
+  if (year && !existing.has(`${id}-${year}`)) return `${id}-${year}`;
+  return `${id}-${catalog.toLowerCase()}`;
+}
+
 export function planRelease(input: ImportInput): ImportPlan {
   const { ufw, mbGroup, mbReleases, mbLatin, existing, today } = input;
   const extraWorks = new Set((input.extraWorks ?? []).map(normTitle));
@@ -459,8 +470,8 @@ export function planRelease(input: ImportInput): ImportPlan {
   else {
     // ローマ字がなければ品番を ID にする（D-026）
     const slug = (groupLatin ? slugFromLatin(groupLatin) : null) ?? mainCatalog.toLowerCase();
-    groupId = `release-groups/${slug}`;
-    if (existing.has(groupId)) throw new Error(`作品の ID が別の作品と重なる: ${groupId}（${ufw.title}）`);
+    groupId = freeId(existing, `release-groups/${slug}`, ufw.date, mainCatalog);
+    if (groupId !== `release-groups/${slug}`) plan.warnings.push(`作品の ID が別の作品と重なるので、区別子を付けた: ${groupId}（${ufw.title}）`);
     const dates = ufw.editions.length > 0 && ufw.date ? [ufw.date] : [];
     const data: Record<string, unknown> = {
       type: "release-group",
@@ -490,11 +501,8 @@ export function planRelease(input: ImportInput): ImportPlan {
     if (!workId) {
       // ローマ字がなければ、品番とトラックの番号を ID にする（D-026）
       const slug = (latinBase ? slugFromLatin(latinBase) : null) ?? fallbackSlug;
-      workId = `works/${slug}`;
-      if (existing.has(workId)) {
-        plan.warnings.push(`楽曲の ID が別の楽曲と重なる: ${workId}（${base}）`);
-        return null;
-      }
+      workId = freeId(existing, `works/${slug}`, ufw.date, fallbackSlug);
+      if (workId !== `works/${slug}`) plan.warnings.push(`楽曲の ID が別の楽曲と重なるので、区別子を付けた: ${workId}（${base}）`);
       const data: Record<string, unknown> = {
         type: "work",
         name: { ja: base, kana: null, romaji: latinBase, en: null },
