@@ -19,7 +19,7 @@ setlist:
   - { order: 8, section: main, work: works/onegai-miwaku-no-target, title: "お願い魅惑のターゲット オリジナルnew ver.", note: "出演: V.A." }
   - { order: 9, section: main, work: works/yattaroze, note: "出演: V.A." }
   - { order: 10, section: main, work: works/chance, note: "出演: V.A." }
-  - { order: 11, section: main, title: "青春！LOVEランチ", note: "出演: V.A." }
+  - { order: 11, section: main, work: works/epce-5536-1-1, note: "出演: V.A." }
   - { order: 12, section: main, work: works/i-know, note: "出演: V.A." }
   - { order: 13, section: main, work: works/danna-sama, note: "出演: V.A." }
   - { order: 14, section: main, work: works/iki-wo-kasanemasho, note: "出演: V.A." }

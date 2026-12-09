@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-984 件。[データの一覧に戻る](../README.md)
+987 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -418,6 +418,8 @@
 | [MusicBrainz: やったろうぜ!（EPCE-5525）](musicbrainz-release-epce-5525.md) |  | B |
 | [MusicBrainz: LALALA 幸せの歌（EPCE-5531）](musicbrainz-release-epce-5531.md) |  | B |
 | [MusicBrainz: LALALA 幸せの歌（EPCE-5533）](musicbrainz-release-epce-5533.md) |  | B |
+| [MusicBrainz: 青春! LOVEランチ（EPCE-5536）](musicbrainz-release-epce-5536.md) |  | B |
+| [MusicBrainz: 青春! LOVEランチ（EPCE-5538）](musicbrainz-release-epce-5538.md) |  | B |
 | [MusicBrainz: リゾナント ブルー（EPCE-5540）](musicbrainz-release-epce-5540.md) |  | B |
 | [MusicBrainz: リゾナント ブルー（EPCE-5542）](musicbrainz-release-epce-5542.md) |  | B |
 | [MusicBrainz: リゾナント ブルー（EPCE-5544）](musicbrainz-release-epce-5544.md) |  | B |
@@ -781,6 +783,7 @@
 | [UP-FRONT WORKS: やったろうぜ！（EPCE-5523）](up-front-works-epce-5523.md) |  | A |
 | [UP-FRONT WORKS: プッチベスト 8（EPCE-5527）](up-front-works-epce-5527.md) |  | A |
 | [UP-FRONT WORKS: LALALA 幸せの歌（EPCE-5531）](up-front-works-epce-5531.md) |  | A |
+| [UP-FRONT WORKS: 青春!LOVEランチ（EPCE-5536）](up-front-works-epce-5536.md) |  | A |
 | [UP-FRONT WORKS: リゾナント ブルー（EPCE-5540）](up-front-works-epce-5540.md) |  | A |
 | [UP-FRONT WORKS: 涙の色（EPCE-5553）](up-front-works-epce-5553.md) |  | A |
 | [UP-FRONT WORKS: きずな（EPCE-5558）](up-front-works-epce-5558.md) |  | A |

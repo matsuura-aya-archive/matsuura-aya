@@ -2,7 +2,7 @@
 
 # 人物（people）
 
-279 件。[データの一覧に戻る](../README.md)
+281 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -74,6 +74,7 @@
 | [石川梨華](ishikawa-rika.md) | 確認済み |
 | [石川さゆり](ishikawa-sayuri.md) | 確認済み |
 | [石村舞波](ishimura-maiha.md) | 確認済み |
+| [磯崎健史](isozaki-takeshi.md) | 確認済み |
 | [五木ひろし](itsuki-hiroshi.md) | 確認済み |
 | [岩里祐穂](iwasato-yuho.md) | 確認済み |
 | [JesseHarris](jesse-harris.md) | 確認済み |
@@ -166,6 +167,7 @@
 | [成海カズト](narumi-kazuto.md) | 確認済み |
 | [夏焼雅](natsuyaki-miyabi.md) | 確認済み |
 | [新垣里沙](niigaki-risa.md) | 確認済み |
+| [nishi-ken](nishi-ken.md) | 確認済み |
 | [西田昌史](nishida-masafumi.md) | 確認済み |
 | [西川進](nishikawa-susumu.md) | 確認済み |
 | [野口雨情](noguchi-ujo.md) | 確認済み |

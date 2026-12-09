@@ -2,7 +2,7 @@
 
 # 作品（release-groups）
 
-355 件。[データの一覧に戻る](../README.md)
+356 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -296,6 +296,7 @@
 | [プッチベスト 8](epce-5527.md) | 2007-12-12 | album | 確認済み |
 | [16歳の恋なんて](16sai-no-koi-nante.md) | 2008-01-16 | single | 確認済み |
 | [松浦亜弥コンサートツアー2007秋 ～ダブル レインボウ～](epbe-5279.md) | 2008-01-23 | video | 確認済み |
+| [青春!LOVEランチ](epce-5536.md) | 2008-02-14 | single | 確認済み |
 | [LALALA 幸せの歌](lalala-shiawase-no-uta.md) | 2008-02-27 | single | 確認済み |
 | [Hello! Project 2008 Winter LIVE DVD BOX](hello-project-2008-winter-live-dvd-box.md) | 2008-03-26 | video | 確認済み |
 | [Hello! Project 2008 Winter～決定！ハロ☆プロ アワード'08～](hkbn-50101.md) | 2008-03-26 | video | 確認済み |
