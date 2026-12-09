@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-788 件。[データの一覧に戻る](../README.md)
+794 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -289,6 +289,7 @@
 | [MusicBrainz: 浮気なハニーパイ（EPCE-5219）](musicbrainz-release-epce-5219.md) |  | B |
 | [MusicBrainz: THE LAST NIGHT（EPCE-5239）](musicbrainz-release-epce-5239.md) |  | B |
 | [MusicBrainz: THE LAST NIGHT（EPCE-5240）](musicbrainz-release-epce-5240.md) |  | B |
+| [MusicBrainz: 先輩 〜LOVE AGAIN〜（EPCE-5243）](musicbrainz-release-epce-5243.md) |  | B |
 | [MusicBrainz: プッチベスト4（EPCE-5258）](musicbrainz-release-epce-5258.md) |  | B |
 | [MusicBrainz: ×3（EPCE-5259）](musicbrainz-release-epce-5259.md) |  | B |
 | [MusicBrainz: 愛あらば IT’S ALL RIGHT（EPCE-5260）](musicbrainz-release-epce-5260.md) |  | B |
@@ -299,6 +300,7 @@
 | [MusicBrainz: デュオ U&U（EPCE-5289）](musicbrainz-release-epce-5289.md) |  | B |
 | [MusicBrainz: YOUR SONG～青春宣誓～（EPCE-5292）](musicbrainz-release-epce-5292.md) |  | B |
 | [MusicBrainz: YOUR SONG～青春宣誓～（EPCE-5293）](musicbrainz-release-epce-5293.md) |  | B |
+| [MusicBrainz: シャイニング 愛しき貴方（EPCE-5306）](musicbrainz-release-epce-5306.md) |  | B |
 | [MusicBrainz: ロボキッス（EPCE-5312）](musicbrainz-release-epce-5312.md) |  | B |
 | [MusicBrainz: 抱いてHOLD ON ME!（EPCE-5315）](musicbrainz-release-epce-5315.md) |  | B |
 | [MusicBrainz: LOVEマシーン（EPCE-5319）](musicbrainz-release-epce-5319.md) |  | B |
@@ -345,6 +347,7 @@
 | [MusicBrainz: 涙の色（EPCE-5553）](musicbrainz-release-epce-5553.md) |  | B |
 | [MusicBrainz: 涙の色（EPCE-5555）](musicbrainz-release-epce-5555.md) |  | B |
 | [MusicBrainz: きずな（EPCE-5558）](musicbrainz-release-epce-5558.md) |  | B |
+| [MusicBrainz: Come Together（EPCE-5575）](musicbrainz-release-epce-5575.md) |  | B |
 | [MusicBrainz: FOREVER LOVE（EPCE-5586）](musicbrainz-release-epce-5586.md) |  | B |
 | [MusicBrainz: FOREVER LOVE（EPCE-5588）](musicbrainz-release-epce-5588.md) |  | B |
 | [MusicBrainz: プッチベスト9（EPCE-5590）](musicbrainz-release-epce-5590.md) |  | B |
@@ -573,6 +576,7 @@
 | [UP-FRONT WORKS: 浮気なハニーパイ（EPCE-5219）](up-front-works-epce-5219.md) |  | A |
 | [UP-FRONT WORKS: 壊れない愛がほしいの・GET UP！ラッパー・BE ALL RIGHT！（EPCE-5221）](up-front-works-epce-5221.md) |  | A |
 | [UP-FRONT WORKS: THE LAST NIGHT（EPCE-5239）](up-front-works-epce-5239.md) |  | A |
+| [UP-FRONT WORKS: 先輩 〜LOVE AGAIN〜（EPCE-5243）](up-front-works-epce-5243.md) |  | A |
 | [UP-FRONT WORKS: ハロー！プロジェクト ラジオドラマ vol.2（EPCE-5244）](up-front-works-epce-5244.md) |  | A |
 | [UP-FRONT WORKS: プッチベスト4（EPCE-5258）](up-front-works-epce-5258.md) |  | A |
 | [UP-FRONT WORKS: ×3（EPCE-5259）](up-front-works-epce-5259.md) |  | A |
@@ -582,6 +586,7 @@
 | [UP-FRONT WORKS: デュオ U&U（EPCE-5289）](up-front-works-epce-5289.md) |  | A |
 | [UP-FRONT WORKS: YOUR SONG ～青春宣誓～（EPCE-5292）](up-front-works-epce-5292.md) |  | A |
 | [UP-FRONT WORKS: ハロー！プロジェクト ラジオドラマ大阪編 Vol.2（EPCE-5298）](up-front-works-epce-5298.md) |  | A |
+| [UP-FRONT WORKS: シャイニング 愛しき貴方（EPCE-5306）](up-front-works-epce-5306.md) |  | A |
 | [UP-FRONT WORKS: ロボキッス（EPCE-5312）](up-front-works-epce-5312.md) |  | A |
 | [UP-FRONT WORKS: LOVEマシーン（EPCE-5319）](up-front-works-epce-5319.md) |  | A |
 | [UP-FRONT WORKS: 渡良瀬橋（EPCE-5332）](up-front-works-epce-5332.md) |  | A |
@@ -618,6 +623,7 @@
 | [UP-FRONT WORKS: リゾナント ブルー（EPCE-5540）](up-front-works-epce-5540.md) |  | A |
 | [UP-FRONT WORKS: 涙の色（EPCE-5553）](up-front-works-epce-5553.md) |  | A |
 | [UP-FRONT WORKS: きずな（EPCE-5558）](up-front-works-epce-5558.md) |  | A |
+| [UP-FRONT WORKS: Come Together（EPCE-5575）](up-front-works-epce-5575.md) |  | A |
 | [UP-FRONT WORKS: FOREVER LOVE（EPCE-5586）](up-front-works-epce-5586.md) |  | A |
 | [UP-FRONT WORKS: プッチベスト 9（EPCE-5590）](up-front-works-epce-5590.md) |  | A |
 | [UP-FRONT WORKS: 太陽とシスコムーン/T&Cボンバー メガベスト（EPCE-5595）](up-front-works-epce-5595.md) |  | A |

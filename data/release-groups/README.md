@@ -2,7 +2,7 @@
 
 # 作品（release-groups）
 
-276 件。[データの一覧に戻る](../README.md)
+279 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -102,6 +102,7 @@
 | [THE LAST NIGHT](the-last-night.md) | 2003-09-26 | single | 確認済み |
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～](hkvn-50035.md) | 2003-10-08 | other | 確認済み |
 | [ハロー！プロジェクト ラジオドラマ vol.2](epce-5244.md) | 2003-10-29 | album | 確認済み |
+| [先輩 〜LOVE AGAIN〜](senpai-love-again.md) | 2003-11-12 | single | 確認済み |
 | [原色GAL 派手に行くべ！](genshoku-gal-hade-ni-yukube.md) | 2003-11-27 | single | 確認済み |
 | [プッチベスト4 DVD](epbe-5100.md) | 2003-12-17 | video | 確認済み |
 | [プッチベスト4](petit-best-4.md) | 2003-12-17 | best | 確認済み |
@@ -124,6 +125,7 @@
 | [ハロー！プロジェクト ラジオドラマ大阪編 Vol.2](epce-5298.md) | 2004-07-14 | album | 確認済み |
 | [YOUR SONG ～青春宣誓～](your-song-seishun-sensei.md) | 2004-07-14 | single | 確認済み |
 | [シングルV「YOUR SONG ～青春宣誓～」](epbe-5129.md) | 2004-07-28 | video | 確認済み |
+| [シャイニング 愛しき貴方](shining-itoshiki-anata.md) | 2004-08-04 | single | 確認済み |
 | [松浦亜弥コンサートツアー2004 春 私と私とあなた](epbe-5143.md) | 2004-08-11 | video | 確認済み |
 | [恋のテレフォンGOAL](koi-no-telephone-goal.md) | 2004-08-11 | single | 確認済み |
 | [恋愛戦隊シツレンジャー](epce-5337.md) | 2004-10-06 | single | 確認済み |
@@ -226,6 +228,7 @@
 | [涙の色](namida-no-iro.md) | 2008-04-23 | single | 確認済み |
 | [きずな](kizuna.md) | 2008-05-21 | single | 確認済み |
 | [マノピアノ](manopiano.md) | 2008-06-29 | single | 確認済み |
+| [Come Together](come-together.md) | 2008-09-10 | single | 確認済み |
 | [松浦亜弥コンサートツアー2008春 『AYA The Witch』](epbe-5303.md) | 2008-09-24 | video | 確認済み |
 | [さだまさしトリビュート さだのうた](sada-no-uta.md) | 2008-10-22 | compilation | 確認済み |
 | [MADAYADE](madayade.md) | 2008-11-05 | single | 確認済み |
