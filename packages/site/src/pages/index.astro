@@ -1,17 +1,11 @@
 ---
-// TOP: 入口と検索、「今日は何の日？」、更新欄（D-082、D-087、D-089）。検索は #172 で Pagefind に替える
+// TOP: 入口と検索、「今日は何の日？」、更新欄（D-082、D-087、D-089）。検索は Pagefind（#172。search.js）
 import Base from "../layouts/Base.astro";
-import { all, counts, str, updates, type D } from "../lib/data.ts";
+import { counts, updates } from "../lib/data.ts";
 import { dated } from "../lib/dated.ts";
-import { dot, esc, KIND_RG, REPO, SITE, T, titleOf } from "../lib/html.ts";
-import { BASE, pathOfId } from "../lib/urls.ts";
+import { dot, esc, REPO, SITE, T } from "../lib/html.ts";
+import { BASE } from "../lib/urls.ts";
 
-const u = (id: unknown) => BASE + pathOfId(str(id));
-const searchItems = [
-  ...all("release-group").map((e) => ({ t: titleOf(e.data), k: str((e.data as D).name?.kana), r: str((e.data as D).name?.romaji), u: u(e.data.id), c: KIND_RG[str(e.data.kind)] ?? "作品" })),
-  ...all("work").map((e) => ({ t: titleOf(e.data), k: str((e.data as D).name?.kana), r: `${str((e.data as D).name?.romaji)} ${((e.data.aliases as string[]) ?? []).join(" ")}`, u: u(e.data.id), c: "楽曲" })),
-  ...all("performance").map((e) => ({ t: `${titleOf(e.data)}（${dot(e.data.date)}）`, k: "", r: "", u: u(e.data.id), c: "公演" })),
-];
 const datedWithBase = dated.map((x) => ({ ...x, u: BASE + x.u }));
 const upd = updates
   .map((x, i) => `<li><span class="date">${T(`[${dot(x.date)}]`, `【${x.date.slice(5).replace("-", "/")}】`)}</span> ${T(esc(x.t03), esc(x.t08))}${i < 3 ? ' <span class="new">NEW!</span>' : ""}</li>`)
@@ -21,11 +15,11 @@ const entrance: [string, string, string, string][] = [
   ["songs/", "楽曲", `作詞・作曲と、歌われた記録。全 ${counts.楽曲} 曲♪`, `作詞・作曲と、歌われた記録（全 ${counts.楽曲} 曲）`],
   ["performances/", "ライブ", `コンサートの曲順など。${counts.公演} 公演分☆`, `コンサートの曲順など（${counts.公演} 公演）`],
   ["history/", "年表", "デビューから今までの出来事を、年ごとに♪", "デビューから現在までの出来事を、年ごとに"],
-  ["about/", "はじめに", "当サイトについて・印の意味・利用条件。初めての方はこちらからどうぞ☆", "当サイトについて・印の意味・利用条件。初めての方はご一読ください。"],
+  ["about/", "このサイトについて", "当サイトについて・印の意味・利用条件。初めての方はこちらからどうぞ☆", "当サイトについて・印の意味・利用条件。初めての方はご一読ください。"],
 ];
-// 当時風のページがまだない種類（#169〜#171 で移す）への入口
+// メニューにない一覧への入口
 const others: [string, string][] = [
-  ["people/", "人物"], ["groups/", "グループ"], ["organizations/", "組織"], ["editions/", "盤"], ["recordings/", "音源"],
+  ["people/", "人物"], ["groups/", "グループ"], ["organizations/", "会社・団体"], ["productions/", "番組・舞台"], ["editions/", "盤"], ["recordings/", "音源"],
   ["tours/", "ツアー"], ["venues/", "会場"], ["milestones/", "出来事"],
 ];
 const ld = { "@context": "https://schema.org", "@type": "WebSite", name: SITE, inLanguage: "ja", publisher: { "@type": "Organization", name: "matsuura-aya-archive", url: "https://github.com/matsuura-aya-archive" } };
@@ -39,11 +33,12 @@ const todayNone = T("今日の出来事は、まだ見つかっていません�
     "ようこそ、松浦亜弥 非公式情報アーカイブへ☆ <strong>松浦亜弥さん</strong>の作品・ライブ・出演を、出典の分かる情報だけ、少しずつ記録している非公式のサイトです。ごゆっくりご覧ください。",
   )} />
   <h2 class="band">サイト内検索</h2>
-  <form class="search" onsubmit="return false">
-    <input id="q" type="search" placeholder="曲名・作品名を入れてネ（読み・ローマ字でもOK）" data-ph03="曲名・作品名を入れてネ（読み・ローマ字でもOK）" data-ph08="曲名・作品名（読み・ローマ字でも検索できます）" aria-label="検索" />
-    <button type="button">検索</button>
+  <form class="search" action={`${BASE}search/`} method="get" role="search">
+    <input id="q" name="q" type="search" placeholder="曲名・作品名を入れてネ（読み・ローマ字でもOK）" data-ph03="曲名・作品名を入れてネ（読み・ローマ字でもOK）" data-ph08="曲名・作品名（読み・ローマ字でも検索できます）" aria-label="検索" />
+    <button type="submit">検索</button>
   </form>
   <ul id="results" class="results"></ul>
+  <p class="more small" id="all-results" hidden><a href={`${BASE}search/`}>⇒すべての結果と、種類での絞り込み</a></p>
   <h2 class="band">コンテンツ</h2>
   <ul class="entrance">
     {entrance.map(([p, name, a, b]) => <li><a href={`${BASE}${p}`}>{name}</a><span set:html={T(a, b)} /></li>)}
@@ -54,15 +49,12 @@ const todayNone = T("今日の出来事は、まだ見つかっていません�
   <h2 class="band" set:html={T("Update", "更新履歴")} />
   <ul class="updates" set:html={upd} />
   <p class="more"><a href={`${REPO}/commits/main/data`} set:html={T("⇒これより前の更新履歴はこちら（GitHub）", "過去の更新履歴（GitHub）")} /></p>
-  <script is:inline define:vars={{ ITEMS: searchItems, DATED: datedWithBase, NOHIT: noHit, HEAD_END: todayHead, NONE: todayNone }}>
-    var q = document.getElementById("q"), res = document.getElementById("results");
-    function norm(s) { return (s || "").toLowerCase().replace(/[ァ-ヶ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0x60) }).replace(/[\s・!！?？~～-]/g, "") }
+  <script is:inline src={`${BASE}search.js`}></script>
+  <script is:inline define:vars={{ BASE: BASE, DATED: datedWithBase, NOHIT: noHit, HEAD_END: todayHead, NONE: todayNone }}>
+    var q = document.getElementById("q"), res = document.getElementById("results"), all = document.getElementById("all-results");
     function e(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;") }
-    q.addEventListener("input", function () {
-      var w = norm(q.value); res.innerHTML = ""; if (!w) return;
-      var hit = ITEMS.filter(function (x) { return norm(x.t + x.k + x.r).indexOf(w) >= 0 }).slice(0, 20);
-      res.innerHTML = hit.length ? hit.map(function (x) { return '<li><span class="cat">' + x.c + '</span> <a href="' + x.u + '">' + e(x.t) + "</a></li>" }).join("") : "<li>" + NOHIT + "</li>";
-    });
+    window.ayaSearch({ base: BASE, input: q, results: res, limit: 10, nohit: NOHIT });
+    q.addEventListener("input", function () { all.hidden = !q.value.trim(); all.firstChild.href = BASE + "search/?q=" + encodeURIComponent(q.value) });
     function show() {
       var now = new Date(), pick = /^#d(\d\d)-(\d\d)$/.exec(location.hash);
       if (pick) now = new Date(2024, pick[1] - 1, +pick[2]);

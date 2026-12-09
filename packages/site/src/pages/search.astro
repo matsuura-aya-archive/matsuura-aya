@@ -1,0 +1,34 @@
+---
+// サイト内検索（#172。D-081）。索引は Pagefind（src/lib/search-index.ts）。読み・ローマ字・英語名・別表記でも引ける
+import Base from "../layouts/Base.astro";
+import { T } from "../lib/html.ts";
+import { BASE } from "../lib/urls.ts";
+
+const opts = {
+  base: BASE,
+  limit: 50,
+  nohit: T("見つかりませんでした(>_<) 別の言葉でも探してみてください！", "該当するものは見つかりませんでした。キーワードを変えて、もう一度お試しください。"),
+  countTpl: T("%n 件見つかりました♪", "%n 件見つかりました。"),
+};
+---
+<Base title="サイト内検索" current="" description="松浦亜弥 非公式情報アーカイブのサイト内検索">
+  <p class="crumb"><a href={BASE}>トップ</a> &gt; サイト内検索</p>
+  <h1 class="page-title">サイト内検索</h1>
+  <p set:html={T("曲名・作品名・公演・人の名前などで探せます♪ ひらがなの読みやローマ字（例：めっちゃ、meccha）でもOKですヨ☆", "曲名・作品名・公演・人物などを検索できます。ひらがなの読みやローマ字（例：めっちゃ、meccha）でも検索できます。")} />
+  <form class="search" action={`${BASE}search/`} method="get" role="search">
+    <input id="sq" name="q" type="search" placeholder="キーワードを入れてネ" data-ph03="キーワードを入れてネ" data-ph08="キーワード" aria-label="検索の言葉" />
+    <button type="submit">検索</button>
+    <div class="filters"><label>種類 <select id="sf"><option value="">すべて</option></select></label></div>
+  </form>
+  <p class="count" id="sc"></p>
+  <ul id="sr" class="results"></ul>
+  <p><button type="button" id="sm" class="more-btn" hidden set:html={T("もっと見る♪", "さらに表示")} /></p>
+  <noscript><p>検索には JavaScript を使います。各一覧のページからもたどれます。</p></noscript>
+  <script is:inline src={`${BASE}search.js`}></script>
+  <script is:inline define:vars={{ OPTS: opts }}>
+    var q = new URLSearchParams(location.search).get("q") || "", input = document.getElementById("sq");
+    input.value = q;
+    document.querySelector("form.search").addEventListener("submit", function (ev) { ev.preventDefault(); history.replaceState(null, "", "?q=" + encodeURIComponent(input.value)); input.dispatchEvent(new Event("input")) });
+    window.ayaSearch(Object.assign({ input: input, results: document.getElementById("sr"), filter: document.getElementById("sf"), count: document.getElementById("sc"), more: document.getElementById("sm") }, OPTS));
+  </script>
+</Base>
