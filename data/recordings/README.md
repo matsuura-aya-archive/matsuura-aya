@@ -2,7 +2,7 @@
 
 # 音源（recordings）
 
-441 件。[データの一覧に戻る](../README.md)
+463 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -76,6 +76,7 @@
 | [でっかい宇宙に愛がある](dekkai-uchu-ni-ai-ga-aru.md) | 確認済み |
 | [デコボコセブンティーン](dekoboko-seventeen.md) | 確認済み |
 | [ダイアリー](diary.md) | 確認済み |
+| [Do it! Now](do-it-now.md) | 確認済み |
 | [DO MY BEST](do-my-best.md) | 確認済み |
 | [DO YOU LOVE ME？](do-yo-love-me.md) | 確認済み |
 | [ドッキドキ！LOVEメール](dokki-doki-love-mail.md) | 確認済み |
@@ -93,6 +94,7 @@
 | [ENDLESS LOVE〜I Love You More〜](endless-love-i-love-yo-more.md) | 確認済み |
 | [遠距離の恋愛](enkyori-no-renai.md) | 確認済み |
 | [遠慮はなしよ！](enryo-wa-nashi-yo.md) | 確認済み |
+| [ムラサキシキブ](epbe-5039-11.md) | 確認済み |
 | [トロピカ〜ル恋して〜る](epce-5105-1.md) | 確認済み |
 | [トロピカ〜ル恋して〜る(Instrumental)](epce-5105-3.md) | 確認済み |
 | [チュッ！夏パ〜ティ](epce-5111-1.md) | 確認済み |
@@ -143,6 +145,9 @@
 | [語り継ぐこと](epce-5732-7.md) | 確認済み |
 | [interlude〜Okay〜](epce-5732-8.md) | 確認済み |
 | [真夏の光線](epde-1033-1.md) | 確認済み |
+| [Hello!のテーマ(黄色5version)](epde-1071-2.md) | 確認済み |
+| [Hello!のテーマ(青色7version)](epde-1072-2.md) | 確認済み |
+| [Hello!のテーマ(あか組4version)](epde-1073-2.md) | 確認済み |
 | [Fallin'](fallin.md) | 確認済み |
 | [FAMILY](family.md) | 確認済み |
 | [Feel Your Groove](feel-your-groove.md) | 確認済み |
@@ -185,6 +190,21 @@
 | [ひとり(single version)](hitori-single-version.md) | 確認済み |
 | [ひとりじめ](hitorijime.md) | 確認済み |
 | [人知れず 胸を奏でる 夜の秋](hitoshirezu-mune-wo-kanaderu-yoru-no-aki.md) | 確認済み |
+| [ザ☆ピ〜ス！](hkbn-50010-23.md) | 確認済み |
+| [恋愛レボリューション21](hkbn-50010-25.md) | 確認済み |
+| [Mr.Moonlight〜愛のビッグバンド〜](hkbn-50010-26.md) | 確認済み |
+| [色っぽい女〜SEXY BABY〜](hkbn-50021-11.md) | 確認済み |
+| [そっと口づけて ギュッと抱きしめて](hkbn-50021-15.md) | 確認済み |
+| [やる気！IT'S EASY](hkbn-50021-16.md) | 確認済み |
+| [アイ～ン！ダンスの唄](hkbn-50021-17.md) | 確認済み |
+| [かもめの水兵さん](hkbn-50021-19.md) | 確認済み |
+| [幸せビーム！好き好きビーム！](hkbn-50021-2.md) | 確認済み |
+| [夏の夜はデインジャー！](hkbn-50021-20.md) | 確認済み |
+| [幸せですか？](hkbn-50021-3.md) | 確認済み |
+| [そうだ！We're ALIVE](hkbn-50021-31.md) | 確認済み |
+| [夏の思い出](hkbn-50021-6.md) | 確認済み |
+| [東京美人](hkbn-50021-9.md) | 確認済み |
+| [デビュー！〜恋する角には福来る〜](hkbn-50112-1-30.md) | 確認済み |
 | [蜃気楼ロマンス](hkcn-50037-2.md) | 確認済み |
 | [メロディーズ](hkcn-50040-1-1.md) | 確認済み |
 | [メロディーズ(Instrumental)](hkcn-50040-1-1-instrumental.md) | 確認済み |
@@ -201,6 +221,7 @@
 | [I know](i-know.md) | 確認済み |
 | [I know](i-know-naked-songs.md) | 確認済み |
 | [I LOVE YOUの続き](i-love-yo-no-tsuzuki.md) | 確認済み |
+| [I WISH](i-wish.md) | 確認済み |
 | [息を重ねましょう](iki-wo-kasanemasho.md) | 確認済み |
 | [行くZYX! FLY HIGH](iku-zyx-fly-high.md) | 確認済み |
 | [今はレットイットビー](ima-wa-let-it-be.md) | 確認済み |
@@ -309,6 +330,7 @@
 | [ぴったりしたいX'mas!](pittari-shitai-xmas.md) | 確認済み |
 | [ケンチャナ ～大丈夫～](pkcp-2043-1.md) | 確認済み |
 | [ジングルベル](pkcp-5001-1.md) | 確認済み |
+| [一月一日(後藤真希、石川梨華、高橋愛、小川真琴)](pkcp-5001-13.md) | 確認済み |
 | [たこの歌](pkcp-5001-14.md) | 確認済み |
 | [サンタが街にやってくる](pkcp-5001-6.md) | 確認済み |
 | [シャボン玉](pkcp-5003-13.md) | 確認済み |

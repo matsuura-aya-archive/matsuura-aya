@@ -2,7 +2,7 @@
 
 # 人物（people）
 
-281 件。[データの一覧に戻る](../README.md)
+282 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -97,6 +97,7 @@
 | [喜多条忠](kitajo-makoto.md) | 確認済み |
 | [北山陽一](kitayama-yoichi.md) | 確認済み |
 | [小林梓](kobayashi-azusa.md) | 確認済み |
+| [小林正弘](kobayashi-masahiro.md) | 確認済み |
 | [小林建樹](kobayashi-tateki.md) | 確認済み |
 | [小島久政](kojima-hisamasa.md) | 確認済み |
 | [小湊美和](kominato-miwa.md) | 確認済み |
