@@ -2,7 +2,7 @@
 
 # 会場（venues）
 
-123 件。[データの一覧に戻る](../README.md)
+120 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -63,14 +63,12 @@
 | [松戸森のホール21](matsudo-mori-no-hall-21.md) | 確認済み |
 | [三木市文化会館](miki-shi-bunka-kaikan.md) | 確認済み |
 | [三郷市文化会館](misato-shimin-bunka-kaikan.md) | 確認済み |
-| [宮崎市文化ホール](miyazaki-shi-bunka-hall.md) | 確認済み |
 | [宮崎市民文化ホール](miyazaki-shimin-bunka-hall.md) | 確認済み |
 | [森ノ宮ピロティ](morinomiya-piloti.md) | 確認済み |
 | [守山市民ホール](moriyama-shimin-hall.md) | 確認済み |
 | [宗像ユリックス](munakata-yurix.md) | 確認済み |
 | [長野県県民文化会館](nagano-ken-kenmin-bunka-kaikan.md) | 確認済み |
 | [長野県松本文化会館](nagano-ken-matsumoto-bunka-kaikan.md) | 確認済み |
-| [長野県民会館](nagano-kenmin-kaikan.md) | 確認済み |
 | [長岡市立劇場](nagaoka-shiritsu-gekijo.md) | 確認済み |
 | [名古屋ブルーノート](nagoya-blue-note.md) | 確認済み |
 | [名古屋国際会議場 センチュリーホール](nagoya-kokusai-kaigijo-century-hall.md) | 確認済み |
@@ -82,7 +80,6 @@
 | [ＮＨＫホール](nhk-hall.md) | 確認済み |
 | [新潟県民会館](niigata-kenmin-kaikan.md) | 確認済み |
 | [日本武道館](nippon-budokan.md) | 確認済み |
-| [大分グランシア](oita-guranshia.md) | 確認済み |
 | [大分グランシアタ](oita-guranshiata.md) | 確認済み |
 | [大宮ソニックシティ](omiya-sonic-city.md) | 確認済み |
 | [大阪城ホール](osaka-jo-hall.md) | 確認済み |

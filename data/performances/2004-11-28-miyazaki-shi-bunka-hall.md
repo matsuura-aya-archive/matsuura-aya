@@ -5,7 +5,7 @@ kind: concert
 tour: tours/concert-tour-2004-aki-matsu-crystal
 date: 2004-11-28
 slot: "17:00 開演"
-venue: venues/miyazaki-shi-bunka-hall
+venue: venues/miyazaki-shimin-bunka-hall
 performers: [people/matsuura-aya]
 sources:
   - { ref: sources/helloproject-information-tour-20040917, supports: [kind, tour, date, slot, venue, performers] }
