@@ -2,7 +2,7 @@
 
 # ツアー（tours）
 
-49 件。[データの一覧に戻る](../README.md)
+51 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -40,6 +40,7 @@
 | [Hello! Project 2008 Winter ～かしまし エルダークラブ～](hello-project-2008-winter-kashimashi-elder-club.md) | 2008-01-05 | joint | 確認済み |
 | [Hello! Project 2008 Winter ～決定！ハロ☆プロ アワード '08～](hello-project-2008-winter-kettei-hello-pro-award-08.md) | 2008-01-26 | joint | 確認済み |
 | [松浦亜弥コンサートツアー2008春 『AYA The Witch』](concert-tour-2008-haru-aya-the-witch.md) | 2008-05-24 | solo | 確認済み |
+| [松浦亜弥ファンクラブイベント2008](fc-event-2008.md) | 2008-07-12 | fanclub | 未確認 |
 | [松浦亜弥 Special Live 2008 at STB139](special-live-2008-at-stb139.md) | 2008-10-20 | solo | 確認済み |
 | [シャ乱Q 結成20周年記念「感謝！ハタチのシャ乱Q みんなでお祝いだ！ 日本武道館フェスティバル ～長いよ～」](sharan-q-nippon-budokan-festival-nagaiyo.md) | 2008-12-06 | joint | 確認済み |
 | [松浦亜弥 X'masディナーショー2008](xmas-dinner-show-2008.md) | 2008-12-19 | dinner-show | 確認済み |
@@ -54,4 +55,5 @@
 | [松浦亜弥 “Click you Link me” スペシャルナイト](click-you-link-me-special-night-2010.md) | 2010-12-10 | solo | 確認済み |
 | [松浦亜弥 10TH ANNIVERSARY BEST スペシャルナイト（仮）](10th-anniversary-best-special-night-2011.md) | 2011-12-08 | solo | 確認済み |
 | [松浦亜弥 マニアックライブ vol.4](maniac-live-vol4-2012.md) | 2012-02-05 | fanclub | 確認済み |
+| [松浦亜弥 マニアックライブ VOL.5](maniac-live-vol5-2013.md) | 2013-07-14 | fanclub | 一部が未確認 |
 | [松浦亜弥 ～ラグジュアリー・クリスマス・ナイト2013～](luxury-christmas-night-2013.md) | 2013-12-20 | solo | 確認済み |

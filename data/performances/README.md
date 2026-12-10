@@ -2,7 +2,7 @@
 
 # 公演・出演（performances）
 
-691 件。[データの一覧に戻る](../README.md)
+697 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -633,6 +633,8 @@
 | [松浦亜弥コンサートツアー2008春 『AYA The Witch』、東京厚生年金会館](2008-06-25-tokyo-kosei-nenkin-kaikan.md) | 2008-06-25 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2008春 『AYA The Witch』、姫路市文化センター](2008-07-05-himeji-shi-bunka-center-1.md) | 2008-07-05 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2008春 『AYA The Witch』、姫路市文化センター](2008-07-05-himeji-shi-bunka-center-2.md) | 2008-07-05 | concert | 確認済み |
+| [松浦亜弥ファンクラブイベント2008、御堂会館](2008-07-12-mido-kaikan.md) | 2008-07-12 | fanclub | 未確認 |
+| [松浦亜弥ファンクラブイベント2008、横浜BLITZ](2008-07-13-yokohama-blitz.md) | 2008-07-13 | fanclub | 未確認 |
 | [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-10-20-stb139.md) | 2008-10-20 | concert | 確認済み |
 | [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-10-21-stb139.md) | 2008-10-21 | concert | 確認済み |
 | [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-10-26-stb139-1.md) | 2008-10-26 | concert | 確認済み |
@@ -658,6 +660,9 @@
 | [Hello! Project 2009 Winter 決定！ハロ☆プロ アワード ’09 ～エルダークラブ卒業記念スペシャル～、横浜アリーナ](2009-01-hello-project-2009-winter-kettei-hello-pro-award-09.md) | [2009-01-31..2009-02-01] | concert | 確認済み |
 | [Hello! Project 2009 Winter 決定！ハロ☆プロ アワード ’09 ～エルダークラブ卒業記念スペシャル～、横浜アリーナ](2009-02-01-yokohama-arena-1.md) | 2009-02-01 | concert | 確認済み |
 | [Hello! Project 2009 Winter 決定！ハロ☆プロ アワード ’09 ～エルダークラブ卒業記念スペシャル～、横浜アリーナ](2009-02-01-yokohama-arena-2.md) | 2009-02-01 | concert | 確認済み |
+| [松浦亜弥 マニアックライブ vol.2、御堂会館](2009-07-18-mido-kaikan.md) | 2009-07-18 | fanclub | 一部が未確認 |
+| [松浦亜弥 マニアックライブ vol.2、横浜BLITZ](2009-07-25-yokohama-blitz-1.md) | 2009-07-25 | fanclub | 一部が未確認 |
+| [松浦亜弥 マニアックライブ vol.2、横浜BLITZ](2009-07-25-yokohama-blitz-2.md) | 2009-07-25 | fanclub | 一部が未確認 |
 | [松浦亜弥コンサートツアー2009秋 ～想いあふれて～、八王子市民会館](2009-09-05-hachioji-shimin-kaikan.md) | 2009-09-05 | concert | 未確認 |
 | [松浦亜弥コンサートツアー2009秋 ～想いあふれて～、八王子市民会館](2009-09-06-hachioji-shimin-kaikan-1.md) | 2009-09-06 | concert | 未確認 |
 | [松浦亜弥コンサートツアー2009秋 ～想いあふれて～、八王子市民会館](2009-09-06-hachioji-shimin-kaikan-2.md) | 2009-09-06 | concert | 未確認 |
@@ -695,5 +700,6 @@
 | [松浦亜弥 10TH ANNIVERSARY BEST スペシャルナイト（仮）、名古屋ブルーノート](2011-12-21-nagoya-blue-note-2.md) | 2011-12-21 | concert | 確認済み |
 | [松浦亜弥 マニアックライブ vol.4、赤坂BLITZ](2012-02-05-akasaka-blitz-1.md) | 2012-02-05 | fanclub | 確認済み |
 | [松浦亜弥 マニアックライブ vol.4、赤坂BLITZ](2012-02-05-akasaka-blitz-2.md) | 2012-02-05 | fanclub | 確認済み |
+| [松浦亜弥 マニアックライブ VOL.5、原宿クエストホール](2013-07-14-harajuku-quest-hall.md) | 2013-07-14 | fanclub | 一部が未確認 |
 | [松浦亜弥 ～ラグジュアリー・クリスマス・ナイト2013～、COTTON CLUB](2013-12-20-cotton-club.md) | 2013-12-20 | concert | 確認済み |
 | [松浦亜弥 ～ラグジュアリー・クリスマス・ナイト2013～、COTTON CLUB](2013-12-21-cotton-club.md) | 2013-12-21 | concert | 確認済み |

@@ -2,7 +2,7 @@
 
 # 会場（venues）
 
-134 件。[データの一覧に戻る](../README.md)
+136 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -30,6 +30,7 @@
 | [八王子市民会館](hachioji-shimin-kaikan.md) | 確認済み |
 | [秦野市文化会館](hadano-shi-bunka-kaikan.md) | 確認済み |
 | [羽生市産業文化ホール](hanyu-sangyo-bunka-hall.md) | 確認済み |
+| [原宿クエストホール](harajuku-quest-hall.md) | 未確認 |
 | [原町市民文化会館](haramachi-shimin-bunka-kaikan.md) | 確認済み |
 | [ハーモニーホール座間](harmony-hall-zama.md) | 確認済み |
 | [姫路市文化センター](himeji-shi-bunka-center.md) | 確認済み |
@@ -69,6 +70,7 @@
 | [丸亀市民会館](marugame-shimin-kaikan.md) | 確認済み |
 | [松戸森のホール21](matsudo-mori-no-hall-21.md) | 確認済み |
 | [松山市民会館](matsuyama-shimin-kaikan.md) | 未確認 |
+| [御堂会館](mido-kaikan.md) | 未確認 |
 | [美浜町 総合公園グラウンド内特設会場](mihama-cho-sogo-koen-tokusetsu.md) | 未確認 |
 | [三木市文化会館](miki-shi-bunka-kaikan.md) | 確認済み |
 | [三郷市文化会館](misato-shimin-bunka-kaikan.md) | 確認済み |
