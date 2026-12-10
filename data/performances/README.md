@@ -2,7 +2,7 @@
 
 # 公演・出演（performances）
 
-763 件。[データの一覧に戻る](../README.md)
+764 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -767,5 +767,6 @@
 | [松浦亜弥 マニアックライブ vol.4、赤坂BLITZ](2012-02-05-akasaka-blitz-2.md) | 2012-02-05 | fanclub | 確認済み |
 | [松浦亜弥 マニアックライブ VOL.5、原宿クエストホール](2013-07-14-harajuku-quest-hall.md) | 2013-07-14 | fanclub | 一部が未確認 |
 | [松浦亜弥 ～ラグジュアリー・クリスマス・ナイト2013～、COTTON CLUB](2013-12-20-cotton-club.md) | 2013-12-20 | concert | 確認済み |
+| [松浦亜弥 ～ラグジュアリー・クリスマス・ナイト2013～、COTTON CLUB](2013-12-luxury-christmas-night.md) | [2013-12-20..2013-12-21] | concert | 確認済み |
 | [松浦亜弥 ～ラグジュアリー・クリスマス・ナイト2013～、COTTON CLUB](2013-12-21-cotton-club.md) | 2013-12-21 | concert | 確認済み |
 | [Hello! Project COUNTDOWN PARTY 2013 ～GOOD BYE & HELLO！～](2013-12-31-nakano-sunplaza.md) | 2013-12-31 | concert | 一部が未確認 |

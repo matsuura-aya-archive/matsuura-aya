@@ -556,7 +556,7 @@ W34 は 2013-05-16 付の開催決定のお知らせ。当日券の予約販売�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2013-12-20〜12-21 | **松浦亜弥 ～ラグジュアリー・クリスマス・ナイト2013～**（2 日程） | W36（ニュースの見出し）、`sources/up-front-create-news-3839`（「2013年12月20日、21日に東京・コットンクラブで行なったクリスマス・ライブ」） | 登録済み `tours/luxury-christmas-night-2013`。映像は `release-groups/epxe-5061`（どちらの日の収録かは不明） |
+| 2013-12-20〜12-21 | **松浦亜弥 ～ラグジュアリー・クリスマス・ナイト2013～**（2 日程） | W36（ニュースの見出し）、`sources/up-front-create-news-3839`（「2013年12月20日、21日に東京・コットンクラブで行なったクリスマス・ライブ」） | 登録済み `tours/luxury-christmas-night-2013`。映像は `release-groups/epxe-5061`。どちらの日の収録かは不明なので、曲順は日付の範囲の公演 `performances/2013-12-luxury-christmas-night` に書いた（D-011） |
 | 2013-12-20 | 東京 コットンクラブ | `sources/up-front-create-news-3839` | 登録済み `performances/2013-12-20-cotton-club`（回の数は不明） |
 | 2013-12-21 | 東京 コットンクラブ | `sources/up-front-create-news-3839` | 登録済み `performances/2013-12-21-cotton-club`（回の数は不明） |
 
