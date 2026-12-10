@@ -2,7 +2,7 @@
 
 # 作品（release-groups）
 
-370 件。[データの一覧に戻る](../README.md)
+372 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -331,9 +331,11 @@
 | [ハロー！プロジェクトシャッフルユニット メガベスト](epce-5602.md) | 2008-12-10 | album | 確認済み |
 | [ハロー！プロジェクトスペシャルユニット メガベスト](epce-5604.md) | 2008-12-10 | album | 確認済み |
 | [MEGA MELON](mega-melon.md) | 2008-12-10 | best | 確認済み |
+| [みんなのたまご](pcca-02784.md) | 2008-12-10 | single | 確認済み |
 | [太陽とシスコムーン/T&Cボンバー メガベスト](taiyo-to-ciscomoon-t-c-bomber-mega-best.md) | 2008-12-10 | best | 確認済み |
 | [ラララ-ソソソ](tgcs-5086.md) | 2008-12-13 | single | 確認済み |
 | [Berryz工房 スッペシャル ベスト Vol.1](berryz-kobo-special-best-vol-1.md) | 2009-01-14 | best | 確認済み |
+| [co・no・mi・chi](co-no-mi-chi.md) | 2009-01-21 | single | 確認済み |
 | [想いあふれて](omoi-afurete.md) | 2009-01-21 | album | 確認済み |
 | [はぴ☆はぴ サンデー！](epce-5615.md) | 2009-02-04 | single | 確認済み |
 | [チョコレート魂](chocolate-damashii.md) | 2009-02-11 | single | 確認済み |

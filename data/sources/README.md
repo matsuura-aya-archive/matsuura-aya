@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-1016 件。[データの一覧に戻る](../README.md)
+1019 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -492,6 +492,9 @@
 | [MusicBrainz: 息を重ねましょう（HKCN-50060）](musicbrainz-release-hkcn-50060.md) |  | B |
 | [MusicBrainz: 16歳の恋なんて（HKCN-50061）](musicbrainz-release-hkcn-50061.md) |  | B |
 | [MusicBrainz: スクリーン（HKCN-50067）](musicbrainz-release-hkcn-50067.md) |  | B |
+| [MusicBrainz: みんなのたまご（PCCA-02784）](musicbrainz-release-pcca-02784.md) |  | B |
+| [MusicBrainz: co・no・mi・chi（PCCA-02818）](musicbrainz-release-pcca-02818.md) |  | B |
+| [MusicBrainz: co・no・mi・chi（PCCA-70233）](musicbrainz-release-pcca-70233.md) |  | B |
 | [MusicBrainz: お前の涙を俺にくれ（PKCP-2023）](musicbrainz-release-pkcp-2023.md) |  | B |
 | [MusicBrainz: 相愛太鼓（PKCP-2028）](musicbrainz-release-pkcp-2028.md) |  | B |
 | [MusicBrainz: ケンチャナ〜大丈夫〜（PKCP-2043）](musicbrainz-release-pkcp-2043.md) |  | B |
