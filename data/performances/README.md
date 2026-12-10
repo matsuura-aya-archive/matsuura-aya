@@ -2,7 +2,7 @@
 
 # 公演・出演（performances）
 
-636 件。[データの一覧に戻る](../README.md)
+638 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -642,3 +642,5 @@
 | [松浦亜弥 “Click you Link me” スペシャルナイト、名古屋ブルーノート](2010-12-14-nagoya-blue-note.md) | 2010-12-14 | concert | 確認済み |
 | [松浦亜弥 マニアックライブ vol.4、赤坂BLITZ](2012-02-05-akasaka-blitz-1.md) | 2012-02-05 | fanclub | 確認済み |
 | [松浦亜弥 マニアックライブ vol.4、赤坂BLITZ](2012-02-05-akasaka-blitz-2.md) | 2012-02-05 | fanclub | 確認済み |
+| [松浦亜弥 ～ラグジュアリー・クリスマス・ナイト2013～、COTTON CLUB](2013-12-20-cotton-club.md) | 2013-12-20 | concert | 確認済み |
+| [松浦亜弥 ～ラグジュアリー・クリスマス・ナイト2013～、COTTON CLUB](2013-12-21-cotton-club.md) | 2013-12-21 | concert | 確認済み |
