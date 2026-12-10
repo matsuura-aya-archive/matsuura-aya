@@ -39,11 +39,18 @@ export interface Coverage {
 
 /** 公演の一覧の日程の行（「| 2002-04-07 | …」）。日付の範囲で始まるツアーの行と、出典の表（「| W1 |」）は数えない */
 const PERFORMANCE_ROW = /^\| \d{4}-\d{2}-\d{2} \|/;
+/** 日付の欄が年で始まるが 1 日の日付ではない行（「| 2009-09〜10（ほかの日程） |」「| 2013（日付不明） |」） */
+const UNDATED_ROW = /^\| \d{4}(?!-\d{2}-\d{2} \|)/;
+const isUndatedSearch = (line: string | undefined): boolean => {
+  if (!line || !UNDATED_ROW.test(line)) return false;
+  const cells = line.split("|").map((c) => c.trim());
+  return /^出典探し/.test(cells[cells.length - 2] ?? "");
+};
 
 /**
  * 全件の一覧の Markdown の表から、行の数と登録済みの数を数える。
  * 作品の一覧（music.md など）: 行は「| 題名 | …」で始まる表の行（見出しと区切りを除く）。登録済みは「`release-groups/…`」の入った行。
- * 公演の一覧（performances.md・joint-performances.md）: 行は日程の行。登録済みは「`performances/…`」の入った行。
+ * 公演の一覧（performances.md・joint-performances.md）: 行は日程の行。登録済みは「`performances/…`」の入った行。日付の分からない「出典探し」の行も未登録として数える。
  * 公演の一覧の「登録しない」（中止など）と「対象外」の行は数えない
  */
 export function parseUniverse(name: string, markdown: string): UniverseCoverage {
@@ -60,11 +67,28 @@ export function parseUniverse(name: string, markdown: string): UniverseCoverage 
   return { name, total, registered, missing };
 }
 
+function hasUndatedChild(lines: string[], heading: number): boolean {
+  for (let j = heading + 1; j < lines.length && lines[j]!.startsWith("| "); j++) {
+    if (lines[j]!.split("|")[2]?.trim().startsWith("**")) return false;
+    if (isUndatedSearch(lines[j])) return true;
+  }
+  return false;
+}
+
 function parsePerformanceUniverse(name: string, markdown: string): UniverseCoverage {
   let total = 0;
   let registered = 0;
   const missing: string[] = [];
-  for (const line of markdown.split("\n")) {
+  const lines = markdown.split("\n");
+  for (const [i, line] of lines.entries()) {
+    // 日付の分からない「出典探し」の行は未登録として数える。ツアーの見出しの行（太字）は、その下の行（次の見出しまで）に同じ種類の行があれば、下の行だけを数える
+    if (isUndatedSearch(line)) {
+      const cells = line.split("|").map((c) => c.trim());
+      if (cells[2]?.startsWith("**") && hasUndatedChild(lines, i)) continue;
+      total++;
+      missing.push(`${cells[1]} ${cells[2]}`);
+      continue;
+    }
     if (!PERFORMANCE_ROW.test(line)) continue;
     const cells = line.split("|").map((c) => c.trim());
     const status = cells[cells.length - 2] ?? "";

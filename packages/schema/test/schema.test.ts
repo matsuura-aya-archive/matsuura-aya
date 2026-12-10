@@ -339,6 +339,20 @@ describe("網羅率（coverage）", () => {
     expect(u).toEqual({ name: "単独公演の日程（performances.md）", total: 2, registered: 1, missing: ["2002-04-13 宮城 Zepp Sendai"] });
   });
 
+  it("日付の分からない「出典探し」の行を未登録として数え、見出しと子の行は 1 つにする", () => {
+    const md = [
+      "| 2002-08（日程は不明） | **サマーライブ** | W4 | 出典探し |",
+      "| 2009-09〜（終了日は不明） | **秋のツアー** | W26 | 出典探し。10-04 の 1 日だけ登録済み |",
+      "| 2009-10-04 | 東京 会場 | W26 | 登録済み `performances/2009-10-04-x` |",
+      "| 2009-09〜10（ほかの日程） | 日程と会場は未取得 | なし | 出典探し |",
+      "| 2010-09-11〜09-12 | **ライブ** | W30 | 登録済み `tours/y` |",
+    ].join("\n");
+    const u = parseUniverse("単独公演の日程（performances.md）", md);
+    expect(u.total).toBe(3);
+    expect(u.registered).toBe(1);
+    expect(u.missing).toEqual(["2002-08（日程は不明） **サマーライブ**", "2009-09〜10（ほかの日程） 日程と会場は未取得"]);
+  });
+
   it("ツアーごとに曲順のない公演を数える。番組の歌唱は除く", () => {
     const entities = [
       { file: "data/tours/t.md", data: { id: "tours/t", type: "tour", name: { ja: "T" } } },
