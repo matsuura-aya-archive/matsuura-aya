@@ -54,12 +54,12 @@ W44 に「中澤裕子は福岡・宮城の公演には出演しない」「2/10
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
 | 2002-07-13〜07-28 | **Hello! Project 2002 ～ONE HAPPY SUMMER DAY～**（6 日 12 回） | W3 | 登録済み `tours/hello-project-2002-one-happy-summer-day`。映像は `release-groups/hello-project-2002-one-happy-summer-day` |
-| 2002-07-13 | 愛知 名古屋市総合体育館 レインボーホール（2 回） | W3 | 登録済み `performances/2002-07-hello-project-one-happy-summer-day`（日付の範囲で 1 件。回ごとには分けていない） |
-| 2002-07-14 | 愛知 名古屋市総合体育館 レインボーホール（2 回） | W3 | 同上 |
-| 2002-07-20 | 大阪 大阪城ホール（2 回） | W3 | 同上 |
-| 2002-07-21 | 大阪 大阪城ホール（2 回） | W3 | 同上 |
-| 2002-07-27 | 東京 国立代々木競技場 第一体育館（2 回） | W3 | 同上 |
-| 2002-07-28 | 東京 国立代々木競技場 第一体育館（2 回） | W3 | 同上 |
+| 2002-07-13 | 愛知 名古屋市総合体育館 レインボーホール（2 回） | W3 | 登録済み `performances/2002-07-13-nagoya-rainbow-hall-1`、`-2`（14:30 と 18:30 開演）。映像に収めた回は `performances/2002-07-hello-project-one-happy-summer-day`（どの回か不明。D-011） |
+| 2002-07-14 | 愛知 名古屋市総合体育館 レインボーホール（2 回） | W3 | 登録済み `performances/2002-07-14-nagoya-rainbow-hall-1`、`-2`（14:30 と 18:30 開演）。映像に収めた回は `performances/2002-07-hello-project-one-happy-summer-day`（どの回か不明。D-011） |
+| 2002-07-20 | 大阪 大阪城ホール（2 回） | W3 | 登録済み `performances/2002-07-20-osaka-jo-hall-1`、`-2`（14:30 と 18:30 開演）。映像に収めた回は `performances/2002-07-hello-project-one-happy-summer-day`（どの回か不明。D-011） |
+| 2002-07-21 | 大阪 大阪城ホール（2 回） | W3 | 登録済み `performances/2002-07-21-osaka-jo-hall-1`、`-2`（14:30 と 18:30 開演）。映像に収めた回は `performances/2002-07-hello-project-one-happy-summer-day`（どの回か不明。D-011） |
+| 2002-07-27 | 東京 国立代々木競技場 第一体育館（2 回） | W3 | 登録済み `performances/2002-07-27-yoyogi-daiichi-taiikukan-1`、`-2`（14:30 と 18:30 開演）。映像に収めた回は `performances/2002-07-hello-project-one-happy-summer-day`（どの回か不明。D-011） |
+| 2002-07-28 | 東京 国立代々木競技場 第一体育館（2 回） | W3 | 登録済み `performances/2002-07-28-yoyogi-daiichi-taiikukan-1`、`-2`（14:30 と 18:30 開演）。映像に収めた回は `performances/2002-07-hello-project-one-happy-summer-day`（どの回か不明。D-011） |
 
 ### オールナイトニッポン35周年記念「そんなのアリーナ！？エピソード3」（2002-08-29）
 
