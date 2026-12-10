@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-1021 件。[データの一覧に戻る](../README.md)
+1024 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -34,6 +34,7 @@
 | [ORICON NEWS: 松浦亜弥が初めてブログ開設、ツアーリハーサルの様子公開](oricon-news-68583.md) | 2009-08-26 | B |
 | [神戸新聞NEXT: 新兵庫人 第6部 音魂を伝える（1-1）スターの肖像](kobe-np-hyogo-jin2-0005550959.md) | 2009-09-06 | B |
 | [音楽ナタリー: 松浦亜弥バレンタイン＆ホワイトデーのスペシャルライブ](natalie-music-26000.md) | 2010-01-06 | B |
+| [メロン記念日、解散発表ライブDVD付き“裏ベスト”発売 - 音楽ナタリー](natalie-news-28737.md) | 2010-03-08 | B |
 | [音楽ナタリー: 松浦亜弥、ヤクルト×ドラゴンズ戦で国家独唱＆始球式](natalie-music-29182.md) | 2010-03-17 | B |
 | [ORICON NEWS: ジャンルと世代を超え「日本を元気に」! 実力派歌手6名が豪華新ユニット結成](oricon-news-80628.md) | 2010-10-04 | B |
 | [音楽ナタリー: 松浦亜弥が子宮内膜症に、今後は体調を考慮して活動](natalie-music-55699.md) | 2011-08-30 | B |
@@ -116,6 +117,7 @@
 | [ハロー！プロジェクト オフィシャルサイト ディスコグラフィー 松浦亜弥（v_022.html）2012-07-19 の保存](helloproject-discography-matsuura-v-022.md) |  | A |
 | [ハロー！プロジェクト オフィシャルサイト ディスコグラフィー 松浦亜弥（v_023.html）2013-09-17 の保存](helloproject-discography-matsuura-v-023.md) |  | A |
 | [ハロー！プロジェクト 公式サイト ハロー！情報館 イベント情報（2002年8月2日の保存）](helloproject-information-event-20020802.md) |  | A |
+| [ハロー！プロジェクト 公式サイト イベント情報（2004年6月18日の保存）](helloproject-information-event-20040618.md) |  | A |
 | [ハロー！プロジェクト 公式サイト ハロー！情報館 ツアー情報（2001年12月13日の保存）](helloproject-information-tour-20011213.md) |  | A |
 | [ハロー！プロジェクト 公式サイト ハロー！情報館 ツアー情報（2002年4月9日の保存）](helloproject-information-tour-20020409.md) |  | A |
 | [ハロー！プロジェクト 公式サイト ハロー！情報館 ツアー情報（2002年6月1日の保存）](helloproject-information-tour-20020601.md) |  | A |
@@ -593,6 +595,7 @@
 | [Ayaway -松浦亜弥オフィシャルファンクラブサイト: 2009.7/18（土)・25(土) 松浦亜弥 マニアックライブvol.2 オリジナルグッズ](up-fc-ayaway-065news.md) |  | A |
 | [Ayaway -松浦亜弥オフィシャルファンクラブサイト: 松浦亜弥コンサートツアー2009秋～想いあふれて～DVD発売決定！](up-fc-ayaway-096news.md) |  | A |
 | [Ayaway -松浦亜弥オフィシャルファンクラブサイト: 「松浦亜弥 Special Live 2010 at STB139」一般発売のお知らせ](up-fc-ayaway-099news.md) |  | A |
+| [AYAWAY（松浦亜弥 公式ファンクラブ）: MELON GREETING NEXT先行受付のお知らせ](up-fc-ayaway-news-313.md) |  | A |
 | [Ayaway -松浦亜弥オフィシャルファンクラブサイト: 「松浦亜弥 COTTON CLUB LIVE」FC先行受付のお知らせ](up-fc-ayaway-news-info-1269.md) |  | A |
 | [Ayaway -松浦亜弥オフィシャルファンクラブサイト: スペシャルライブにてアナログＬＰ盤「Click you　Link me」の先行受付を行ないます！](up-fc-ayaway-news-info-1683.md) |  | A |
 | [Ayaway -松浦亜弥オフィシャルファンクラブサイト: 「松浦亜弥　マニアックライブ　vol.4」当日券予約のお知らせ](up-fc-ayaway-news-info-2922.md) |  | A |

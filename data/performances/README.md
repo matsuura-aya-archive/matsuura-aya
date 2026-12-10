@@ -2,7 +2,7 @@
 
 # 公演・出演（performances）
 
-633 件。[データの一覧に戻る](../README.md)
+636 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -300,6 +300,8 @@
 | [Hello! Project 2004 SUMMER ～夏のドーン！～、国立代々木競技場 第一体育館](2004-07-31-yoyogi-daiichi-taiikukan-2.md) | 2004-07-31 | concert | 確認済み |
 | [Hello! Project 2004 SUMMER ～夏のドーン！～、国立代々木競技場 第一体育館](2004-08-01-yoyogi-daiichi-taiikukan-1.md) | 2004-08-01 | concert | 確認済み |
 | [Hello! Project 2004 SUMMER ～夏のドーン！～、国立代々木競技場 第一体育館](2004-08-01-yoyogi-daiichi-taiikukan-2.md) | 2004-08-01 | concert | 確認済み |
+| [第２５回記念日刊スポーツ主催 2004神宮花火大会](2004-08-08-kokuritsu-kasumigaoka-kyogijo.md) | 2004-08-08 | event | 確認済み |
+| [auミュージックプロジェクト’04](2004-08-29-bingo-undo-koen-shimanami-kyujo.md) | 2004-08-29 | event | 確認済み |
 | [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、ハーモニーホール座間](2004-09-18-harmony-hall-zama-1.md) | 2004-09-18 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、ハーモニーホール座間](2004-09-18-harmony-hall-zama-2.md) | 2004-09-18 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、ハーモニーホール座間](2004-09-19-harmony-hall-zama.md) | 2004-09-19 | concert | 確認済み |
@@ -627,6 +629,7 @@
 | [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-13-stb139-2.md) | 2010-03-13 | concert | 確認済み |
 | [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-14-stb139-1.md) | 2010-03-14 | concert | 確認済み |
 | [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-14-stb139-2.md) | 2010-03-14 | concert | 確認済み |
+| [MELON GREETING](2010-04-04-shibuya-o-east.md) | 2010-04-04 | concert | 確認済み |
 | [松浦亜弥 マニアックライブ vol.3、森ノ宮ピロティ](2010-06-26-morinomiya-piloti.md) | 2010-06-26 | fanclub | 確認済み |
 | [松浦亜弥 マニアックライブ vol.3、横浜BLITZ](2010-06-27-yokohama-blitz-1.md) | 2010-06-27 | fanclub | 確認済み |
 | [松浦亜弥 マニアックライブ vol.3、横浜BLITZ](2010-06-27-yokohama-blitz-2.md) | 2010-06-27 | fanclub | 確認済み |

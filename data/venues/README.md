@@ -2,7 +2,7 @@
 
 # 会場（venues）
 
-120 件。[データの一覧に戻る](../README.md)
+123 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -12,6 +12,7 @@
 | [秋田県民会館](akita-kenmin-kaikan.md) | 確認済み |
 | [アルカスSASEBO](arcas-sasebo.md) | 確認済み |
 | [足利市民会館](ashikaga-shimin-kaikan.md) | 確認済み |
+| [びんご運動公園しまなみ球場特設ステージ](bingo-undo-koen-shimanami-kyujo.md) | 確認済み |
 | [びわ湖ホール](biwako-hall.md) | 確認済み |
 | [中京大学文化市民会館 オーロラホール](chukyo-daigaku-bunka-shimin-kaikan-aurora-hall.md) | 確認済み |
 | [COTTON CLUB](cotton-club.md) | 確認済み |
@@ -53,6 +54,7 @@
 | [神戸国際会館 こくさいホール](kobe-kokusai-kaikan-kokusai-hall.md) | 確認済み |
 | [神戸ポートピアホール](kobe-portopia-hall.md) | 確認済み |
 | [高知県立県民文化ホール](kochi-kenritsu-kenmin-bunka-hall.md) | 確認済み |
+| [国立霞ヶ丘競技場](kokuritsu-kasumigaoka-kyogijo.md) | 確認済み |
 | [郡山市民文化センター](koriyama-shimin-bunka-center.md) | 確認済み |
 | [熊谷会館](kumagaya-kaikan.md) | 確認済み |
 | [熊本市民会館](kumamoto-shimin-kaikan.md) | 確認済み |
@@ -98,6 +100,7 @@
 | [仙台サンプラザホール](sendai-sunplaza-hall.md) | 確認済み |
 | [新天地 ARK](shanghai-xintiandi-ark.md) | 確認済み |
 | [渋川市民会館](shibukawa-shimin-kaikan.md) | 確認済み |
+| [Shibuya O-EAST](shibuya-o-east.md) | 確認済み |
 | [品川プリンスホテル アネックスタワー プリンスホール](shinagawa-prince-hotel-annex-tower-prince-hall.md) | 確認済み |
 | [品川プリンスホテル エグゼクティブタワー メインバンケットホール](shinagawa-prince-hotel-executive-tower-main-banquet-hall.md) | 確認済み |
 | [静岡市民文化会館](shizuoka-shimin-bunka-kaikan.md) | 確認済み |
