@@ -2,11 +2,12 @@
 
 # 会場（venues）
 
-123 件。[データの一覧に戻る](../README.md)
+134 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
 | [アクトシティ浜松](act-city-hamamatsu.md) | 確認済み |
+| [愛知県勤労会館](aichi-kinro-kaikan.md) | 未確認 |
 | [愛知厚生年金会館](aichi-kosei-nenkin-kaikan.md) | 確認済み |
 | [赤坂BLITZ](akasaka-blitz.md) | 確認済み |
 | [秋田県民会館](akita-kenmin-kaikan.md) | 確認済み |
@@ -16,9 +17,11 @@
 | [びわ湖ホール](biwako-hall.md) | 確認済み |
 | [中京大学文化市民会館 オーロラホール](chukyo-daigaku-bunka-shimin-kaikan-aurora-hall.md) | 確認済み |
 | [COTTON CLUB](cotton-club.md) | 確認済み |
+| [フェスティバルホール](festival-hall.md) | 未確認 |
 | [フラミンゴ ジ アルーシャ](flamingo-ji-arusha.md) | 確認済み |
 | [府中の森芸術劇場](fuchu-no-mori-geijutsu-gekijo.md) | 確認済み |
 | [富士市文化会館ロゼシアター](fuji-shi-bunka-kaikan-rosetheater.md) | 確認済み |
+| [富士急ハイランド コニファーフォレスト](fujikyu-highland-conifer-forest.md) | 未確認 |
 | [福井フェニックスプラザ](fukui-phoenix-plaza.md) | 確認済み |
 | [福岡サンパレス](fukuoka-sunpalace.md) | 確認済み |
 | [御殿場市民会館](gotemba-shimin-kaikan.md) | 確認済み |
@@ -36,6 +39,7 @@
 | [北海道厚生年金会館](hokkaido-kosei-nenkin-kaikan.md) | 確認済み |
 | [本庄市民文化会館](honjo-shimin-bunka-kaikan.md) | 確認済み |
 | [茨城県立県民文化センター](ibaraki-kenritsu-kenmin-bunka-center.md) | 確認済み |
+| [市原市市民会館](ichihara-shimin-kaikan.md) | 未確認 |
 | [市川市文化会館](ichikawa-shi-bunka-kaikan.md) | 確認済み |
 | [一宮市民会館](ichinomiya-shimin-kaikan.md) | 確認済み |
 | [伊勢崎市文化会館](isesaki-shi-bunka-kaikan.md) | 確認済み |
@@ -58,15 +62,19 @@
 | [郡山市民文化センター](koriyama-shimin-bunka-center.md) | 確認済み |
 | [熊谷会館](kumagaya-kaikan.md) | 確認済み |
 | [熊本市民会館](kumamoto-shimin-kaikan.md) | 確認済み |
+| [倉敷市民会館](kurashiki-shimin-kaikan.md) | 未確認 |
 | [黒磯市文化会館](kuroiso-shimin-bunka-kaikan.md) | 確認済み |
 | [京都会館第一ホール](kyoto-kaikan-daiichi-hall.md) | 確認済み |
 | [九州厚生年金会館](kyushu-kosei-nenkin-kaikan.md) | 確認済み |
 | [丸亀市民会館](marugame-shimin-kaikan.md) | 確認済み |
 | [松戸森のホール21](matsudo-mori-no-hall-21.md) | 確認済み |
+| [松山市民会館](matsuyama-shimin-kaikan.md) | 未確認 |
+| [美浜町 総合公園グラウンド内特設会場](mihama-cho-sogo-koen-tokusetsu.md) | 未確認 |
 | [三木市文化会館](miki-shi-bunka-kaikan.md) | 確認済み |
 | [三郷市文化会館](misato-shimin-bunka-kaikan.md) | 確認済み |
 | [宮崎市民文化ホール](miyazaki-shimin-bunka-hall.md) | 確認済み |
 | [森ノ宮ピロティ](morinomiya-piloti.md) | 確認済み |
+| [森田村 円形劇場](morita-mura-enkei-gekijo.md) | 未確認 |
 | [守山市民ホール](moriyama-shimin-hall.md) | 確認済み |
 | [宗像ユリックス](munakata-yurix.md) | 確認済み |
 | [長野県県民文化会館](nagano-ken-kenmin-bunka-kaikan.md) | 確認済み |
@@ -80,6 +88,7 @@
 | [なら100年会館](nara-100nen-kaikan.md) | 確認済み |
 | [鳴門市文化会館](naruto-shi-bunka-kaikan.md) | 確認済み |
 | [ＮＨＫホール](nhk-hall.md) | 確認済み |
+| [NHK大阪ホール](nhk-osaka-hall.md) | 未確認 |
 | [新潟県民会館](niigata-kenmin-kaikan.md) | 確認済み |
 | [日本武道館](nippon-budokan.md) | 確認済み |
 | [大分グランシアタ](oita-guranshiata.md) | 確認済み |
@@ -120,6 +129,8 @@
 | [和光市民文化センター大ホール](wako-shimin-bunka-center-dai-hall.md) | 確認済み |
 | [ウェスティンナゴヤキャッスル 天守の間](westin-nagoya-castle-tenshu-no-ma.md) | 確認済み |
 | [山形国際ホテル 富士の間](yamagata-kokusai-hotel-fuji-no-ma.md) | 確認済み |
+| [山梨県立県民文化ホール](yamanashi-kenmin-bunka-hall.md) | 未確認 |
+| [四日市市文化会館](yokkaichi-bunka-kaikan.md) | 未確認 |
 | [横浜アリーナ](yokohama-arena.md) | 確認済み |
 | [横浜BLITZ](yokohama-blitz.md) | 確認済み |
 | [国立代々木競技場 第一体育館](yoyogi-daiichi-taiikukan.md) | 確認済み |

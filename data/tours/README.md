@@ -2,13 +2,14 @@
 
 # ツアー（tours）
 
-47 件。[データの一覧に戻る](../README.md)
+49 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
 | [ハロー！プロジェクト2002～今年もすごいぞ！～](hello-project-2002-kotoshi-mo-sugoizo.md) | 2002-01-02 | joint | 確認済み |
-| [松浦亜弥ファーストコンサートツアー2002春“ファーストデート”](concert-tour-2002-haru-first-date.md) | 2002-04-07 | solo | 確認済み |
+| [松浦亜弥ファーストコンサートツアー2002春“ファーストデート”](concert-tour-2002-haru-first-date.md) | 2002-03-30 | solo | 確認済み |
 | [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜](hello-project-2002-one-happy-summer-day.md) | 2002-07-13 | joint | 確認済み |
+| [松浦亜弥 サマーライブ2002コンサート](summer-live-2002.md) | 2002-08-08 | solo | 一部が未確認 |
 | [松浦亜弥コンサートツアー2002秋“Yeah!めっちゃライブ”](concert-tour-2002-aki-yeah-meccha-live.md) | 2002-09-01 | solo | 確認済み |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～](hello-project-2003-winter-tanoshinjattemasu.md) | 2003-01-02 | joint | 確認済み |
 | [松浦亜弥コンサートツアー2003春～松リングPINK～](concert-tour-2003-haru-matsuring-pink.md) | 2003-04-06 | solo | 確認済み |
@@ -27,7 +28,7 @@
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～](hello-project-party-2005-matsuura-captain-neo.md) | 2005-11-03 | solo | 確認済み |
 | [Hello! Project 2006 Winter ～エルダークラブ～](hello-project-2006-winter-elder-club.md) | 2006-01-02 | joint | 確認済み |
 | [Hello! Project 2006 Winter ～全員集GO!～](hello-project-2006-winter-zenin-shugo.md) | 2006-01-28 | joint | 確認済み |
-| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～](concert-tour-2006-haru-otona-no-namida.md) | 2006-04-15 | solo | 確認済み |
+| [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～](concert-tour-2006-haru-otona-no-namida.md) | 2006-04-01 | solo | 確認済み |
 | [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』](concert-tour-2006-aki-shinka-no-kisetsu.md) | 2006-09-09 | solo | 確認済み |
 | [松浦亜弥 MATSUURA AYA First Dinner Show 2006 Winter](first-dinner-show-2006-winter.md) | 2006-12-17 | dinner-show | 確認済み |
 | [Hello! Project 2007 Winter ～エルダークラブ The Celebration～](hello-project-2007-winter-elder-club-the-celebration.md) | 2007-01-05 | joint | 確認済み |
@@ -45,6 +46,7 @@
 | [Hello! Project 2009 Winter エルダークラブ公演 ～Thank you for your LOVE！～](hello-project-2009-winter-elder-club-thank-you-for-your-love.md) | 2009-01-10 | joint | 確認済み |
 | [Hello! Project 2009 Winter 決定！ハロ☆プロ アワード ’09 ～エルダークラブ卒業記念スペシャル～](hello-project-2009-winter-kettei-hello-pro-award-09.md) | 2009-01-31 | joint | 確認済み |
 | [松浦亜弥 マニアックライブ vol.2](maniac-live-vol2-2009.md) | 2009-07-18 | fanclub | 確認済み |
+| [松浦亜弥コンサートツアー2009秋 ～想いあふれて～](concert-tour-2009-aki-omoi-afurete.md) | 2009-09-05 | solo | 一部が未確認 |
 | [松浦亜弥 クリスマスディナーショー2009](xmas-dinner-show-2009.md) | 2009-12-20 | dinner-show | 確認済み |
 | [松浦亜弥 Special Live 2010 at STB139](special-live-2010-at-stb139.md) | 2010-02-14 | solo | 確認済み |
 | [松浦亜弥 マニアックライブ vol.3](maniac-live-vol3-2010.md) | 2010-06-26 | fanclub | 確認済み |

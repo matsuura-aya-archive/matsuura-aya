@@ -28,6 +28,10 @@ PRIVACY-POLICY に関わるものは書かなかった。ファンクラブの�
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
 | 2002-04-07〜06-02 | **ファーストコンサートツアー2002春 “ファーストデート”**（15 公演） | W2、W1 | 登録済み `tours/concert-tour-2002-haru-first-date`。映像は `release-groups/epbe-5039`（2002-06-02 東京国際フォーラムの回。曲順は章から登録） |
+| 2002-03-30 | 赤坂BLITZ（18:00） | W44（C） | 登録済み `performances/2002-03-30-akasaka-blitz` |
+| 2002-03-31 | 赤坂BLITZ（12:00・15:30・19:00） | W44（C） | 登録済み `performances/2002-03-31-akasaka-blitz-1`、`-2`、`-3` |
+| 2002-04-03 | アクトシティ浜松（19:00） | W44（C） | 登録済み `performances/2002-04-03-act-city-hamamatsu` |
+| 2002-04-04 | 愛知厚生年金会館（15:30・19:00） | W44（C） | 登録済み `performances/2002-04-04-aichi-kosei-nenkin-kaikan-1`、`-2` |
 | 2002-04-07 | 北海道 Zepp Sapporo | W2 | 登録済み `performances/2002-04-07-zepp-sapporo-1`、`performances/2002-04-07-zepp-sapporo-2` |
 | 2002-04-13 | 宮城 Zepp Sendai | W2 | 登録済み `performances/2002-04-13-zepp-sendai-1`、`performances/2002-04-13-zepp-sendai-2` |
 | 2002-04-14 | 新潟 新潟県民会館 | W2 | 登録済み `performances/2002-04-14-niigata-kenmin-kaikan-1`、`performances/2002-04-14-niigata-kenmin-kaikan-2` |
@@ -44,13 +48,16 @@ PRIVACY-POLICY に関わるものは書かなかった。ファンクラブの�
 | 2002-05-26 | 愛知 名古屋国際会議場 センチュリーホール | W2 | 登録済み `performances/2002-05-26-nagoya-kokusai-kaigijo-century-hall-1`、`performances/2002-05-26-nagoya-kokusai-kaigijo-century-hall-2` |
 | 2002-06-02 | 東京 東京国際フォーラム ホールA | W2 | 登録済み `performances/2002-06-02-tokyo-kokusai-forum` |
 
-4 月 7 日より前の日程が保存ページになかったので、これより前に公演があったかは分からない。6 月 2 日の東京国際フォーラム ホール A は W3 にもある。
+4 月 7 日より前の日程は保存ページ（W2 は 2002-04-09 の保存）になかった。3/30〜4/4 の 7 公演は W44（ファンのブログ、C）による（D-102）。6 月 2 日の東京国際フォーラム ホール A は W3 にもある。
 
 ### 松浦亜弥 サマーライブ2002コンサート（日程は出典探し）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2002-08（日程は不明） | **サマーライブ2002コンサート**（公演数不明） | W4 | 出典探し |
+| 2002-08-08〜08-17 | **サマーライブ2002コンサート**（6 公演） | W4、W44（C） | 登録済み `tours/summer-live-2002` |
+| 2002-08-08 | 森田村 円形劇場（14:30・18:30） | W44（C） | 登録済み `performances/2002-08-08-morita-mura-enkei-gekijo-1`、`-2` |
+| 2002-08-11 | 美浜町 総合公園グラウンド内特設会場（15:30・18:30） | W44（C） | 登録済み `performances/2002-08-11-mihama-cho-sogo-koen-tokusetsu-1`、`-2` |
+| 2002-08-17 | 富士急ハイランド コニファーフォレスト（13:30・18:00） | W44（C） | 登録済み `performances/2002-08-17-fujikyu-highland-conifer-forest-1`、`-2` |
 | 2002-08-13 | 徳島 松茂町工業団地野外特設会場（中止になった公演。公演数には数えない） | W4 | 登録しない（中止。スキーマに中止の状態がない） |
 
 W4 のニュースに、サマーライブ2002とコンサートツアー2002秋が並び、その後に「8/13（火）徳島/松茂町工業団地野外特設会場の公演が主催者側の事情により急遽中止」とある。どちらの公演かは書かれていない。日程のページ（`information/tour.html`）の 2002 年 6 月から 10 月の間の保存がなく、日程は取れていない。
@@ -60,7 +67,17 @@ W4 のニュースに、サマーライブ2002とコンサートツアー2002秋
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
 | 2002-09-01〜12-07 | **コンサートツアー2002秋 “Yeah!めっちゃライブ”**（日程が取れたのは 19 公演） | W5、W6、W7 | 登録済み `tours/concert-tour-2002-aki-yeah-meccha-live`（9-10 月前半の日程は出典探し）。映像は `release-groups/epbe-5061` |
-| 2002-09-01〜10-09 | 開始は 9 月 1 日。この間の日程と会場は未取得 | W5 | 出典探し |
+| 2002-09-01 | 市原市市民会館（15:30・19:00） | W44（C） | 登録済み `performances/2002-09-01-ichihara-shimin-kaikan-1`、`-2` |
+| 2002-09-07 | フェスティバルホール（15:30・19:00） | W44（C） | 登録済み `performances/2002-09-07-festival-hall-1`、`-2` |
+| 2002-09-08 | フェスティバルホール（14:00・18:00） | W44（C） | 登録済み `performances/2002-09-08-festival-hall-1`、`-2` |
+| 2002-09-14 | 群馬県民会館（15:30・19:00） | W44（C） | 登録済み `performances/2002-09-14-gunma-kenmin-kaikan-1`、`-2` |
+| 2002-09-18 | 四日市市文化会館（19:00） | W44（C） | 登録済み `performances/2002-09-18-yokkaichi-bunka-kaikan` |
+| 2002-09-20 | 松山市民会館（19:00） | W44（C） | 登録済み `performances/2002-09-20-matsuyama-shimin-kaikan` |
+| 2002-09-21 | 広島厚生年金会館（18:00） | W44（C） | 登録済み `performances/2002-09-21-hiroshima-kosei-nenkin-kaikan` |
+| 2002-09-23 | 倉敷市民会館（15:30・19:00） | W44（C） | 登録済み `performances/2002-09-23-kurashiki-shimin-kaikan-1`、`-2` |
+| 2002-10-03 | 山梨県立県民文化ホール（19:00） | W44（C） | 登録済み `performances/2002-10-03-yamanashi-kenmin-bunka-hall` |
+| 2002-10-05 | 東京厚生年金会館（15:30・19:00） | W44（C） | 登録済み `performances/2002-10-05-tokyo-kosei-nenkin-kaikan-1`、`-2` |
+| 2002-10-06 | 東京厚生年金会館（14:00・18:00） | W44（C） | 登録済み `performances/2002-10-06-tokyo-kosei-nenkin-kaikan-1`、`-2` |
 | 2002-10-10 | 神奈川 神奈川県民ホール | W6 | 登録済み `performances/2002-10-10-kanagawa-kenmin-hall` |
 | 2002-10-12 | 宮城 仙台サンプラザホール | W6 | 登録済み `performances/2002-10-12-sendai-sunplaza-hall-1`、`performances/2002-10-12-sendai-sunplaza-hall-2` |
 | 2002-10-14 | 秋田 秋田県民会館 | W6 | 登録済み `performances/2002-10-14-akita-kenmin-kaikan` |
@@ -145,6 +162,7 @@ W8 には、東京国際フォーラムの 6/28 公演の情報は誤りだっ�
 | 2003-10-18 | 新潟 長岡市立劇場 | W10 | 登録済み `performances/2003-10-18-nagaoka-shiritsu-gekijo` |
 | 2003-10-19 | 新潟 糸魚川市民会館 | W10 | 登録済み `performances/2003-10-19-itoigawa-shimin-kaikan` |
 | 2003-10-25 | 大阪 岸和田市立浪切ホール | W10 | 登録済み `performances/2003-10-25-kishiwada-namikiri-hall-1`、`performances/2003-10-25-kishiwada-namikiri-hall-2` |
+| 2003-10-26 | 姫路市文化センター（15:30・19:00） | W44（C）。W10（2003-08-06 の保存）にはない | 登録済み `performances/2003-10-26-himeji-shi-bunka-center-1`、`-2` |
 | 2003-10-28 | 静岡 御殿場市民会館 | W10 | 登録済み `performances/2003-10-28-gotemba-shimin-kaikan` |
 | 2003-11-02 | 東京 東京厚生年金会館 | W10 | 登録済み `performances/2003-11-02-tokyo-kosei-nenkin-kaikan-1`、`performances/2003-11-02-tokyo-kosei-nenkin-kaikan-2` |
 | 2003-11-03 | 東京 東京厚生年金会館 | W10 | 登録済み `performances/2003-11-03-tokyo-kosei-nenkin-kaikan-1`、`performances/2003-11-03-tokyo-kosei-nenkin-kaikan-2` |
@@ -280,6 +298,8 @@ W40 の出演は「松浦亜弥・W・メロン記念日」。この版の表に
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
 | 2006-04-15〜06-25 | **コンサートツアー2006春 ～OTONA no NAMIDA～**（12 公演） | W16 | 登録済み `tours/concert-tour-2006-haru-otona-no-namida`。映像は `release-groups/epbe-5204` |
+| 2006-04-01 | 市原市市民会館（15:30・19:00） | W44（C）。W16（2006-04-20 の保存）にはない | 登録済み `performances/2006-04-01-ichihara-shimin-kaikan-1`、`-2` |
+| 2006-04-02 | 市原市市民会館（14:30・18:00） | W44（C） | 登録済み `performances/2006-04-02-ichihara-shimin-kaikan-1`、`-2` |
 | 2006-04-15 | 桐生市 市民文化会館 シルクホール | W16 | 登録済み `performances/2006-04-15-kiryu-shi-shimin-bunka-kaikan-silk-hall-1`、`performances/2006-04-15-kiryu-shi-shimin-bunka-kaikan-silk-hall-2` |
 | 2006-04-16 | 宇都宮市文化会館 | W16 | 登録済み `performances/2006-04-16-utsunomiya-shimin-bunka-kaikan-1`、`performances/2006-04-16-utsunomiya-shimin-bunka-kaikan-2` |
 | 2006-04-23 | 大阪厚生年金会館 大ホール | W16 | 登録済み `performances/2006-04-23-osaka-kosei-nenkin-kaikan-1`、`performances/2006-04-23-osaka-kosei-nenkin-kaikan-2` |
@@ -428,9 +448,15 @@ W25 のグッズの紹介に「2009.7/18（土)・25(土)」とあり、W37 に�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2009-09〜（終了日は不明） | **コンサートツアー2009秋 ～想いあふれて～**（日程不明） | W26、`release-groups/epbe-5365` | 出典探し。10-04 の 1 日だけ登録済み |
-| 2009-10-04 | 東京 中野サンプラザ（`venues/nakano-sunplaza`）。DVD の収録日 | W26 | 登録済み `performances/2009-10-04-nakano-sunplaza` |
-| 2009-09〜10（ほかの日程） | 日程と会場は未取得 | なし | 出典探し |
+| 2009-09-05〜10-10 | **コンサートツアー2009秋 ～想いあふれて～**（14 公演） | W26、W44（C）、`release-groups/epbe-5365` | 登録済み `tours/concert-tour-2009-aki-omoi-afurete` |
+| 2009-09-05 | 八王子市民会館（19:00） | W44（C） | 登録済み `performances/2009-09-05-hachioji-shimin-kaikan` |
+| 2009-09-06 | 八王子市民会館（14:00・17:30） | W44（C） | 登録済み `performances/2009-09-06-hachioji-shimin-kaikan-1`、`-2` |
+| 2009-09-12 | NHK大阪ホール（15:30・19:00） | W44（C） | 登録済み `performances/2009-09-12-nhk-osaka-hall-1`、`-2` |
+| 2009-09-20 | 愛知県勤労会館（15:30・19:00） | W44（C） | 登録済み `performances/2009-09-20-aichi-kinro-kaikan-1`、`-2` |
+| 2009-09-22 | ハーモニーホール座間（15:30・19:00） | W44（C） | 登録済み `performances/2009-09-22-harmony-hall-zama-1`、`-2` |
+| 2009-10-03 | 中野サンプラザ（19:00） | W44（C） | 登録済み `performances/2009-10-03-nakano-sunplaza` |
+| 2009-10-04 | 東京 中野サンプラザ（`venues/nakano-sunplaza`）。DVD の収録日。W44 は 14:00・18:00 の 2 回とする | W26、W44（C） | 登録済み `performances/2009-10-04-nakano-sunplaza`（回に分けていない） |
+| 2009-10-10 | Zepp Sapporo（15:30・19:00） | W44（C） | 登録済み `performances/2009-10-10-zepp-sapporo-1`、`-2` |
 
 W26 に「10月4日＠中野サンプラザの模様を収録」とある。9 月開始は、ファンクラブのニュース（2009-06-12 付「コンサートツアー ９月スタート！！」と一般発売の案内）による。公式のスケジュールのページ（W19 と同じページ）の最後の版（2009-01-21）には、ツアーがまだ載っていない。ツアーの日程の表は取れていない。
 
@@ -592,6 +618,7 @@ W34 は 2013-05-16 付の開催決定のお知らせ。当日券の予約販売�
 | W41 | https://web.archive.org/web/20061208175346/http://www.helloproject.com:80/schedule/01/02/list/list-matsuura.html |
 | W42 | https://web.archive.org/web/20071203040609/http://www.helloproject.com:80/schedule/01/02/list/list-matsuura.html |
 | W43 | https://web.archive.org/web/20080927023617/http://www.helloproject.com:80/schedule/01/02/list/list-matsuura.html |
+| W44 | https://ayayakan.hatenablog.com/entry/2023/06/24/062500 （ファンのブログ「あやや缶」の公演リスト。信頼度 C、D-102） |
 
 ## 数の集計と、調べていないこと
 
