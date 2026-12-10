@@ -5,7 +5,7 @@ title: "MusicBrainz: 7人祭"
 kind: import
 reliability: B
 url: https://musicbrainz.org/artist/802673f0-9b88-4e8a-bb5c-dd01d68b086f
-wayback: null
+wayback: https://web.archive.org/web/20261210191141/https://musicbrainz.org/__meb_verify
 private_copy: true
 publisher: MusicBrainz
 published: null

@@ -5,7 +5,7 @@ title: "MusicBrainz: ROMANS"
 kind: import
 reliability: B
 url: https://musicbrainz.org/artist/098e05d0-925b-4056-8a98-e4b539ed1723
-wayback: null
+wayback: https://web.archive.org/web/20261210191005/https://musicbrainz.org/__meb_verify
 private_copy: true
 publisher: MusicBrainz
 published: null

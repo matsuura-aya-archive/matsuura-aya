@@ -5,7 +5,7 @@ title: "MusicBrainz: 音楽ガッタス"
 kind: import
 reliability: B
 url: https://musicbrainz.org/artist/02ba517e-c3d3-47a1-96c1-61cfa6bf2fe9
-wayback: null
+wayback: https://web.archive.org/web/20261210190819/https://musicbrainz.org/__meb_verify
 private_copy: true
 publisher: MusicBrainz
 published: null

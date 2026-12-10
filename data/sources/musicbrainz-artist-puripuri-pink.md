@@ -5,7 +5,7 @@ title: "MusicBrainz: プリプリピンク"
 kind: import
 reliability: B
 url: https://musicbrainz.org/artist/adff7d1b-f9cd-432a-95f0-af1ffb40dbd9
-wayback: null
+wayback: https://web.archive.org/web/20261210190920/https://musicbrainz.org/__meb_verify
 private_copy: true
 publisher: MusicBrainz
 published: null

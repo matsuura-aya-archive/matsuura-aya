@@ -5,7 +5,7 @@ title: "あややコン公演リスト（ソロ） - あやや缶"
 kind: web
 reliability: C
 url: https://ayayakan.hatenablog.com/entry/2023/06/24/062500
-wayback: null
+wayback: https://web.archive.org/web/20261210190338/https://ayayakan.hatenablog.com/entry/2023/06/24/062500
 private_copy: true
 publisher: あやや缶（ファンのブログ）
 published: 2023-06-24

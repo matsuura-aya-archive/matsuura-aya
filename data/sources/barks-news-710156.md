@@ -5,7 +5,7 @@ title: "【ライブレポート】松浦亜弥、結婚後初のステージで
 kind: web
 reliability: B
 url: https://barks.jp/news/710156/
-wayback: null
+wayback: https://web.archive.org/web/20261210190418/https://barks.jp/news/710156/
 private_copy: true
 publisher: BARKS
 published: 2013-12-26

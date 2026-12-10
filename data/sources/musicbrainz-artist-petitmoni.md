@@ -5,7 +5,7 @@ title: "MusicBrainz: プッチモニ"
 kind: import
 reliability: B
 url: https://musicbrainz.org/artist/1302399f-15b9-4898-aa5f-997eb4044477
-wayback: null
+wayback: https://web.archive.org/web/20261210190943/https://musicbrainz.org/__meb_verify
 private_copy: true
 publisher: MusicBrainz
 published: null
