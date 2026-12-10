@@ -2,7 +2,7 @@
 
 # ツアー（tours）
 
-46 件。[データの一覧に戻る](../README.md)
+47 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -50,5 +50,6 @@
 | [松浦亜弥 マニアックライブ vol.3](maniac-live-vol3-2010.md) | 2010-06-26 | fanclub | 確認済み |
 | [松浦亜弥 COTTON CLUB LIVE](cotton-club-live-2010.md) | 2010-09-11 | solo | 確認済み |
 | [松浦亜弥 “Click you Link me” スペシャルナイト](click-you-link-me-special-night-2010.md) | 2010-12-10 | solo | 確認済み |
+| [松浦亜弥 10TH ANNIVERSARY BEST スペシャルナイト（仮）](10th-anniversary-best-special-night-2011.md) | 2011-12-08 | solo | 確認済み |
 | [松浦亜弥 マニアックライブ vol.4](maniac-live-vol4-2012.md) | 2012-02-05 | fanclub | 確認済み |
 | [松浦亜弥 ～ラグジュアリー・クリスマス・ナイト2013～](luxury-christmas-night-2013.md) | 2013-12-20 | solo | 確認済み |
