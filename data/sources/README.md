@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-1036 件。[データの一覧に戻る](../README.md)
+1039 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -35,6 +35,7 @@
 | [ORICON NEWS: 松浦亜弥が初めてブログ開設、ツアーリハーサルの様子公開](oricon-news-68583.md) | 2009-08-26 | B |
 | [神戸新聞NEXT: 新兵庫人 第6部 音魂を伝える（1-1）スターの肖像](kobe-np-hyogo-jin2-0005550959.md) | 2009-09-06 | B |
 | [松浦亜弥 マニアックライブ Vol.2 - ヲはヲタのヲ](w-is-for-wota-20091127.md) | 2009-11-27 | C |
+| [松浦亜弥 クリスマスディナーショー2009　品川プリンスホテル（2009.12.20 19:30） - ヲはヲタのヲ](w-is-for-wota-20091220.md) | 2009-12-20 | C |
 | [音楽ナタリー: 松浦亜弥バレンタイン＆ホワイトデーのスペシャルライブ](natalie-music-26000.md) | 2010-01-06 | B |
 | [メロン記念日、解散発表ライブDVD付き“裏ベスト”発売 - 音楽ナタリー](natalie-news-28737.md) | 2010-03-08 | B |
 | [松浦亜弥 Special Live 2010 at STB139（2010.3.13 17:00/20:30） - ヲはヲタのヲ](w-is-for-wota-20100314.md) | 2010-03-14 | C |
@@ -199,6 +200,8 @@
 | [紀伊國屋書店ウェブストア: Hello! Project 2002 -ONE HAPPY SUMMER DAY-（HKBN-53008）](kinokuniya-dsg-10-4942463828486.md) |  | C |
 | [高知県立県民文化ホール 公式サイト トップページ](kkb-hall-top-20261209.md) |  | A |
 | [【松浦亜弥】ツアー2009秋～想いあふれて～中野初日ライブレポ（ネタバレ） \| ゆーこの音楽にっき ameblo店](komaneko7859-10356672966.md) |  | C |
+| [松浦亜弥コンサートツアー２００４春　～私と私とあなた～ \| ＭＣＮP－media cross network premium／RENSA](ma7360-11386036197.md) |  | C |
+| [松浦亜弥 CONCERT TOUR 2005 SPRING 101回目のKiss　渋川 \| ＭＣＮP－media cross network premium／RENSA](ma7360-11916547820.md) |  | C |
 | [さだまさし オフィシャルサイト: さだまさしトリビュート さだのうた](masasingtown-discography-4489.md) |  | A |
 | [MusicBrainz: 11WATER](musicbrainz-artist-11water.md) |  | B |
 | [MusicBrainz: 7AIR](musicbrainz-artist-7air.md) |  | B |

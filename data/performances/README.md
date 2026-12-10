@@ -365,7 +365,7 @@
 | [松浦亜弥コンサートツアー2004春～私と私とあなた～、長野県県民文化会館](2004-05-30-nagano-ken-kenmin-bunka-kaikan-2.md) | 2004-05-30 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2004春～私と私とあなた～、ＮＨＫホール](2004-06-05-nhk-hall.md) | 2004-06-05 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2004春～私と私とあなた～、ＮＨＫホール](2004-06-06-nhk-hall-1.md) | 2004-06-06 | concert | 確認済み |
-| [松浦亜弥コンサートツアー2004春～私と私とあなた～、ＮＨＫホール](2004-06-06-nhk-hall-2.md) | 2004-06-06 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2004春～私と私とあなた～、ＮＨＫホール](2004-06-06-nhk-hall-2.md) | 2004-06-06 | concert | 一部が未確認 |
 | [松浦亜弥コンサートツアー2004春～私と私とあなた～、名古屋市民会館](2004-06-26-nagoya-shimin-kaikan-1.md) | 2004-06-26 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2004春～私と私とあなた～、名古屋市民会館](2004-06-26-nagoya-shimin-kaikan-2.md) | 2004-06-26 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2004春～私と私とあなた～、名古屋市民会館](2004-06-27-nagoya-shimin-kaikan-1.md) | 2004-06-27 | concert | 確認済み |
@@ -444,7 +444,7 @@
 | [松浦亜弥コンサートツアー2005春 101回目のKISS～HAND IN HAND～、ハーモニーホール座間](2005-02-26-harmony-hall-zama-2.md) | 2005-02-26 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2005春 101回目のKISS～HAND IN HAND～、熊谷会館](2005-03-12-kumagaya-kaikan-1.md) | 2005-03-12 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2005春 101回目のKISS～HAND IN HAND～、熊谷会館](2005-03-12-kumagaya-kaikan-2.md) | 2005-03-12 | concert | 確認済み |
-| [松浦亜弥コンサートツアー2005春 101回目のKISS～HAND IN HAND～、渋川市民会館](2005-03-13-shibukawa-shimin-kaikan-1.md) | 2005-03-13 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2005春 101回目のKISS～HAND IN HAND～、渋川市民会館](2005-03-13-shibukawa-shimin-kaikan-1.md) | 2005-03-13 | concert | 一部が未確認 |
 | [松浦亜弥コンサートツアー2005春 101回目のKISS～HAND IN HAND～、渋川市民会館](2005-03-13-shibukawa-shimin-kaikan-2.md) | 2005-03-13 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2005春 101回目のKISS～HAND IN HAND～、豊橋勤労福祉会館](2005-03-20-toyohashi-kinro-fukushi-kaikan-1.md) | 2005-03-20 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2005春 101回目のKISS～HAND IN HAND～、豊橋勤労福祉会館](2005-03-20-toyohashi-kinro-fukushi-kaikan-2.md) | 2005-03-20 | concert | 確認済み |
@@ -741,7 +741,7 @@
 | [松浦亜弥コンサートツアー2009秋 ～想いあふれて～、中野サンプラザ](2009-10-04-nakano-sunplaza.md) | 2009-10-04 | concert | 一部が未確認 |
 | [松浦亜弥コンサートツアー2009秋 ～想いあふれて～、Zepp Sapporo](2009-10-10-zepp-sapporo-1.md) | 2009-10-10 | concert | 未確認 |
 | [松浦亜弥コンサートツアー2009秋 ～想いあふれて～、Zepp Sapporo](2009-10-10-zepp-sapporo-2.md) | 2009-10-10 | concert | 未確認 |
-| [松浦亜弥 クリスマスディナーショー2009](2009-12-20-christmas-dinner-show.md) | 2009-12-20 | concert | 確認済み |
+| [松浦亜弥 クリスマスディナーショー2009](2009-12-20-christmas-dinner-show.md) | 2009-12-20 | concert | 一部が未確認 |
 | [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-02-14-stb139-1.md) | 2010-02-14 | concert | 確認済み |
 | [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-02-14-stb139-2.md) | 2010-02-14 | concert | 確認済み |
 | [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-13-stb139-1.md) | 2010-03-13 | concert | 一部が未確認 |

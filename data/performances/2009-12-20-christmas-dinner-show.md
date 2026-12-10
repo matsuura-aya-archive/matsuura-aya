@@ -7,5 +7,8 @@ date: 2009-12-20
 performers: [people/matsuura-aya]
 sources:
   - { ref: sources/up-fc-ayaway-news-info-84, supports: [kind, tour, date, performers] }
-updated: 2026-12-08
+  - { ref: sources/w-is-for-wota-20091220, supports: [body] }
+updated: 2026-12-10
 ---
+
+ファンのブログ（C）による（D-102）。19:30 の回。バンドは菊池真義（ギター、バンドマスター）、相沢公夫（キーボード）、千ヶ崎学（ベース）、福長雅夫（パーカッション）にコーラスとドラムを加えた編成で、ほかに男装のダンサーが 1 人いた。衣装は網タイツの衣装と白のロングドレスの 2 つ。松浦は客席のフロアを回った。

@@ -2,7 +2,7 @@
 
 # 楽曲（works）
 
-松浦が歌った楽曲 195 件（ほかに、松浦が歌っていない楽曲 186 件）。[データの一覧に戻る](../README.md)
+松浦が歌った楽曲 196 件（ほかに、松浦が歌っていない楽曲 185 件）。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -10,6 +10,7 @@
 | [Addicted](addicted.md) | 確認済み |
 | [愛子とのぼるのバラード](aiko-to-noboru-no-ballad.md) | 確認済み |
 | [逢いたくて](aitakute.md) | 確認済み |
+| [赤いフリージア](akai-freesia.md) | 確認済み |
 | [ALL FOR ONE & ONE FOR ALL!](all-for-one-one-for-all.md) | 確認済み |
 | [あなたに出逢えて](anata-ni-deaete.md) | 確認済み |
 | [あなたの彼女](anata-no-kanojo.md) | 確認済み |
@@ -204,7 +205,7 @@
 
 ## 松浦が歌っていない楽曲
 
-186 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
+185 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
 
 | 名前 | 状態 |
 |---|---|
@@ -220,7 +221,6 @@
 | [愛の園 〜Touch My Heart!〜](ai-no-sono-touch-my-heart.md) | 確認済み |
 | [愛〜スイートルーム〜](ai-suite-room.md) | 確認済み |
 | [愛すクリ〜ムとMyプリン](aisu-kuriimu-to-my-purin.md) | 確認済み |
-| [赤いフリージア](akai-freesia.md) | 確認済み |
 | [赤い日記帳](akai-nikkicho.md) | 確認済み |
 | [甘すぎた果実](amasugita-kajitsu.md) | 確認済み |
 | [雨の降らない星では愛せないだろう？](ame-no-furanai-hoshi-dewa-aisenai-daro.md) | 確認済み |
