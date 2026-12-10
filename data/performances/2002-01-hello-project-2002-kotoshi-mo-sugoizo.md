@@ -14,7 +14,7 @@ setlist:
   - { order: 3, section: main, work: works/epce-5111-1, performers: [groups/sanninmatsuri] }
   - { order: 4, section: main, work: works/pkcp-5003-8, performers: [groups/morning-musume, people/nakazawa-yuko, people/heike-michiyo, groups/coconuts-musume, groups/country-musume, groups/melon-kinenbi, people/maeda-yuki, people/matsuura-aya, people/inaba-atsuko, people/ishii-rika, people/fujimoto-miki, people/ishikawa-rika, people/goto-maki, people/satoda-mai, groups/petitmoni, groups/tanpopo, groups/sanninmatsuri] }
   - { order: 5, section: main, work: works/propose, performers: [people/heike-michiyo] }
-  - { order: 6, section: main, title: "契り", performers: [people/maeda-yuki] }
+  - { order: 6, section: main, work: works/hkbn-50010-8, performers: [people/maeda-yuki] }
   - { order: 7, section: main, work: works/koibito-wa-kokoro-no-oendan, performers: [groups/country-musume, people/ishikawa-rika] }
   - { order: 8, section: main, work: works/afurechau-be-in-love, performers: [people/goto-maki] }
   - { order: 9, section: main, work: works/mini-moni-hinamatsuri, performers: [groups/minimoni] }

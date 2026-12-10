@@ -7,7 +7,7 @@
 | [people](people/README.md) | 人物 | 281 |
 | [groups](groups/README.md) | グループ | 53 |
 | [organizations](organizations/README.md) | 組織 | 9 |
-| [works](works/README.md) | 楽曲 | 378 |
+| [works](works/README.md) | 楽曲 | 381 |
 | [recordings](recordings/README.md) | 音源 | 441 |
 | [release-groups](release-groups/README.md) | 作品 | 357 |
 | [releases](releases/README.md) | 盤 | 488 |

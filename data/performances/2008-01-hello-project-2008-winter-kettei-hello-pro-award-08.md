@@ -27,7 +27,7 @@ setlist:
   - { order: 16, section: main, work: works/renai-rider, note: "出演: V.A." }
   - { order: 17, section: main, work: works/inshoha-renoir-no-yo-ni, note: "出演: V.A." }
   - { order: 18, section: main, work: works/otome-no-shinrigaku, note: "出演: V.A." }
-  - { order: 19, section: main, title: "友情 ～心のブスにはならねぇ！～", note: "出演: V.A." }
+  - { order: 19, section: main, work: works/hkbn-50101-26, note: "出演: V.A." }
   - { order: 20, section: main, work: works/tokaikko-junjo, note: "出演: V.A." }
   - { order: 21, section: main, work: works/special-generation, note: "出演: V.A." }
   - { order: 22, section: main, work: works/narihajimeta-koi-no-bell, note: "出演: V.A." }

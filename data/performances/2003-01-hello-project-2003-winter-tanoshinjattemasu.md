@@ -11,7 +11,7 @@ performers: [groups/morning-musume, people/nakazawa-yuko, people/inaba-atsuko, p
 setlist:
   - { order: 1, section: main, work: works/epce-5197-1, performers: [groups/morning-musume, groups/hello-project-kids, people/goto-maki] }
   - { order: 2, section: main, work: works/pkcp-5003-2, note: "公式の収録内容の出演は「全員(except タンポポ・プッチモ二・ごまっとう・ハロー！ プロジェクト・キッズ)」。除かれる範囲が分からないので、歌唱メンバーは空にした" }
-  - { order: 3, section: main, title: "よさこい節", performers: [people/maeda-yuki] }
+  - { order: 3, section: main, work: works/hkbn-50027-5, performers: [people/maeda-yuki] }
   - { order: 4, section: main, work: works/shall-we-love, performers: [groups/gomattou] }
   - { order: 5, section: main, work: works/be-happy-koi-no-yajirobee, performers: [groups/tanpopo] }
   - { order: 6, section: main, work: works/wow-wow-wow, performers: [groups/petitmoni] }
