@@ -2,7 +2,7 @@
 
 # 人物（people）
 
-282 件。[データの一覧に戻る](../README.md)
+283 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -150,6 +150,7 @@
 | [守尾崇](morio-takashi.md) | 確認済み |
 | [森高千里](moritaka-chisato.md) | 確認済み |
 | [森戸知沙希](morito-chisaki.md) | 確認済み |
+| [MOTOG3](moto-g3.md) | 確認済み |
 | [村井大](murai-dai.md) | 確認済み |
 | [村上愛](murakami-megumi.md) | 確認済み |
 | [村上てつや](murakami-tetsuya.md) | 確認済み |

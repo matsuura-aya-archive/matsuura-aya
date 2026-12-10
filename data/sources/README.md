@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-1039 件。[データの一覧に戻る](../README.md)
+1058 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -276,10 +276,15 @@
 | [MusicBrainz: ドッキドキ! LOVEメール（録音）](musicbrainz-recording-dokki-doki-love-mail.md) |  | B |
 | [MusicBrainz: ドッキドキ! LOVEメール (instrumental)（録音）](musicbrainz-recording-dokki-doki-love-mail-instrumental.md) |  | B |
 | [MusicBrainz: 待ち合わせ（録音）](musicbrainz-recording-machiawase.md) |  | B |
+| [MusicBrainz: 赤いスイートピー（07SH 1112）](musicbrainz-release-07sh-1112.md) |  | B |
 | [MusicBrainz: 天才!LET'S GO あややム（EPCE-5331）](musicbrainz-release-1e1eff71.md) |  | B |
 | [MusicBrainz: Folk Songs 2（PKCP-5006）](musicbrainz-release-4133a142.md) |  | B |
 | [MusicBrainz: ラブとポップ ～大人になっても忘れられない歌がある～ mixed by DJ和（AICL-3728）](musicbrainz-release-aicl-3728.md) |  | B |
+| [MusicBrainz: Impressions（AMCM-4200）](musicbrainz-release-amcm-4200.md) |  | B |
+| [MusicBrainz: Far away（AVCD-30118）](musicbrainz-release-avcd-30118.md) |  | B |
+| [MusicBrainz: LOVE LETTER（AVCD-31305）](musicbrainz-release-avcd-31305.md) |  | B |
 | [MusicBrainz: 劇場版とっとこハム太郎 ハム太郎とふしぎのオニの絵本塔 オリジナル・サウンドトラック（COCX-33381）](musicbrainz-release-cocx-33381.md) |  | B |
+| [MusicBrainz: 浪漫飛行（CSDL-3088）](musicbrainz-release-csdl-3088.md) |  | B |
 | [MusicBrainz: シングルV「きずな」（EPBE-5293）](musicbrainz-release-epbe-5293.md) |  | B |
 | [MusicBrainz: AYA The Witch（EPBE-5303）](musicbrainz-release-epbe-5303.md) |  | B |
 | [MusicBrainz: エーゲ海に抱かれて（EPCE-2021）](musicbrainz-release-epce-2021.md) |  | B |
@@ -408,6 +413,7 @@
 | [MusicBrainz: オンナ、哀しい、オトナ / 印象派 ルノアールのように / 人知れず 胸を奏でる 夜の秋（EPCE-5370）](musicbrainz-release-epce-5370.md) |  | B |
 | [MusicBrainz: 色っぽい じれったい（EPCE-5371）](musicbrainz-release-epce-5371.md) |  | B |
 | [MusicBrainz: 色っぽい じれったい（EPCE-5372）](musicbrainz-release-epce-5372.md) |  | B |
+| [MusicBrainz: Missラブ探偵（EPCE-5373）](musicbrainz-release-epce-5373.md) |  | B |
 | [MusicBrainz: 気がつけば あなた（EPCE-5376）](musicbrainz-release-epce-5376.md) |  | B |
 | [MusicBrainz: 気がつけば あなた（EPCE-5378）](musicbrainz-release-epce-5378.md) |  | B |
 | [MusicBrainz: 砂を噛むように...NAMIDA（EPCE-5385）](musicbrainz-release-epce-5385.md) |  | B |
@@ -487,6 +493,9 @@
 | [MusicBrainz: 黄色いお空でBOOM BOOM BOOM（EPDE-1071）](musicbrainz-release-epde-1071.md) |  | B |
 | [MusicBrainz: 青いスポーツカーの男（EPDE-1072）](musicbrainz-release-epde-1072.md) |  | B |
 | [MusicBrainz: 赤い日記帳（EPDE-1073）](musicbrainz-release-epde-1073.md) |  | B |
+| [MusicBrainz: LOVE GOES ON …（ESCB-1018）](musicbrainz-release-escb-1018.md) |  | B |
+| [MusicBrainz: ありがとう（ESCL-3438）](musicbrainz-release-escl-3438.md) |  | B |
+| [MusicBrainz: サンキュ．（ESDB-3555）](musicbrainz-release-esdb-3555.md) |  | B |
 | [MusicBrainz: アメリカンポップス＆スタンダード〜テネシーワルツ〜（FKCX-5041）](musicbrainz-release-f7702bf3.md) |  | B |
 | [MusicBrainz: Hello!Project 2005 Winter オールスターズ大乱舞 〜A HAPPY NEW POWER!飯田圭織 卒業スペシャル〜（HKBN-50050）](musicbrainz-release-hkbn-50050.md) |  | B |
 | [MusicBrainz: Hello!Project 2008 Winter LIVE DVD BOX（HKBN-50097）](musicbrainz-release-hkbn-50097.md) |  | B |
@@ -511,6 +520,8 @@
 | [MusicBrainz: 息を重ねましょう（HKCN-50060）](musicbrainz-release-hkcn-50060.md) |  | B |
 | [MusicBrainz: 16歳の恋なんて（HKCN-50061）](musicbrainz-release-hkcn-50061.md) |  | B |
 | [MusicBrainz: スクリーン（HKCN-50067）](musicbrainz-release-hkcn-50067.md) |  | B |
+| [MusicBrainz: My Dear（PCCA-00120）](musicbrainz-release-pcca-00120.md) |  | B |
+| [MusicBrainz: ボーイフレンド（PCCA-01484）](musicbrainz-release-pcca-01484.md) |  | B |
 | [MusicBrainz: みんなのたまご（PCCA-02784）](musicbrainz-release-pcca-02784.md) |  | B |
 | [MusicBrainz: co・no・mi・chi（PCCA-02818）](musicbrainz-release-pcca-02818.md) |  | B |
 | [MusicBrainz: co・no・mi・chi（PCCA-70233）](musicbrainz-release-pcca-70233.md) |  | B |
@@ -570,10 +581,16 @@
 | [MusicBrainz: つんく♂ベスト作品集（下）「シャ乱Ｑ～モーニング娘。」（QWCT-10016）](musicbrainz-release-qwct-10016.md) |  | B |
 | [MusicBrainz: LOVE涙色（RECOTAI-0012）](musicbrainz-release-recotai-0012.md) |  | B |
 | [MusicBrainz: Yeah! めっちゃホリディ（RECOTAI-0013）](musicbrainz-release-recotai-0013.md) |  | B |
+| [MusicBrainz: let go（RZCD-45140）](musicbrainz-release-rzcd-45140.md) |  | B |
+| [MusicBrainz: わっきゃない(Z)（TGCS-3512）](musicbrainz-release-tgcs-3512.md) |  | B |
 | [MusicBrainz: マノピアノ（TGCS-5025）](musicbrainz-release-tgcs-5025.md) |  | B |
 | [MusicBrainz: ラララ-ソソソ（TGCS-5086）](musicbrainz-release-tgcs-5086.md) |  | B |
 | [MusicBrainz: ハロー!プロジェクトの全曲から集めちゃいました! Vol.1 アイドル三十六房編(南波一海×嶺脇育夫)（UFCW-1070）](musicbrainz-release-ufcw-1070.md) |  | B |
+| [MusicBrainz: Ya Ya (あの時代を忘れない)（VIHX-1859）](musicbrainz-release-vihx-1859.md) |  | B |
+| [MusicBrainz: UNDERWEAR（WPC2-7608）](musicbrainz-release-wpc2-7608.md) |  | B |
+| [MusicBrainz: 手をつなごう／愛を歌おう（WPCL-10464）](musicbrainz-release-wpcl-10464.md) |  | B |
 | [MusicBrainz: Mariya's Songbook（WPCL-11618）](musicbrainz-release-wpcl-11618.md) |  | B |
+| [MusicBrainz: カムフラージュ（WPDV-7180）](musicbrainz-release-wpdv-7180.md) |  | B |
 | [MusicBrainz: あなたに逢いたくて〜Missing You〜（楽曲）](musicbrainz-work-anata-ni-aitakute-missing-you.md) |  | B |
 | [MusicBrainz: ドッキドキ! LOVEメール（楽曲）](musicbrainz-work-dokki-doki-love-mail.md) |  | B |
 | [MusicBrainz: 道化師のソネット（楽曲）](musicbrainz-work-doukeshi-no-sonnet.md) |  | B |
@@ -804,6 +821,7 @@
 | [UP-FRONT WORKS: 愛の意味を教えて！（EPCE-5368）](up-front-works-epce-5368.md) |  | A |
 | [UP-FRONT WORKS: オンナ、哀しい、オトナ/印象派 ルノアールのように/人知れず 胸を奏でる 夜の秋（EPCE-5369）](up-front-works-epce-5369.md) |  | A |
 | [UP-FRONT WORKS: 色っぽい じれったい（EPCE-5371）](up-front-works-epce-5371.md) |  | A |
+| [UP-FRONT WORKS: Missラブ探偵（EPCE-5373）](up-front-works-epce-5373.md) |  | A |
 | [UP-FRONT WORKS: 気がつけば あなた（EPCE-5376）](up-front-works-epce-5376.md) |  | A |
 | [UP-FRONT WORKS: 好きすぎて バカみたい（EPCE-5381）](up-front-works-epce-5381.md) |  | A |
 | [UP-FRONT WORKS: プッチベスト 6（EPCE-5383）](up-front-works-epce-5383.md) |  | A |
@@ -963,6 +981,7 @@
 | [UP-FRONT WORKS: 抱きしめて 抱きしめて（PKCP-5133）](up-front-works-pkcp-5133.md) |  | A |
 | [UP-FRONT WORKS: Love こいコンピ（PKCP-5158）](up-front-works-pkcp-5158.md) |  | A |
 | [UP-FRONT WORKS: Tears なみだコンピ（PKCP-5159）](up-front-works-pkcp-5159.md) |  | A |
+| [UP-FRONT WORKS: わっきゃない(Z)（TGCS-3512）](up-front-works-tgcs-3512.md) |  | A |
 | [UP-FRONT WORKS: マノピアノ（TGCS-5025）](up-front-works-tgcs-5025.md) |  | A |
 | [UP-FRONT WORKS: ラララ-ソソソ（TGCS-5086）](up-front-works-tgcs-5086.md) |  | A |
 | [UP-FRONT WORKS: 万才！ガッタス Gatas Long Interview（UFBW-1086）](up-front-works-ufbw-1086.md) |  | A |

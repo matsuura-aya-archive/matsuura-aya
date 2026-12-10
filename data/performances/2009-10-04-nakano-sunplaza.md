@@ -23,7 +23,7 @@ setlist:
   - { order: 13, section: medley, work: works/epce-5105-1, performers: [people/matsuura-aya], medley: "MEDLEY(Yeah!めっちゃホリディ〜LOVE涙色〜ドッキドキ！LOVEメール〜トロピカ〜ル恋して〜る〜Yeah!めっちゃホリディ)" }
   - { order: 14, section: medley, work: works/epce-5158-1, performers: [people/matsuura-aya], medley: "MEDLEY(Yeah!めっちゃホリディ〜LOVE涙色〜ドッキドキ！LOVEメール〜トロピカ〜ル恋して〜る〜Yeah!めっちゃホリディ)" }
   - { order: 15, section: main, work: works/original-jinsei, performers: [people/matsuura-aya] }
-  - { order: 16, section: main, title: know, performers: [people/matsuura-aya] }
+  - { order: 16, section: main, work: works/i-know, performers: [people/matsuura-aya], note: "公式の収録内容の章の題は「know」。前日の公演のファンのブログ（C）は同じ位置を「I know」とする" }
   - { order: 17, section: main, work: works/do-yo-love-me, performers: [people/matsuura-aya] }
   - { order: 18, section: main, work: works/epce-5176-1, performers: [people/matsuura-aya] }
   - { order: 19, section: main, work: works/zettai-tokeru-mondai-x, performers: [people/matsuura-aya] }
@@ -34,7 +34,8 @@ sources:
   - { ref: sources/up-front-works-epbe-5365, supports: [setlist_basis, setlist, body] }
   - { ref: sources/billboard-japan-goods-87447, supports: [kind, date, venue, performers, video] }
   - { ref: sources/ayayakan-solo-concert-list, supports: [tour] }
+  - { ref: sources/komaneko7859-10356672966, supports: [setlist] }
 updated: 2026-12-10
 ---
 
-曲順は映像作品（EPBE-5365）の公式の収録内容の章の並びで、OPENING と MC を除いた。抜けや入れ替えがありうる。「know」は楽曲が未登録なので題だけにした。特典映像（dearest.、私の予定、ナビが壊れた王子様、絶対解ける問題 X＝♥ のゲスト Ver.）は、どの公演のものか出典にないので書いていない。
+曲順は映像作品（EPBE-5365）の公式の収録内容の章の並びで、OPENING と MC を除いた。抜けや入れ替えがありうる。特典映像（dearest.、私の予定、ナビが壊れた王子様、絶対解ける問題 X＝♥ のゲスト Ver.）は、どの公演のものか出典にないので書いていない。

@@ -2,7 +2,7 @@
 
 # 楽曲（works）
 
-松浦が歌った楽曲 196 件（ほかに、松浦が歌っていない楽曲 185 件）。[データの一覧に戻る](../README.md)
+松浦が歌った楽曲 208 件（ほかに、松浦が歌っていない楽曲 190 件）。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -22,6 +22,7 @@
 | [中央改札](chuo-kaisatsu.md) | 確認済み |
 | [Click you Link me](click-you-link-me.md) | 確認済み |
 | [Come Together](come-together.md) | 確認済み |
+| [浪漫飛行](csdl-3088-1.md) | 確認済み |
 | [抱いてHOLD ON ME!](daite-hold-on-me.md) | 確認済み |
 | [デート日和](date-biyori.md) | 確認済み |
 | [dearest.](dearest.md) | 確認済み |
@@ -62,8 +63,11 @@
 | [ホームにて](epce-5732-5.md) | 確認済み |
 | [語り継ぐこと](epce-5732-7.md) | 確認済み |
 | [interlude〜Okay〜](epce-5732-8.md) | 確認済み |
+| [未来予想図Ⅱ](escb-1018-10.md) | 確認済み |
+| [サンキュ．](esdb-3555-1.md) | 確認済み |
 | [Fallin'](fallin.md) | 確認済み |
 | [FAMILY](family.md) | 確認済み |
+| [Far away](far-away.md) | 確認済み |
 | [Feel Your Groove](feel-your-groove.md) | 確認済み |
 | [ヘイ・ポーラ](fkcx-5041-5.md) | 確認済み |
 | [道化師のソネット](frca-1198-6.md) | 確認済み |
@@ -107,6 +111,9 @@
 | [恋してごめんね](koishite-gomen-ne.md) | 確認済み |
 | [香水](kosui.md) | 確認済み |
 | [鎖鎌戦士ザクザクムーンのテーマ](kusarigama-senshi-zakuzaku-moon-no-theme.md) | 確認済み |
+| [let go](let-go.md) | 確認済み |
+| [LOVE LETTER](love-letter-boa.md) | 確認済み |
+| [LOVE LETTER](love-letter-makihara.md) | 確認済み |
 | [LOVE LIKE CRAZY](love-like-crazy.md) | 確認済み |
 | [LOVEマシーン](love-machine.md) | 確認済み |
 | [LOVE TRAIN](love-train.md) | 確認済み |
@@ -133,6 +140,8 @@
 | [○○-女子校生の主張-](oo-joshi-kosei-no-shucho.md) | 確認済み |
 | [オリジナル人生](original-jinsei.md) | 確認済み |
 | [オシャレ！](oshare.md) | 確認済み |
+| [部屋とYシャツと私](pcca-00120-6.md) | 確認済み |
+| [ボーイフレンド](pcca-01484-1.md) | 確認済み |
 | [ジングルベル](pkcp-5001-1.md) | 確認済み |
 | [たこの歌](pkcp-5001-14.md) | 確認済み |
 | [サンタが街にやってくる](pkcp-5001-6.md) | 確認済み |
@@ -190,10 +199,13 @@
 | [飾りじゃないのよ涙は](umck-1299-2.md) | 確認済み |
 | [ラッパと娘](upci-1071-13.md) | 確認済み |
 | [浮気なハニーパイ](uwaki-na-honey-pie.md) | 確認済み |
+| [Ya Ya (あの時代を忘れない)](vihx-1859-1.md) | 確認済み |
 | [渡良瀬橋](watarasebashi.md) | 確認済み |
 | [私のすごい方法](watashi-no-sugoi-hoho.md) | 確認済み |
 | [私の予定](watashi-no-yotei.md) | 確認済み |
 | [私と私と私](watashi-to-watashi-to-watashi.md) | 確認済み |
+| [手をつなごう](wpcl-10464-1.md) | 確認済み |
+| [カムフラージュ](wpdv-7180-1.md) | 確認済み |
 | [YOKOHAMA SING A SONG](yokohama-sing-a-song.md) | 確認済み |
 | [YOKOHAMA SING A SONG(Jazz Version)](yokohama-sing-a-song-jazz-version.md) | 確認済み |
 | [YOUR SONG ～青春宣誓～](your-song-seishun-sensei.md) | 確認済み |
@@ -205,10 +217,11 @@
 
 ## 松浦が歌っていない楽曲
 
-185 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
+190 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
 
 | 名前 | 状態 |
 |---|---|
+| [赤いスイートピー](07sh-1112-1.md) | 確認済み |
 | [16歳の恋なんて](16sai-no-koi-nante.md) | 確認済み |
 | [21時までのシンデレラ](21ji-made-no-cinderella.md) | 確認済み |
 | [22歳の私](22sai-no-watashi.md) | 確認済み |
@@ -223,6 +236,7 @@
 | [愛すクリ〜ムとMyプリン](aisu-kuriimu-to-my-purin.md) | 確認済み |
 | [赤い日記帳](akai-nikkicho.md) | 確認済み |
 | [甘すぎた果実](amasugita-kajitsu.md) | 確認済み |
+| [純愛ラプソディ](amcm-4200-12.md) | 確認済み |
 | [雨の降らない星では愛せないだろう？](ame-no-furanai-hoshi-dewa-aisenai-daro.md) | 確認済み |
 | [あなたなしでは生きてゆけない](anata-nashi-de-wa-ikite-yukenai.md) | 確認済み |
 | [青いスポーツカーの男](aoi-sportscar-no-otoko.md) | 確認済み |
@@ -258,6 +272,7 @@
 | [青春！LOVEランチ](epce-5536-1-1.md) | 確認済み |
 | [はぴ☆はぴ サンデー！](epce-5615-1.md) | 確認済み |
 | [真夏の光線](epde-1033-1.md) | 確認済み |
+| [ありがとう](escl-3438-1.md) | 確認済み |
 | [ファイティングポーズはダテじゃない！](fighting-pose-wa-date-ja-nai.md) | 確認済み |
 | [FIRST KISS](first-kiss.md) | 確認済み |
 | [FOREVER LOVE](forever-love.md) | 確認済み |
@@ -326,6 +341,7 @@
 | [ミニモニ。ひなまつり！](mini-moni-hinamatsuri.md) | 確認済み |
 | [ミニモニ。ジャンケンぴょん！](mini-moni-janken-pyon.md) | 確認済み |
 | [未来の扉](mirai-no-tobira.md) | 確認済み |
+| [Missラブ探偵](miss-love-tantei.md) | 確認済み |
 | [モーニングコーヒー](morning-coffee.md) | 確認済み |
 | [胸さわぎスカーレット](munasawagi-scarlet.md) | 確認済み |
 | [泣いちゃうかも](naichau-kamo.md) | 確認済み |
@@ -387,6 +403,7 @@
 | [うらら](urara.md) | 確認済み |
 | [ウソつきあんた](usotsuki-anta.md) | 確認済み |
 | [うわさのSEXY GUY](uwasa-no-sexy-guy.md) | 確認済み |
+| [わっきゃない(Z)](wakkyanai-z.md) | 確認済み |
 | [われはうみのこ](ware-wa-uminoko.md) | 確認済み |
 | [WOW WOW WOW](wow-wow-wow.md) | 確認済み |
 | [やったろうぜ！](yattaroze.md) | 確認済み |

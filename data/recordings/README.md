@@ -2,10 +2,11 @@
 
 # 音源（recordings）
 
-465 件。[データの一覧に戻る](../README.md)
+482 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
+| [赤いスイートピー](07sh-1112-1.md) | 確認済み |
 | [100回のKISS](100kai-no-kiss.md) | 確認済み |
 | [100回のKISS(Instrumental)](100kai-no-kiss-instrumental.md) | 確認済み |
 | [16歳の恋なんて](16sai-no-koi-nante.md) | 確認済み |
@@ -30,6 +31,7 @@
 | [ALL FOR ONE & ONE FOR ALL!](all-for-one-one-for-all.md) | 確認済み |
 | [ALL FOR ONE & ONE FOR ALL!(Instrumental)](all-for-one-one-for-all-instrumental.md) | 確認済み |
 | [甘すぎた果実](amasugita-kajitsu.md) | 確認済み |
+| [純愛ラプソディ](amcm-4200-12.md) | 確認済み |
 | [雨の降らない星では愛せないだろう？](ame-no-furanai-hoshi-dewa-aisenai-daro.md) | 確認済み |
 | [あなたなしでは生きてゆけない](anata-nashi-de-wa-ikite-yukenai.md) | 確認済み |
 | [あなたなしでは生きてゆけない(FUNKY remix)](anata-nashi-de-wa-ikite-yukenai-funky-remix.md) | 確認済み |
@@ -62,6 +64,7 @@
 | [Click you Link me](click-you-link-me.md) | 確認済み |
 | [Come Together](come-together.md) | 確認済み |
 | [CRAZY ABOUT YOU](crazy-about-you.md) | 確認済み |
+| [浪漫飛行](csdl-3088-1.md) | 確認済み |
 | [抱いてHOLD ON ME!](daite-hold-on-me.md) | 確認済み |
 | [抱いてHOLD ON ME!(Instrumental)](daite-hold-on-me-instrumental.md) | 確認済み |
 | [抱いてHOLD ON ME! (「モーニング刑事」 Version)](daite-hold-on-me-morning-keiji-version.md) | 確認済み |
@@ -148,8 +151,12 @@
 | [Hello!のテーマ(黄色5version)](epde-1071-2.md) | 確認済み |
 | [Hello!のテーマ(青色7version)](epde-1072-2.md) | 確認済み |
 | [Hello!のテーマ(あか組4version)](epde-1073-2.md) | 確認済み |
+| [未来予想図 II](escb-1018-10.md) | 確認済み |
+| [ありがとう](escl-3438-1.md) | 確認済み |
+| [サンキュ．](esdb-3555-1.md) | 確認済み |
 | [Fallin'](fallin.md) | 確認済み |
 | [FAMILY](family.md) | 確認済み |
+| [Far away “Original Mix”](far-away.md) | 確認済み |
 | [Feel Your Groove](feel-your-groove.md) | 確認済み |
 | [Feel Your Groove](feel-your-groove-click-you-link-me.md) | 確認済み |
 | [ファイティングポーズはダテじゃない！](fighting-pose-wa-date-ja-nai.md) | 確認済み |
@@ -263,7 +270,10 @@
 | [鎖鎌戦士ザクザクムーンのテーマ](kusarigama-senshi-zakuzaku-moon-no-theme.md) | 確認済み |
 | [悔し涙 ぽろり](kuyashi-namida-porori.md) | 確認済み |
 | [LALALA 幸せの歌](lalala-shiawase-no-uta.md) | 確認済み |
+| [let go](let-go.md) | 確認済み |
 | [Let's Do 大発見！](lets-do-dai-hakken.md) | 確認済み |
+| [LOVE LETTER](love-letter-boa.md) | 確認済み |
+| [LOVE LETTER](love-letter-makihara.md) | 確認済み |
 | [LOVE LIKE CRAZY](love-like-crazy.md) | 確認済み |
 | [LOVE LIKE CRAZY(Smooth Jazzy Remix)](love-like-crazy-smooth-jazzy-remix.md) | 確認済み |
 | [LOVEマシーン](love-machine.md) | 確認済み |
@@ -286,6 +296,7 @@
 | [ミニモニ。ひなまつり！](mini-moni-hinamatsuri.md) | 確認済み |
 | [ミニモニ。ジャンケンぴょん！](mini-moni-janken-pyon.md) | 確認済み |
 | [未来の扉](mirai-no-tobira.md) | 確認済み |
+| [Missラブ探偵](miss-love-tantei.md) | 確認済み |
 | [モーニングコーヒー](morning-coffee.md) | 確認済み |
 | [モーニングコーヒー(2002version)](morning-coffee-2002version.md) | 確認済み |
 | [元彼](motokare.md) | 確認済み |
@@ -328,6 +339,8 @@
 | [乙女の心理学](otome-no-shinrigaku.md) | 確認済み |
 | [乙女 パスタに感動](otome-pasta-ni-kando.md) | 確認済み |
 | [Papillon](papillon.md) | 確認済み |
+| [部屋とYシャツと私](pcca-00120-6.md) | 確認済み |
+| [ボーイフレンド](pcca-01484-1.md) | 確認済み |
 | [ピリリと行こう！](piriri-to-yuko.md) | 確認済み |
 | [ぴったりしたいX'mas!](pittari-shitai-xmas.md) | 確認済み |
 | [ケンチャナ ～大丈夫～](pkcp-2043-1.md) | 確認済み |
@@ -447,6 +460,8 @@
 | [浮気なハニーパイ](uwaki-na-honey-pie.md) | 確認済み |
 | [浮気なハニーパイ(Instrumental)](uwaki-na-honey-pie-instrumental.md) | 確認済み |
 | [うわさのSEXY GUY](uwasa-no-sexy-guy.md) | 確認済み |
+| [Ya Ya (あの時代を忘れない)](vihx-1859-1.md) | 確認済み |
+| [わっきゃない(Z)](wakkyanai-z.md) | 確認済み |
 | [われはうみのこ](ware-wa-uminoko.md) | 確認済み |
 | [渡良瀬橋](watarasebashi.md) | 確認済み |
 | [渡良瀬橋](watarasebashi-click-you-link-me.md) | 確認済み |
@@ -455,6 +470,8 @@
 | [私の予定](watashi-no-yotei.md) | 確認済み |
 | [私と私と私](watashi-to-watashi-to-watashi.md) | 確認済み |
 | [WOW WOW WOW](wow-wow-wow.md) | 確認済み |
+| [手をつなごう](wpcl-10464-1.md) | 確認済み |
+| [カムフラージュ](wpdv-7180-1.md) | 確認済み |
 | [やったろうぜ！](yattaroze.md) | 確認済み |
 | [横浜蜃気楼](yokohama-shinkiro.md) | 確認済み |
 | [YOKOHAMA SING A SONG](yokohama-sing-a-song.md) | 確認済み |

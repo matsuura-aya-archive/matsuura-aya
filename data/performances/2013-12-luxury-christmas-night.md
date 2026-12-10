@@ -15,7 +15,7 @@ setlist:
   - { order: 4, section: main, work: works/suna-wo-kamu-yo-ni-namida, performers: [people/matsuura-aya] }
   - { order: 5, section: main, work: works/shinju, performers: [people/matsuura-aya] }
   - { order: 6, section: main, work: works/fallin, performers: [people/matsuura-aya] }
-  - { order: 7, section: main, title: 部屋とYシャツと私, performers: [people/matsuura-aya] }
+  - { order: 7, section: main, work: works/pcca-00120-6, performers: [people/matsuura-aya] }
   - { order: 8, section: main, work: works/pkcp-5006-7, performers: [people/matsuura-aya] }
   - { order: 9, section: main, work: works/onna-day-by-day, performers: [people/matsuura-aya] }
   - { order: 10, section: main, work: works/kekkon-shinai-futari, performers: [people/matsuura-aya] }
@@ -31,4 +31,4 @@ sources:
 updated: 2026-12-10
 ---
 
-曲順は映像作品（EPXE-5061）の公式の収録内容の章の並びで、MC を除いた。「部屋とYシャツと私」は楽曲が未登録なので題だけにした。
+曲順は映像作品（EPXE-5061）の公式の収録内容の章の並びで、MC を除いた。
