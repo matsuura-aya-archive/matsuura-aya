@@ -16,5 +16,6 @@ members:
   - { person: people/yoshizawa-hitomi, from: 2003-09, to: 2004-03 }
 sources:
   - { ref: sources/musicbrainz-artist-morning-musume-sakura-gumi, supports: [name, periods, members] }
-updated: 2026-12-09
+  - { ref: sources/helloproject-sakura-profile-2003, supports: [name, members] }
+updated: 2026-12-10
 ---
