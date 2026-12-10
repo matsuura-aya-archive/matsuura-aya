@@ -191,5 +191,36 @@ export function classify(options: ClassifyOptions): Classification {
     }
   }
 
-  return { decision: reasons.length > 0 ? "review" : "auto", base, reasons };
+  return { decision: reasons.length > 0 ? "review" : "auto", base, reasons: summarizeReasons(reasons) };
+}
+
+/**
+ * 理由を PR のコメントに書ける長さにまとめる。同じファイルの同じ種類の理由は 1 行にし、項目のパスは 5 つまで書く。
+ * 行が `maxLines` を超えたら、残りを種類ごとの件数の 1 行ずつにまとめる。判定（要確認かどうか）は変えない
+ * （GitHub のコメントは 65536 文字まで。信頼度 C の公演を多く足した PR でコメントが書けず、判定が失敗した）
+ */
+export function summarizeReasons(reasons: Reason[], maxLines = 60): Reason[] {
+  const groups = new Map<string, { reason: Reason; paths: string[] }>();
+  for (const r of reasons) {
+    const key = `${r.code}\u0000${r.message}\u0000${r.file ?? ""}`;
+    const g = groups.get(key);
+    if (g) {
+      if (r.path !== undefined) g.paths.push(r.path);
+    } else groups.set(key, { reason: r, paths: r.path !== undefined ? [r.path] : [] });
+  }
+  const merged: Reason[] = [...groups.values()].map(({ reason, paths }) => {
+    const shown = paths.slice(0, 5).join("` `");
+    const rest = paths.length > 5 ? ` ほか ${paths.length - 5} 項目` : "";
+    return paths.length > 0 ? { ...reason, path: shown + rest } : { ...reason };
+  });
+  if (merged.length <= maxLines) return merged;
+  const kept = merged.slice(0, maxLines);
+  const counts = new Map<string, { code: ReasonCode; message: string; n: number }>();
+  for (const r of merged.slice(maxLines)) {
+    const c = counts.get(r.message) ?? { code: r.code, message: r.message, n: 0 };
+    c.n++;
+    counts.set(r.message, c);
+  }
+  for (const c of counts.values()) kept.push({ code: c.code, message: `${c.message}（ほか ${c.n} ファイル）` });
+  return kept;
 }

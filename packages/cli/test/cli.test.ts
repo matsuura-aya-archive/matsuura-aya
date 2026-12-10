@@ -4,7 +4,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { ENTITY_TYPES, SCHEMAS, loadDataset, parseEntityText, validateDataset } from "@aya/schema";
-import { classify } from "../src/classify.ts";
+import { classify, summarizeReasons } from "../src/classify.ts";
 import { buildFolderIndexes, staleIndexes, writeIndexes } from "../src/folder-index.ts";
 import { autoMergedFiles, pickFacts } from "../src/sample.ts";
 
@@ -73,6 +73,17 @@ updated: 2026-12-04
   it("A・B の出典で支えたデータだけの変更は自動", () => {
     write("data/works/song.md", work("曲名", "official"));
     expect(classify({ root, base: "main" })).toMatchObject({ decision: "auto", reasons: [] });
+  });
+
+  it("理由は同じファイル・同じ種類を 1 行にまとめ、行数が多ければ件数にまとめる", () => {
+    const many = Array.from({ length: 8 }, (_, i) => ({ code: "unverified" as const, file: "data/a.md", path: `setlist[${i}]`, message: "信頼度 A・B の出典で支えられていない項目" }));
+    const one = summarizeReasons(many);
+    expect(one).toHaveLength(1);
+    expect(one[0]!.path).toBe("setlist[0]` `setlist[1]` `setlist[2]` `setlist[3]` `setlist[4] ほか 3 項目");
+    const files = Array.from({ length: 70 }, (_, i) => ({ code: "unverified" as const, file: `data/${i}.md`, path: "x", message: "m" }));
+    const capped = summarizeReasons([...files, { code: "workflow" as const, file: ".github/x.yml", message: "w" }], 60);
+    expect(capped).toHaveLength(62);
+    expect(capped.slice(60).map((r) => r.message)).toEqual(["m（ほか 10 ファイル）", "w（ほか 1 ファイル）"]);
   });
 
   it("C の出典だけの項目は要確認", () => {
