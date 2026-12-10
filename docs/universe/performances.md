@@ -277,7 +277,15 @@ W15 の出演は「松浦亜弥／W／メロン記念日」。この版の表に
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2005-11-03〜12-04 | **ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～**（10 公演） | W40 | 登録済み `tours/hello-project-party-2005-matsuura-captain-neo` |
+| 2005-11-03〜12-04 | **ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～**（公式の日程は 10 公演。09-03〜10-29 の 14 公演は W45（C）） | W40、W45 | 登録済み `tours/hello-project-party-2005-matsuura-captain-neo` |
+| 2005-09-03 | 八王子市民会館（15:30・19:00） | W45（C） | 登録済み `performances/2005-09-03-hachioji-shimin-kaikan-1`、`-2` |
+| 2005-09-10 | 春日部市 民文化会館（13:30・17:00） | W45（C） | 登録済み `performances/2005-09-10-kasukabe-shimin-bunka-kaikan-1`、`-2` |
+| 2005-09-11 | 太田市 民会館（15:00・18:30） | W45（C） | 登録済み `performances/2005-09-11-ota-shimin-kaikan-1`、`-2` |
+| 2005-10-01 | 広島厚生年金会館（15:30・19:00） | W45（C） | 登録済み `performances/2005-10-01-hiroshima-kosei-nenkin-kaikan-1`、`-2` |
+| 2005-10-02 | 愛媛県県民文化会館（15:00・18:30） | W45（C） | 登録済み `performances/2005-10-02-ehime-kenmin-bunka-kaikan-1`、`-2` |
+| 2005-10-18 | 北海道厚生年金会館（18:30） | W45（C） | 登録済み `performances/2005-10-18-hokkaido-kosei-nenkin-kaikan` |
+| 2005-10-23 | 長野県県民文化会館（15:00・18:30） | W45（C） | 登録済み `performances/2005-10-23-nagano-ken-kenmin-bunka-kaikan-1`、`-2` |
+| 2005-10-29 | 岐阜市民会館（15:00・18:30） | W45（C） | 登録済み `performances/2005-10-29-gifu-shimin-kaikan-1`、`-2` |
 | 2005-11-03 | サンシティー越谷 市民ホール | W40 | 登録済み `performances/2005-11-03-suncity-koshigaya-shimin-hall-1`、`performances/2005-11-03-suncity-koshigaya-shimin-hall-2` |
 | 2005-11-05 | 守山市民ホール | W40 | 登録済み `performances/2005-11-05-moriyama-shimin-hall-1`、`performances/2005-11-05-moriyama-shimin-hall-2` |
 | 2005-11-06 | 大阪厚生年金会館 大ホール | W40 | 登録済み `performances/2005-11-06-osaka-kosei-nenkin-kaikan-1`、`performances/2005-11-06-osaka-kosei-nenkin-kaikan-2` |
@@ -620,6 +628,7 @@ W34 は 2013-05-16 付の開催決定のお知らせ。当日券の予約販売�
 | W42 | https://web.archive.org/web/20071203040609/http://www.helloproject.com:80/schedule/01/02/list/list-matsuura.html |
 | W43 | https://web.archive.org/web/20080927023617/http://www.helloproject.com:80/schedule/01/02/list/list-matsuura.html |
 | W44 | https://ayayakan.hatenablog.com/entry/2023/06/24/062500 （ファンのブログ「あやや缶」の公演リスト。信頼度 C、D-102） |
+| W45 | https://ayayakan.hatenablog.com/entry/2023/06/25/062500 （ファンのブログ「あやや缶」の公演リスト（ハロ＋ソロ）。信頼度 C、D-102） |
 
 ## 数の集計と、調べていないこと
 

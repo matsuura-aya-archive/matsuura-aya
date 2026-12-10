@@ -22,6 +22,52 @@
 
 PRIVACY-POLICY に関わるものは書かなかった。
 
+## 2001 年
+
+ファンのブログ（W56、信頼度 C。D-102）の一覧だけによる。公式の保存ページは 2001-08 より前がない。ツアーの題もブログの表記。
+
+### Hello! Project 2001 すごいぞ！21世紀（2001-01-02〜2001-02-25）
+
+| 日付 | 公演・会場 | 出典 | 状態 |
+|---|---|---|---|
+| 2001-01-02〜2001-02-25 | **Hello! Project 2001 すごいぞ！21世紀** | W56（C） | 登録済み `tours/hello-project-2001-sugoizo-21seiki` |
+| 2001-01-02 | 中野サンプラザ（18:00） | W56（C） | 登録済み `performances/2001-01-02-nakano-sunplaza` |
+| 2001-01-03 | 中野サンプラザ（12:00・15:30・19:00） | W56（C） | 登録済み `performances/2001-01-03-nakano-sunplaza-1`、`-2`、`-3` |
+| 2001-01-05 | 中野サンプラザ（12:00・15:30・19:00） | W56（C） | 登録済み `performances/2001-01-05-nakano-sunplaza-1`、`-2`、`-3` |
+| 2001-01-06 | 中野サンプラザ（12:00・15:30・19:00） | W56（C） | 登録済み `performances/2001-01-06-nakano-sunplaza-1`、`-2`、`-3` |
+| 2001-02-11 | 大阪厚生年金会館 大ホール（12:00・15:30・19:00） | W56（C） | 登録済み `performances/2001-02-11-osaka-kosei-nenkin-kaikan-1`、`-2`、`-3` |
+| 2001-02-12 | 大阪厚生年金会館 大ホール（15:30・19:00） | W56（C） | 登録済み `performances/2001-02-12-osaka-kosei-nenkin-kaikan-1`、`-2` |
+| 2001-02-24 | 名古屋国際会議場 センチュリーホール（15:30・19:00） | W56（C） | 登録済み `performances/2001-02-24-nagoya-kokusai-kaigijo-century-hall-1`、`-2` |
+| 2001-02-25 | 名古屋国際会議場 センチュリーホール（12:00） | W56（C） | 登録済み `performances/2001-02-25-nagoya-kokusai-kaigijo-century-hall` |
+
+### モーニング娘。CONCERT TOUR 2001 ライブレボリューション春（2001-03-20〜2001-04-14）
+
+| 日付 | 公演・会場 | 出典 | 状態 |
+|---|---|---|---|
+| 2001-03-20〜2001-04-14 | **モーニング娘。CONCERT TOUR 2001 ライブレボリューション春** | W56（C） | 登録済み `tours/morning-musume-concert-tour-2001-live-revolution-haru` |
+| 2001-03-20 | 仙台 グランディ21（14:30・18:30） | W56（C） | 登録済み `performances/2001-03-20-sendai-grande-21-1`、`-2` |
+| 2001-03-26 | 北海道厚生年金会館（18:30） | W56（C） | 登録済み `performances/2001-03-26-hokkaido-kosei-nenkin-kaikan` |
+| 2001-03-27 | 北海道厚生年金会館（14:30・18:30） | W56（C） | 登録済み `performances/2001-03-27-hokkaido-kosei-nenkin-kaikan-1`、`-2` |
+| 2001-03-30 | 長野 エムウェーブ（14:00・18:30） | W56（C） | 登録済み `performances/2001-03-30-nagano-m-wave-1`、`-2` |
+| 2001-04-02 | マリンメッセ福岡（14:30・18:30） | W56（C） | 登録済み `performances/2001-04-02-marine-messe-fukuoka-1`、`-2` |
+| 2001-04-04 | 名古屋市総合体育館 レインボーホール（14:30・18:30） | W56（C） | 登録済み `performances/2001-04-04-nagoya-rainbow-hall-1`、`-2` |
+| 2001-04-05 | 名古屋市総合体育館 レインボーホール（14:30・18:30） | W56（C） | 登録済み `performances/2001-04-05-nagoya-rainbow-hall-1`、`-2` |
+| 2001-04-07 | 横浜アリーナ（14:30・18:30） | W56（C） | 登録済み `performances/2001-04-07-yokohama-arena-1`、`-2` |
+| 2001-04-08 | 横浜アリーナ（14:30・18:30） | W56（C） | 登録済み `performances/2001-04-08-yokohama-arena-1`、`-2` |
+| 2001-04-14 | 大阪城ホール（14:30） | W56（C） | 登録済み `performances/2001-04-14-osaka-jo-hall` |
+
+### Hello! Project 2001 TOGETHER! サマーパーティー！（2001-07-14〜2001-07-28）
+
+| 日付 | 公演・会場 | 出典 | 状態 |
+|---|---|---|---|
+| 2001-07-14〜2001-07-28 | **Hello! Project 2001 TOGETHER! サマーパーティー！** | W56（C） | 登録済み `tours/hello-project-2001-together-summer-party` |
+| 2001-07-14 | 大阪城ホール（14:30・18:30） | W56（C） | 登録済み `performances/2001-07-14-osaka-jo-hall-1`、`-2` |
+| 2001-07-15 | 大阪城ホール（14:30・18:30） | W56（C） | 登録済み `performances/2001-07-15-osaka-jo-hall-1`、`-2` |
+| 2001-07-21 | 名古屋市総合体育館 レインボーホール（18:30） | W56（C） | 登録済み `performances/2001-07-21-nagoya-rainbow-hall` |
+| 2001-07-22 | 名古屋市総合体育館 レインボーホール（14:30・18:30） | W56（C） | 登録済み `performances/2001-07-22-nagoya-rainbow-hall-1`、`-2` |
+| 2001-07-27 | 国立代々木競技場第一体育館（14:30・18:30） | W56（C） | 登録済み `performances/2001-07-27-yoyogi-daiichi-taiikukan-1`、`-2` |
+| 2001-07-28 | 国立代々木競技場第一体育館（14:30・18:30） | W56（C） | 登録済み `performances/2001-07-28-yoyogi-daiichi-taiikukan-1`、`-2` |
+
 ## 2002 年
 
 ### ハロー！プロジェクト2002～今年もすごいぞ！～（2002-01-02〜02-10）
@@ -40,6 +86,7 @@ PRIVACY-POLICY に関わるものは書かなかった。
 | 2002-01-27 | 大阪 大阪厚生年金会館（3 回） | W44 | 登録済み `performances/2002-01-27-osaka-kosei-nenkin-kaikan-1`、`performances/2002-01-27-osaka-kosei-nenkin-kaikan-2`、`performances/2002-01-27-osaka-kosei-nenkin-kaikan-3` |
 | 2002-02-02 | 福岡 福岡サンパレス（2 回） | W44 | 登録済み `performances/2002-02-02-fukuoka-sunpalace-1`、`performances/2002-02-02-fukuoka-sunpalace-2` |
 | 2002-02-10 | 宮城 仙台サンプラザ（2 回） | W44 | 登録済み `performances/2002-02-10-sendai-sunplaza-hall-1`、`performances/2002-02-10-sendai-sunplaza-hall-2` |
+| 2002-02-16 | 横浜アリーナ。公式の日程（W44）にはない（14:30） | W56（C） | 登録済み `performances/2002-02-16-yokohama-arena` |
 
 W44 に「中澤裕子は福岡・宮城の公演には出演しない」「2/10 仙台はカントリー娘。が出演できなくなった」とある。W1 の出演者には石井リカ、藤本美貴も載っている（W44 の版にはない）。
 
@@ -83,6 +130,7 @@ W44 に「中澤裕子は福岡・宮城の公演には出演しない」「2/10
 | 2003-01-12 | 愛知 名古屋 センチュリーホール（3 回） | W7 | 登録済み `performances/2003-01-12-nagoya-kokusai-kaigijo-century-hall-1`、`performances/2003-01-12-nagoya-kokusai-kaigijo-century-hall-2`、`performances/2003-01-12-nagoya-kokusai-kaigijo-century-hall-3` |
 | 2003-01-25 | 神奈川 横浜アリーナ（2 回） | W7 | 登録済み `performances/2003-01-25-yokohama-arena-1`、`performances/2003-01-25-yokohama-arena-2` |
 | 2003-01-26 | 神奈川 横浜アリーナ（3 回） | W7 | 登録済み `performances/2003-01-26-yokohama-arena-1`、`performances/2003-01-26-yokohama-arena-2`、`performances/2003-01-26-yokohama-arena-3` |
+| 2003-02-01 | 大阪厚生年金会館 大ホール。公式の日程（W7）にはない（14:00・18:00） | W56（C） | 登録済み `performances/2003-02-01-osaka-kosei-nenkin-kaikan-1`、`-2` |
 
 W7 に、一部の公演時間の訂正の注記がある。回数は訂正後の時刻で数えた。
 
@@ -313,6 +361,8 @@ W15 の表には、郡山、富士、京都の都道府県は書かれていな�
 |---|---|---|---|
 | 2010-04-04 | **MELON GREETING**（メロン記念日の公演。ゲストに松浦亜弥ほか）東京 Shibuya O-EAST（17:00 開場、18:00 開演） | W53 | 登録済み `performances/2010-04-04-shibuya-o-east`（告知だけ。D-101）。音楽ナタリーの題は「LAST MELON GREETING」 |
 
+| 2013-12-31 | **Hello! Project COUNTDOWN PARTY 2013 ～GOOD BYE & HELLO！～** 中野サンプラザ（23:00） | W56（C）、`sources/natalie-music-105730`、`sources/oricon-news-2031986`（B。出演の発表） | 登録済み `performances/2013-12-31-nakano-sunplaza`。第 2 部の回だというのは C だけ |
+
 2011 年と 2012 年の「Hello! Project 2011 WINTER」「同 SUMMER」「2012 WINTER」「2012 SUMMER」は、ファンクラブのニュースに、会場でのファンクラブの入会受付や先行受付の告知がある。出演者の欄に松浦が載っているものは見つからなかったので、書かなかった。2014 年以降は調べていない。
 
 ## 対象外
@@ -356,6 +406,7 @@ W1〜W43 は [performances.md](performances.md) の表と同じ。ここで足�
 | W53 | https://web.archive.org/web/20100324155719/http://www.up-fc.jp:80/ayaway/news_Info.php?id=313 |
 | W54 | https://web.archive.org/web/20040616050534/http://www.helloproject.com:80/matsuuraaya/united/news.html |
 | W55 | https://web.archive.org/web/20040618192646/http://www.helloproject.com:80/information/event.html |
+| W56 | https://ayayakan.hatenablog.com/entry/2023/06/25/062500 （ファンのブログ「あやや缶」の公演リスト（ハロ＋ソロ）。信頼度 C、D-102） |
 
 W1、W3、W4、W9、W10、W11、W13、W15、W18、W40〜W43 は [performances.md](performances.md) の表と同じ URL を再掲した（W9 の URL は performances.md の表の W9 と同じ）。
 
@@ -365,6 +416,6 @@ W1、W3、W4、W9、W10、W11、W13、W15、W18、W40〜W43 は [performances.md
 - 日程の行（2026-12-09）: 2002〜2009 年の行は、下の出典探しの 3 行を除いて登録済み。出典探しが 3 行（2004-06-14 神宮花火、2004-06 au、MELON GREETING）、出典探し（C のみ）が 0 行。2006-01-03、2007-06-16、2009-01-11 は、会場の欄が表の rowspan で前の日から続くと分かったので登録した
 - 日程の行（2026-12-10）: 出典探しの 3 行を登録した（D-101）。神宮花火と au は、公式のイベント情報（W55）で日付と会場が分かった。出典探しは 0 行
 - 登録済みの映像作品との対応は、`release-groups/` の ID で付けた。公演としての登録（`data/performances/`）は、2002〜2009 年の分が済んだ（映像のある公演で収録の回が分からないものは日付の範囲で 1 件、ほかは回ごと）
-- 見ていない: LiveFans など信頼度 C の公演一覧、Wikipedia、雑誌や報道、2001 年の合同公演（保存ページの最初が 2001-08 で、それ以前がない。2001 年春のモーニング娘。のコンサートの映像 `release-groups/epbe-5019` に松浦が参加しているが、公演の日程と出演者の欄は取れていない）、2006〜2008 年の夏の合同公演（スケジュールのページに松浦が載っていない。載らなかったのか、保存されなかったのかは分からない）、2010 年以降のハロプロの公演、DEF.DIVA・ごまっとう・SALT5・三人祭・H.P.オールスターズの単独のライブ（上のページに見当たらない）、ファンクラブのイベント（ハロプロ☆ミーティングなど）
+- 見ていない: LiveFans など信頼度 C の公演一覧、Wikipedia、雑誌や報道、2001 年の合同公演の公式の日程（保存ページの最初が 2001-08 で、それ以前がない。2026-12-10 に W56（C）で登録した。2001 年春のモーニング娘。のコンサートの映像 `release-groups/epbe-5019` に松浦が参加しているが、公演の日程と出演者の欄は取れていない）、2006〜2008 年の夏の合同公演（スケジュールのページに松浦が載っていない。載らなかったのか、保存されなかったのかは分からない）、2010 年以降のハロプロの公演、DEF.DIVA・ごまっとう・SALT5・三人祭・H.P.オールスターズの単独のライブ（上のページに見当たらない）、ファンクラブのイベント（ハロプロ☆ミーティングなど）
 - 取れなかった: ニュースの見出しの先のページ（神宮花火、au ミュージックプロジェクト）、各公演の個別の出演者の変更（「一部変更となる場合がある」の注記だけ）
 - 扱い（D-069）: 運動会は対象外にして Phase 5 で扱う。ほかの主催の公演（LIVE954、そんなのアリーナ、シャ乱Q）は、公式のページに松浦の出演があるので含める。MELON GREETING は開催の出典が取れるまで出典探し。2003 夏はツアーに結び、回ごとの出演は保留。2004 年 6 月のイベントは詳細が取れるまで出典探し

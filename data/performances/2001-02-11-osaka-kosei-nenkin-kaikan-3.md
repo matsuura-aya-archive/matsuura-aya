@@ -1,0 +1,13 @@
+---
+id: performances/2001-02-11-osaka-kosei-nenkin-kaikan-3
+type: performance
+kind: concert
+tour: tours/hello-project-2001-sugoizo-21seiki
+date: 2001-02-11
+slot: "19:00 開演"
+venue: venues/osaka-kosei-nenkin-kaikan
+performers: [people/matsuura-aya]
+sources:
+  - { ref: sources/ayayakan-joint-concert-list, supports: [kind, tour, date, slot, venue, performers] }
+updated: 2026-12-10
+---

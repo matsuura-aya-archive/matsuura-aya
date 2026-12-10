@@ -2,7 +2,7 @@
 
 # 会場（venues）
 
-136 件。[データの一覧に戻る](../README.md)
+142 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -17,6 +17,7 @@
 | [びわ湖ホール](biwako-hall.md) | 確認済み |
 | [中京大学文化市民会館 オーロラホール](chukyo-daigaku-bunka-shimin-kaikan-aurora-hall.md) | 確認済み |
 | [COTTON CLUB](cotton-club.md) | 確認済み |
+| [愛媛県県民文化会館](ehime-kenmin-bunka-kaikan.md) | 未確認 |
 | [フェスティバルホール](festival-hall.md) | 未確認 |
 | [フラミンゴ ジ アルーシャ](flamingo-ji-arusha.md) | 確認済み |
 | [府中の森芸術劇場](fuchu-no-mori-geijutsu-gekijo.md) | 確認済み |
@@ -24,6 +25,7 @@
 | [富士急ハイランド コニファーフォレスト](fujikyu-highland-conifer-forest.md) | 未確認 |
 | [福井フェニックスプラザ](fukui-phoenix-plaza.md) | 確認済み |
 | [福岡サンパレス](fukuoka-sunpalace.md) | 確認済み |
+| [岐阜市民会館](gifu-shimin-kaikan.md) | 未確認 |
 | [御殿場市民会館](gotemba-shimin-kaikan.md) | 確認済み |
 | [グリーンホール相模大野](green-hall-sagami-ono.md) | 確認済み |
 | [群馬県民会館](gunma-kenmin-kaikan.md) | 確認済み |
@@ -51,6 +53,7 @@
 | [鹿児島市民文化ホール](kagoshima-shimin-bunka-hall.md) | 確認済み |
 | [神栖町文化センター](kamisu-machi-bunka-center.md) | 確認済み |
 | [神奈川県民ホール](kanagawa-kenmin-hall.md) | 確認済み |
+| [春日部市民文化会館](kasukabe-shimin-bunka-kaikan.md) | 未確認 |
 | [川口リリア メインホール](kawaguchi-lilia-main-hall.md) | 確認済み |
 | [慶應義塾大学 日吉キャンパス 日吉記念館](keio-hiyoshi-kinenkan.md) | 確認済み |
 | [桐生市市民文化会館 シルクホール](kiryu-shi-shimin-bunka-kaikan-silk-hall.md) | 確認済み |
@@ -67,6 +70,7 @@
 | [黒磯市文化会館](kuroiso-shimin-bunka-kaikan.md) | 確認済み |
 | [京都会館第一ホール](kyoto-kaikan-daiichi-hall.md) | 確認済み |
 | [九州厚生年金会館](kyushu-kosei-nenkin-kaikan.md) | 確認済み |
+| [マリンメッセ福岡](marine-messe-fukuoka.md) | 未確認 |
 | [丸亀市民会館](marugame-shimin-kaikan.md) | 確認済み |
 | [松戸森のホール21](matsudo-mori-no-hall-21.md) | 確認済み |
 | [松山市民会館](matsuyama-shimin-kaikan.md) | 未確認 |
@@ -81,6 +85,7 @@
 | [宗像ユリックス](munakata-yurix.md) | 確認済み |
 | [長野県県民文化会館](nagano-ken-kenmin-bunka-kaikan.md) | 確認済み |
 | [長野県松本文化会館](nagano-ken-matsumoto-bunka-kaikan.md) | 確認済み |
+| [長野 エムウェーブ](nagano-m-wave.md) | 未確認 |
 | [長岡市立劇場](nagaoka-shiritsu-gekijo.md) | 確認済み |
 | [名古屋ブルーノート](nagoya-blue-note.md) | 確認済み |
 | [名古屋国際会議場 センチュリーホール](nagoya-kokusai-kaigijo-century-hall.md) | 確認済み |
@@ -108,6 +113,7 @@
 | [佐賀市文化会館](saga-shi-bunka-kaikan.md) | 確認済み |
 | [さいたま市文化センター](saitama-shi-bunka-center.md) | 確認済み |
 | [酒田市民会館（希望ホール）](sakata-shimin-kaikan.md) | 確認済み |
+| [仙台 グランディ21](sendai-grande-21.md) | 未確認 |
 | [仙台サンプラザホール](sendai-sunplaza-hall.md) | 確認済み |
 | [新天地 ARK](shanghai-xintiandi-ark.md) | 確認済み |
 | [渋川市民会館](shibukawa-shimin-kaikan.md) | 確認済み |
