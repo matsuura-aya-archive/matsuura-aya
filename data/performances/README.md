@@ -700,12 +700,12 @@
 | [松浦亜弥コンサートツアー2008春 『AYA The Witch』、姫路市文化センター](2008-07-05-himeji-shi-bunka-center-2.md) | 2008-07-05 | concert | 確認済み |
 | [松浦亜弥ファンクラブイベント2008、御堂会館](2008-07-12-mido-kaikan.md) | 2008-07-12 | fanclub | 未確認 |
 | [松浦亜弥ファンクラブイベント2008、横浜BLITZ](2008-07-13-yokohama-blitz.md) | 2008-07-13 | fanclub | 未確認 |
-| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-10-20-stb139.md) | 2008-10-20 | concert | 確認済み |
-| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-10-21-stb139.md) | 2008-10-21 | concert | 確認済み |
-| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-10-26-stb139-1.md) | 2008-10-26 | concert | 確認済み |
-| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-10-26-stb139-2.md) | 2008-10-26 | concert | 確認済み |
-| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-11-09-stb139-1.md) | 2008-11-09 | concert | 確認済み |
-| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-11-09-stb139-2.md) | 2008-11-09 | concert | 確認済み |
+| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-10-20-stb139.md) | 2008-10-20 | concert | 一部が未確認 |
+| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-10-21-stb139.md) | 2008-10-21 | concert | 一部が未確認 |
+| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-10-26-stb139-1.md) | 2008-10-26 | concert | 一部が未確認 |
+| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-10-26-stb139-2.md) | 2008-10-26 | concert | 一部が未確認 |
+| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-11-09-stb139-1.md) | 2008-11-09 | concert | 一部が未確認 |
+| [松浦亜弥 Special Live 2008 at STB139、スイートベイジル ＳＴＢ１３９](2008-11-09-stb139-2.md) | 2008-11-09 | concert | 一部が未確認 |
 | [シャ乱Q 結成20周年記念「感謝！ハタチのシャ乱Q みんなでお祝いだ！ 日本武道館フェスティバル ～長いよ～」、日本武道館](2008-12-06-nippon-budokan.md) | 2008-12-06 | concert | 確認済み |
 | [松浦亜弥 X'masディナーショー2008、リーガロイヤルホテル タワーウイング 光琳の間](2008-12-19-rihga-royal-hotel-osaka-tower-wing-korin-no-ma.md) | 2008-12-19 | concert | 確認済み |
 | [松浦亜弥 X'masディナーショー2008、リーガロイヤルホテル広島 ロイヤルホール](2008-12-21-rihga-royal-hotel-hiroshima-royal-hall-1.md) | 2008-12-21 | concert | 確認済み |
@@ -744,8 +744,8 @@
 | [松浦亜弥 クリスマスディナーショー2009](2009-12-20-christmas-dinner-show.md) | 2009-12-20 | concert | 確認済み |
 | [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-02-14-stb139-1.md) | 2010-02-14 | concert | 確認済み |
 | [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-02-14-stb139-2.md) | 2010-02-14 | concert | 確認済み |
-| [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-13-stb139-1.md) | 2010-03-13 | concert | 確認済み |
-| [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-13-stb139-2.md) | 2010-03-13 | concert | 確認済み |
+| [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-13-stb139-1.md) | 2010-03-13 | concert | 一部が未確認 |
+| [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-13-stb139-2.md) | 2010-03-13 | concert | 一部が未確認 |
 | [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-14-stb139-1.md) | 2010-03-14 | concert | 確認済み |
 | [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-14-stb139-2.md) | 2010-03-14 | concert | 確認済み |
 | [MELON GREETING](2010-04-04-shibuya-o-east.md) | 2010-04-04 | concert | 確認済み |
@@ -753,7 +753,7 @@
 | [松浦亜弥 マニアックライブ vol.3、横浜BLITZ](2010-06-27-yokohama-blitz-1.md) | 2010-06-27 | fanclub | 確認済み |
 | [松浦亜弥 マニアックライブ vol.3、横浜BLITZ](2010-06-27-yokohama-blitz-2.md) | 2010-06-27 | fanclub | 確認済み |
 | [松浦亜弥 COTTON CLUB LIVE、COTTON CLUB](2010-09-11-cotton-club-1.md) | 2010-09-11 | concert | 確認済み |
-| [松浦亜弥 COTTON CLUB LIVE、COTTON CLUB](2010-09-11-cotton-club-2.md) | 2010-09-11 | concert | 確認済み |
+| [松浦亜弥 COTTON CLUB LIVE、COTTON CLUB](2010-09-11-cotton-club-2.md) | 2010-09-11 | concert | 一部が未確認 |
 | [松浦亜弥 COTTON CLUB LIVE、COTTON CLUB](2010-09-12-cotton-club-1.md) | 2010-09-12 | concert | 確認済み |
 | [松浦亜弥 COTTON CLUB LIVE、COTTON CLUB](2010-09-12-cotton-club-2.md) | 2010-09-12 | concert | 確認済み |
 | [松浦亜弥 “Click you Link me” スペシャルナイト、COTTON CLUB](2010-12-10-cotton-club.md) | 2010-12-10 | concert | 確認済み |
