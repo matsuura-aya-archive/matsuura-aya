@@ -7,7 +7,18 @@ date: 2010-06-27
 slot: "15:00 開演"
 venue: venues/yokohama-blitz
 performers: [people/matsuura-aya]
+setlist_basis: complete
+setlist:
+  - { order: 1, section: main, work: works/100kai-no-kiss, performers: [people/matsuura-aya] }
+  - { order: 2, section: main, work: works/shinju, performers: [people/matsuura-aya] }
+  - { order: 3, section: main, work: works/hikkosenai-kimochi, performers: [people/matsuura-aya] }
+  - { order: 4, section: main, title: "君の好きなとこ", performers: [people/matsuura-aya], note: "原曲の歌手（出典の表記）: 平井堅" }
+  - { order: 5, section: main, work: works/epce-5732-13, performers: [people/matsuura-aya], note: "原曲の歌手（出典の表記）: 竹内まりや" }
+  - { order: 6, section: main, title: "カップリングメドレー", performers: [people/matsuura-aya], note: "メドレーの中の曲は出典にない" }
+  - { order: 7, section: main, work: works/watashi-no-sugoi-hoho, performers: [people/matsuura-aya] }
+  - { order: 8, section: main, work: works/omoi-afurete, performers: [people/matsuura-aya] }
 sources:
   - { ref: sources/up-fc-ayaway-news-info-943, supports: [kind, tour, date, slot, venue, performers] }
-updated: 2026-12-08
+  - { ref: sources/ayarika-2010-06-627-f32a, supports: [setlist_basis, setlist] }
+updated: 2026-12-11
 ---

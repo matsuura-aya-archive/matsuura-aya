@@ -528,7 +528,7 @@
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、岐阜市民会館](2005-10-29-gifu-shimin-kaikan-1.md) | 2005-10-29 | concert | 未確認 |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、岐阜市民会館](2005-10-29-gifu-shimin-kaikan-2.md) | 2005-10-29 | concert | 未確認 |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、サンシティ越谷市民ホール](2005-11-03-suncity-koshigaya-shimin-hall-1.md) | 2005-11-03 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、サンシティ越谷市民ホール](2005-11-03-suncity-koshigaya-shimin-hall-2.md) | 2005-11-03 | concert | 確認済み |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、サンシティ越谷市民ホール](2005-11-03-suncity-koshigaya-shimin-hall-2.md) | 2005-11-03 | concert | 一部が未確認 |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、守山市民ホール](2005-11-05-moriyama-shimin-hall-1.md) | 2005-11-05 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、守山市民ホール](2005-11-05-moriyama-shimin-hall-2.md) | 2005-11-05 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、大阪厚生年金会館](2005-11-06-osaka-kosei-nenkin-kaikan-1.md) | 2005-11-06 | concert | 確認済み |
@@ -692,7 +692,7 @@
 | [Hello! Project 2008 Winter ～決定！ハロ☆プロ アワード '08～、横浜アリーナ](2008-01-27-yokohama-arena-2.md) | 2008-01-27 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2008春 『AYA The Witch』、ハーモニーホール座間](2008-05-24-harmony-hall-zama-1.md) | 2008-05-24 | concert | 一部が未確認 |
 | [松浦亜弥コンサートツアー2008春 『AYA The Witch』、ハーモニーホール座間](2008-05-24-harmony-hall-zama-2.md) | 2008-05-24 | concert | 一部が未確認 |
-| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、ハーモニーホール座間](2008-05-25-harmony-hall-zama-1.md) | 2008-05-25 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2008春 『AYA The Witch』、ハーモニーホール座間](2008-05-25-harmony-hall-zama-1.md) | 2008-05-25 | concert | 一部が未確認 |
 | [松浦亜弥コンサートツアー2008春 『AYA The Witch』、ハーモニーホール座間](2008-05-25-harmony-hall-zama-2.md) | 2008-05-25 | concert | 一部が未確認 |
 | [松浦亜弥コンサートツアー2008春 『AYA The Witch』、大阪厚生年金会館](2008-05-31-osaka-kosei-nenkin-kaikan-1.md) | 2008-05-31 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2008春 『AYA The Witch』、大阪厚生年金会館](2008-05-31-osaka-kosei-nenkin-kaikan-2.md) | 2008-05-31 | concert | 確認済み |
@@ -717,12 +717,12 @@
 | [松浦亜弥 X'masディナーショー2008、リーガロイヤルホテル広島 ロイヤルホール](2008-12-21-rihga-royal-hotel-hiroshima-royal-hall-1.md) | 2008-12-21 | concert | 確認済み |
 | [松浦亜弥 X'masディナーショー2008、リーガロイヤルホテル広島 ロイヤルホール](2008-12-21-rihga-royal-hotel-hiroshima-royal-hall-2.md) | 2008-12-21 | concert | 確認済み |
 | [松浦亜弥 X'masディナーショー2008、品川プリンスホテル アネックスタワー プリンスホール](2008-12-23-shinagawa-prince-hotel-annex-tower-prince-hall-1.md) | 2008-12-23 | concert | 確認済み |
-| [松浦亜弥 X'masディナーショー2008、品川プリンスホテル アネックスタワー プリンスホール](2008-12-23-shinagawa-prince-hotel-annex-tower-prince-hall-2.md) | 2008-12-23 | concert | 確認済み |
-| [Hello! Project 2009 Winter エルダークラブ公演 ～Thank you for your LOVE！～、中野サンプラザ](2009-01-10-nakano-sunplaza-1.md) | 2009-01-10 | concert | 確認済み |
-| [Hello! Project 2009 Winter エルダークラブ公演 ～Thank you for your LOVE！～、中野サンプラザ](2009-01-10-nakano-sunplaza-2.md) | 2009-01-10 | concert | 確認済み |
+| [松浦亜弥 X'masディナーショー2008、品川プリンスホテル アネックスタワー プリンスホール](2008-12-23-shinagawa-prince-hotel-annex-tower-prince-hall-2.md) | 2008-12-23 | concert | 一部が未確認 |
+| [Hello! Project 2009 Winter エルダークラブ公演 ～Thank you for your LOVE！～、中野サンプラザ](2009-01-10-nakano-sunplaza-1.md) | 2009-01-10 | concert | 一部が未確認 |
+| [Hello! Project 2009 Winter エルダークラブ公演 ～Thank you for your LOVE！～、中野サンプラザ](2009-01-10-nakano-sunplaza-2.md) | 2009-01-10 | concert | 一部が未確認 |
 | [Hello! Project 2009 Winter エルダークラブ公演 ～Thank you for your LOVE！～](2009-01-hello-project-2009-winter-elder-club.md) | [2009-01-10..2009-01-24] | concert | 確認済み |
 | [Hello! Project 2009 Winter エルダークラブ公演 ～Thank you for your LOVE！～、中野サンプラザ](2009-01-11-nakano-sunplaza-1.md) | 2009-01-11 | concert | 確認済み |
-| [Hello! Project 2009 Winter エルダークラブ公演 ～Thank you for your LOVE！～、中野サンプラザ](2009-01-11-nakano-sunplaza-2.md) | 2009-01-11 | concert | 確認済み |
+| [Hello! Project 2009 Winter エルダークラブ公演 ～Thank you for your LOVE！～、中野サンプラザ](2009-01-11-nakano-sunplaza-2.md) | 2009-01-11 | concert | 一部が未確認 |
 | [Hello! Project 2009 Winter エルダークラブ公演 ～Thank you for your LOVE！～、大阪厚生年金会館](2009-01-17-osaka-kosei-nenkin-kaikan-1.md) | 2009-01-17 | concert | 確認済み |
 | [Hello! Project 2009 Winter エルダークラブ公演 ～Thank you for your LOVE！～、大阪厚生年金会館](2009-01-17-osaka-kosei-nenkin-kaikan-2.md) | 2009-01-17 | concert | 確認済み |
 | [Hello! Project 2009 Winter エルダークラブ公演 ～Thank you for your LOVE！～、中京大学文化市民会館 オーロラホール](2009-01-24-chukyo-daigaku-bunka-shimin-kaikan-aurora-hall-1.md) | 2009-01-24 | concert | 確認済み |
@@ -748,20 +748,20 @@
 | [松浦亜弥コンサートツアー2009秋 ～想いあふれて～、Zepp Sapporo](2009-10-10-zepp-sapporo-1.md) | 2009-10-10 | concert | 未確認 |
 | [松浦亜弥コンサートツアー2009秋 ～想いあふれて～、Zepp Sapporo](2009-10-10-zepp-sapporo-2.md) | 2009-10-10 | concert | 未確認 |
 | [松浦亜弥 クリスマスディナーショー2009](2009-12-20-christmas-dinner-show.md) | 2009-12-20 | concert | 一部が未確認 |
-| [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-02-14-stb139-1.md) | 2010-02-14 | concert | 確認済み |
+| [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-02-14-stb139-1.md) | 2010-02-14 | concert | 一部が未確認 |
 | [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-02-14-stb139-2.md) | 2010-02-14 | concert | 確認済み |
 | [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-13-stb139-1.md) | 2010-03-13 | concert | 一部が未確認 |
 | [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-13-stb139-2.md) | 2010-03-13 | concert | 一部が未確認 |
 | [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-14-stb139-1.md) | 2010-03-14 | concert | 確認済み |
 | [松浦亜弥 Special Live 2010 at STB139、スイートベイジル ＳＴＢ１３９](2010-03-14-stb139-2.md) | 2010-03-14 | concert | 確認済み |
-| [MELON GREETING](2010-04-04-shibuya-o-east.md) | 2010-04-04 | concert | 確認済み |
-| [松浦亜弥 マニアックライブ vol.3、森ノ宮ピロティ](2010-06-26-morinomiya-piloti.md) | 2010-06-26 | fanclub | 確認済み |
-| [松浦亜弥 マニアックライブ vol.3、横浜BLITZ](2010-06-27-yokohama-blitz-1.md) | 2010-06-27 | fanclub | 確認済み |
-| [松浦亜弥 マニアックライブ vol.3、横浜BLITZ](2010-06-27-yokohama-blitz-2.md) | 2010-06-27 | fanclub | 確認済み |
+| [MELON GREETING](2010-04-04-shibuya-o-east.md) | 2010-04-04 | concert | 一部が未確認 |
+| [松浦亜弥 マニアックライブ vol.3、森ノ宮ピロティ](2010-06-26-morinomiya-piloti.md) | 2010-06-26 | fanclub | 一部が未確認 |
+| [松浦亜弥 マニアックライブ vol.3、横浜BLITZ](2010-06-27-yokohama-blitz-1.md) | 2010-06-27 | fanclub | 一部が未確認 |
+| [松浦亜弥 マニアックライブ vol.3、横浜BLITZ](2010-06-27-yokohama-blitz-2.md) | 2010-06-27 | fanclub | 一部が未確認 |
 | [松浦亜弥 COTTON CLUB LIVE、COTTON CLUB](2010-09-11-cotton-club-1.md) | 2010-09-11 | concert | 確認済み |
 | [松浦亜弥 COTTON CLUB LIVE、COTTON CLUB](2010-09-11-cotton-club-2.md) | 2010-09-11 | concert | 一部が未確認 |
-| [松浦亜弥 COTTON CLUB LIVE、COTTON CLUB](2010-09-12-cotton-club-1.md) | 2010-09-12 | concert | 確認済み |
-| [松浦亜弥 COTTON CLUB LIVE、COTTON CLUB](2010-09-12-cotton-club-2.md) | 2010-09-12 | concert | 確認済み |
+| [松浦亜弥 COTTON CLUB LIVE、COTTON CLUB](2010-09-12-cotton-club-1.md) | 2010-09-12 | concert | 一部が未確認 |
+| [松浦亜弥 COTTON CLUB LIVE、COTTON CLUB](2010-09-12-cotton-club-2.md) | 2010-09-12 | concert | 一部が未確認 |
 | [松浦亜弥 “Click you Link me” スペシャルナイト、COTTON CLUB](2010-12-10-cotton-club.md) | 2010-12-10 | concert | 確認済み |
 | [松浦亜弥 “Click you Link me” スペシャルナイト、COTTON CLUB](2010-12-11-cotton-club.md) | 2010-12-11 | concert | 確認済み |
 | [松浦亜弥 “Click you Link me” スペシャルナイト、名古屋ブルーノート](2010-12-14-nagoya-blue-note.md) | 2010-12-14 | concert | 確認済み |
