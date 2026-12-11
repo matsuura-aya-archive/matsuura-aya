@@ -2,7 +2,7 @@
 
 # 楽曲（works）
 
-松浦が歌った楽曲 213 件（ほかに、松浦が歌っていない楽曲 185 件）。[データの一覧に戻る](../README.md)
+松浦が歌った楽曲 221 件（ほかに、松浦が歌っていない楽曲 177 件）。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -12,6 +12,7 @@
 | [愛子とのぼるのバラード](aiko-to-noboru-no-ballad.md) | 確認済み |
 | [逢いたくて](aitakute.md) | 確認済み |
 | [赤いフリージア](akai-freesia.md) | 確認済み |
+| [赤い日記帳](akai-nikkicho.md) | 確認済み |
 | [ALL FOR ONE & ONE FOR ALL!](all-for-one-one-for-all.md) | 確認済み |
 | [純愛ラプソディ](amcm-4200-12.md) | 確認済み |
 | [あなたに出逢えて](anata-ni-deaete.md) | 確認済み |
@@ -20,7 +21,9 @@
 | [blue bird](blue-bird.md) | 確認済み |
 | [僕らの野原は焼け野原](bokura-no-nohara-wa-yakenohara.md) | 確認済み |
 | [boomboomboom](boomboomboom.md) | 確認済み |
+| [チャンス of LOVE](chance-of-love.md) | 確認済み |
 | [チョコレート魂](chocolate-damashii.md) | 確認済み |
+| [ちょこっとLOVE](chokotto-love.md) | 確認済み |
 | [中央改札](chuo-kaisatsu.md) | 確認済み |
 | [Click you Link me](click-you-link-me.md) | 確認済み |
 | [Come Together](come-together.md) | 確認済み |
@@ -72,6 +75,7 @@
 | [FAMILY](family.md) | 確認済み |
 | [Far away](far-away.md) | 確認済み |
 | [Feel Your Groove](feel-your-groove.md) | 確認済み |
+| [FIRST KISS](first-kiss.md) | 確認済み |
 | [ヘイ・ポーラ](fkcx-5041-5.md) | 確認済み |
 | [道化師のソネット](frca-1198-6.md) | 確認済み |
 | [From That Sky～替え玉は硬メンで～](from-that-sky-kaedama-ha-katamende.md) | 確認済み |
@@ -102,6 +106,7 @@
 | [風信子](hyacinth.md) | 確認済み |
 | [I know](i-know.md) | 確認済み |
 | [I LOVE YOUの続き](i-love-yo-no-tsuzuki.md) | 確認済み |
+| [I WISH](i-wish.md) | 確認済み |
 | [今はレットイットビー](ima-wa-let-it-be.md) | 確認済み |
 | [いやよ、スカパー！なしじゃ。](iyayo-sukapa-nashija.md) | 確認済み |
 | [可能性の道](kanosei-no-michi.md) | 確認済み |
@@ -112,6 +117,7 @@
 | [奇跡の香りダンス。](kiseki-no-kaori-dance.md) | 確認済み |
 | [きずな](kizuna.md) | 確認済み |
 | [恋のテレフォンGOAL](koi-no-telephone-goal.md) | 確認済み |
+| [恋人は心の応援団](koibito-wa-kokoro-no-oendan.md) | 確認済み |
 | [恋してごめんね](koishite-gomen-ne.md) | 確認済み |
 | [香水](kosui.md) | 確認済み |
 | [鎖鎌戦士ザクザクムーンのテーマ](kusarigama-senshi-zakuzaku-moon-no-theme.md) | 確認済み |
@@ -143,12 +149,14 @@
 | [女の友情問題](onna-no-yujo-mondai.md) | 確認済み |
 | [○○-女子校生の主張-](oo-joshi-kosei-no-shucho.md) | 確認済み |
 | [オリジナル人生](original-jinsei.md) | 確認済み |
+| [大阪 恋の歌](osaka-koi-no-uta.md) | 確認済み |
 | [オシャレ！](oshare.md) | 確認済み |
 | [部屋とYシャツと私](pcca-00120-6.md) | 確認済み |
 | [ボーイフレンド](pcca-01484-1.md) | 確認済み |
 | [ジングルベル](pkcp-5001-1.md) | 確認済み |
 | [たこの歌](pkcp-5001-14.md) | 確認済み |
 | [サンタが街にやってくる](pkcp-5001-6.md) | 確認済み |
+| [シャボン玉](pkcp-5003-13.md) | 確認済み |
 | [うれしいひなまつり](pkcp-5003-4.md) | 確認済み |
 | [花](pkcp-5003-8.md) | 確認済み |
 | [花火](pkcp-5005-14.md) | 確認済み |
@@ -222,7 +230,7 @@
 
 ## 松浦が歌っていない楽曲
 
-185 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
+177 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
 
 | 名前 | 状態 |
 |---|---|
@@ -238,7 +246,6 @@
 | [愛の園 〜Touch My Heart!〜](ai-no-sono-touch-my-heart.md) | 確認済み |
 | [愛〜スイートルーム〜](ai-suite-room.md) | 確認済み |
 | [愛すクリ〜ムとMyプリン](aisu-kuriimu-to-my-purin.md) | 確認済み |
-| [赤い日記帳](akai-nikkicho.md) | 確認済み |
 | [甘すぎた果実](amasugita-kajitsu.md) | 確認済み |
 | [雨の降らない星では愛せないだろう？](ame-no-furanai-hoshi-dewa-aisenai-daro.md) | 確認済み |
 | [あなたなしでは生きてゆけない](anata-nashi-de-wa-ikite-yukenai.md) | 確認済み |
@@ -255,8 +262,6 @@
 | [ブギートレイン'03](boogie-train-03.md) | 確認済み |
 | [BYE BYE 最後の夜](bye-bye-saigo-no-yoru.md) | 確認済み |
 | [チャンス！](chance.md) | 確認済み |
-| [チャンス of LOVE](chance-of-love.md) | 確認済み |
-| [ちょこっとLOVE](chokotto-love.md) | 確認済み |
 | [CRAZY ABOUT YOU](crazy-about-you.md) | 確認済み |
 | [抱いてよ！ PLEASE GO ON](daite-yo-please-go-on.md) | 確認済み |
 | [抱きしめて 抱きしめて](dakishimete-dakishimete.md) | 確認済み |
@@ -276,7 +281,6 @@
 | [はぴ☆はぴ サンデー！](epce-5615-1.md) | 確認済み |
 | [真夏の光線](epde-1033-1.md) | 確認済み |
 | [ファイティングポーズはダテじゃない！](fighting-pose-wa-date-ja-nai.md) | 確認済み |
-| [FIRST KISS](first-kiss.md) | 確認済み |
 | [FOREVER LOVE](forever-love.md) | 確認済み |
 | [ふるさと](furusato.md) | 確認済み |
 | [二人暮し](futarigurashi.md) | 確認済み |
@@ -311,7 +315,6 @@
 | [co・no・mi・chi](hkbn-50112-1-28.md) | 確認済み |
 | [デビュー！～恋する角には福来る～](hkbn-50112-1-30.md) | 確認済み |
 | [みんなのたまご](hkbn-50112-1-7.md) | 確認済み |
-| [I WISH](i-wish.md) | 確認済み |
 | [息を重ねましょう](iki-wo-kasanemasho.md) | 確認済み |
 | [行くZYX! FLY HIGH](iku-zyx-fly-high.md) | 確認済み |
 | [印象派 ルノアールのように](inshoha-renoir-no-yo-ni.md) | 確認済み |
@@ -325,7 +328,6 @@
 | [かわいい彼](kawaii-kare.md) | 確認済み |
 | [黄色いお空で BOOM BOOM BOOM](kiiroi-osora-de-boom-boom-boom.md) | 確認済み |
 | [恋をしちゃいました！](koi-wo-shichaimashita.md) | 確認済み |
-| [恋人は心の応援団](koibito-wa-kokoro-no-oendan.md) | 確認済み |
 | [恋する♡エンジェル♡ハート](koisuru-angel-heart.md) | 確認済み |
 | [ここにいるぜぇ！](koko-ni-iru-ze.md) | 確認済み |
 | [壊れない愛がほしいの](kowarenai-ai-ga-hoshii-no.md) | 確認済み |
@@ -356,7 +358,6 @@
 | [お前の涙を俺にくれ](omae-no-namida-wo-ore-ni-kure.md) | 確認済み |
 | [お願い魅惑のターゲット](onegai-miwaku-no-target.md) | 確認済み |
 | [オンナ、哀しい、オトナ](onna-kanashii-otona.md) | 確認済み |
-| [大阪 恋の歌](osaka-koi-no-uta.md) | 確認済み |
 | [男友達](otoko-tomodachi.md) | 確認済み |
 | [乙女の心理学](otome-no-shinrigaku.md) | 確認済み |
 | [乙女 パスタに感動](otome-pasta-ni-kando.md) | 確認済み |
@@ -364,7 +365,6 @@
 | [ピリリと行こう！](piriri-to-yuko.md) | 確認済み |
 | [ぴったりしたいX'mas!](pittari-shitai-xmas.md) | 確認済み |
 | [ケンチャナ ～大丈夫～](pkcp-2043-1.md) | 確認済み |
-| [シャボン玉](pkcp-5003-13.md) | 確認済み |
 | [春が来た](pkcp-5003-2.md) | 確認済み |
 | [みかんの花咲く丘](pkcp-5003-6.md) | 確認済み |
 | [プロポーズ](propose.md) | 確認済み |

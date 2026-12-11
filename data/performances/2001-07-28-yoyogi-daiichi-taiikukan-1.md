@@ -7,7 +7,34 @@ date: 2001-07-28
 slot: "14:30 開演"
 venue: venues/yoyogi-daiichi-taiikukan
 performers: [people/matsuura-aya]
+setlist_basis: complete
+setlist:
+  - { order: 1, section: main, title: "チュッ！夏パーティ", performers: [groups/sanninmatsuri] }
+  - { order: 2, section: main, work: works/summer-reggae-rainbow, performers: [groups/shichininmatsuri] }
+  - { order: 3, section: main, work: works/dancing-natsu-matsuri, performers: [groups/juninmatsuri] }
+  - { order: 4, section: main, title: "結局 Bye Bye Bye", performers: [people/heike-michiyo] }
+  - { order: 5, section: main, title: "全体的に大好きです", note: "歌唱（出典の表記）: シェキドル" }
+  - { order: 6, section: main, title: "東京 Youターン", performers: [people/maeda-yuki] }
+  - { order: 7, section: main, title: "初めてのハッピーバースディ！", note: "歌唱（出典の表記）: カントリー娘。に石川梨華" }
+  - { order: 8, section: main, work: works/jonetsu-yuki-miraisen, performers: [groups/coconuts-musume] }
+  - { order: 9, section: main, work: works/baby-koi-ni-knock-out, performers: [groups/petitmoni] }
+  - { order: 10, section: main, work: works/koi-wo-shichaimashita, performers: [groups/tanpopo] }
+  - { order: 11, section: main, title: "電話待っています", performers: [groups/melon-kinenbi] }
+  - { order: 12, section: main, work: works/ai-no-bakayaro, performers: [people/goto-maki] }
+  - { order: 13, section: main, work: works/mini-moni-janken-pyon, performers: [groups/minimoni] }
+  - { order: 14, section: main, work: works/epce-5105-1, performers: [people/matsuura-aya] }
+  - { order: 15, section: main, work: works/kuyashi-namida-porori, performers: [people/nakazawa-yuko] }
+  - { order: 16, section: main, work: works/futarigurashi, performers: [people/nakazawa-yuko] }
+  - { order: 17, section: main, work: works/hkbn-50010-23, performers: [groups/morning-musume] }
+  - { order: 18, section: main, work: works/daite-hold-on-me, performers: [groups/morning-musume] }
+  - { order: 19, section: main, work: works/chokotto-love, performers: [people/inaba-atsuko, groups/country-musume] }
+  - { order: 20, section: main, title: "ハッピーサマーウエディング", performers: [groups/morning-musume] }
+  - { order: 21, section: main, title: "恋のダンスサイト", performers: [groups/morning-musume] }
+  - { order: 22, section: main, work: works/hkbn-50010-25, performers: [groups/morning-musume] }
+  - { order: 23, section: encore, work: works/love-machine, performers: [groups/morning-musume] }
+  - { order: 24, section: encore, work: works/i-wish }
 sources:
   - { ref: sources/ayayakan-joint-concert-list, supports: [kind, tour, date, slot, venue, performers] }
+  - { ref: sources/ayayakan-20230322, supports: [setlist_basis, setlist] }
 updated: 2026-12-10
 ---

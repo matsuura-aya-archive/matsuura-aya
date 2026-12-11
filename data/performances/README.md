@@ -54,14 +54,14 @@
 | [Hello! Project 2001 TOGETHER! サマーパーティー！、国立代々木競技場 第一体育館](2001-07-28-yoyogi-daiichi-taiikukan-1.md) | 2001-07-28 | concert | 未確認 |
 | [Hello! Project 2001 TOGETHER! サマーパーティー！、国立代々木競技場 第一体育館](2001-07-28-yoyogi-daiichi-taiikukan-2.md) | 2001-07-28 | concert | 未確認 |
 | [第52回NHK紅白歌合戦](2001-12-31-nhk-hall.md) | 2001-12-31 | tv | 確認済み |
-| [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-02-nakano-sunplaza.md) | 2002-01-02 | concert | 確認済み |
+| [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-02-nakano-sunplaza.md) | 2002-01-02 | concert | 一部が未確認 |
 | [ハロー！プロジェクト2002～今年もすごいぞ！～](2002-01-hello-project-2002-kotoshi-mo-sugoizo.md) | [2002-01-02..2002-02-10] | concert | 確認済み |
 | [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-03-nakano-sunplaza-1.md) | 2002-01-03 | concert | 確認済み |
-| [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-03-nakano-sunplaza-2.md) | 2002-01-03 | concert | 確認済み |
+| [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-03-nakano-sunplaza-2.md) | 2002-01-03 | concert | 一部が未確認 |
 | [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-03-nakano-sunplaza-3.md) | 2002-01-03 | concert | 確認済み |
 | [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-05-nakano-sunplaza-1.md) | 2002-01-05 | concert | 確認済み |
-| [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-05-nakano-sunplaza-2.md) | 2002-01-05 | concert | 確認済み |
-| [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-06-nakano-sunplaza-1.md) | 2002-01-06 | concert | 確認済み |
+| [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-05-nakano-sunplaza-2.md) | 2002-01-05 | concert | 一部が未確認 |
+| [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-06-nakano-sunplaza-1.md) | 2002-01-06 | concert | 一部が未確認 |
 | [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-06-nakano-sunplaza-2.md) | 2002-01-06 | concert | 確認済み |
 | [ハロー！プロジェクト2002～今年もすごいぞ！～、中野サンプラザ](2002-01-06-nakano-sunplaza-3.md) | 2002-01-06 | concert | 確認済み |
 | [ハロー！プロジェクト2002～今年もすごいぞ！～、名古屋市民会館](2002-01-12-nagoya-shimin-kaikan-1.md) | 2002-01-12 | concert | 確認済み |
@@ -117,18 +117,18 @@
 | [松浦亜弥ファーストコンサートツアー2002春“ファーストデート”、名古屋国際会議場 センチュリーホール](2002-05-26-nagoya-kokusai-kaigijo-century-hall-2.md) | 2002-05-26 | concert | 確認済み |
 | [松浦亜弥ファーストコンサートツアー2002春“ファーストデート”、東京国際フォーラム](2002-06-02-tokyo-kokusai-forum.md) | 2002-06-02 | concert | 確認済み |
 | [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、名古屋市総合体育館 レインボーホール](2002-07-13-nagoya-rainbow-hall-1.md) | 2002-07-13 | concert | 確認済み |
-| [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、名古屋市総合体育館 レインボーホール](2002-07-13-nagoya-rainbow-hall-2.md) | 2002-07-13 | concert | 確認済み |
+| [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、名古屋市総合体育館 レインボーホール](2002-07-13-nagoya-rainbow-hall-2.md) | 2002-07-13 | concert | 一部が未確認 |
 | [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜](2002-07-hello-project-one-happy-summer-day.md) | [2002-07-13..2002-07-28] | concert | 一部が未確認 |
-| [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、名古屋市総合体育館 レインボーホール](2002-07-14-nagoya-rainbow-hall-1.md) | 2002-07-14 | concert | 確認済み |
+| [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、名古屋市総合体育館 レインボーホール](2002-07-14-nagoya-rainbow-hall-1.md) | 2002-07-14 | concert | 一部が未確認 |
 | [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、名古屋市総合体育館 レインボーホール](2002-07-14-nagoya-rainbow-hall-2.md) | 2002-07-14 | concert | 確認済み |
 | [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、大阪城ホール](2002-07-20-osaka-jo-hall-1.md) | 2002-07-20 | concert | 確認済み |
 | [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、大阪城ホール](2002-07-20-osaka-jo-hall-2.md) | 2002-07-20 | concert | 確認済み |
 | [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、大阪城ホール](2002-07-21-osaka-jo-hall-1.md) | 2002-07-21 | concert | 確認済み |
 | [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、大阪城ホール](2002-07-21-osaka-jo-hall-2.md) | 2002-07-21 | concert | 確認済み |
-| [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、国立代々木競技場 第一体育館](2002-07-27-yoyogi-daiichi-taiikukan-1.md) | 2002-07-27 | concert | 確認済み |
-| [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、国立代々木競技場 第一体育館](2002-07-27-yoyogi-daiichi-taiikukan-2.md) | 2002-07-27 | concert | 確認済み |
-| [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、国立代々木競技場 第一体育館](2002-07-28-yoyogi-daiichi-taiikukan-1.md) | 2002-07-28 | concert | 確認済み |
-| [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、国立代々木競技場 第一体育館](2002-07-28-yoyogi-daiichi-taiikukan-2.md) | 2002-07-28 | concert | 確認済み |
+| [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、国立代々木競技場 第一体育館](2002-07-27-yoyogi-daiichi-taiikukan-1.md) | 2002-07-27 | concert | 一部が未確認 |
+| [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、国立代々木競技場 第一体育館](2002-07-27-yoyogi-daiichi-taiikukan-2.md) | 2002-07-27 | concert | 一部が未確認 |
+| [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、国立代々木競技場 第一体育館](2002-07-28-yoyogi-daiichi-taiikukan-1.md) | 2002-07-28 | concert | 一部が未確認 |
+| [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、国立代々木競技場 第一体育館](2002-07-28-yoyogi-daiichi-taiikukan-2.md) | 2002-07-28 | concert | 一部が未確認 |
 | [松浦亜弥 サマーライブ2002コンサート、森田村 円形劇場](2002-08-08-morita-mura-enkei-gekijo-1.md) | 2002-08-08 | concert | 未確認 |
 | [松浦亜弥 サマーライブ2002コンサート、森田村 円形劇場](2002-08-08-morita-mura-enkei-gekijo-2.md) | 2002-08-08 | concert | 未確認 |
 | [松浦亜弥 サマーライブ2002コンサート、美浜町 総合公園グラウンド内特設会場](2002-08-11-mihama-cho-sogo-koen-tokusetsu-1.md) | 2002-08-11 | concert | 未確認 |
@@ -185,24 +185,24 @@
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-02-nakano-sunplaza.md) | 2003-01-02 | concert | 確認済み |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～](2003-01-hello-project-2003-winter-tanoshinjattemasu.md) | [2003-01-02..2003-01-26] | concert | 確認済み |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-03-nakano-sunplaza-1.md) | 2003-01-03 | concert | 確認済み |
-| [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-03-nakano-sunplaza-2.md) | 2003-01-03 | concert | 確認済み |
+| [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-03-nakano-sunplaza-2.md) | 2003-01-03 | concert | 一部が未確認 |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-03-nakano-sunplaza-3.md) | 2003-01-03 | concert | 確認済み |
-| [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-04-nakano-sunplaza-1.md) | 2003-01-04 | concert | 確認済み |
-| [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-04-nakano-sunplaza-2.md) | 2003-01-04 | concert | 確認済み |
+| [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-04-nakano-sunplaza-1.md) | 2003-01-04 | concert | 一部が未確認 |
+| [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-04-nakano-sunplaza-2.md) | 2003-01-04 | concert | 一部が未確認 |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-04-nakano-sunplaza-3.md) | 2003-01-04 | concert | 確認済み |
-| [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-05-nakano-sunplaza-1.md) | 2003-01-05 | concert | 確認済み |
-| [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-05-nakano-sunplaza-2.md) | 2003-01-05 | concert | 確認済み |
-| [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-05-nakano-sunplaza-3.md) | 2003-01-05 | concert | 確認済み |
+| [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-05-nakano-sunplaza-1.md) | 2003-01-05 | concert | 一部が未確認 |
+| [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-05-nakano-sunplaza-2.md) | 2003-01-05 | concert | 一部が未確認 |
+| [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-05-nakano-sunplaza-3.md) | 2003-01-05 | concert | 一部が未確認 |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、名古屋国際会議場 センチュリーホール](2003-01-11-nagoya-kokusai-kaigijo-century-hall-1.md) | 2003-01-11 | concert | 確認済み |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、名古屋国際会議場 センチュリーホール](2003-01-11-nagoya-kokusai-kaigijo-century-hall-2.md) | 2003-01-11 | concert | 確認済み |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、名古屋国際会議場 センチュリーホール](2003-01-12-nagoya-kokusai-kaigijo-century-hall-1.md) | 2003-01-12 | concert | 確認済み |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、名古屋国際会議場 センチュリーホール](2003-01-12-nagoya-kokusai-kaigijo-century-hall-2.md) | 2003-01-12 | concert | 確認済み |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、名古屋国際会議場 センチュリーホール](2003-01-12-nagoya-kokusai-kaigijo-century-hall-3.md) | 2003-01-12 | concert | 確認済み |
-| [Hello! Project 2003 Winter ～楽しんじゃってます～、横浜アリーナ](2003-01-25-yokohama-arena-1.md) | 2003-01-25 | concert | 確認済み |
-| [Hello! Project 2003 Winter ～楽しんじゃってます～、横浜アリーナ](2003-01-25-yokohama-arena-2.md) | 2003-01-25 | concert | 確認済み |
-| [Hello! Project 2003 Winter ～楽しんじゃってます～、横浜アリーナ](2003-01-26-yokohama-arena-1.md) | 2003-01-26 | concert | 確認済み |
-| [Hello! Project 2003 Winter ～楽しんじゃってます～、横浜アリーナ](2003-01-26-yokohama-arena-2.md) | 2003-01-26 | concert | 確認済み |
-| [Hello! Project 2003 Winter ～楽しんじゃってます～、横浜アリーナ](2003-01-26-yokohama-arena-3.md) | 2003-01-26 | concert | 確認済み |
+| [Hello! Project 2003 Winter ～楽しんじゃってます～、横浜アリーナ](2003-01-25-yokohama-arena-1.md) | 2003-01-25 | concert | 一部が未確認 |
+| [Hello! Project 2003 Winter ～楽しんじゃってます～、横浜アリーナ](2003-01-25-yokohama-arena-2.md) | 2003-01-25 | concert | 一部が未確認 |
+| [Hello! Project 2003 Winter ～楽しんじゃってます～、横浜アリーナ](2003-01-26-yokohama-arena-1.md) | 2003-01-26 | concert | 一部が未確認 |
+| [Hello! Project 2003 Winter ～楽しんじゃってます～、横浜アリーナ](2003-01-26-yokohama-arena-2.md) | 2003-01-26 | concert | 一部が未確認 |
+| [Hello! Project 2003 Winter ～楽しんじゃってます～、横浜アリーナ](2003-01-26-yokohama-arena-3.md) | 2003-01-26 | concert | 一部が未確認 |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、大阪厚生年金会館](2003-02-01-osaka-kosei-nenkin-kaikan-1.md) | 2003-02-01 | concert | 未確認 |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、大阪厚生年金会館](2003-02-01-osaka-kosei-nenkin-kaikan-2.md) | 2003-02-01 | concert | 未確認 |
 | [松浦亜弥コンサートツアー2003春～松リングPINK～、松戸森のホール21](2003-04-06-matsudo-mori-no-hall-21-1.md) | 2003-04-06 | concert | 確認済み |
@@ -256,10 +256,10 @@
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～](2003-07-hello-project-2003-natsu-bikkuri-summer.md) | [2003-07-19..2003-08-03] | concert | 確認済み |
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、名古屋市総合体育館 レインボーホール](2003-07-20-nagoya-rainbow-hall-1.md) | 2003-07-20 | concert | 確認済み |
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、名古屋市総合体育館 レインボーホール](2003-07-20-nagoya-rainbow-hall-2.md) | 2003-07-20 | concert | 確認済み |
-| [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、国立代々木競技場 第一体育館](2003-07-26-yoyogi-daiichi-taiikukan-1.md) | 2003-07-26 | concert | 確認済み |
-| [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、国立代々木競技場 第一体育館](2003-07-26-yoyogi-daiichi-taiikukan-2.md) | 2003-07-26 | concert | 確認済み |
-| [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、国立代々木競技場 第一体育館](2003-07-27-yoyogi-daiichi-taiikukan-1.md) | 2003-07-27 | concert | 確認済み |
-| [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、国立代々木競技場 第一体育館](2003-07-27-yoyogi-daiichi-taiikukan-2.md) | 2003-07-27 | concert | 確認済み |
+| [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、国立代々木競技場 第一体育館](2003-07-26-yoyogi-daiichi-taiikukan-1.md) | 2003-07-26 | concert | 一部が未確認 |
+| [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、国立代々木競技場 第一体育館](2003-07-26-yoyogi-daiichi-taiikukan-2.md) | 2003-07-26 | concert | 一部が未確認 |
+| [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、国立代々木競技場 第一体育館](2003-07-27-yoyogi-daiichi-taiikukan-1.md) | 2003-07-27 | concert | 一部が未確認 |
+| [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、国立代々木競技場 第一体育館](2003-07-27-yoyogi-daiichi-taiikukan-2.md) | 2003-07-27 | concert | 一部が未確認 |
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、大阪城ホール](2003-08-02-osaka-jo-hall-1.md) | 2003-08-02 | concert | 確認済み |
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、大阪城ホール](2003-08-02-osaka-jo-hall-2.md) | 2003-08-02 | concert | 確認済み |
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、大阪城ホール](2003-08-03-osaka-jo-hall-1.md) | 2003-08-03 | concert | 確認済み |
@@ -320,12 +320,12 @@
 | [松浦亜弥コンサートツアー2003秋～あややヒットパレード！～、名古屋国際会議場 センチュリーホール](2003-12-07-nagoya-kokusai-kaigijo-century-hall-1.md) | 2003-12-07 | concert | 一部が未確認 |
 | [松浦亜弥コンサートツアー2003秋～あややヒットパレード！～、名古屋国際会議場 センチュリーホール](2003-12-07-nagoya-kokusai-kaigijo-century-hall-2.md) | 2003-12-07 | concert | 一部が未確認 |
 | [第54回NHK紅白歌合戦](2003-12-31-nhk-hall.md) | 2003-12-31 | tv | 確認済み |
-| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-03-nakano-sunplaza.md) | 2004-01-03 | concert | 確認済み |
+| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-03-nakano-sunplaza.md) | 2004-01-03 | concert | 一部が未確認 |
 | [Hello! Project 2004 Winter ～C'MON!ダンスワールド～](2004-01-hello-project-2004-winter-cmon-dance-world.md) | [2004-01-03..2004-01-25] | concert | 確認済み |
-| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-04-nakano-sunplaza-1.md) | 2004-01-04 | concert | 確認済み |
-| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-04-nakano-sunplaza-2.md) | 2004-01-04 | concert | 確認済み |
-| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-04-nakano-sunplaza-3.md) | 2004-01-04 | concert | 確認済み |
-| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-05-nakano-sunplaza-1.md) | 2004-01-05 | concert | 確認済み |
+| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-04-nakano-sunplaza-1.md) | 2004-01-04 | concert | 一部が未確認 |
+| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-04-nakano-sunplaza-2.md) | 2004-01-04 | concert | 一部が未確認 |
+| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-04-nakano-sunplaza-3.md) | 2004-01-04 | concert | 一部が未確認 |
+| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-05-nakano-sunplaza-1.md) | 2004-01-05 | concert | 一部が未確認 |
 | [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-05-nakano-sunplaza-2.md) | 2004-01-05 | concert | 確認済み |
 | [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-06-nakano-sunplaza-1.md) | 2004-01-06 | concert | 確認済み |
 | [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、中野サンプラザ](2004-01-06-nakano-sunplaza-2.md) | 2004-01-06 | concert | 確認済み |
@@ -341,9 +341,9 @@
 | [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、名古屋市民会館](2004-01-18-nagoya-shimin-kaikan-2.md) | 2004-01-18 | concert | 確認済み |
 | [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、名古屋市民会館](2004-01-18-nagoya-shimin-kaikan-3.md) | 2004-01-18 | concert | 確認済み |
 | [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、横浜アリーナ](2004-01-24-yokohama-arena-1.md) | 2004-01-24 | concert | 確認済み |
-| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、横浜アリーナ](2004-01-24-yokohama-arena-2.md) | 2004-01-24 | concert | 確認済み |
-| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、横浜アリーナ](2004-01-25-yokohama-arena-1.md) | 2004-01-25 | concert | 確認済み |
-| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、横浜アリーナ](2004-01-25-yokohama-arena-2.md) | 2004-01-25 | concert | 確認済み |
+| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、横浜アリーナ](2004-01-24-yokohama-arena-2.md) | 2004-01-24 | concert | 一部が未確認 |
+| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、横浜アリーナ](2004-01-25-yokohama-arena-1.md) | 2004-01-25 | concert | 一部が未確認 |
+| [Hello! Project 2004 Winter ～C'MON!ダンスワールド～、横浜アリーナ](2004-01-25-yokohama-arena-2.md) | 2004-01-25 | concert | 一部が未確認 |
 | [松浦亜弥コンサートツアー2004春～私と私とあなた～、府中の森芸術劇場](2004-04-03-fuchu-no-mori-geijutsu-gekijo.md) | 2004-04-03 | concert | 一部が未確認 |
 | [松浦亜弥コンサートツアー2004春～私と私とあなた～、府中の森芸術劇場](2004-04-04-fuchu-no-mori-geijutsu-gekijo-1.md) | 2004-04-04 | concert | 一部が未確認 |
 | [松浦亜弥コンサートツアー2004春～私と私とあなた～、府中の森芸術劇場](2004-04-04-fuchu-no-mori-geijutsu-gekijo-2.md) | 2004-04-04 | concert | 一部が未確認 |
@@ -379,10 +379,10 @@
 | [Hello! Project 2004 SUMMER ～夏のドーン！～、大阪城ホール](2004-07-24-osaka-jo-hall-2.md) | 2004-07-24 | concert | 確認済み |
 | [Hello! Project 2004 SUMMER ～夏のドーン！～、大阪城ホール](2004-07-25-osaka-jo-hall-1.md) | 2004-07-25 | concert | 確認済み |
 | [Hello! Project 2004 SUMMER ～夏のドーン！～、大阪城ホール](2004-07-25-osaka-jo-hall-2.md) | 2004-07-25 | concert | 確認済み |
-| [Hello! Project 2004 SUMMER ～夏のドーン！～、国立代々木競技場 第一体育館](2004-07-31-yoyogi-daiichi-taiikukan-1.md) | 2004-07-31 | concert | 確認済み |
-| [Hello! Project 2004 SUMMER ～夏のドーン！～、国立代々木競技場 第一体育館](2004-07-31-yoyogi-daiichi-taiikukan-2.md) | 2004-07-31 | concert | 確認済み |
-| [Hello! Project 2004 SUMMER ～夏のドーン！～、国立代々木競技場 第一体育館](2004-08-01-yoyogi-daiichi-taiikukan-1.md) | 2004-08-01 | concert | 確認済み |
-| [Hello! Project 2004 SUMMER ～夏のドーン！～、国立代々木競技場 第一体育館](2004-08-01-yoyogi-daiichi-taiikukan-2.md) | 2004-08-01 | concert | 確認済み |
+| [Hello! Project 2004 SUMMER ～夏のドーン！～、国立代々木競技場 第一体育館](2004-07-31-yoyogi-daiichi-taiikukan-1.md) | 2004-07-31 | concert | 一部が未確認 |
+| [Hello! Project 2004 SUMMER ～夏のドーン！～、国立代々木競技場 第一体育館](2004-07-31-yoyogi-daiichi-taiikukan-2.md) | 2004-07-31 | concert | 一部が未確認 |
+| [Hello! Project 2004 SUMMER ～夏のドーン！～、国立代々木競技場 第一体育館](2004-08-01-yoyogi-daiichi-taiikukan-1.md) | 2004-08-01 | concert | 一部が未確認 |
+| [Hello! Project 2004 SUMMER ～夏のドーン！～、国立代々木競技場 第一体育館](2004-08-01-yoyogi-daiichi-taiikukan-2.md) | 2004-08-01 | concert | 一部が未確認 |
 | [第２５回記念日刊スポーツ主催 2004神宮花火大会](2004-08-08-kokuritsu-kasumigaoka-kyogijo.md) | 2004-08-08 | event | 確認済み |
 | [auミュージックプロジェクト’04](2004-08-29-bingo-undo-koen-shimanami-kyujo.md) | 2004-08-29 | event | 確認済み |
 | [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、ハーモニーホール座間](2004-09-18-harmony-hall-zama-1.md) | 2004-09-18 | concert | 一部が未確認 |
@@ -424,20 +424,20 @@
 | [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、宮崎市民文化ホール](2004-11-28-miyazaki-shi-bunka-hall.md) | 2004-11-28 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、佐賀市文化会館](2004-11-30-saga-shi-bunka-kaikan.md) | 2004-11-30 | concert | 確認済み |
 | [第55回NHK紅白歌合戦](2004-12-31-nhk-hall.md) | 2004-12-31 | tv | 確認済み |
-| [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、中野サンプラザ](2005-01-03-nakano-sunplaza.md) | 2005-01-03 | concert | 確認済み |
-| [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、中野サンプラザ](2005-01-04-nakano-sunplaza.md) | 2005-01-04 | concert | 確認済み |
-| [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、中野サンプラザ](2005-01-05-nakano-sunplaza-1.md) | 2005-01-05 | concert | 確認済み |
-| [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、中野サンプラザ](2005-01-05-nakano-sunplaza-2.md) | 2005-01-05 | concert | 確認済み |
-| [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、中野サンプラザ](2005-01-06-nakano-sunplaza.md) | 2005-01-06 | concert | 確認済み |
+| [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、中野サンプラザ](2005-01-03-nakano-sunplaza.md) | 2005-01-03 | concert | 一部が未確認 |
+| [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、中野サンプラザ](2005-01-04-nakano-sunplaza.md) | 2005-01-04 | concert | 一部が未確認 |
+| [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、中野サンプラザ](2005-01-05-nakano-sunplaza-1.md) | 2005-01-05 | concert | 一部が未確認 |
+| [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、中野サンプラザ](2005-01-05-nakano-sunplaza-2.md) | 2005-01-05 | concert | 一部が未確認 |
+| [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、中野サンプラザ](2005-01-06-nakano-sunplaza.md) | 2005-01-06 | concert | 一部が未確認 |
 | [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、大阪厚生年金会館](2005-01-15-osaka-kosei-nenkin-kaikan.md) | 2005-01-15 | concert | 確認済み |
 | [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、大阪厚生年金会館](2005-01-16-osaka-kosei-nenkin-kaikan.md) | 2005-01-16 | concert | 確認済み |
-| [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、名古屋市民会館](2005-01-22-nagoya-shimin-kaikan.md) | 2005-01-22 | concert | 確認済み |
-| [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、名古屋市民会館](2005-01-23-nagoya-shimin-kaikan.md) | 2005-01-23 | concert | 確認済み |
+| [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、名古屋市民会館](2005-01-22-nagoya-shimin-kaikan.md) | 2005-01-22 | concert | 一部が未確認 |
+| [Hello! Project 2005 Winter A HAPPY NEW POWER! 紅組、名古屋市民会館](2005-01-23-nagoya-shimin-kaikan.md) | 2005-01-23 | concert | 一部が未確認 |
 | [Hello! Project 2005 Winter オールスターズ大乱舞 ～A HAPPY NEW POWER! 飯田圭織 卒業スペシャル～、横浜アリーナ](2005-01-29-yokohama-arena-1.md) | 2005-01-29 | concert | 確認済み |
 | [Hello! Project 2005 Winter オールスターズ大乱舞 ～A HAPPY NEW POWER! 飯田圭織 卒業スペシャル～、横浜アリーナ](2005-01-29-yokohama-arena-2.md) | 2005-01-29 | concert | 確認済み |
 | [Hello! Project 2005 Winter オールスターズ大乱舞 ～A HAPPY NEW POWER! 飯田圭織 卒業スペシャル～](2005-01-hello-project-2005-winter-all-stars-dairanbu.md) | [2005-01-29..2005-01-30] | concert | 確認済み |
-| [Hello! Project 2005 Winter オールスターズ大乱舞 ～A HAPPY NEW POWER! 飯田圭織 卒業スペシャル～、横浜アリーナ](2005-01-30-yokohama-arena-1.md) | 2005-01-30 | concert | 確認済み |
-| [Hello! Project 2005 Winter オールスターズ大乱舞 ～A HAPPY NEW POWER! 飯田圭織 卒業スペシャル～、横浜アリーナ](2005-01-30-yokohama-arena-2.md) | 2005-01-30 | concert | 確認済み |
+| [Hello! Project 2005 Winter オールスターズ大乱舞 ～A HAPPY NEW POWER! 飯田圭織 卒業スペシャル～、横浜アリーナ](2005-01-30-yokohama-arena-1.md) | 2005-01-30 | concert | 一部が未確認 |
+| [Hello! Project 2005 Winter オールスターズ大乱舞 ～A HAPPY NEW POWER! 飯田圭織 卒業スペシャル～、横浜アリーナ](2005-01-30-yokohama-arena-2.md) | 2005-01-30 | concert | 一部が未確認 |
 | [松浦亜弥コンサートツアー2005春 101回目のKISS～HAND IN HAND～、ハーモニーホール座間](2005-02-25-harmony-hall-zama-1.md) | 2005-02-25 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2005春 101回目のKISS～HAND IN HAND～、ハーモニーホール座間](2005-02-25-harmony-hall-zama-2.md) | 2005-02-25 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2005春 101回目のKISS～HAND IN HAND～、ハーモニーホール座間](2005-02-26-harmony-hall-zama-1.md) | 2005-02-26 | concert | 一部が未確認 |
@@ -475,28 +475,28 @@
 | [松浦亜弥コンサートツアー2005春 101回目のKISS～HAND IN HAND～、大阪厚生年金会館](2005-05-07-osaka-kosei-nenkin-kaikan-2.md) | 2005-05-07 | concert | 確認済み |
 | [後浦なつみコンサートツアー2005春「トライアングルエナジー」、大阪厚生年金会館](2005-05-08-osaka-kosei-nenkin-kaikan-1.md) | 2005-05-08 | concert | 確認済み |
 | [後浦なつみコンサートツアー2005春「トライアングルエナジー」、大阪厚生年金会館](2005-05-08-osaka-kosei-nenkin-kaikan-2.md) | 2005-05-08 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、草加市文化会館](2005-05-21-soka-shi-bunka-kaikan.md) | 2005-05-21 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、草加市文化会館](2005-05-22-soka-shi-bunka-kaikan-1.md) | 2005-05-22 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、草加市文化会館](2005-05-22-soka-shi-bunka-kaikan-2.md) | 2005-05-22 | concert | 確認済み |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、草加市文化会館](2005-05-21-soka-shi-bunka-kaikan.md) | 2005-05-21 | concert | 一部が未確認 |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、草加市文化会館](2005-05-22-soka-shi-bunka-kaikan-1.md) | 2005-05-22 | concert | 一部が未確認 |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、草加市文化会館](2005-05-22-soka-shi-bunka-kaikan-2.md) | 2005-05-22 | concert | 一部が未確認 |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、丸亀市民会館](2005-05-28-marugame-shimin-kaikan-1.md) | 2005-05-28 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、丸亀市民会館](2005-05-28-marugame-shimin-kaikan-2.md) | 2005-05-28 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、高知県立県民文化ホール](2005-05-29-kochi-kenritsu-kenmin-bunka-hall-1.md) | 2005-05-29 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、高知県立県民文化ホール](2005-05-29-kochi-kenritsu-kenmin-bunka-hall-2.md) | 2005-05-29 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、結城市民文化センターアクロス](2005-06-04-yuki-shimin-bunka-center-across-1.md) | 2005-06-04 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、結城市民文化センターアクロス](2005-06-04-yuki-shimin-bunka-center-across-2.md) | 2005-06-04 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、本庄市民文化会館](2005-06-05-honjo-shimin-bunka-kaikan-1.md) | 2005-06-05 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、本庄市民文化会館](2005-06-05-honjo-shimin-bunka-kaikan-2.md) | 2005-06-05 | concert | 確認済み |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、本庄市民文化会館](2005-06-05-honjo-shimin-bunka-kaikan-1.md) | 2005-06-05 | concert | 一部が未確認 |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、本庄市民文化会館](2005-06-05-honjo-shimin-bunka-kaikan-2.md) | 2005-06-05 | concert | 一部が未確認 |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、石川厚生年金会館](2005-06-11-ishikawa-kosei-nenkin-kaikan-1.md) | 2005-06-11 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、石川厚生年金会館](2005-06-11-ishikawa-kosei-nenkin-kaikan-2.md) | 2005-06-11 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、新潟県民会館](2005-06-12-niigata-kenmin-kaikan-1.md) | 2005-06-12 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、新潟県民会館](2005-06-12-niigata-kenmin-kaikan-2.md) | 2005-06-12 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、豊中市立市民会館](2005-06-18-toyonaka-shiritsu-shimin-kaikan-1.md) | 2005-06-18 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、豊中市立市民会館](2005-06-18-toyonaka-shiritsu-shimin-kaikan-2.md) | 2005-06-18 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、富士市文化会館ロゼシアター](2005-06-19-fuji-shi-bunka-kaikan-rosetheater-1.md) | 2005-06-19 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、富士市文化会館ロゼシアター](2005-06-19-fuji-shi-bunka-kaikan-rosetheater-2.md) | 2005-06-19 | concert | 確認済み |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、富士市文化会館ロゼシアター](2005-06-19-fuji-shi-bunka-kaikan-rosetheater-1.md) | 2005-06-19 | concert | 一部が未確認 |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、富士市文化会館ロゼシアター](2005-06-19-fuji-shi-bunka-kaikan-rosetheater-2.md) | 2005-06-19 | concert | 一部が未確認 |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、神戸ポートピアホール](2005-06-25-kobe-portopia-hall.md) | 2005-06-25 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、びわ湖ホール](2005-06-26-biwako-hall-1.md) | 2005-06-26 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、びわ湖ホール](2005-06-26-biwako-hall-2.md) | 2005-06-26 | concert | 確認済み |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、びわ湖ホール](2005-06-26-biwako-hall-1.md) | 2005-06-26 | concert | 一部が未確認 |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～、びわ湖ホール](2005-06-26-biwako-hall-2.md) | 2005-06-26 | concert | 一部が未確認 |
 | [Hello! Project 2005 夏の歌謡ショー ―'05 セレクション！コレクション！―、大阪城ホール](2005-07-10-osaka-jo-hall-1.md) | 2005-07-10 | concert | 確認済み |
 | [Hello! Project 2005 夏の歌謡ショー ―'05 セレクション！コレクション！―、大阪城ホール](2005-07-10-osaka-jo-hall-2.md) | 2005-07-10 | concert | 確認済み |
 | [Hello! Project 2005 夏の歌謡ショー ―'05 セレクション！コレクション！―](2005-07-hello-project-2005-natsu-kayo-show.md) | [2005-07-10..2005-07-24] | concert | 確認済み |
@@ -541,22 +541,22 @@
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、パシフィコ横浜 国立大ホール](2005-12-04-pacifico-yokohama-kokuritsu-dai-hall-1.md) | 2005-12-04 | concert | 一部が未確認 |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、パシフィコ横浜 国立大ホール](2005-12-04-pacifico-yokohama-kokuritsu-dai-hall-2.md) | 2005-12-04 | concert | 一部が未確認 |
 | [第56回NHK紅白歌合戦](2005-12-31-nhk-hall.md) | 2005-12-31 | tv | 確認済み |
-| [Hello! Project 2006 Winter ～エルダークラブ～、大阪厚生年金会館](2006-01-02-osaka-kosei-nenkin-kaikan.md) | 2006-01-02 | concert | 確認済み |
-| [Hello! Project 2006 Winter ～エルダークラブ～、大阪厚生年金会館](2006-01-03-osaka-kosei-nenkin-kaikan-1.md) | 2006-01-03 | concert | 確認済み |
-| [Hello! Project 2006 Winter ～エルダークラブ～、大阪厚生年金会館](2006-01-03-osaka-kosei-nenkin-kaikan-2.md) | 2006-01-03 | concert | 確認済み |
-| [Hello! Project 2006 Winter ～エルダークラブ～、大阪厚生年金会館](2006-01-03-osaka-kosei-nenkin-kaikan-3.md) | 2006-01-03 | concert | 確認済み |
-| [Hello! Project 2006 Winter ～エルダークラブ～、中野サンプラザ](2006-01-05-nakano-sunplaza-1.md) | 2006-01-05 | concert | 確認済み |
-| [Hello! Project 2006 Winter ～エルダークラブ～、中野サンプラザ](2006-01-05-nakano-sunplaza-2.md) | 2006-01-05 | concert | 確認済み |
-| [Hello! Project 2006 Winter ～エルダークラブ～、中野サンプラザ](2006-01-06-nakano-sunplaza-1.md) | 2006-01-06 | concert | 確認済み |
-| [Hello! Project 2006 Winter ～エルダークラブ～、中野サンプラザ](2006-01-06-nakano-sunplaza-2.md) | 2006-01-06 | concert | 確認済み |
-| [Hello! Project 2006 Winter ～エルダークラブ～、中野サンプラザ](2006-01-07-nakano-sunplaza-1.md) | 2006-01-07 | concert | 確認済み |
-| [Hello! Project 2006 Winter ～エルダークラブ～、中野サンプラザ](2006-01-07-nakano-sunplaza-2.md) | 2006-01-07 | concert | 確認済み |
-| [Hello! Project 2006 Winter ～エルダークラブ～、中野サンプラザ](2006-01-07-nakano-sunplaza-3.md) | 2006-01-07 | concert | 確認済み |
-| [Hello! Project 2006 Winter ～エルダークラブ～、名古屋市民会館](2006-01-22-nagoya-shimin-kaikan-1.md) | 2006-01-22 | concert | 確認済み |
-| [Hello! Project 2006 Winter ～エルダークラブ～、名古屋市民会館](2006-01-22-nagoya-shimin-kaikan-2.md) | 2006-01-22 | concert | 確認済み |
-| [Hello! Project 2006 Winter ～全員集GO!～、横浜アリーナ](2006-01-28-yokohama-arena.md) | 2006-01-28 | concert | 確認済み |
-| [Hello! Project 2006 Winter ～全員集GO!～、横浜アリーナ](2006-01-29-yokohama-arena-1.md) | 2006-01-29 | concert | 確認済み |
-| [Hello! Project 2006 Winter ～全員集GO!～、横浜アリーナ](2006-01-29-yokohama-arena-2.md) | 2006-01-29 | concert | 確認済み |
+| [Hello! Project 2006 Winter ～エルダークラブ～、大阪厚生年金会館](2006-01-02-osaka-kosei-nenkin-kaikan.md) | 2006-01-02 | concert | 一部が未確認 |
+| [Hello! Project 2006 Winter ～エルダークラブ～、大阪厚生年金会館](2006-01-03-osaka-kosei-nenkin-kaikan-1.md) | 2006-01-03 | concert | 一部が未確認 |
+| [Hello! Project 2006 Winter ～エルダークラブ～、大阪厚生年金会館](2006-01-03-osaka-kosei-nenkin-kaikan-2.md) | 2006-01-03 | concert | 一部が未確認 |
+| [Hello! Project 2006 Winter ～エルダークラブ～、大阪厚生年金会館](2006-01-03-osaka-kosei-nenkin-kaikan-3.md) | 2006-01-03 | concert | 一部が未確認 |
+| [Hello! Project 2006 Winter ～エルダークラブ～、中野サンプラザ](2006-01-05-nakano-sunplaza-1.md) | 2006-01-05 | concert | 一部が未確認 |
+| [Hello! Project 2006 Winter ～エルダークラブ～、中野サンプラザ](2006-01-05-nakano-sunplaza-2.md) | 2006-01-05 | concert | 一部が未確認 |
+| [Hello! Project 2006 Winter ～エルダークラブ～、中野サンプラザ](2006-01-06-nakano-sunplaza-1.md) | 2006-01-06 | concert | 一部が未確認 |
+| [Hello! Project 2006 Winter ～エルダークラブ～、中野サンプラザ](2006-01-06-nakano-sunplaza-2.md) | 2006-01-06 | concert | 一部が未確認 |
+| [Hello! Project 2006 Winter ～エルダークラブ～、中野サンプラザ](2006-01-07-nakano-sunplaza-1.md) | 2006-01-07 | concert | 一部が未確認 |
+| [Hello! Project 2006 Winter ～エルダークラブ～、中野サンプラザ](2006-01-07-nakano-sunplaza-2.md) | 2006-01-07 | concert | 一部が未確認 |
+| [Hello! Project 2006 Winter ～エルダークラブ～、中野サンプラザ](2006-01-07-nakano-sunplaza-3.md) | 2006-01-07 | concert | 一部が未確認 |
+| [Hello! Project 2006 Winter ～エルダークラブ～、名古屋市民会館](2006-01-22-nagoya-shimin-kaikan-1.md) | 2006-01-22 | concert | 一部が未確認 |
+| [Hello! Project 2006 Winter ～エルダークラブ～、名古屋市民会館](2006-01-22-nagoya-shimin-kaikan-2.md) | 2006-01-22 | concert | 一部が未確認 |
+| [Hello! Project 2006 Winter ～全員集GO!～、横浜アリーナ](2006-01-28-yokohama-arena.md) | 2006-01-28 | concert | 一部が未確認 |
+| [Hello! Project 2006 Winter ～全員集GO!～、横浜アリーナ](2006-01-29-yokohama-arena-1.md) | 2006-01-29 | concert | 一部が未確認 |
+| [Hello! Project 2006 Winter ～全員集GO!～、横浜アリーナ](2006-01-29-yokohama-arena-2.md) | 2006-01-29 | concert | 一部が未確認 |
 | [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、市原市市民会館](2006-04-01-ichihara-shimin-kaikan-1.md) | 2006-04-01 | concert | 未確認 |
 | [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、市原市市民会館](2006-04-01-ichihara-shimin-kaikan-2.md) | 2006-04-01 | concert | 未確認 |
 | [松浦亜弥コンサートツアー2006春 ～OTONA no NAMIDA～、市原市市民会館](2006-04-02-ichihara-shimin-kaikan-1.md) | 2006-04-02 | concert | 未確認 |
@@ -606,24 +606,24 @@
 | [松浦亜弥 MATSUURA AYA First Dinner Show 2006 Winter、ウェスティンナゴヤキャッスル 天守の間](2006-12-24-westin-nagoya-castle-tenshu-no-ma-1.md) | 2006-12-24 | concert | 確認済み |
 | [松浦亜弥 MATSUURA AYA First Dinner Show 2006 Winter、ウェスティンナゴヤキャッスル 天守の間](2006-12-24-westin-nagoya-castle-tenshu-no-ma-2.md) | 2006-12-24 | concert | 確認済み |
 | [松浦亜弥 MATSUURA AYA First Dinner Show 2006 Winter、リーガロイヤルホテル タワーウイング 光琳の間](2006-12-26-rihga-royal-hotel-osaka-tower-wing-korin-no-ma-1.md) | 2006-12-26 | concert | 確認済み |
-| [松浦亜弥 MATSUURA AYA First Dinner Show 2006 Winter、リーガロイヤルホテル タワーウイング 光琳の間](2006-12-26-rihga-royal-hotel-osaka-tower-wing-korin-no-ma-2.md) | 2006-12-26 | concert | 確認済み |
+| [松浦亜弥 MATSUURA AYA First Dinner Show 2006 Winter、リーガロイヤルホテル タワーウイング 光琳の間](2006-12-26-rihga-royal-hotel-osaka-tower-wing-korin-no-ma-2.md) | 2006-12-26 | concert | 一部が未確認 |
 | [第57回NHK紅白歌合戦](2006-12-31-nhk-hall.md) | 2006-12-31 | tv | 確認済み |
-| [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、中野サンプラザ](2007-01-05-nakano-sunplaza.md) | 2007-01-05 | concert | 確認済み |
+| [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、中野サンプラザ](2007-01-05-nakano-sunplaza.md) | 2007-01-05 | concert | 一部が未確認 |
 | [Hello! Project 2007 Winter ～エルダークラブ The Celebration～](2007-01-hello-project-2007-winter-elder-club.md) | [2007-01-05..2007-01-20] | concert | 確認済み |
-| [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、中野サンプラザ](2007-01-06-nakano-sunplaza-1.md) | 2007-01-06 | concert | 確認済み |
-| [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、中野サンプラザ](2007-01-06-nakano-sunplaza-2.md) | 2007-01-06 | concert | 確認済み |
-| [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、中野サンプラザ](2007-01-06-nakano-sunplaza-3.md) | 2007-01-06 | concert | 確認済み |
-| [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、中野サンプラザ](2007-01-07-nakano-sunplaza-1.md) | 2007-01-07 | concert | 確認済み |
-| [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、中野サンプラザ](2007-01-07-nakano-sunplaza-2.md) | 2007-01-07 | concert | 確認済み |
-| [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、中野サンプラザ](2007-01-07-nakano-sunplaza-3.md) | 2007-01-07 | concert | 確認済み |
+| [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、中野サンプラザ](2007-01-06-nakano-sunplaza-1.md) | 2007-01-06 | concert | 一部が未確認 |
+| [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、中野サンプラザ](2007-01-06-nakano-sunplaza-2.md) | 2007-01-06 | concert | 一部が未確認 |
+| [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、中野サンプラザ](2007-01-06-nakano-sunplaza-3.md) | 2007-01-06 | concert | 一部が未確認 |
+| [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、中野サンプラザ](2007-01-07-nakano-sunplaza-1.md) | 2007-01-07 | concert | 一部が未確認 |
+| [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、中野サンプラザ](2007-01-07-nakano-sunplaza-2.md) | 2007-01-07 | concert | 一部が未確認 |
+| [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、中野サンプラザ](2007-01-07-nakano-sunplaza-3.md) | 2007-01-07 | concert | 一部が未確認 |
 | [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、大阪厚生年金会館](2007-01-13-osaka-kosei-nenkin-kaikan-1.md) | 2007-01-13 | concert | 確認済み |
 | [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、大阪厚生年金会館](2007-01-13-osaka-kosei-nenkin-kaikan-2.md) | 2007-01-13 | concert | 確認済み |
 | [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、名古屋市民会館](2007-01-20-nagoya-shimin-kaikan-1.md) | 2007-01-20 | concert | 確認済み |
 | [Hello! Project 2007 Winter ～エルダークラブ The Celebration～、名古屋市民会館](2007-01-20-nagoya-shimin-kaikan-2.md) | 2007-01-20 | concert | 確認済み |
-| [Hello! Project 2007 Winter ～集結！10th Anniversary～、横浜アリーナ](2007-01-27-yokohama-arena.md) | 2007-01-27 | concert | 確認済み |
+| [Hello! Project 2007 Winter ～集結！10th Anniversary～、横浜アリーナ](2007-01-27-yokohama-arena.md) | 2007-01-27 | concert | 一部が未確認 |
 | [Hello! Project 2007 Winter ～集結！10th Anniversary～、横浜アリーナ](2007-01-hello-project-2007-winter-shuketsu-10th-anniversary.md) | [2007-01-27..2007-01-28] | concert | 確認済み |
-| [Hello! Project 2007 Winter ～集結！10th Anniversary～、横浜アリーナ](2007-01-28-yokohama-arena-1.md) | 2007-01-28 | concert | 確認済み |
-| [Hello! Project 2007 Winter ～集結！10th Anniversary～、横浜アリーナ](2007-01-28-yokohama-arena-2.md) | 2007-01-28 | concert | 確認済み |
+| [Hello! Project 2007 Winter ～集結！10th Anniversary～、横浜アリーナ](2007-01-28-yokohama-arena-1.md) | 2007-01-28 | concert | 一部が未確認 |
+| [Hello! Project 2007 Winter ～集結！10th Anniversary～、横浜アリーナ](2007-01-28-yokohama-arena-2.md) | 2007-01-28 | concert | 一部が未確認 |
 | [松浦亜弥 カジュアルディナーショー 2007年4月度、ラ・クロシェット（広尾）](2007-04-07-hiroo-la-kuroshetto-1.md) | 2007-04-07 | concert | 確認済み |
 | [松浦亜弥 カジュアルディナーショー 2007年4月度、ラ・クロシェット（広尾）](2007-04-07-hiroo-la-kuroshetto-2.md) | 2007-04-07 | concert | 確認済み |
 | [松浦亜弥 カジュアルディナーショー 2007年4月度、ラ・クロシェット（広尾）](2007-04-08-hiroo-la-kuroshetto-1.md) | 2007-04-08 | concert | 確認済み |
