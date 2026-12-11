@@ -14,9 +14,9 @@ setlist:
   - { order: 3, section: main, work: works/epce-5111-1, performers: [groups/sanninmatsuri] }
   - { order: 4, section: main, work: works/pkcp-5003-8 }
   - { order: 5, section: main, work: works/propose, performers: [people/heike-michiyo] }
-  - { order: 6, section: main, title: "東京、宵町草。", performers: [people/maeda-yuki] }
+  - { order: 6, section: main, work: works/hkbn-50021-8, performers: [people/maeda-yuki], note: "出典の表記は「東京、宵町草。」" }
   - { order: 7, section: main, work: works/koibito-wa-kokoro-no-oendan, note: "歌唱（出典の表記）: カントリー娘。に石川梨華" }
-  - { order: 8, section: main, title: "溢れちゃう･･･BE IN LOVE", performers: [people/goto-maki] }
+  - { order: 8, section: main, work: works/afurechau-be-in-love, performers: [people/goto-maki] }
   - { order: 9, section: main, work: works/mini-moni-hinamatsuri, performers: [groups/minimoni] }
   - { order: 10, section: main, work: works/pkcp-5003-6, performers: [people/inaba-atsuko, people/ishii-rika, people/fujimoto-miki, people/satoda-mai] }
   - { order: 11, section: main, title: "会えない長い日曜日", performers: [people/fujimoto-miki] }
@@ -32,7 +32,7 @@ setlist:
   - { order: 21, section: medley, work: works/love-machine, performers: [groups/morning-musume], medley: "メドレー(LOVEマシーン〜恋のダンスサイト〜I WISH〜ハッピーサマーウエディング〜恋愛レボリューション21)" }
   - { order: 22, section: medley, title: "恋のダンスサイト", performers: [groups/morning-musume], medley: "メドレー(LOVEマシーン〜恋のダンスサイト〜I WISH〜ハッピーサマーウエディング〜恋愛レボリューション21)" }
   - { order: 23, section: medley, work: works/i-wish, performers: [groups/morning-musume], medley: "メドレー(LOVEマシーン〜恋のダンスサイト〜I WISH〜ハッピーサマーウエディング〜恋愛レボリューション21)" }
-  - { order: 24, section: medley, title: "ハッピーサマーウエディング", performers: [groups/morning-musume], medley: "メドレー(LOVEマシーン〜恋のダンスサイト〜I WISH〜ハッピーサマーウエディング〜恋愛レボリューション21)" }
+  - { order: 24, section: medley, work: works/happy-summer-wedding, performers: [groups/morning-musume], medley: "メドレー(LOVEマシーン〜恋のダンスサイト〜I WISH〜ハッピーサマーウエディング〜恋愛レボリューション21)", note: "出典の表記は「ハッピーサマーウエディング」" }
   - { order: 25, section: medley, work: works/hkbn-50010-25, performers: [groups/morning-musume], medley: "メドレー(LOVEマシーン〜恋のダンスサイト〜I WISH〜ハッピーサマーウエディング〜恋愛レボリューション21)" }
   - { order: 26, section: encore, work: works/hkbn-50021-31, performers: [groups/morning-musume] }
   - { order: 27, section: encore, work: works/hkbn-50010-26 }

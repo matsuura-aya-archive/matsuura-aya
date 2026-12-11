@@ -13,15 +13,15 @@ setlist:
   - { order: 2, section: main, work: works/hkbn-50021-3, performers: [groups/sexy-8] }
   - { order: 3, section: main, work: works/epce-5163-1, performers: [groups/odoru-11] }
   - { order: 4, section: main, work: works/hkbn-50021-6, note: "歌唱（出典の表記）: 全員" }
-  - { order: 5, section: main, title: "東京、宵町草。", performers: [people/maeda-yuki] }
+  - { order: 5, section: main, work: works/hkbn-50021-8, performers: [people/maeda-yuki], note: "出典の表記は「東京、宵町草。」" }
   - { order: 6, section: main, work: works/hkbn-50021-9, performers: [people/nakazawa-yuko], note: "バックダンサー（出典の表記）: 松浦亜弥と藤本美貴" }
   - { order: 7, section: main, work: works/hkbn-50021-11, note: "歌唱（出典の表記）: カントリー娘。に石川梨華（モーニング娘。）" }
   - { order: 8, section: main, work: works/epbe-5039-11, performers: [people/heike-michiyo] }
   - { order: 9, section: main, work: works/epde-1033-1, performers: [groups/coconuts-musume, groups/melon-kinenbi, people/matsuura-aya, people/ishii-rika], note: "出典の表記は「真夏の光線ハワイアンver.」" }
   - { order: 10, section: main, work: works/hkbn-50021-15, performers: [people/fujimoto-miki], note: "出典の表記は「そっと口づけて ギュッっと抱きしめて」" }
   - { order: 11, section: main, work: works/te-wo-nigitte-arukitai, performers: [people/goto-maki] }
-  - { order: 12, section: main, title: "アイ〜ン！ ダンスの歌", performers: [groups/minimoni] }
-  - { order: 13, section: main, title: "かもめの水平さん", note: "歌唱（出典の表記）: 稲葉・カン娘。・平家・前田・石井" }
+  - { order: 12, section: main, work: works/hkbn-50021-17, performers: [groups/minimoni], note: "出典の表記は「アイ〜ン！ ダンスの歌」" }
+  - { order: 13, section: main, work: works/hkbn-50021-19, note: "出典の表記は「かもめの水平さん」。歌唱（出典の表記）: 稲葉・カン娘。・平家・前田・石井" }
   - { order: 14, section: main, work: works/hkbn-50021-20, performers: [groups/melon-kinenbi] }
   - { order: 15, section: main, work: works/epce-5158-1, performers: [people/matsuura-aya], note: "出典の表記は「Yeah!めちゃホリディ」" }
   - { order: 16, section: main, work: works/epce-5141-1, performers: [people/matsuura-aya] }

@@ -27,7 +27,7 @@ setlist:
   - { order: 16, section: main, work: works/chokotto-love, performers: [people/yaguchi-mari, people/fujimoto-miki, people/miyoshi-erika] }
   - { order: 17, section: main, work: works/hkbn-50021-3, note: "歌唱（出典の表記）: 飯田・吉澤・高橋・里田・みうな・村田・大谷・柴田" }
   - { order: 18, section: main, work: works/epce-5111-1, performers: [people/ogawa-makoto, people/michishige-sayumi, people/murakami-megumi] }
-  - { order: 19, section: main, title: "壊れない愛が欲しいの", note: "歌唱（出典の表記）: 矢口・石川・新垣・藤本・田中・あさみ・松浦" }
+  - { order: 19, section: main, work: works/kowarenai-ai-ga-hoshii-no, note: "出典の表記は「壊れない愛が欲しいの」。歌唱（出典の表記）: 矢口・石川・新垣・藤本・田中・あさみ・松浦" }
   - { order: 20, section: main, work: works/hkbn-50010-25, note: "歌唱（出典の表記）: 飯田・吉澤・高橋・紺野・小川・道重・里田・斉藤・大谷・柴田・三好・村上・鈴木" }
   - { order: 21, section: main, work: works/piriri-to-yuko, note: "歌唱（出典の表記）: 矢口・石川・新垣・藤本・亀井・田中・あさみ・みうな・村田・松浦・岡田・梅田・矢島・中島" }
   - { order: 22, section: main, work: works/love-machine }
@@ -38,5 +38,5 @@ setlist:
 sources:
   - { ref: sources/helloproject-information-tour-20050122, supports: [kind, tour, date, slot, venue, performers] }
   - { ref: sources/ayayakan-20230501, supports: [setlist_basis, setlist] }
-updated: 2026-12-10
+updated: 2026-12-11
 ---

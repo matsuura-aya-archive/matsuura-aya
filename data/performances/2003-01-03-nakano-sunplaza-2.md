@@ -12,7 +12,7 @@ setlist:
   - { order: 1, section: main, work: works/epce-5197-1, note: "歌唱（出典の表記）: モーニング娘。・後藤真希・ハロプロキッズ" }
   - { order: 2, section: main, work: works/pkcp-5003-2 }
   - { order: 3, section: main, work: works/hkbn-50027-5, performers: [people/maeda-yuki] }
-  - { order: 4, section: main, title: "東京、宵町草。", performers: [people/maeda-yuki] }
+  - { order: 4, section: main, work: works/hkbn-50021-8, performers: [people/maeda-yuki], note: "出典の表記は「東京、宵町草。」" }
   - { order: 5, section: main, work: works/shall-we-love, performers: [groups/gomattou] }
   - { order: 6, section: main, work: works/be-happy-koi-no-yajirobee, performers: [groups/tanpopo] }
   - { order: 7, section: main, work: works/wow-wow-wow, performers: [groups/petitmoni] }
@@ -20,7 +20,7 @@ setlist:
   - { order: 9, section: main, work: works/romantic-ukare-mode, performers: [people/fujimoto-miki] }
   - { order: 10, section: main, work: works/akai-freesia, performers: [groups/melon-kinenbi] }
   - { order: 11, section: main, work: works/pkcp-5013-1, performers: [people/iida-kaori, people/abe-natsumi, people/yasuda-kei, people/inaba-atsuko, people/matsuura-aya] }
-  - { order: 12, section: main, title: "Mr.Moonlight ～愛のビッグバンド～ -ハワイアンVer-", performers: [groups/coconuts-musume] }
+  - { order: 12, section: main, work: works/hkbn-50010-26, performers: [groups/coconuts-musume], note: "出典の表記は「Mr.Moonlight ～愛のビッグバンド～ -ハワイアンVer-」" }
   - { order: 13, section: main, work: works/bye-bye-saigo-no-yoru, note: "歌唱（出典の表記）: カントリー娘。に石川 梨華" }
   - { order: 14, section: main, title: "お菓子作っておっかすぃ～", performers: [groups/minimoni] }
   - { order: 15, section: main, work: works/epce-5191-1, performers: [people/matsuura-aya] }
@@ -38,5 +38,5 @@ setlist:
 sources:
   - { ref: sources/helloproject-information-tour-20021207, supports: [kind, tour, date, slot, venue, performers] }
   - { ref: sources/ayayakan-20230409, supports: [setlist_basis, setlist] }
-updated: 2026-12-10
+updated: 2026-12-11
 ---

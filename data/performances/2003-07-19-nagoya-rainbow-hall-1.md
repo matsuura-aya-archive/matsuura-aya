@@ -23,7 +23,7 @@ setlist:
   - { order: 13, section: main, work: works/tokyo-kirigirisu, performers: [people/maeda-yuki] }
   - { order: 14, section: main, work: works/sexy-night-wasurerarenai-kare, performers: [groups/romans] }
   - { order: 15, section: main, work: works/rokkunrooru-kenchoshozaichi-oboechaina-shiriizu, performers: [groups/minimoni] }
-  - { order: 16, section: main, title: "ミニモニ。かぞえ歌〜お風呂ばーじょん〜", performers: [groups/minimoni] }
+  - { order: 16, section: main, work: works/mini-moni-counting-song-bath-version, performers: [groups/minimoni], note: "出典の表記は「ミニモニ。かぞえ歌〜お風呂ばーじょん〜」" }
   - { order: 17, section: main, work: works/chance-of-love, performers: [groups/melon-kinenbi] }
   - { order: 18, section: main, work: works/akai-freesia, performers: [groups/melon-kinenbi] }
   - { order: 19, section: main, work: works/saa-koibito-ni-naro, performers: [groups/melon-kinenbi] }

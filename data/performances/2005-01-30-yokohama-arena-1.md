@@ -29,16 +29,16 @@ setlist:
   - { order: 18, section: main, work: works/chokotto-love, performers: [people/yaguchi-mari, people/fujimoto-miki, people/kago-ai, people/miyoshi-erika, people/shimizu-saki, people/tokunaga-chinami] }
   - { order: 19, section: main, work: works/hkbn-50021-3, note: "歌唱（出典の表記）: 飯田・吉澤・高橋・中澤・後藤・辻・アヤカ・里田・みうな・村田・大谷・柴田・須藤・菅谷" }
   - { order: 20, section: main, work: works/epce-5111-1, note: "歌唱（出典の表記）: 小川・道重・村上・嗣永・徳永・熊井" }
-  - { order: 21, section: main, title: "壊れない愛が欲しいの", note: "歌唱（出典の表記）: 矢口・石川・新垣・藤本・田中・保田・加護・稲葉・あさみ・前田・松浦・清水・夏焼・石村" }
+  - { order: 21, section: main, work: works/kowarenai-ai-ga-hoshii-no, note: "出典の表記は「壊れない愛が欲しいの」。歌唱（出典の表記）: 矢口・石川・新垣・藤本・田中・保田・加護・稲葉・あさみ・前田・松浦・清水・夏焼・石村" }
   - { order: 22, section: main, work: works/hkbn-50010-25 }
   - { order: 23, section: main, work: works/piriri-to-yuko }
   - { order: 24, section: main, work: works/love-machine }
   - { order: 25, section: main, work: works/koko-ni-iru-ze }
   - { order: 26, section: main, work: works/te-wo-nigitte-arukitai }
   - { order: 27, section: encore, work: works/yume-no-naka, performers: [groups/morning-musume] }
-  - { order: 28, section: encore, title: "ALL FOR ONE & ONE FOR ALL" }
+  - { order: 28, section: encore, work: works/all-for-one-one-for-all }
 sources:
   - { ref: sources/helloproject-information-tour-20050131, supports: [kind, tour, date, slot, venue, performers] }
   - { ref: sources/ayayakan-20230501, supports: [setlist_basis, setlist] }
-updated: 2026-12-10
+updated: 2026-12-11
 ---

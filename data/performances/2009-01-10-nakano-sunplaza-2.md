@@ -23,7 +23,7 @@ setlist:
   - { order: 12, section: main, work: works/tanpopo-album-version, note: "歌唱（出典の表記）: 飯田・矢口・石川・柴田・紺野" }
   - { order: 13, section: main, work: works/eegekai-ni-dakarete, performers: [people/iida-kaori] }
   - { order: 14, section: main, work: works/this-is-unmei, performers: [groups/melon-kinenbi] }
-  - { order: 15, section: main, title: "愛スイートルーム", note: "歌唱（出典の表記）: 元・美勇伝" }
+  - { order: 15, section: main, work: works/ai-suite-room, note: "出典の表記は「愛スイートルーム」。歌唱（出典の表記）: 元・美勇伝" }
   - { order: 16, section: main, work: works/boogie-train-03, performers: [people/fujimoto-miki] }
   - { order: 17, section: main, work: works/kuyashi-namida-porori, performers: [people/nakazawa-yuko] }
   - { order: 18, section: main, work: works/magic-of-love, performers: [people/inaba-atsuko, people/maeda-yuki] }

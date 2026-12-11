@@ -12,7 +12,7 @@ setlist:
   - { order: 1, section: main, work: works/epce-5197-1, note: "歌唱（出典の表記）: モーニング娘。とハロー！プロジェクト・キッズ＋後藤真希" }
   - { order: 2, section: main, work: works/pkcp-5003-2, note: "歌唱（出典の表記）: 飯田・安倍・保田・矢口・辻・加護・高橋・中澤・前田・村田・斉藤・大谷・ミカ・カ娘。" }
   - { order: 3, section: medley, work: works/hkbn-50027-5, performers: [people/maeda-yuki], medley: "メドレー(よさこい節〜東京宵待草。)" }
-  - { order: 4, section: medley, title: "東京宵待草。", performers: [people/maeda-yuki], medley: "メドレー(よさこい節〜東京宵待草。)" }
+  - { order: 4, section: medley, work: works/hkbn-50021-8, performers: [people/maeda-yuki], medley: "メドレー(よさこい節〜東京宵待草。)", note: "出典の表記は「東京宵待草。」" }
   - { order: 5, section: main, work: works/shall-we-love, performers: [groups/gomattou] }
   - { order: 6, section: main, work: works/be-happy-koi-no-yajirobee, performers: [groups/tanpopo] }
   - { order: 7, section: main, work: works/wow-wow-wow, performers: [groups/petitmoni] }
@@ -38,5 +38,5 @@ setlist:
 sources:
   - { ref: sources/helloproject-information-tour-20021207, supports: [kind, tour, date, slot, venue, performers] }
   - { ref: sources/tmq-web-2003-02-hp, supports: [setlist_basis, setlist] }
-updated: 2026-12-10
+updated: 2026-12-11
 ---

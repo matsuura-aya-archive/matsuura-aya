@@ -9,7 +9,7 @@ venue: venues/yoyogi-daiichi-taiikukan
 setlist_basis: complete
 setlist:
   - { order: 1, section: main, work: works/epce-5221-2, performers: [groups/salt5] }
-  - { order: 2, section: main, title: "壊れない愛が欲しいの", performers: [groups/7air] }
+  - { order: 2, section: main, work: works/kowarenai-ai-ga-hoshii-no, performers: [groups/7air], note: "出典の表記は「壊れない愛が欲しいの」" }
   - { order: 3, section: main, work: works/be-all-right, performers: [groups/11water] }
   - { order: 4, section: main, title: "われは海の子", note: "歌唱（出典の表記）: 全員" }
   - { order: 5, section: main, work: works/uwasa-no-sexy-guy, performers: [people/goto-maki] }
@@ -22,8 +22,8 @@ setlist:
   - { order: 12, section: main, work: works/22sai-no-watashi, performers: [people/abe-natsumi] }
   - { order: 13, section: main, work: works/tokyo-kirigirisu, performers: [people/maeda-yuki] }
   - { order: 14, section: main, work: works/sexy-night-wasurerarenai-kare, performers: [groups/romans] }
-  - { order: 15, section: main, title: "ロックンロール県庁所在地", performers: [groups/minimoni] }
-  - { order: 16, section: main, title: "ミニモニ。数え歌～お風呂ばーじょん～", performers: [groups/minimoni] }
+  - { order: 15, section: main, work: works/rokkunrooru-kenchoshozaichi-oboechaina-shiriizu, performers: [groups/minimoni], note: "出典の表記は「ロックンロール県庁所在地」" }
+  - { order: 16, section: main, work: works/mini-moni-counting-song-bath-version, performers: [groups/minimoni] }
   - { order: 17, section: main, work: works/chance-of-love, performers: [groups/melon-kinenbi] }
   - { order: 18, section: main, title: "赤いフリージア→さぁ！恋人になろう", performers: [groups/melon-kinenbi] }
   - { order: 19, section: main, work: works/epce-5216-1, performers: [people/matsuura-aya] }
@@ -39,5 +39,5 @@ setlist:
 sources:
   - { ref: sources/helloproject-information-tour-20030417, supports: [kind, tour, date, slot, venue] }
   - { ref: sources/ayayakan-20230414, supports: [setlist_basis, setlist] }
-updated: 2026-12-10
+updated: 2026-12-11
 ---

@@ -28,7 +28,7 @@ setlist:
   - { order: 17, section: main, work: works/hkbn-50010-23, performers: [groups/morning-musume] }
   - { order: 18, section: main, work: works/daite-hold-on-me, performers: [groups/morning-musume] }
   - { order: 19, section: main, work: works/chokotto-love, performers: [people/inaba-atsuko, groups/country-musume] }
-  - { order: 20, section: main, title: "ハッピーサマーウエディング", performers: [groups/morning-musume] }
+  - { order: 20, section: main, work: works/happy-summer-wedding, performers: [groups/morning-musume], note: "出典の表記は「ハッピーサマーウエディング」" }
   - { order: 21, section: main, title: "恋のダンスサイト", performers: [groups/morning-musume] }
   - { order: 22, section: main, work: works/hkbn-50010-25, performers: [groups/morning-musume] }
   - { order: 23, section: encore, work: works/love-machine, performers: [groups/morning-musume] }

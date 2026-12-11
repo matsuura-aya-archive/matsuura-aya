@@ -11,9 +11,9 @@ setlist_basis: complete
 setlist:
   - { order: 1, section: main, work: works/all-for-one-one-for-all, note: "歌唱（出典の表記）: 全員" }
   - { order: 2, section: main, work: works/hkbn-50010-23, note: "歌唱（出典の表記）: 全員" }
-  - { order: 3, section: main, title: "行くぜZYX FryHigh", performers: [groups/c-ute] }
+  - { order: 3, section: main, work: works/iku-zyx-fly-high, performers: [groups/c-ute], note: "出典の表記は「行くぜZYX FryHigh」" }
   - { order: 4, section: main, work: works/first-kiss, performers: [groups/c-ute] }
-  - { order: 5, section: main, title: "幸せビーム 好き好きビーム", performers: [groups/c-ute] }
+  - { order: 5, section: main, work: works/hkbn-50021-2, performers: [groups/c-ute], note: "出典の表記は「幸せビーム 好き好きビーム」" }
   - { order: 6, section: main, work: works/te-wo-nigitte-arukitai, performers: [groups/c-ute] }
   - { order: 7, section: main, work: works/robokiss, performers: [groups/w, people/matsuura-aya] }
   - { order: 8, section: main, work: works/miss-love-tantei, performers: [groups/w] }

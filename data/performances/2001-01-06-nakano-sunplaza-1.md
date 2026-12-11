@@ -31,11 +31,11 @@ setlist:
   - { order: 20, section: main, work: works/daite-hold-on-me, performers: [groups/morning-musume] }
   - { order: 21, section: main, title: "青春時代1.2.3！", performers: [groups/petitmoni] }
   - { order: 22, section: main, work: works/chokotto-love, note: "歌唱（出典の表記）: プッチモニ→平家・カントリー・ココナッツ・メロン・前田・シェキドル" }
-  - { order: 23, section: main, title: "ハッピーサマーウエディング", performers: [groups/morning-musume] }
+  - { order: 23, section: main, work: works/happy-summer-wedding, performers: [groups/morning-musume], note: "出典の表記は「ハッピーサマーウエディング」" }
   - { order: 24, section: main, title: "恋のダンスサイト", performers: [groups/morning-musume] }
   - { order: 25, section: encore, work: works/love-machine }
 sources:
   - { ref: sources/ayayakan-joint-concert-list, supports: [kind, tour, date, slot, venue, performers] }
   - { ref: sources/ayayakan-20230319, supports: [setlist_basis, setlist] }
-updated: 2026-12-10
+updated: 2026-12-11
 ---
