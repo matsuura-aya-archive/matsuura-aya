@@ -12,8 +12,8 @@ setlist:
   - { order: 1, section: main, work: works/100kai-no-kiss, performers: [people/matsuura-aya] }
   - { order: 2, section: main, work: works/shinju, performers: [people/matsuura-aya] }
   - { order: 3, section: main, work: works/hikkosenai-kimochi, performers: [people/matsuura-aya] }
-  - { order: 4, section: main, title: "桜の雨、いつか", performers: [people/matsuura-aya], note: "原曲の歌手（出典の表記）: 松たか子" }
-  - { order: 5, section: main, title: "明日、春がきたら", performers: [people/matsuura-aya], note: "原曲の歌手（出典の表記）: 松たか子" }
+  - { order: 4, section: main, work: works/poch-1894-1, performers: [people/matsuura-aya], note: "原曲の歌手（出典の表記）: 松たか子" }
+  - { order: 5, section: main, work: works/bvdr-1151-1, performers: [people/matsuura-aya], note: "出典の表記は「明日、春がきたら」。原曲の歌手（出典の表記）: 松たか子" }
   - { order: 6, section: main, title: "カップリングメドレー", performers: [people/matsuura-aya], note: "メドレーの中の曲は出典にない" }
   - { order: 7, section: main, work: works/omoi-afurete, performers: [people/matsuura-aya] }
 sources:

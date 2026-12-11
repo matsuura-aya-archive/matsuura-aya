@@ -15,7 +15,7 @@ setlist:
   - { order: 4, section: main, work: works/watashi-no-sugoi-hoho, performers: [people/matsuura-aya] }
   - { order: 5, section: main, work: works/so-ieba, performers: [people/matsuura-aya] }
   - { order: 6, section: main, work: works/s-kun, performers: [people/matsuura-aya] }
-  - { order: 7, section: main, title: "ワンルーム夏の恋物語", performers: [people/heike-michiyo] }
+  - { order: 7, section: main, work: works/wpcv-10067-1, performers: [people/heike-michiyo] }
   - { order: 8, section: main, work: works/epce-5111-1, performers: [people/matsuura-aya, people/heike-michiyo, groups/melon-kinenbi] }
   - { order: 9, section: medley, work: works/this-is-unmei, performers: [groups/melon-kinenbi], medley: "メドレー(This is 運命〜さぁ！恋人になろう)" }
   - { order: 10, section: medley, work: works/saa-koibito-ni-naro, performers: [groups/melon-kinenbi], medley: "メドレー(This is 運命〜さぁ！恋人になろう)" }
@@ -29,5 +29,5 @@ setlist:
 sources:
   - { ref: sources/helloproject-information-tour-20020409, supports: [kind, tour, date, slot, venue, performers] }
   - { ref: sources/ayayakan-20230330, supports: [setlist_basis, setlist] }
-updated: 2026-12-10
+updated: 2026-12-11
 ---

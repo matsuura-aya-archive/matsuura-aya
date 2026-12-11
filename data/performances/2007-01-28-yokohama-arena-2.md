@@ -22,25 +22,26 @@ setlist:
   - { order: 11, section: main, work: works/hkbn-50081-3-15, performers: [groups/possible] }
   - { order: 12, section: main, work: works/sakura-chirari, performers: [groups/c-ute] }
   - { order: 13, section: main, work: works/amasugita-kajitsu, performers: [people/abe-natsumi] }
-  - { order: 14, section: main, title: "メロディーズ→Thanks", performers: [groups/gam] }
-  - { order: 15, section: main, work: works/gatamekira, note: "歌唱（出典の表記）: 後藤・稲葉・アヤカ・里田・メロン記念日・三好・岡田" }
-  - { order: 16, section: main, work: works/koko-ni-iru-ze, note: "歌唱（出典の表記）: 高橋・新垣・亀井・道重・田中・辻・嗣永・夏焼・菅谷・矢島・鈴木・萩原" }
-  - { order: 17, section: main, work: works/enryo-wa-nashi-yo, note: "歌唱（出典の表記）: エルダークラブ" }
-  - { order: 18, section: main, work: works/yujo-junjo-oh-seishun, note: "歌唱（出典の表記）: ワンダフルハーツ" }
-  - { order: 19, section: main, work: works/i-know }
-  - { order: 20, section: main, work: works/balalaika, note: "歌唱（出典の表記）: 月島きらり starring 久住小春" }
-  - { order: 21, section: main, work: works/urara, performers: [people/nakazawa-yuko] }
-  - { order: 22, section: main, work: works/hare-ame-nochi-suki, note: "歌唱（出典の表記）: 吉澤・高橋・新垣・紺野・安倍・矢口" }
-  - { order: 23, section: main, work: works/ai-no-sono-touch-my-heart, note: "歌唱（出典の表記）: 藤本・田中・道重・飯田・石川・辻" }
-  - { order: 24, section: main, work: works/some-boys-touch, performers: [people/goto-maki] }
-  - { order: 25, section: main, work: works/uwaki-na-honey-pie, performers: [groups/country-musume, people/ishikawa-rika, people/fujimoto-miki] }
-  - { order: 26, section: main, work: works/kakumei-chikku-kiss, performers: [groups/country-musume] }
-  - { order: 27, section: main, work: works/bokura-ga-ikiru-my-asia, note: "歌唱（出典の表記）: モーニング娘。・中澤・飯田・安倍・保田・矢口・後藤・石川・辻" }
-  - { order: 28, section: main, work: works/love-machine, performers: [groups/morning-musume] }
-  - { order: 29, section: main, work: works/odore-morning-curry }
-  - { order: 30, section: main, work: works/all-for-one-one-for-all }
+  - { order: 14, section: main, work: works/hkcn-50040-1-1, performers: [groups/gam], note: "出典の表記は「メロディーズ→Thanks」" }
+  - { order: 15, section: main, work: works/thanks, performers: [groups/gam], note: "出典の表記は「メロディーズ→Thanks」" }
+  - { order: 16, section: main, work: works/gatamekira, note: "歌唱（出典の表記）: 後藤・稲葉・アヤカ・里田・メロン記念日・三好・岡田" }
+  - { order: 17, section: main, work: works/koko-ni-iru-ze, note: "歌唱（出典の表記）: 高橋・新垣・亀井・道重・田中・辻・嗣永・夏焼・菅谷・矢島・鈴木・萩原" }
+  - { order: 18, section: main, work: works/enryo-wa-nashi-yo, note: "歌唱（出典の表記）: エルダークラブ" }
+  - { order: 19, section: main, work: works/yujo-junjo-oh-seishun, note: "歌唱（出典の表記）: ワンダフルハーツ" }
+  - { order: 20, section: main, work: works/i-know }
+  - { order: 21, section: main, work: works/balalaika, note: "歌唱（出典の表記）: 月島きらり starring 久住小春" }
+  - { order: 22, section: main, work: works/urara, performers: [people/nakazawa-yuko] }
+  - { order: 23, section: main, work: works/hare-ame-nochi-suki, note: "歌唱（出典の表記）: 吉澤・高橋・新垣・紺野・安倍・矢口" }
+  - { order: 24, section: main, work: works/ai-no-sono-touch-my-heart, note: "歌唱（出典の表記）: 藤本・田中・道重・飯田・石川・辻" }
+  - { order: 25, section: main, work: works/some-boys-touch, performers: [people/goto-maki] }
+  - { order: 26, section: main, work: works/uwaki-na-honey-pie, performers: [groups/country-musume, people/ishikawa-rika, people/fujimoto-miki] }
+  - { order: 27, section: main, work: works/kakumei-chikku-kiss, performers: [groups/country-musume] }
+  - { order: 28, section: main, work: works/bokura-ga-ikiru-my-asia, note: "歌唱（出典の表記）: モーニング娘。・中澤・飯田・安倍・保田・矢口・後藤・石川・辻" }
+  - { order: 29, section: main, work: works/love-machine, performers: [groups/morning-musume] }
+  - { order: 30, section: main, work: works/odore-morning-curry }
+  - { order: 31, section: main, work: works/all-for-one-one-for-all }
 sources:
   - { ref: sources/helloproject-schedule-matsuura-20061208, supports: [kind, tour, date, slot, venue, performers] }
   - { ref: sources/ayayakan-20230529, supports: [setlist_basis, setlist] }
-updated: 2026-12-10
+updated: 2026-12-11
 ---

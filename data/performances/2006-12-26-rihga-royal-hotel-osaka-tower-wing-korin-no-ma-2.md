@@ -16,12 +16,12 @@ setlist:
   - { order: 5, section: medley, work: works/merry-xmas-for-you, performers: [people/matsuura-aya], medley: "クリスマスメドレー(MERRY X'MAS FOR YOU〜ジングルベル〜赤鼻のトナカイ〜ゲレンデがとけるほど恋したい)" }
   - { order: 6, section: medley, work: works/pkcp-5001-1, performers: [people/matsuura-aya], medley: "クリスマスメドレー(MERRY X'MAS FOR YOU〜ジングルベル〜赤鼻のトナカイ〜ゲレンデがとけるほど恋したい)" }
   - { order: 7, section: medley, title: "赤鼻のトナカイ", performers: [people/matsuura-aya], medley: "クリスマスメドレー(MERRY X'MAS FOR YOU〜ジングルベル〜赤鼻のトナカイ〜ゲレンデがとけるほど恋したい)" }
-  - { order: 8, section: medley, title: "ゲレンデがとけるほど恋したい", performers: [people/matsuura-aya], medley: "クリスマスメドレー(MERRY X'MAS FOR YOU〜ジングルベル〜赤鼻のトナカイ〜ゲレンデがとけるほど恋したい)", note: "出典の表記は「ゲレンデが溶けるほど恋したい」" }
+  - { order: 8, section: medley, work: works/vidl-10725-1, performers: [people/matsuura-aya], medley: "クリスマスメドレー(MERRY X'MAS FOR YOU〜ジングルベル〜赤鼻のトナカイ〜ゲレンデがとけるほど恋したい)", note: "出典の表記は「ゲレンデが溶けるほど恋したい」" }
   - { order: 9, section: main, work: works/love-train, performers: [people/matsuura-aya] }
   - { order: 10, section: main, work: works/uchu-de-la-ta-ta, performers: [people/matsuura-aya], note: "ショート" }
   - { order: 11, section: main, work: works/thanks, performers: [groups/gam] }
   - { order: 12, section: main, work: works/hkcn-50040-1-1, performers: [groups/gam] }
-  - { order: 13, section: main, title: "幼なじみ", performers: [people/fujimoto-miki] }
+  - { order: 13, section: main, work: works/osananajimi, performers: [people/fujimoto-miki] }
   - { order: 14, section: main, work: works/dearest, performers: [people/matsuura-aya] }
   - { order: 15, section: medley, work: works/ki-ga-tsukeba-anata, performers: [people/matsuura-aya], medley: "メドレー(気がつけば あなた〜渡良瀬橋〜砂を噛むように…NAMIDA〜草原の人〜永遠の片思い〜トロピカ～ル恋して～る)" }
   - { order: 16, section: medley, work: works/watarasebashi, performers: [people/matsuura-aya], medley: "メドレー(気がつけば あなた〜渡良瀬橋〜砂を噛むように…NAMIDA〜草原の人〜永遠の片思い〜トロピカ～ル恋して～る)" }
@@ -34,5 +34,5 @@ setlist:
 sources:
   - { ref: sources/helloproject-schedule-dinner-matsuura-20061103, supports: [kind, tour, date, slot, venue, performers] }
   - { ref: sources/w-is-for-wota-20061226-p1, supports: [setlist_basis, setlist] }
-updated: 2026-12-10
+updated: 2026-12-11
 ---

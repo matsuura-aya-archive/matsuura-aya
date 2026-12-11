@@ -10,21 +10,21 @@ venue: venues/shibuya-o-east
 performers: [groups/melon-kinenbi, people/iida-kaori, people/abe-natsumi, people/yasuda-kei, people/ishikawa-rika, people/yoshizawa-hitomi, people/maeda-yuki, people/matsuura-aya, people/yaguchi-mari]
 setlist_basis: complete
 setlist:
-  - { order: 1, section: main, title: "メロン記念日のテーマ(Rock Ver.)", performers: [groups/melon-kinenbi] }
-  - { order: 2, section: main, title: "メロンティー", performers: [groups/melon-kinenbi] }
-  - { order: 3, section: main, title: "愛だ!いますぐROCK ON!", performers: [groups/melon-kinenbi] }
+  - { order: 1, section: main, work: works/melon-kinenbi-no-theme, performers: [groups/melon-kinenbi], note: "出典の表記は「メロン記念日のテーマ(Rock Ver.)」" }
+  - { order: 2, section: main, work: works/tgcs-5983-1, performers: [groups/melon-kinenbi] }
+  - { order: 3, section: main, work: works/epce-5692-1-9, performers: [groups/melon-kinenbi], note: "出典の表記は「愛だ!いますぐROCK ON!」" }
   - { order: 4, section: main, work: works/saa-koibito-ni-naro, performers: [groups/melon-kinenbi, people/matsuura-aya] }
   - { order: 5, section: main, work: works/saa-sassoku-moriagete-iko-ka, performers: [groups/melon-kinenbi, people/maeda-yuki] }
-  - { order: 6, section: main, title: "シャンパンの恋", note: "歌唱（出典の表記）: メロン・石川・吉澤" }
+  - { order: 6, section: main, work: works/champagne-no-koi, note: "歌唱（出典の表記）: メロン・石川・吉澤" }
   - { order: 7, section: main, work: works/akai-freesia, note: "歌唱（出典の表記）: メロン・石川・吉澤" }
-  - { order: 8, section: main, title: "電話待っています", performers: [groups/melon-kinenbi, people/yasuda-kei, people/yaguchi-mari] }
+  - { order: 8, section: main, work: works/denwa-matteimasu, performers: [groups/melon-kinenbi, people/yasuda-kei, people/yaguchi-mari] }
   - { order: 9, section: main, work: works/this-is-unmei, performers: [groups/melon-kinenbi, people/yasuda-kei, people/yaguchi-mari] }
   - { order: 10, section: main, work: works/kosui, performers: [groups/melon-kinenbi, people/abe-natsumi] }
   - { order: 11, section: main, work: works/hkbn-50021-20, performers: [groups/melon-kinenbi, people/iida-kaori] }
-  - { order: 12, section: main, title: "DON'T SAY GOOD-BYE", performers: [groups/melon-kinenbi] }
-  - { order: 13, section: main, title: "ALL AROUND ROCK", performers: [groups/melon-kinenbi] }
-  - { order: 14, section: main, title: "ロマンチックを突き抜けろ~Break it now~", performers: [groups/melon-kinenbi] }
-  - { order: 15, section: main, title: "ピンチはチャンス バカになろうぜ", performers: [groups/melon-kinenbi] }
+  - { order: 12, section: main, work: works/dont-say-good-bye, performers: [groups/melon-kinenbi] }
+  - { order: 13, section: main, work: works/all-around-rock, performers: [groups/melon-kinenbi] }
+  - { order: 14, section: main, work: works/epce-5692-1-7, performers: [groups/melon-kinenbi], note: "出典の表記は「ロマンチックを突き抜けろ~Break it now~」" }
+  - { order: 15, section: main, work: works/tgcs-5700-1, performers: [groups/melon-kinenbi] }
   - { order: 16, section: encore, work: works/never-forget, note: "歌唱（出典の表記）: 全員" }
   - { order: 17, section: encore, work: works/all-for-one-one-for-all, note: "歌唱（出典の表記）: 全員" }
   - { order: 18, section: encore, work: works/onegai-miwaku-no-target, note: "歌唱（出典の表記）: 全員" }

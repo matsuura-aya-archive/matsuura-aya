@@ -25,17 +25,18 @@ setlist:
   - { order: 15, section: main, work: works/rokkunrooru-kenchoshozaichi-oboechaina-shiriizu, performers: [groups/minimoni], note: "出典の表記は「ロックンロール県庁所在地」" }
   - { order: 16, section: main, work: works/mini-moni-counting-song-bath-version, performers: [groups/minimoni] }
   - { order: 17, section: main, work: works/chance-of-love, performers: [groups/melon-kinenbi] }
-  - { order: 18, section: main, title: "赤いフリージア→さぁ！恋人になろう", performers: [groups/melon-kinenbi] }
-  - { order: 19, section: main, work: works/epce-5216-1, performers: [people/matsuura-aya] }
-  - { order: 20, section: main, work: works/epce-5203-1, performers: [people/matsuura-aya] }
-  - { order: 21, section: main, work: works/epce-5117-1, performers: [people/matsuura-aya] }
-  - { order: 22, section: main, work: works/epce-5158-1, performers: [people/matsuura-aya] }
-  - { order: 23, section: main, work: works/pkcp-5003-13, note: "歌唱（出典の表記）: モーニング娘" }
-  - { order: 24, section: main, work: works/koko-ni-iru-ze, performers: [groups/morning-musume] }
-  - { order: 25, section: medley, work: works/do-it-now, performers: [groups/morning-musume], medley: "メドレー(Do it！Now〜AS FOR ONE DAY〜そうだ！We're ALIVE)" }
-  - { order: 26, section: medley, work: works/as-for-one-day, performers: [groups/morning-musume], medley: "メドレー(Do it！Now〜AS FOR ONE DAY〜そうだ！We're ALIVE)" }
-  - { order: 27, section: medley, work: works/hkbn-50021-31, performers: [groups/morning-musume], medley: "メドレー(Do it！Now〜AS FOR ONE DAY〜そうだ！We're ALIVE)" }
-  - { order: 28, section: main, work: works/hkbn-50010-23 }
+  - { order: 18, section: main, work: works/akai-freesia, performers: [groups/melon-kinenbi], note: "出典の表記は「赤いフリージア→さぁ！恋人になろう」" }
+  - { order: 19, section: main, work: works/saa-koibito-ni-naro, performers: [groups/melon-kinenbi], note: "出典の表記は「赤いフリージア→さぁ！恋人になろう」" }
+  - { order: 20, section: main, work: works/epce-5216-1, performers: [people/matsuura-aya] }
+  - { order: 21, section: main, work: works/epce-5203-1, performers: [people/matsuura-aya] }
+  - { order: 22, section: main, work: works/epce-5117-1, performers: [people/matsuura-aya] }
+  - { order: 23, section: main, work: works/epce-5158-1, performers: [people/matsuura-aya] }
+  - { order: 24, section: main, work: works/pkcp-5003-13, note: "歌唱（出典の表記）: モーニング娘" }
+  - { order: 25, section: main, work: works/koko-ni-iru-ze, performers: [groups/morning-musume] }
+  - { order: 26, section: medley, work: works/do-it-now, performers: [groups/morning-musume], medley: "メドレー(Do it！Now〜AS FOR ONE DAY〜そうだ！We're ALIVE)" }
+  - { order: 27, section: medley, work: works/as-for-one-day, performers: [groups/morning-musume], medley: "メドレー(Do it！Now〜AS FOR ONE DAY〜そうだ！We're ALIVE)" }
+  - { order: 28, section: medley, work: works/hkbn-50021-31, performers: [groups/morning-musume], medley: "メドレー(Do it！Now〜AS FOR ONE DAY〜そうだ！We're ALIVE)" }
+  - { order: 29, section: main, work: works/hkbn-50010-23 }
 sources:
   - { ref: sources/helloproject-information-tour-20030417, supports: [kind, tour, date, slot, venue] }
   - { ref: sources/ayayakan-20230414, supports: [setlist_basis, setlist] }

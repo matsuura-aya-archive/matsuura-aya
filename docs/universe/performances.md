@@ -446,7 +446,7 @@ W37 は、2009 年のマニアックライブ vol.2 を「1 年ぶりのファ�
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2009-07-18、07-25 | **松浦亜弥 マニアックライブ vol.2（ファンクラブのイベント）**（東京・大阪の 2 日程） | W25、W37、`release-groups/maniac-live-vol2-2009` | 登録済み `tours/maniac-live-vol2-2009`（日付の期間だけ）。公演は会場が出典探しのため未登録 |
+| 2009-07-18、07-25 | **松浦亜弥 マニアックライブ vol.2（ファンクラブのイベント）**（東京・大阪の 2 日程） | W25、W37、`release-groups/maniac-live-vol2-2009` | 登録済み `tours/maniac-live-vol2-2009`。公演は `performances/2009-07-18-mido-kaikan`、`performances/2009-07-25-yokohama-blitz-1`、`-2` |
 | 2009-07-18 | 御堂会館（会場は C） | W25、`sources/wikipedia-matsuura-aya-111923750`（C） | 登録済み `performances/2009-07-18-mido-kaikan` |
 | 2009-07-25 | 横浜BLITZ（2 回。会場と回は C） | W25、`sources/wikipedia-matsuura-aya-111923750`（C）、`sources/w-is-for-wota-20091127`（C） | 登録済み `performances/2009-07-25-yokohama-blitz-1`、`-2` |
 

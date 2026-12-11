@@ -30,7 +30,7 @@ setlist:
   - { order: 19, section: medley, work: works/100kai-no-kiss, performers: [people/matsuura-aya], medley: "メドレー(トロピカ～ル恋して～る〜LOVE涙色〜100回のKISS)" }
   - { order: 20, section: main, work: works/hkbn-50010-23, performers: [groups/morning-musume] }
   - { order: 21, section: medley, work: works/love-machine, performers: [groups/morning-musume], medley: "メドレー(LOVEマシーン〜恋のダンスサイト〜I WISH〜ハッピーサマーウエディング〜恋愛レボリューション21)" }
-  - { order: 22, section: medley, title: "恋のダンスサイト", performers: [groups/morning-musume], medley: "メドレー(LOVEマシーン〜恋のダンスサイト〜I WISH〜ハッピーサマーウエディング〜恋愛レボリューション21)" }
+  - { order: 22, section: medley, work: works/koi-no-dance-site, performers: [groups/morning-musume], medley: "メドレー(LOVEマシーン〜恋のダンスサイト〜I WISH〜ハッピーサマーウエディング〜恋愛レボリューション21)" }
   - { order: 23, section: medley, work: works/i-wish, performers: [groups/morning-musume], medley: "メドレー(LOVEマシーン〜恋のダンスサイト〜I WISH〜ハッピーサマーウエディング〜恋愛レボリューション21)" }
   - { order: 24, section: medley, work: works/happy-summer-wedding, performers: [groups/morning-musume], medley: "メドレー(LOVEマシーン〜恋のダンスサイト〜I WISH〜ハッピーサマーウエディング〜恋愛レボリューション21)", note: "出典の表記は「ハッピーサマーウエディング」" }
   - { order: 25, section: medley, work: works/hkbn-50010-25, performers: [groups/morning-musume], medley: "メドレー(LOVEマシーン〜恋のダンスサイト〜I WISH〜ハッピーサマーウエディング〜恋愛レボリューション21)" }

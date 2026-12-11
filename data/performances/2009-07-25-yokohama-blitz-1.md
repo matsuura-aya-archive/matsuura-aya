@@ -12,7 +12,7 @@ setlist:
   - { order: 2, section: main, work: works/rescue-rescue, performers: [people/matsuura-aya] }
   - { order: 3, section: main, work: works/chuo-kaisatsu, performers: [people/matsuura-aya] }
   - { order: 4, section: main, work: works/uicz-4187-3, performers: [people/matsuura-aya], note: "原曲の歌手（出典の表記）: 松田聖子" }
-  - { order: 5, section: main, title: "いつかは笑ってうたえる悲しい歌", performers: [people/matsuura-aya], note: "原曲の歌手（出典の表記）: うたまろ" }
+  - { order: 5, section: main, work: works/ikcq-1008-4, performers: [people/matsuura-aya], note: "原曲の歌手（出典の表記）: うたまろ" }
   - { order: 6, section: main, work: works/pcca-00120-6, performers: [people/matsuura-aya], note: "原曲の歌手（出典の表記）: 平松愛理" }
   - { order: 7, section: main, work: works/todai, performers: [people/matsuura-aya] }
   - { order: 8, section: main, work: works/s-kun, performers: [people/matsuura-aya] }

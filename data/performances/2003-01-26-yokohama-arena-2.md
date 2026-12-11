@@ -22,7 +22,7 @@ setlist:
   - { order: 11, section: main, work: works/pkcp-5013-1, performers: [people/iida-kaori, people/abe-natsumi, people/yasuda-kei, people/inaba-atsuko, people/matsuura-aya] }
   - { order: 12, section: main, work: works/hkbn-50010-26, performers: [groups/coconuts-musume], note: "出典の表記は「Mr.Moonlight ～愛のビッグバンド～ -ハワイアンVer-」" }
   - { order: 13, section: main, work: works/bye-bye-saigo-no-yoru, note: "歌唱（出典の表記）: カントリー娘。に石川 梨華" }
-  - { order: 14, section: main, title: "お菓子作っておっかすぃ～", performers: [groups/minimoni] }
+  - { order: 14, section: main, work: works/okashi-tsukutte-okkaswi, performers: [groups/minimoni], note: "出典の表記は「お菓子作っておっかすぃ～」" }
   - { order: 15, section: main, work: works/epce-5191-1, performers: [people/matsuura-aya] }
   - { order: 16, section: main, work: works/epce-5158-1, performers: [people/matsuura-aya] }
   - { order: 17, section: main, work: works/epce-5176-1, performers: [people/matsuura-aya] }

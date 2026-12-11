@@ -12,7 +12,7 @@ setlist:
   - { order: 1, section: main, work: works/dekkai-uchu-ni-ai-ga-aru }
   - { order: 2, section: main, work: works/hkbn-50010-23 }
   - { order: 3, section: main, work: works/epce-5158-1 }
-  - { order: 4, section: main, title: "恋のヌケガラ", performers: [groups/miyuden] }
+  - { order: 4, section: main, work: works/koi-no-nukegara, performers: [groups/miyuden] }
   - { order: 5, section: main, work: works/hare-ame-nochi-suki, performers: [people/iida-kaori, people/fujimoto-miki, people/saito-hitomi, people/otani-masae] }
   - { order: 6, section: main, work: works/koi-wo-shichaimashita, performers: [people/konno-asami, people/ogawa-makoto, people/murata-megumi, people/shibata-ayumi] }
   - { order: 7, section: main, work: works/mini-moni-janken-pyon, performers: [people/niigaki-risa, people/tanaka-reina, people/yajima-maimi, people/nakajima-saki] }

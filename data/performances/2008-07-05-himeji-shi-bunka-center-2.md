@@ -26,11 +26,11 @@ setlist:
   - { order: 15, section: main, work: works/epce-5176-1, performers: [people/matsuura-aya] }
   - { order: 16, section: main, work: works/epce-5158-1, performers: [people/matsuura-aya] }
   - { order: 17, section: encore, work: works/epce-5117-1, performers: [people/matsuura-aya] }
-  - { order: 18, section: encore, title: "さよなら 大好きな人", performers: [people/matsuura-aya] }
+  - { order: 18, section: encore, work: works/wpcv-10103-9, performers: [people/matsuura-aya] }
   - { order: 19, section: encore, work: works/your-song-seishun-sensei, performers: [people/matsuura-aya] }
   - { order: 20, section: encore, work: works/epce-5136-6, performers: [people/matsuura-aya] }
 sources:
   - { ref: sources/helloproject-schedule-matsuura-20080513, supports: [kind, tour, date, slot, venue, performers] }
   - { ref: sources/ayayakan-20230608, supports: [setlist_basis, setlist] }
-updated: 2026-12-10
+updated: 2026-12-11
 ---

@@ -2,7 +2,7 @@
 
 # 人物（people）
 
-283 件。[データの一覧に戻る](../README.md)
+290 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -16,6 +16,7 @@
 | [有原栞菜](arihara-kanna.md) | 確認済み |
 | [朝井泰生](asai-yasuo.md) | 確認済み |
 | [あさみ](asami.md) | 確認済み |
+| [ATSUSHI](atsushi.md) | 確認済み |
 | [アヤカ](ayaka.md) | 確認済み |
 | [Chelsea Ching](chelsea-ching.md) | 確認済み |
 | [陳昇](chen-bobby.md) | 確認済み |
@@ -28,6 +29,7 @@
 | [藤澤慶昌](fujisawa-yoshiaki.md) | 確認済み |
 | [福田明日香](fukuda-asuka.md) | 確認済み |
 | [譜久村聖](fukumura-mizuki.md) | 確認済み |
+| [船山基紀](funayama-motoki.md) | 確認済み |
 | [古屋真](furuya-shin.md) | 確認済み |
 | [布施明](fuse-akira.md) | 確認済み |
 | [GAKU-MC](gaku-mc.md) | 確認済み |
@@ -87,6 +89,7 @@
 | [KAN](kan.md) | 確認済み |
 | [タカオカンベ](kanbe-takao.md) | 確認済み |
 | [樫原伸彦](kashiwara-nobuhiko.md) | 確認済み |
+| [KATARU](kataru.md) | 確認済み |
 | [加藤和枝](kato-kazue.md) | 確認済み |
 | [加藤紀子](kato-noriko.md) | 確認済み |
 | [加藤省吾](kato-shogo.md) | 確認済み |
@@ -124,6 +127,7 @@
 | [前田有紀](maeda-yuki.md) | 確認済み |
 | [前嶋康明](maejima-yasuaki.md) | 確認済み |
 | [前山田健一](maeyamada-kenichi.md) | 確認済み |
+| [MAGUMI](magumi.md) | 確認済み |
 | [馬飼野康二](makaino-koji.md) | 確認済み |
 | [馬飼野俊一](makaino-shunichi.md) | 確認済み |
 | [牧野真莉愛](makino-maria.md) | 確認済み |
@@ -133,6 +137,7 @@
 | [松原憲](matsubara-ken.md) | 確認済み |
 | [松田聖子](matsuda-seiko.md) | 確認済み |
 | [松井 寛](matsui-hiroshi.md) | 確認済み |
+| [松本素生](matsumoto-so.md) | 確認済み |
 | [松尾和博](matsuo-kazuhiro.md) | 確認済み |
 | [荒井由実](matsutoya-yumi.md) | 確認済み |
 | [松浦亜弥](matsuura-aya.md) | 確認済み |
@@ -164,6 +169,7 @@
 | [中島早貴](nakajima-saki.md) | 確認済み |
 | [中島安敏](nakajima-yasutoshi.md) | 確認済み |
 | [中野雄太](nakano-yuta.md) | 確認済み |
+| [中山加奈子](nakayama-kanako.md) | 確認済み |
 | [中山晋平](nakayama-shinpei.md) | 確認済み |
 | [中澤裕子](nakazawa-yuko.md) | 確認済み |
 | [成海カズト](narumi-kazuto.md) | 確認済み |
@@ -225,6 +231,7 @@
 | [須藤茉麻](sudou-maasa.md) | 確認済み |
 | [スガシカオ](suga-shikao.md) | 確認済み |
 | [菅谷梨沙子](sugaya-risako.md) | 確認済み |
+| [杉本恭一](sugimoto-kyoichi.md) | 確認済み |
 | [鈴木愛理](suzuki-airi.md) | 確認済み |
 | [鈴木Daichi秀行](suzuki-hideyuki-daichi.md) | 確認済み |
 | [鈴木香音](suzuki-kanon.md) | 確認済み |

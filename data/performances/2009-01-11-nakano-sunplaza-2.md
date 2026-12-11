@@ -14,7 +14,7 @@ setlist:
   - { order: 3, section: main, work: works/junen-ai, performers: [people/nakazawa-yuko, people/abe-natsumi, people/iida-kaori, people/yasuda-kei] }
   - { order: 4, section: main, work: works/screen, performers: [people/abe-natsumi] }
   - { order: 5, section: main, work: works/koi-no-telephone-goal, performers: [people/abe-natsumi] }
-  - { order: 6, section: main, title: "ラララ-ソソソ", performers: [people/mano-erina] }
+  - { order: 6, section: main, work: works/tgcs-5086-1, performers: [people/mano-erina], note: "出典の表記は「ラララ-ソソソ」" }
   - { order: 7, section: main, work: works/give-me-up, performers: [groups/melon-kinenbi] }
   - { order: 8, section: main, work: works/pkcp-2043-1, performers: [people/maeda-yuki] }
   - { order: 9, section: main, work: works/baby-koi-ni-knock-out, performers: [people/yasuda-kei, people/yoshizawa-hitomi, people/ogawa-makoto] }

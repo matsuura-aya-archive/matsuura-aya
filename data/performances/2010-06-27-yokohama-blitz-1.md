@@ -12,7 +12,7 @@ setlist:
   - { order: 1, section: main, work: works/100kai-no-kiss, performers: [people/matsuura-aya] }
   - { order: 2, section: main, work: works/shinju, performers: [people/matsuura-aya] }
   - { order: 3, section: main, work: works/hikkosenai-kimochi, performers: [people/matsuura-aya] }
-  - { order: 4, section: main, title: "君の好きなとこ", performers: [people/matsuura-aya], note: "原曲の歌手（出典の表記）: 平井堅" }
+  - { order: 4, section: main, work: works/dfcl-1341-1, performers: [people/matsuura-aya], note: "原曲の歌手（出典の表記）: 平井堅" }
   - { order: 5, section: main, work: works/epce-5732-13, performers: [people/matsuura-aya], note: "原曲の歌手（出典の表記）: 竹内まりや" }
   - { order: 6, section: main, title: "カップリングメドレー", performers: [people/matsuura-aya], note: "メドレーの中の曲は出典にない" }
   - { order: 7, section: main, work: works/watashi-no-sugoi-hoho, performers: [people/matsuura-aya] }
