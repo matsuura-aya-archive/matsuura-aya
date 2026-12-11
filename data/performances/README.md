@@ -2,7 +2,7 @@
 
 # 公演・出演（performances）
 
-764 件。[データの一覧に戻る](../README.md)
+765 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -291,7 +291,7 @@
 | [松浦亜弥コンサートツアー2003秋～あややヒットパレード！～、音更町文化センター](2003-10-04-otofuke-bunka-center-2.md) | 2003-10-04 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2003秋～あややヒットパレード！～、北海道厚生年金会館](2003-10-05-hokkaido-kosei-nenkin-kaikan-1.md) | 2003-10-05 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2003秋～あややヒットパレード！～、北海道厚生年金会館](2003-10-05-hokkaido-kosei-nenkin-kaikan-2.md) | 2003-10-05 | concert | 確認済み |
-| [松浦亜弥コンサートツアー2003秋～あややヒットパレード！～、さいたま市文化センター](2003-10-11-saitama-shi-bunka-center-1.md) | 2003-10-11 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2003秋～あややヒットパレード！～、さいたま市文化センター](2003-10-11-saitama-shi-bunka-center-1.md) | 2003-10-11 | concert | 一部が未確認 |
 | [松浦亜弥コンサートツアー2003秋～あややヒットパレード！～、さいたま市文化センター](2003-10-11-saitama-shi-bunka-center-2.md) | 2003-10-11 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2003秋～あややヒットパレード！～、長野県松本文化会館](2003-10-12-nagano-ken-matsumoto-bunka-kaikan-1.md) | 2003-10-12 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2003秋～あややヒットパレード！～、長野県松本文化会館](2003-10-12-nagano-ken-matsumoto-bunka-kaikan-2.md) | 2003-10-12 | concert | 確認済み |
@@ -407,8 +407,8 @@
 | [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、和光市民文化センター大ホール](2004-10-23-wako-shimin-bunka-center-dai-hall-2.md) | 2004-10-23 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、伊勢崎市文化会館](2004-10-24-isesaki-shi-bunka-kaikan-1.md) | 2004-10-24 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、伊勢崎市文化会館](2004-10-24-isesaki-shi-bunka-kaikan-2.md) | 2004-10-24 | concert | 確認済み |
-| [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、三木市文化会館](2004-10-30-miki-shi-bunka-kaikan-1.md) | 2004-10-30 | concert | 確認済み |
-| [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、三木市文化会館](2004-10-30-miki-shi-bunka-kaikan-2.md) | 2004-10-30 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、三木市文化会館](2004-10-30-miki-shi-bunka-kaikan-1.md) | 2004-10-30 | concert | 一部が未確認 |
+| [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、三木市文化会館](2004-10-30-miki-shi-bunka-kaikan-2.md) | 2004-10-30 | concert | 一部が未確認 |
 | [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、京都会館第一ホール](2004-10-31-kyoto-kaikan-daiichi-hall-1.md) | 2004-10-31 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、京都会館第一ホール](2004-10-31-kyoto-kaikan-daiichi-hall-2.md) | 2004-10-31 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2004秋～松◇クリスタル◇～、名古屋国際会議場 センチュリーホール](2004-11-03-nagoya-kokusai-kaigijo-century-hall-1.md) | 2004-11-03 | concert | 確認済み |
@@ -529,17 +529,17 @@
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、大阪厚生年金会館](2005-11-06-osaka-kosei-nenkin-kaikan-2.md) | 2005-11-06 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、羽生市産業文化ホール](2005-11-12-hanyu-sangyo-bunka-hall-1.md) | 2005-11-12 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、羽生市産業文化ホール](2005-11-12-hanyu-sangyo-bunka-hall-2.md) | 2005-11-12 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、パルセいいざか](2005-11-19-parce-iizaka-1.md) | 2005-11-19 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、パルセいいざか](2005-11-19-parce-iizaka-2.md) | 2005-11-19 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、北上市文化交流センター さくらホール](2005-11-20-kitakami-shi-bunka-koryu-center-sakura-hall-1.md) | 2005-11-20 | concert | 確認済み |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、パルセいいざか](2005-11-19-parce-iizaka-1.md) | 2005-11-19 | concert | 一部が未確認 |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、パルセいいざか](2005-11-19-parce-iizaka-2.md) | 2005-11-19 | concert | 一部が未確認 |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、北上市文化交流センター さくらホール](2005-11-20-kitakami-shi-bunka-koryu-center-sakura-hall-1.md) | 2005-11-20 | concert | 一部が未確認 |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、北上市文化交流センター さくらホール](2005-11-20-kitakami-shi-bunka-koryu-center-sakura-hall-2.md) | 2005-11-20 | concert | 確認済み |
 | [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、湯沢文化会館](2005-11-25-yuzawa-bunka-kaikan.md) | 2005-11-25 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、酒田市民会館（希望ホール）](2005-11-26-sakata-shimin-kaikan-1.md) | 2005-11-26 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、酒田市民会館（希望ホール）](2005-11-26-sakata-shimin-kaikan-2.md) | 2005-11-26 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、原町市民文化会館](2005-11-27-haramachi-shimin-bunka-kaikan-1.md) | 2005-11-27 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、原町市民文化会館](2005-11-27-haramachi-shimin-bunka-kaikan-2.md) | 2005-11-27 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、パシフィコ横浜 国立大ホール](2005-12-04-pacifico-yokohama-kokuritsu-dai-hall-1.md) | 2005-12-04 | concert | 確認済み |
-| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、パシフィコ横浜 国立大ホール](2005-12-04-pacifico-yokohama-kokuritsu-dai-hall-2.md) | 2005-12-04 | concert | 確認済み |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、酒田市民会館（希望ホール）](2005-11-26-sakata-shimin-kaikan-1.md) | 2005-11-26 | concert | 一部が未確認 |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、酒田市民会館（希望ホール）](2005-11-26-sakata-shimin-kaikan-2.md) | 2005-11-26 | concert | 一部が未確認 |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、原町市民文化会館](2005-11-27-haramachi-shimin-bunka-kaikan-1.md) | 2005-11-27 | concert | 一部が未確認 |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、原町市民文化会館](2005-11-27-haramachi-shimin-bunka-kaikan-2.md) | 2005-11-27 | concert | 一部が未確認 |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、パシフィコ横浜 国立大ホール](2005-12-04-pacifico-yokohama-kokuritsu-dai-hall-1.md) | 2005-12-04 | concert | 一部が未確認 |
+| [ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演NEO～、パシフィコ横浜 国立大ホール](2005-12-04-pacifico-yokohama-kokuritsu-dai-hall-2.md) | 2005-12-04 | concert | 一部が未確認 |
 | [第56回NHK紅白歌合戦](2005-12-31-nhk-hall.md) | 2005-12-31 | tv | 確認済み |
 | [Hello! Project 2006 Winter ～エルダークラブ～、大阪厚生年金会館](2006-01-02-osaka-kosei-nenkin-kaikan.md) | 2006-01-02 | concert | 確認済み |
 | [Hello! Project 2006 Winter ～エルダークラブ～、大阪厚生年金会館](2006-01-03-osaka-kosei-nenkin-kaikan-1.md) | 2006-01-03 | concert | 確認済み |
@@ -760,12 +760,13 @@
 | [松浦亜弥 “Click you Link me” スペシャルナイト、COTTON CLUB](2010-12-11-cotton-club.md) | 2010-12-11 | concert | 確認済み |
 | [松浦亜弥 “Click you Link me” スペシャルナイト、名古屋ブルーノート](2010-12-14-nagoya-blue-note.md) | 2010-12-14 | concert | 確認済み |
 | [松浦亜弥 10TH ANNIVERSARY BEST スペシャルナイト（仮）、COTTON CLUB](2011-12-08-cotton-club.md) | 2011-12-08 | concert | 確認済み |
-| [松浦亜弥 10TH ANNIVERSARY BEST スペシャルナイト（仮）、COTTON CLUB](2011-12-09-cotton-club.md) | 2011-12-09 | concert | 確認済み |
+| [松浦亜弥 10TH ANNIVERSARY BEST スペシャルナイト（仮）、COTTON CLUB](2011-12-09-cotton-club.md) | 2011-12-09 | concert | 一部が未確認 |
 | [松浦亜弥 10TH ANNIVERSARY BEST スペシャルナイト（仮）、名古屋ブルーノート](2011-12-21-nagoya-blue-note-1.md) | 2011-12-21 | concert | 確認済み |
 | [松浦亜弥 10TH ANNIVERSARY BEST スペシャルナイト（仮）、名古屋ブルーノート](2011-12-21-nagoya-blue-note-2.md) | 2011-12-21 | concert | 確認済み |
-| [松浦亜弥 マニアックライブ vol.4、赤坂BLITZ](2012-02-05-akasaka-blitz-1.md) | 2012-02-05 | fanclub | 確認済み |
-| [松浦亜弥 マニアックライブ vol.4、赤坂BLITZ](2012-02-05-akasaka-blitz-2.md) | 2012-02-05 | fanclub | 確認済み |
-| [松浦亜弥 マニアックライブ VOL.5、原宿クエストホール](2013-07-14-harajuku-quest-hall.md) | 2013-07-14 | fanclub | 一部が未確認 |
+| [松浦亜弥 マニアックライブ vol.4、赤坂BLITZ](2012-02-05-akasaka-blitz-1.md) | 2012-02-05 | fanclub | 一部が未確認 |
+| [松浦亜弥 マニアックライブ vol.4、赤坂BLITZ](2012-02-05-akasaka-blitz-2.md) | 2012-02-05 | fanclub | 一部が未確認 |
+| [松浦亜弥 マニアックライブ VOL.5、原宿クエストホール](2013-07-14-harajuku-quest-hall-1.md) | 2013-07-14 | fanclub | 一部が未確認 |
+| [松浦亜弥 マニアックライブ VOL.5、原宿クエストホール](2013-07-14-harajuku-quest-hall-2.md) | 2013-07-14 | fanclub | 一部が未確認 |
 | [松浦亜弥 ～ラグジュアリー・クリスマス・ナイト2013～、COTTON CLUB](2013-12-20-cotton-club.md) | 2013-12-20 | concert | 確認済み |
 | [松浦亜弥 ～ラグジュアリー・クリスマス・ナイト2013～、COTTON CLUB](2013-12-luxury-christmas-night.md) | [2013-12-20..2013-12-21] | concert | 確認済み |
 | [松浦亜弥 ～ラグジュアリー・クリスマス・ナイト2013～、COTTON CLUB](2013-12-21-cotton-club.md) | 2013-12-21 | concert | 確認済み |

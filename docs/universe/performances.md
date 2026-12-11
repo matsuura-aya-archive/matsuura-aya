@@ -548,7 +548,7 @@ W33 は「赤坂BLITZ」とだけあり、都市は書かれていない。
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
 | 2013-07（7-14 の 1 日） | **松浦亜弥 マニアックライブ VOL.5（ファンクラブのイベント）**（1 日程） | W34、`sources/wikipedia-matsuura-aya-111923750`（C）、`release-groups/maniac-live-vol5-2013` | 登録済み `tours/maniac-live-vol5-2013` |
-| 2013-07-14 | 原宿クエストホール（会場の最寄りは JR 原宿駅（W34）。日付と会場は C。昼と夜の回があったとみられるが、回の数は不明） | `sources/wikipedia-matsuura-aya-111923750`（C）、`sources/natsukirin-diary-201307150003`（C） | 登録済み `performances/2013-07-14-harajuku-quest-hall` |
+| 2013-07-14 | 原宿クエストホール（会場の最寄りは JR 原宿駅（W34）。日付と会場は C。2 回） | `sources/wikipedia-matsuura-aya-111923750`（C）、`sources/natsukirin-diary-201307150003`（C） | 登録済み `performances/2013-07-14-harajuku-quest-hall-1`、`-2`（15:00・18:00。`sources/w-is-for-wota-20130804`（C）） |
 
 W34 は 2013-05-16 付の開催決定のお知らせ。当日券の予約販売の案内（2013-07-05 付）とグッズの案内（2013-07-09 付）、感想募集（2013-07-29 付）の見出しから 7 月とみられる。日付は取れていない。
 

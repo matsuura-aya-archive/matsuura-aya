@@ -2,16 +2,18 @@
 
 # 楽曲（works）
 
-松浦が歌った楽曲 208 件（ほかに、松浦が歌っていない楽曲 190 件）。[データの一覧に戻る](../README.md)
+松浦が歌った楽曲 213 件（ほかに、松浦が歌っていない楽曲 185 件）。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
+| [赤いスイートピー](07sh-1112-1.md) | 確認済み |
 | [100回のKISS](100kai-no-kiss.md) | 確認済み |
 | [Addicted](addicted.md) | 確認済み |
 | [愛子とのぼるのバラード](aiko-to-noboru-no-ballad.md) | 確認済み |
 | [逢いたくて](aitakute.md) | 確認済み |
 | [赤いフリージア](akai-freesia.md) | 確認済み |
 | [ALL FOR ONE & ONE FOR ALL!](all-for-one-one-for-all.md) | 確認済み |
+| [純愛ラプソディ](amcm-4200-12.md) | 確認済み |
 | [あなたに出逢えて](anata-ni-deaete.md) | 確認済み |
 | [あなたの彼女](anata-no-kanojo.md) | 確認済み |
 | [beautiful day](beautiful-day.md) | 確認済み |
@@ -64,6 +66,7 @@
 | [語り継ぐこと](epce-5732-7.md) | 確認済み |
 | [interlude〜Okay〜](epce-5732-8.md) | 確認済み |
 | [未来予想図Ⅱ](escb-1018-10.md) | 確認済み |
+| [ありがとう](escl-3438-1.md) | 確認済み |
 | [サンキュ．](esdb-3555-1.md) | 確認済み |
 | [Fallin'](fallin.md) | 確認済み |
 | [FAMILY](family.md) | 確認済み |
@@ -86,6 +89,7 @@
 | [ザ☆ピ～ス！](hkbn-50010-23.md) | 確認済み |
 | [恋愛レボリューション21](hkbn-50010-25.md) | 確認済み |
 | [Mr.Moonlight～愛のビッグバンド～](hkbn-50010-26.md) | 確認済み |
+| [夏の夜はデインジャー！](hkbn-50021-20.md) | 確認済み |
 | [そうだ！We're ALIVE](hkbn-50021-31.md) | 確認済み |
 | [蜃気楼ロマンス](hkcn-50037-2.md) | 確認済み |
 | [メロディーズ](hkcn-50040-1-1.md) | 確認済み |
@@ -169,6 +173,7 @@
 | [ロボキッス](robokiss.md) | 確認済み |
 | [Rock My Body](rock-my-body.md) | 確認済み |
 | [S君](s-kun.md) | 確認済み |
+| [さぁ！ 恋人になろう](saa-koibito-ni-naro.md) | 確認済み |
 | [さようなら](sayonara.md) | 確認済み |
 | [SHALL WE LOVE？](shall-we-love.md) | 確認済み |
 | [SHINE MORE](shine-more.md) | 確認済み |
@@ -217,11 +222,10 @@
 
 ## 松浦が歌っていない楽曲
 
-190 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
+185 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
 
 | 名前 | 状態 |
 |---|---|
-| [赤いスイートピー](07sh-1112-1.md) | 確認済み |
 | [16歳の恋なんて](16sai-no-koi-nante.md) | 確認済み |
 | [21時までのシンデレラ](21ji-made-no-cinderella.md) | 確認済み |
 | [22歳の私](22sai-no-watashi.md) | 確認済み |
@@ -236,7 +240,6 @@
 | [愛すクリ〜ムとMyプリン](aisu-kuriimu-to-my-purin.md) | 確認済み |
 | [赤い日記帳](akai-nikkicho.md) | 確認済み |
 | [甘すぎた果実](amasugita-kajitsu.md) | 確認済み |
-| [純愛ラプソディ](amcm-4200-12.md) | 確認済み |
 | [雨の降らない星では愛せないだろう？](ame-no-furanai-hoshi-dewa-aisenai-daro.md) | 確認済み |
 | [あなたなしでは生きてゆけない](anata-nashi-de-wa-ikite-yukenai.md) | 確認済み |
 | [青いスポーツカーの男](aoi-sportscar-no-otoko.md) | 確認済み |
@@ -272,7 +275,6 @@
 | [青春！LOVEランチ](epce-5536-1-1.md) | 確認済み |
 | [はぴ☆はぴ サンデー！](epce-5615-1.md) | 確認済み |
 | [真夏の光線](epde-1033-1.md) | 確認済み |
-| [ありがとう](escl-3438-1.md) | 確認済み |
 | [ファイティングポーズはダテじゃない！](fighting-pose-wa-date-ja-nai.md) | 確認済み |
 | [FIRST KISS](first-kiss.md) | 確認済み |
 | [FOREVER LOVE](forever-love.md) | 確認済み |
@@ -297,7 +299,6 @@
 | [アイ〜ン！ダンスの唄](hkbn-50021-17.md) | 確認済み |
 | [かもめの水兵さん](hkbn-50021-19.md) | 確認済み |
 | [幸せビーム！好き好きビーム！](hkbn-50021-2.md) | 確認済み |
-| [夏の夜はデインジャー！](hkbn-50021-20.md) | 確認済み |
 | [幸せですか？](hkbn-50021-3.md) | 確認済み |
 | [夏の思い出](hkbn-50021-6.md) | 確認済み |
 | [東京、宵街草。](hkbn-50021-8.md) | 確認済み |
@@ -373,7 +374,6 @@
 | [ロックンロール県庁所在地～おぼえちゃいなシリーズ～](rokkunrooru-kenchoshozaichi-oboechaina-shiriizu.md) | 確認済み |
 | [浪漫 〜MY DEAR BOY〜](roman-my-dear-boy.md) | 確認済み |
 | [ロマンティック 浮かれモード](romantic-ukare-mode.md) | 確認済み |
-| [さぁ！ 恋人になろう](saa-koibito-ni-naro.md) | 確認済み |
 | [さあ、早速盛り上げて 行こか〜！！](saa-sassoku-moriagete-iko-ka.md) | 確認済み |
 | [桜チラリ](sakura-chirari.md) | 確認済み |
 | [淋しい熱帯魚](samishii-nettaigyo.md) | 確認済み |
