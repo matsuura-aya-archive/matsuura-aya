@@ -5,7 +5,7 @@ title: "亜弥＠ディナーショー: ハロー日記"
 kind: web
 reliability: C
 url: http://ayarika.cocolog-nifty.com/ayarika/2008/12/post-9945.html
-wayback: null
+wayback: https://web.archive.org/web/20261211190455/http://ayarika.cocolog-nifty.com/ayarika/2008/12/post-9945.html
 private_copy: true
 publisher: ハロー日記（ファンのブログ）
 published: 2008-12-24

@@ -5,7 +5,7 @@ title: "越谷公演感想: ハロー日記"
 kind: web
 reliability: C
 url: http://ayarika.cocolog-nifty.com/ayarika/2005/11/post_79c3.html
-wayback: null
+wayback: https://web.archive.org/web/20261211190305/http://ayarika.cocolog-nifty.com/ayarika/2005/11/post_79c3.html
 private_copy: true
 publisher: ハロー日記（ファンのブログ）
 published: 2005-11-03
