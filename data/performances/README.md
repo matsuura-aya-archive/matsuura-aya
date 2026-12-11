@@ -120,7 +120,7 @@
 | [松浦亜弥ファーストコンサートツアー2002春“ファーストデート”、名古屋国際会議場 センチュリーホール](2002-05-26-nagoya-kokusai-kaigijo-century-hall-1.md) | 2002-05-26 | concert | 確認済み |
 | [松浦亜弥ファーストコンサートツアー2002春“ファーストデート”、名古屋国際会議場 センチュリーホール](2002-05-26-nagoya-kokusai-kaigijo-century-hall-2.md) | 2002-05-26 | concert | 確認済み |
 | [松浦亜弥ファーストコンサートツアー2002春“ファーストデート”、東京国際フォーラム](2002-06-02-tokyo-kokusai-forum.md) | 2002-06-02 | concert | 確認済み |
-| [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、名古屋市総合体育館 レインボーホール](2002-07-13-nagoya-rainbow-hall-1.md) | 2002-07-13 | concert | 確認済み |
+| [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、名古屋市総合体育館 レインボーホール](2002-07-13-nagoya-rainbow-hall-1.md) | 2002-07-13 | concert | 一部が未確認 |
 | [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、名古屋市総合体育館 レインボーホール](2002-07-13-nagoya-rainbow-hall-2.md) | 2002-07-13 | concert | 一部が未確認 |
 | [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜](2002-07-hello-project-one-happy-summer-day.md) | [2002-07-13..2002-07-28] | concert | 一部が未確認 |
 | [Hello! Project 2002 〜ONE HAPPY SUMMER DAY〜、名古屋市総合体育館 レインボーホール](2002-07-14-nagoya-rainbow-hall-1.md) | 2002-07-14 | concert | 一部が未確認 |
@@ -184,7 +184,7 @@
 | [松浦亜弥コンサートツアー2002秋“Yeah!めっちゃライブ”、九州厚生年金会館](2002-12-01-kyushu-kosei-nenkin-kaikan-1.md) | 2002-12-01 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2002秋“Yeah!めっちゃライブ”、九州厚生年金会館](2002-12-01-kyushu-kosei-nenkin-kaikan-2.md) | 2002-12-01 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2002秋“Yeah!めっちゃライブ”、名古屋国際会議場 センチュリーホール](2002-12-07-nagoya-kokusai-kaigijo-century-hall-1.md) | 2002-12-07 | concert | 確認済み |
-| [松浦亜弥コンサートツアー2002秋“Yeah!めっちゃライブ”、名古屋国際会議場 センチュリーホール](2002-12-07-nagoya-kokusai-kaigijo-century-hall-2.md) | 2002-12-07 | concert | 確認済み |
+| [松浦亜弥コンサートツアー2002秋“Yeah!めっちゃライブ”、名古屋国際会議場 センチュリーホール](2002-12-07-nagoya-kokusai-kaigijo-century-hall-2.md) | 2002-12-07 | concert | 一部が未確認 |
 | [第53回NHK紅白歌合戦](2002-12-31-nhk-hall.md) | 2002-12-31 | tv | 確認済み |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～、中野サンプラザ](2003-01-02-nakano-sunplaza.md) | 2003-01-02 | concert | 確認済み |
 | [Hello! Project 2003 Winter ～楽しんじゃってます～](2003-01-hello-project-2003-winter-tanoshinjattemasu.md) | [2003-01-02..2003-01-26] | concert | 確認済み |
@@ -256,7 +256,7 @@
 | [松浦亜弥コンサートツアー2003春～松リングPINK～、神戸国際会館 こくさいホール](2003-06-24-kobe-kokusai-kaikan-kokusai-hall.md) | 2003-06-24 | concert | 確認済み |
 | [松浦亜弥コンサートツアー2003春～松リングPINK～、東京国際フォーラム](2003-07-02-tokyo-kokusai-forum.md) | 2003-07-02 | concert | 一部が未確認 |
 | [松浦亜弥コンサートツアー2003春～松リングPINK～、東京国際フォーラム](2003-07-05-tokyo-kokusai-forum.md) | 2003-07-05 | concert | 一部が未確認 |
-| [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、名古屋市総合体育館 レインボーホール](2003-07-19-nagoya-rainbow-hall-1.md) | 2003-07-19 | concert | 確認済み |
+| [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、名古屋市総合体育館 レインボーホール](2003-07-19-nagoya-rainbow-hall-1.md) | 2003-07-19 | concert | 一部が未確認 |
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、名古屋市総合体育館 レインボーホール](2003-07-19-nagoya-rainbow-hall-2.md) | 2003-07-19 | concert | 確認済み |
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～](2003-07-hello-project-2003-natsu-bikkuri-summer.md) | [2003-07-19..2003-08-03] | concert | 確認済み |
 | [Hello! Project 2003夏～よっしゃ！ビックリサマー！！～、名古屋市総合体育館 レインボーホール](2003-07-20-nagoya-rainbow-hall-1.md) | 2003-07-20 | concert | 確認済み |
