@@ -15,9 +15,9 @@ setlist:
   - { order: 4, section: main, work: works/anata-ni-deaete, performers: [people/matsuura-aya] }
   - { order: 5, section: main, work: works/omoi-afurete, performers: [people/matsuura-aya] }
   - { order: 6, section: main, title: "Boon Boon Boon", performers: [people/matsuura-aya] }
-  - { order: 7, section: main, title: "すてきなホリディ", performers: [people/matsuura-aya] }
-  - { order: 8, section: main, title: "クリスマス イヴ", performers: [people/matsuura-aya] }
-  - { order: 9, section: main, title: "Dear...Again", performers: [people/matsuura-aya] }
+  - { order: 7, section: main, work: works/wpcv-10082-13, performers: [people/matsuura-aya], note: "出典の表記は「すてきなホリディ」" }
+  - { order: 8, section: main, work: works/moon-28008-10, performers: [people/matsuura-aya], note: "出典の表記は「クリスマス イヴ」" }
+  - { order: 9, section: main, work: works/vidl-10795-1, performers: [people/matsuura-aya] }
   - { order: 10, section: main, title: "恋人逹のクリスマス", performers: [people/matsuura-aya] }
   - { order: 11, section: main, work: works/epce-5141-1, performers: [people/matsuura-aya] }
   - { order: 12, section: main, work: works/i-know, performers: [people/matsuura-aya] }

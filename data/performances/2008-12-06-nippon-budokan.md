@@ -12,9 +12,9 @@ setlist:
   - { order: 1, section: main, title: "オープニング", note: "出典に曲名なし。歌唱（出典の表記）: モーニング娘。・Berryz工房・℃-ute・THE ポッシボー、キャナァーリ倶楽部" }
   - { order: 2, section: main, work: works/bvdr-115-1, performers: [groups/sharan-q] }
   - { order: 3, section: main, work: works/bvdr-1089-2, note: "歌唱（出典の表記）: 高橋克典・つんく♂" }
-  - { order: 4, section: main, title: "明日が来る前に", performers: [groups/fujiwara, people/tsunku] }
+  - { order: 4, section: main, work: works/2008-12-06-nippon-budokan-4, performers: [groups/fujiwara, people/tsunku] }
   - { order: 5, section: main, work: works/bvcr-2317-1, note: "歌唱（出典の表記）: ・つんく♂" }
-  - { order: 6, section: main, title: "Nowhere Man", performers: [people/kan, people/kurosawa-kenichi, people/tsunku] }
+  - { order: 6, section: main, work: works/nowhere-man, performers: [people/kan, people/kurosawa-kenichi, people/tsunku] }
   - { order: 7, section: main, work: works/poch-1015-1, performers: [people/kan, people/kurosawa-kenichi, people/tsunku] }
   - { order: 8, section: main, work: works/qwct-10025-1, note: "歌唱（出典の表記）: 小川真" }
   - { order: 9, section: main, work: works/gfcg-11302-1, performers: [groups/canary-club] }
@@ -32,8 +32,8 @@ setlist:
   - { order: 21, section: main, work: works/etp-72165-2, performers: [people/horiuchi-takao, people/hatake-sharan-q] }
   - { order: 22, section: main, work: works/fkcx-5040-11, performers: [people/itsuki-hiroshi] }
   - { order: 23, section: main, work: works/etp-80010-2, performers: [people/horiuchi-takao, people/itsuki-hiroshi, people/tsunku] }
-  - { order: 24, section: main, title: "君のひとみは10000ボルト", performers: [people/horiuchi-takao, people/itsuki-hiroshi, people/tsunku], note: "出典の歌唱の表記に「（即興）」とある" }
-  - { order: 25, section: main, title: "おふくろの子守唄", note: "歌唱（出典の表記）: 五木ひろし・つんく♂・松浦亜弥・高橋愛・新垣里理・矢口真里" }
+  - { order: 24, section: main, work: works/etp-10455-1, performers: [people/horiuchi-takao, people/itsuki-hiroshi, people/tsunku], note: "出典の歌唱の表記に「（即興）」とある" }
+  - { order: 25, section: main, work: works/fkcx-5005-16, note: "出典の表記は「おふくろの子守唄」。歌唱（出典の表記）: 五木ひろし・つんく♂・松浦亜弥・高橋愛・新垣里理・矢口真里" }
   - { order: 26, section: main, work: works/bvdr-161-1, performers: [people/matsuura-aya, people/fujimoto-miki, people/yaguchi-mari, people/ogawa-makoto, people/satoda-mai] }
   - { order: 27, section: main, work: works/aruiteru, performers: [groups/morning-musume] }
   - { order: 28, section: main, work: works/bvcr-1002-6, performers: [people/abe-natsumi, people/matsuura-aya, groups/morning-musume, groups/berryz-kobo, groups/c-ute, people/yaguchi-mari, people/fujimoto-miki, people/ogawa-makoto, people/satoda-mai] }
@@ -45,7 +45,7 @@ setlist:
   - { order: 34, section: main, work: works/bvdr-1089-1, performers: [groups/sharan-q] }
   - { order: 35, section: main, work: works/bvdr-1069-1, performers: [groups/sharan-q] }
   - { order: 36, section: main, work: works/bvdr-1189-1, performers: [groups/sharan-q] }
-  - { order: 37, section: main, title: "愛するということ", performers: [groups/sharan-q], note: "出典の表記は「愛するということ（新曲）」" }
+  - { order: 37, section: main, work: works/epce-5967-2-5, performers: [groups/sharan-q], note: "出典の表記は「愛するということ（新曲）」" }
   - { order: 38, section: main, work: works/bvcr-779-2, performers: [groups/sharan-q] }
   - { order: 39, section: main, work: works/bvdr-291-1, performers: [groups/sharan-q] }
   - { order: 40, section: main, work: works/bvdr-1025-1, performers: [groups/sharan-q], note: "出典の表記は「ズルイ女」" }

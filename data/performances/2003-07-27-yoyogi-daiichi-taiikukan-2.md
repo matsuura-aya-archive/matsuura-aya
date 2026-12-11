@@ -11,7 +11,7 @@ setlist:
   - { order: 1, section: main, work: works/epce-5221-2, performers: [groups/salt5] }
   - { order: 2, section: main, work: works/kowarenai-ai-ga-hoshii-no, performers: [groups/7air], note: "出典の表記は「壊れない愛が欲しいの」" }
   - { order: 3, section: main, work: works/be-all-right, performers: [groups/11water] }
-  - { order: 4, section: main, title: "われは海の子", note: "歌唱（出典の表記）: 全員" }
+  - { order: 4, section: main, work: works/2003-07-19-nagoya-rainbow-hall-1-4, note: "出典の表記は「われは海の子」。歌唱（出典の表記）: 全員" }
   - { order: 5, section: main, work: works/uwasa-no-sexy-guy, performers: [people/goto-maki] }
   - { order: 6, section: main, work: works/scramble, performers: [people/goto-maki] }
   - { order: 7, section: main, work: works/te-wo-nigitte-arukitai, performers: [people/goto-maki] }

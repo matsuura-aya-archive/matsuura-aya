@@ -11,7 +11,7 @@ setlist:
   - { order: 1, section: main, work: works/epce-5221-2, performers: [groups/salt5] }
   - { order: 2, section: main, work: works/kowarenai-ai-ga-hoshii-no, performers: [groups/7air] }
   - { order: 3, section: main, work: works/be-all-right, performers: [groups/11water] }
-  - { order: 4, section: main, title: "われは海の子", note: "歌唱（出典の表記）: シャッフル（辻加護除く）・中澤裕子・みうな・亀井絵里・道重さゆみ・田中れいな" }
+  - { order: 4, section: main, work: works/2003-07-19-nagoya-rainbow-hall-1-4, note: "出典の表記は「われは海の子」。歌唱（出典の表記）: シャッフル（辻加護除く）・中澤裕子・みうな・亀井絵里・道重さゆみ・田中れいな" }
   - { order: 5, section: main, work: works/uwasa-no-sexy-guy, performers: [people/goto-maki] }
   - { order: 6, section: main, work: works/scramble, performers: [people/goto-maki] }
   - { order: 7, section: main, work: works/te-wo-nigitte-arukitai, performers: [people/goto-maki] }

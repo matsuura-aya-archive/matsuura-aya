@@ -15,7 +15,7 @@ setlist:
   - { order: 4, section: main, work: works/dokki-doki-love-mail, performers: [people/matsuura-aya] }
   - { order: 5, section: medley, work: works/merry-xmas-for-you, performers: [people/matsuura-aya], medley: "クリスマスメドレー(MERRY X'MAS FOR YOU〜ジングルベル〜赤鼻のトナカイ〜ゲレンデがとけるほど恋したい)" }
   - { order: 6, section: medley, work: works/pkcp-5001-1, performers: [people/matsuura-aya], medley: "クリスマスメドレー(MERRY X'MAS FOR YOU〜ジングルベル〜赤鼻のトナカイ〜ゲレンデがとけるほど恋したい)" }
-  - { order: 7, section: medley, title: "赤鼻のトナカイ", performers: [people/matsuura-aya], medley: "クリスマスメドレー(MERRY X'MAS FOR YOU〜ジングルベル〜赤鼻のトナカイ〜ゲレンデがとけるほど恋したい)" }
+  - { order: 7, section: medley, work: works/rudolph-the-red-nosed-reindeer, performers: [people/matsuura-aya], medley: "クリスマスメドレー(MERRY X'MAS FOR YOU〜ジングルベル〜赤鼻のトナカイ〜ゲレンデがとけるほど恋したい)", note: "出典の表記は「赤鼻のトナカイ」" }
   - { order: 8, section: medley, work: works/vidl-10725-1, performers: [people/matsuura-aya], medley: "クリスマスメドレー(MERRY X'MAS FOR YOU〜ジングルベル〜赤鼻のトナカイ〜ゲレンデがとけるほど恋したい)", note: "出典の表記は「ゲレンデが溶けるほど恋したい」" }
   - { order: 9, section: main, work: works/love-train, performers: [people/matsuura-aya] }
   - { order: 10, section: main, work: works/uchu-de-la-ta-ta, performers: [people/matsuura-aya], note: "ショート" }

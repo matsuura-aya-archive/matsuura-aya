@@ -2,12 +2,13 @@
 
 # 楽曲（works）
 
-松浦が歌った楽曲 239 件（ほかに、松浦が歌っていない楽曲 228 件）。[データの一覧に戻る](../README.md)
+松浦が歌った楽曲 245 件（ほかに、松浦が歌っていない楽曲 235 件）。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
 | [赤いスイートピー](07sh-1112-1.md) | 確認済み |
 | [100回のKISS](100kai-no-kiss.md) | 確認済み |
+| [我は海の子](2003-07-19-nagoya-rainbow-hall-1-4.md) | 確認済み |
 | [Addicted](addicted.md) | 確認済み |
 | [愛子とのぼるのバラード](aiko-to-noboru-no-ballad.md) | 確認済み |
 | [逢いたくて](aitakute.md) | 確認済み |
@@ -141,6 +142,7 @@
 | [待ち合わせ](machiawase.md) | 確認済み |
 | [丸い太陽](marui-taiyo.md) | 確認済み |
 | [MERRY X'MAS FOR YOU](merry-xmas-for-you.md) | 確認済み |
+| [クリスマス・イブ](moon-28008-10.md) | 確認済み |
 | [元彼](motokare.md) | 確認済み |
 | [紫の月](murusaki-no-tsuki.md) | 確認済み |
 | [紫の月(Jazz Version)](murusaki-no-tsuki-jazz-version.md) | 確認済み |
@@ -193,6 +195,7 @@
 | [レスキュー！レスキュー！](rescue-rescue.md) | 確認済み |
 | [ロボキッス](robokiss.md) | 確認済み |
 | [Rock My Body](rock-my-body.md) | 確認済み |
+| [Rudolph, the Red‐Nosed Reindeer](rudolph-the-red-nosed-reindeer.md) | 確認済み |
 | [S君](s-kun.md) | 確認済み |
 | [さぁ！ 恋人になろう](saa-koibito-ni-naro.md) | 確認済み |
 | [Say Yeah!-もっとミラクルナイト-](say-yeah-motto-miracle-night.md) | 確認済み |
@@ -228,12 +231,15 @@
 | [ラッパと娘](upci-1071-13.md) | 確認済み |
 | [浮気なハニーパイ](uwaki-na-honey-pie.md) | 確認済み |
 | [ゲレンデがとけるほど恋したい](vidl-10725-1.md) | 確認済み |
+| [Dear…again](vidl-10795-1.md) | 確認済み |
 | [Ya Ya (あの時代を忘れない)](vihx-1859-1.md) | 確認済み |
 | [渡良瀬橋](watarasebashi.md) | 確認済み |
 | [私のすごい方法](watashi-no-sugoi-hoho.md) | 確認済み |
 | [私の予定](watashi-no-yotei.md) | 確認済み |
 | [私と私と私](watashi-to-watashi-to-watashi.md) | 確認済み |
 | [手をつなごう](wpcl-10464-1.md) | 確認済み |
+| [君の名前を呼んだ後に](wpcl-70002-1.md) | 確認済み |
+| [すてきなホリデイ](wpcv-10082-13.md) | 確認済み |
 | [さよなら 大好きな人](wpcv-10103-9.md) | 確認済み |
 | [カムフラージュ](wpdv-7180-1.md) | 確認済み |
 | [YOKOHAMA SING A SONG](yokohama-sing-a-song.md) | 確認済み |
@@ -248,11 +254,12 @@
 
 ## 松浦が歌っていない楽曲
 
-228 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
+235 件。合同公演の曲順や収録盤から参照するために登録した、ほかの歌手だけが歌った楽曲。サイトの楽曲の一覧には載せない。
 
 | 名前 | 状態 |
 |---|---|
 | [16歳の恋なんて](16sai-no-koi-nante.md) | 確認済み |
+| [明日が来る前に](2008-12-06-nippon-budokan-4.md) | 確認済み |
 | [21時までのシンデレラ](21ji-made-no-cinderella.md) | 確認済み |
 | [22歳の私](22sai-no-watashi.md) | 確認済み |
 | [あぁ いいな！](aa-ii-na.md) | 確認済み |
@@ -320,10 +327,13 @@
 | [はぴ☆はぴ サンデー！](epce-5615-1.md) | 確認済み |
 | [ロマンチックを突き抜けろ！〜Break it now〜](epce-5692-1-7.md) | 確認済み |
 | [愛だ！今すぐROCK ON!](epce-5692-1-9.md) | 確認済み |
+| [愛するということ](epce-5967-2-5.md) | 確認済み |
 | [気分爽快](epda-1-1.md) | 確認済み |
+| [君のひとみは10000ボルト](etp-10455-1.md) | 未確認 |
 | [遠くで汽笛を聞きながら](etp-72165-2.md) | 確認済み |
 | [冬の稲妻](etp-80010-2.md) | 確認済み |
 | [ファイティングポーズはダテじゃない！](fighting-pose-wa-date-ja-nai.md) | 確認済み |
+| [おふくろの子守歌](fkcx-5005-16.md) | 確認済み |
 | [凍て鶴](fkcx-5040-11.md) | 確認済み |
 | [FOREVER LOVE](forever-love.md) | 確認済み |
 | [ふるさと](furusato.md) | 確認済み |
@@ -379,6 +389,7 @@
 | [恋のダンスサイト](koi-no-dance-site.md) | 確認済み |
 | [恋の花](koi-no-hana.md) | 確認済み |
 | [恋のヌケガラ](koi-no-nukegara.md) | 確認済み |
+| [恋のバカンス](koi-no-vacance.md) | 確認済み |
 | [恋をしちゃいました！](koi-wo-shichaimashita.md) | 確認済み |
 | [恋する♡エンジェル♡ハート](koisuru-angel-heart.md) | 確認済み |
 | [ここにいるぜぇ！](koko-ni-iru-ze.md) | 確認済み |
@@ -406,6 +417,7 @@
 | [涙の太陽](namida-no-taiyo.md) | 確認済み |
 | [Never Forget](never-forget.md) | 確認済み |
 | [日曜日 What's Going On？](nichiyobi-whats-going-on.md) | 確認済み |
+| [Nowhere Man](nowhere-man.md) | 確認済み |
 | [踊れ!モーニングカレー](odore-morning-curry.md) | 確認済み |
 | [王子様と雪の夜](ojisama-to-yuki-no-yoru.md) | 確認済み |
 | [お菓子つくっておっかすぃ～！](okashi-tsukutte-okkaswi.md) | 確認済み |
@@ -447,6 +459,7 @@
 | [SOME BOYS! TOUCH](some-boys-touch.md) | 確認済み |
 | [サウスポー](southpaw.md) | 確認済み |
 | [スッペシャル ジェネレ〜ション](special-generation.md) | 確認済み |
+| [私も「I LOVE YOU」](srcl-4885-1.md) | 確認済み |
 | [好きな先輩](suki-na-senpai.md) | 確認済み |
 | [好きになっちゃいけない人](suki-ni-naccha-ikenai-hito.md) | 確認済み |
 | [サマーれげぇ！レインボー](summer-reggae-rainbow.md) | 確認済み |

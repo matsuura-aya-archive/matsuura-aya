@@ -13,7 +13,7 @@ setlist:
   - { order: 2, section: main, work: works/hkbn-50010-23 }
   - { order: 3, section: main, work: works/robokiss, performers: [groups/w] }
   - { order: 4, section: main, work: works/miss-love-tantei, performers: [groups/w] }
-  - { order: 5, section: main, title: "恋のバカンス", performers: [groups/w] }
+  - { order: 5, section: main, work: works/koi-no-vacance, performers: [groups/w] }
   - { order: 6, section: main, work: works/daite-hold-on-me, performers: [people/matsuura-aya, people/tsuji-nozomi, people/murata-megumi, people/saito-hitomi] }
   - { order: 7, section: main, work: works/boogie-train-03, performers: [people/kago-ai] }
   - { order: 8, section: main, work: works/nikutai-wa-shojiki-na-eros, performers: [groups/melon-kinenbi] }

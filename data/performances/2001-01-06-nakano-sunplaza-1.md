@@ -20,7 +20,7 @@ setlist:
   - { order: 9, section: main, work: works/shanghai-no-kaze, note: "歌唱（出典の表記）: 中澤ゆうこ" }
   - { order: 10, section: main, work: works/otome-pasta-ni-kando, performers: [groups/tanpopo] }
   - { order: 11, section: main, work: works/100kai-no-kiss, performers: [people/matsuura-aya] }
-  - { order: 12, section: main, title: "私も「I LOVE YOU」", performers: [groups/coconuts-musume] }
+  - { order: 12, section: main, work: works/srcl-4885-1, performers: [groups/coconuts-musume] }
   - { order: 13, section: main, work: works/koi-ga-suteki-na-kisetsu, performers: [groups/country-musume] }
   - { order: 14, section: main, work: works/mini-moni-janken-pyon, performers: [groups/minimoni] }
   - { order: 15, section: medley, work: works/wpcv-10091-1, performers: [people/heike-michiyo], medley: "メドレー(愛の力〜結局 Bye Bye Bye〜ワンルーム夏の恋物語)" }

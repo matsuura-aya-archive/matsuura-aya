@@ -2,7 +2,7 @@
 
 # 音源（recordings）
 
-551 件。[データの一覧に戻る](../README.md)
+562 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -10,6 +10,7 @@
 | [100回のKISS](100kai-no-kiss.md) | 確認済み |
 | [100回のKISS(Instrumental)](100kai-no-kiss-instrumental.md) | 確認済み |
 | [16歳の恋なんて](16sai-no-koi-nante.md) | 確認済み |
+| [明日が来る前に](2008-12-06-nippon-budokan-4.md) | 確認済み |
 | [21時までのシンデレラ](21ji-made-no-cinderella.md) | 確認済み |
 | [22歳の私](22sai-no-watashi.md) | 確認済み |
 | [あぁ いいな！](aa-ii-na.md) | 確認済み |
@@ -184,6 +185,7 @@
 | [未来予想図 II](escb-1018-10.md) | 確認済み |
 | [ありがとう](escl-3438-1.md) | 確認済み |
 | [サンキュ．](esdb-3555-1.md) | 確認済み |
+| [君のひとみは10000ボルト](etp-10455-1.md) | 未確認 |
 | [遠くで汽笛を聞きながら](etp-72165-2.md) | 確認済み |
 | [冬の稲妻](etp-80010-2.md) | 確認済み |
 | [Fallin'](fallin.md) | 確認済み |
@@ -193,6 +195,7 @@
 | [Feel Your Groove](feel-your-groove-click-you-link-me.md) | 確認済み |
 | [ファイティングポーズはダテじゃない！](fighting-pose-wa-date-ja-nai.md) | 確認済み |
 | [FIRST KISS](first-kiss.md) | 確認済み |
+| [おふくろの子守歌（第53回NHK紅白歌合戦ライブ）](fkcx-5005-16.md) | 確認済み |
 | [凍て鶴](fkcx-5040-11.md) | 確認済み |
 | [ヘイ・ポーラ](fkcx-5041-5.md) | 確認済み |
 | [FOREVER LOVE](forever-love.md) | 確認済み |
@@ -301,6 +304,7 @@
 | [恋の花](koi-no-hana.md) | 確認済み |
 | [恋のヌケガラ](koi-no-nukegara.md) | 確認済み |
 | [恋のテレフォンGOAL](koi-no-telephone-goal.md) | 確認済み |
+| [恋のバカンス](koi-no-vacance.md) | 確認済み |
 | [恋をしちゃいました！](koi-wo-shichaimashita.md) | 確認済み |
 | [恋人は心の応援団](koibito-wa-kokoro-no-oendan.md) | 確認済み |
 | [恋してごめんね](koishite-gomen-ne.md) | 確認済み |
@@ -344,6 +348,7 @@
 | [ミニモニ。ジャンケンぴょん！](mini-moni-janken-pyon.md) | 確認済み |
 | [未来の扉](mirai-no-tobira.md) | 確認済み |
 | [Missラブ探偵](miss-love-tantei.md) | 確認済み |
+| [クリスマス・イブ](moon-28008-10.md) | 確認済み |
 | [モーニングコーヒー](morning-coffee.md) | 確認済み |
 | [モーニングコーヒー(2002version)](morning-coffee-2002version.md) | 確認済み |
 | [元彼](motokare.md) | 確認済み |
@@ -363,6 +368,7 @@
 | [日曜日 What's Going On？](nichiyobi-whats-going-on.md) | 確認済み |
 | [肉体は正直なEROS](nikutai-wa-shojiki-na-eros.md) | 確認済み |
 | [肉体は正直なEROS(Instrumental)](nikutai-wa-shojiki-na-eros-instrumental.md) | 確認済み |
+| [Nowhere Man](nowhere-man.md) | 確認済み |
 | [お出かけスカーレット(Jazz Version)](odekake-scarlet-jazz-version.md) | 確認済み |
 | [踊れ!モーニングカレー](odore-morning-curry.md) | 確認済み |
 | [OH! BE MY FRIEND](oh-be-my-friend.md) | 確認済み |
@@ -435,6 +441,7 @@
 | [ロックンロール県庁所在地～おぼえちゃいなシリーズ～](rokkunrooru-kenchoshozaichi-oboechaina-shiriizu.md) | 確認済み |
 | [浪漫 〜MY DEAR BOY〜](roman-my-dear-boy.md) | 確認済み |
 | [ロマンティック 浮かれモード](romantic-ukare-mode.md) | 確認済み |
+| [Rudolph, the Red‐Nosed Reindeer](rudolph-the-red-nosed-reindeer.md) | 確認済み |
 | [S君](s-kun.md) | 確認済み |
 | [さぁ！ 恋人になろう](saa-koibito-ni-naro.md) | 確認済み |
 | [さぁ！ 恋人になろう(Instrumental)](saa-koibito-ni-naro-instrumental.md) | 確認済み |
@@ -475,6 +482,7 @@
 | [ソウルメイト](soulmate.md) | 確認済み |
 | [サウスポー](southpaw.md) | 確認済み |
 | [スッペシャル ジェネレ〜ション](special-generation.md) | 確認済み |
+| [私も「I LOVE YOU」](srcl-4885-1.md) | 確認済み |
 | [Subject:さようなら](subject-sayonara.md) | 確認済み |
 | [Subject：さようなら](subject-sayonara-takeuchi-mariya.md) | 確認済み |
 | [すけだち テーマ（１幕Ver.）](sukedachi-theme-1.md) | 確認済み |
@@ -524,6 +532,7 @@
 | [浮気なハニーパイ(Instrumental)](uwaki-na-honey-pie-instrumental.md) | 確認済み |
 | [うわさのSEXY GUY](uwasa-no-sexy-guy.md) | 確認済み |
 | [ゲレンデがとけるほど恋したい](vidl-10725-1.md) | 確認済み |
+| [DEAR…again](vidl-10795-1.md) | 確認済み |
 | [Ya Ya (あの時代を忘れない)](vihx-1859-1.md) | 確認済み |
 | [わっきゃない(Z)](wakkyanai-z.md) | 確認済み |
 | [われはうみのこ](ware-wa-uminoko.md) | 確認済み |
@@ -535,7 +544,9 @@
 | [私と私と私](watashi-to-watashi-to-watashi.md) | 確認済み |
 | [WOW WOW WOW](wow-wow-wow.md) | 確認済み |
 | [手をつなごう](wpcl-10464-1.md) | 確認済み |
+| [君の名前を呼んだ後に(住友生命「早期ケア給付金 らぶ30」CMソング)](wpcl-70002-1.md) | 確認済み |
 | [ワンルーム夏の恋物語](wpcv-10067-1.md) | 確認済み |
+| [すてきなホリデイ](wpcv-10082-13.md) | 確認済み |
 | [愛の力](wpcv-10091-1.md) | 確認済み |
 | [さよなら 大好きな人](wpcv-10103-9.md) | 確認済み |
 | [結局 Bye Bye Bye](wpcv-10108-1.md) | 確認済み |

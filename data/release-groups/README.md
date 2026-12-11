@@ -2,16 +2,20 @@
 
 # 作品（release-groups）
 
-448 件。[データの一覧に戻る](../README.md)
+458 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
+| [Rudolph, the Red‐Nosed Reindeer / If It Doesn’t Snow on Christmas](90049-v.md) | 1949-11-07 | single | 確認済み |
+| [Rubber Soul](rubber-soul.md) | 1965-12-03 | album | 確認済み |
 | [十七の夏](sv-1232.md) | 1975-06-05 | single | 確認済み |
 | [ALICE V](alice-v.md) | 1976-07-05 | album | 確認済み |
 | [ALICE VI](alice-vi.md) | 1978-04-05 | album | 確認済み |
+| [君のひとみは10000ボルト](etp-10455.md) | 1978-08-05 | single | 未確認 |
 | [Dschinghis Khan](dschinghis-khan.md) | 1979-09-25 | album | 確認済み |
 | [赤いスイートピー](07sh-1112.md) | 1982-01-21 | single | 確認済み |
 | [Ya Ya (あの時代を忘れない)](vihx-1859.md) | 1982-10-05 | single | 確認済み |
+| [MELODIES](melodies.md) | 1983-06-08 | album | 確認済み |
 | [LOVE GOES ON …](escb-1018.md) | 1989-11-22 | album | 確認済み |
 | [浪漫飛行](csdl-3088.md) | 1990-04-08 | single | 確認済み |
 | [野球選手が夢だった。](poch-1015.md) | 1990-07-25 | album | 確認済み |
@@ -33,6 +37,7 @@
 | [いいわけ](bvdr-1089.md) | 1996-04-24 | single | 確認済み |
 | [涙の影](bvdr-1109.md) | 1996-07-24 | single | 確認済み |
 | [UNDERWEAR](underwear.md) | 1996-10-25 | album | 確認済み |
+| [DEAR...again](dear-again.md) | 1996-11-11 | single | 確認済み |
 | [GOLDEN Q](golden-q.md) | 1996-12-18 | album | 確認済み |
 | [明日、春が来たら](bvdr-1151.md) | 1997-03-21 | single | 確認済み |
 | [パワーソング](bvdr-1189.md) | 1997-08-21 | single | 確認済み |
@@ -65,6 +70,7 @@
 | [乙女 パスタに感動](otome-pasta-ni-kando.md) | 2000-07-05 | single | 確認済み |
 | [上海の風](shanghai-no-kaze.md) | 2000-07-12 | single | 確認済み |
 | [青春時代 1．2．3！/バイセコー大成功！](seishun-jidai-1-2-3.md) | 2000-07-26 | single | 確認済み |
+| [私も「I LOVE YOU」](srcl-4885.md) | 2000-07-26 | single | 確認済み |
 | [恋がステキな季節](koi-ga-suteki-na-kisetsu.md) | 2000-07-31 | single | 確認済み |
 | [愛の力](wpcv-10091.md) | 2000-08-09 | single | 確認済み |
 | [I WISH](i-wish.md) | 2000-09-06 | single | 確認済み |
@@ -94,6 +100,7 @@
 | [ザ☆ピ〜ス！](the-peace.md) | 2001-07-25 | single | 確認済み |
 | [二人暮し](futarigurashi.md) | 2001-08-01 | single | 確認済み |
 | [情熱行き 未来船](jonetsu-yuki-miraisen.md) | 2001-08-22 | single | 確認済み |
+| [Bon Appétit!](wpcv-10082.md) | 2001-08-22 | album | 確認済み |
 | [ザ・三・7・10人祭](epbe-5028.md) | 2001-08-29 | video | 確認済み |
 | [LOVE涙色](love-namida-iro.md) | 2001-09-05 | single | 確認済み |
 | [溢れちゃう．．．BE IN LOVE](afurechau-be-in-love.md) | 2001-09-19 | single | 確認済み |
@@ -171,6 +178,7 @@
 | [Hello! Project 2003 Winter 楽しんじゃってます!](hkvn-50027.md) | 2003-03-19 | other | 確認済み |
 | [うわさのSEXY GUY](uwasa-no-sexy-guy.md) | 2003-03-19 | single | 確認済み |
 | [新作童謡ポップス 二](pkcp-5020.md) | 2003-03-26 | album | 確認済み |
+| [カバー＆セルフコレクション〜おふくろの子守歌〜](fkcx-5005.md) | 2003-04-02 | album | 確認済み |
 | [ロックンロール県庁所在地～おぼえちゃいなシリーズ～](rokkunrooru-kenchoshozaichi-oboechaina-shiriizu.md) | 2003-04-09 | single | 確認済み |
 | [AS FOR ONE DAY](as-for-one-day.md) | 2003-04-23 | single | 確認済み |
 | [ハロー!モーニング。 ハロモ二。劇場「バスがくるまで」Vol.2](epbe-5071.md) | 2003-04-23 | video | 確認済み |
@@ -181,6 +189,7 @@
 | [ミニモ二。数え歌～お風呂ば～じょん～/ミニモ二。数え歌〜デートば～じょん～](mini-moni-counting-song-bath-version-mini-moni-counting-song-date-version.md) | 2003-05-14 | single | 確認済み |
 | [ミュージカル 草原の人](epbe-5069.md) | 2003-05-21 | video | 確認済み |
 | [GET ALONG WITH YOU](get-along-with-you.md) | 2003-05-21 | single | 確認済み |
+| [君の名前を呼んだ後に](wpcl-70002.md) | 2003-05-21 | single | 確認済み |
 | [シングルV「GOOD BYE 夏男」](epbe-5077.md) | 2003-06-04 | video | 確認済み |
 | [GOOD BYE 夏男](good-bye-natsuo.md) | 2003-06-04 | single | 確認済み |
 | [スクランブル](scramble.md) | 2003-06-18 | single | 確認済み |
@@ -227,6 +236,7 @@
 | [ファイティングポーズはダテじゃない！](fighting-pose-wa-date-ja-nai.md) | 2004-04-28 | single | 確認済み |
 | [ミュージカル リアルオーディション！！](epbe-5120.md) | 2004-05-12 | video | 確認済み |
 | [浪漫 〜MY DEAR BOY〜](roman-my-dear-boy.md) | 2004-05-12 | single | 確認済み |
+| [恋のバカンス](koi-no-vacance.md) | 2004-05-19 | single | 確認済み |
 | [DO MY BEST](do-my-best.md) | 2004-05-26 | single | 確認済み |
 | [ピリリと行こう！](piriri-to-yuko.md) | 2004-05-26 | single | 確認済み |
 | [だって 生きてかなくちゃ](datte-ikitekanakucha.md) | 2004-06-02 | single | 確認済み |

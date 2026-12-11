@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-1207 件。[データの一覧に戻る](../README.md)
+1221 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -333,6 +333,7 @@
 | [MusicBrainz: 矢口真里](musicbrainz-artist-yaguchi-mari.md) |  | B |
 | [MusicBrainz: 山川豊](musicbrainz-artist-yamakawa-yutaka.md) |  | B |
 | [MusicBrainz: ZYX](musicbrainz-artist-zyx.md) |  | B |
+| [MusicBrainz: 明日が来る前に（録音）](musicbrainz-recording-ashita-ga-kuru-mae-ni.md) |  | B |
 | [MusicBrainz: ドッキドキ! LOVEメール（録音）](musicbrainz-recording-dokki-doki-love-mail.md) |  | B |
 | [MusicBrainz: ドッキドキ! LOVEメール (instrumental)（録音）](musicbrainz-recording-dokki-doki-love-mail-instrumental.md) |  | B |
 | [MusicBrainz: 待ち合わせ（録音）](musicbrainz-recording-machiawase.md) |  | B |
@@ -340,6 +341,7 @@
 | [MusicBrainz: 天才!LET'S GO あややム（EPCE-5331）](musicbrainz-release-1e1eff71.md) |  | B |
 | [MusicBrainz: Dschinghis Khan（200 690-315）](musicbrainz-release-200-690-315.md) |  | B |
 | [MusicBrainz: Folk Songs 2（PKCP-5006）](musicbrainz-release-4133a142.md) |  | B |
+| [MusicBrainz: Rudolph, the Red‐Nosed Reindeer / If It Doesn’t Snow on Christmas（90049-V）](musicbrainz-release-90049-v.md) |  | B |
 | [MusicBrainz: ラブとポップ ～大人になっても忘れられない歌がある～ mixed by DJ和（AICL-3728）](musicbrainz-release-aicl-3728.md) |  | B |
 | [MusicBrainz: Impressions（AMCM-4200）](musicbrainz-release-amcm-4200.md) |  | B |
 | [MusicBrainz: 奏 (かなで)（AUCK-19001）](musicbrainz-release-auck-19001.md) |  | B |
@@ -468,6 +470,7 @@
 | [MusicBrainz: 涙の太陽（EPCE-5282）](musicbrainz-release-epce-5282.md) |  | B |
 | [MusicBrainz: 浪漫〜MY DEAR BOY〜（EPCE-5286）](musicbrainz-release-epce-5286.md) |  | B |
 | [MusicBrainz: 浪漫〜MY DEAR BOY〜（EPCE-5287）](musicbrainz-release-epce-5287.md) |  | B |
+| [MusicBrainz: 恋のバカンス（EPCE-5288）](musicbrainz-release-epce-5288.md) |  | B |
 | [MusicBrainz: デュオ U&U（EPCE-5289）](musicbrainz-release-epce-5289.md) |  | B |
 | [MusicBrainz: YOUR SONG～青春宣誓～（EPCE-5292）](musicbrainz-release-epce-5292.md) |  | B |
 | [MusicBrainz: YOUR SONG～青春宣誓～（EPCE-5293）](musicbrainz-release-epce-5293.md) |  | B |
@@ -592,6 +595,7 @@
 | [MusicBrainz: ALICE V（ETP-72165）](musicbrainz-release-etp-72165.md) |  | B |
 | [MusicBrainz: ALICE VI（ETP-80010）](musicbrainz-release-etp-80010.md) |  | B |
 | [MusicBrainz: アメリカンポップス＆スタンダード〜テネシーワルツ〜（FKCX-5041）](musicbrainz-release-f7702bf3.md) |  | B |
+| [MusicBrainz: カバー＆セルフコレクション〜おふくろの子守歌〜（FKCX-5005）](musicbrainz-release-fkcx-5005.md) |  | B |
 | [MusicBrainz: 江戸の夕映え ～日本の「粋」と「情」を歌う～（FKCX 5040）](musicbrainz-release-fkcx-5040.md) |  | B |
 | [MusicBrainz: 青春万歳!（GFCG-11302）](musicbrainz-release-gfcg-11302.md) |  | B |
 | [MusicBrainz: Hello!Project 2005 Winter オールスターズ大乱舞 〜A HAPPY NEW POWER!飯田圭織 卒業スペシャル〜（HKBN-50050）](musicbrainz-release-hkbn-50050.md) |  | B |
@@ -620,11 +624,13 @@
 | [MusicBrainz: 16歳の恋なんて（HKCN-50061）](musicbrainz-release-hkcn-50061.md) |  | B |
 | [MusicBrainz: スクリーン（HKCN-50067）](musicbrainz-release-hkcn-50067.md) |  | B |
 | [MusicBrainz: Best Time（IKCQ-1008）](musicbrainz-release-ikcq-1008.md) |  | B |
+| [MusicBrainz: MELODIES（MOON-28008）](musicbrainz-release-moon-28008.md) |  | B |
 | [MusicBrainz: My Dear（PCCA-00120）](musicbrainz-release-pcca-00120.md) |  | B |
 | [MusicBrainz: ボーイフレンド（PCCA-01484）](musicbrainz-release-pcca-01484.md) |  | B |
 | [MusicBrainz: みんなのたまご（PCCA-02784）](musicbrainz-release-pcca-02784.md) |  | B |
 | [MusicBrainz: co・no・mi・chi（PCCA-02818）](musicbrainz-release-pcca-02818.md) |  | B |
 | [MusicBrainz: co・no・mi・chi（PCCA-70233）](musicbrainz-release-pcca-70233.md) |  | B |
+| [MusicBrainz: Rubber Soul（PCS 3075）](musicbrainz-release-pcs-3075.md) |  | B |
 | [MusicBrainz: お前の涙を俺にくれ（PKCP-2023）](musicbrainz-release-pkcp-2023.md) |  | B |
 | [MusicBrainz: 相愛太鼓（PKCP-2028）](musicbrainz-release-pkcp-2028.md) |  | B |
 | [MusicBrainz: ケンチャナ〜大丈夫〜（PKCP-2043）](musicbrainz-release-pkcp-2043.md) |  | B |
@@ -694,6 +700,7 @@
 | [MusicBrainz: 恋がステキな季節（SPRE-005）](musicbrainz-release-spre-005.md) |  | B |
 | [MusicBrainz: 心のフェロモン（SPRE-9002）](musicbrainz-release-spre-9002.md) |  | B |
 | [MusicBrainz: 全体的に大好きです。（SPRE-9006）](musicbrainz-release-spre-9006.md) |  | B |
+| [MusicBrainz: 私も「I LOVE YOU」（SRCL-4885）](musicbrainz-release-srcl-4885.md) |  | B |
 | [MusicBrainz: 十七の夏（SV-1232）](musicbrainz-release-sv-1232.md) |  | B |
 | [MusicBrainz: 東京Youターン（TEDA-10490）](musicbrainz-release-teda-10490.md) |  | B |
 | [MusicBrainz: まっさらブルージーンズ（TGCS-3334）](musicbrainz-release-tgcs-3334.md) |  | B |
@@ -706,11 +713,14 @@
 | [MusicBrainz: ニューヨーク物語り（TOCT-40086）](musicbrainz-release-toct-40086.md) |  | B |
 | [MusicBrainz: ハロー!プロジェクトの全曲から集めちゃいました! Vol.1 アイドル三十六房編(南波一海×嶺脇育夫)（UFCW-1070）](musicbrainz-release-ufcw-1070.md) |  | B |
 | [MusicBrainz: ゲレンデがとけるほど恋したい（VIDL-10725）](musicbrainz-release-vidl-10725.md) |  | B |
+| [MusicBrainz: DEAR...again（VIDL-10795）](musicbrainz-release-vidl-10795.md) |  | B |
 | [MusicBrainz: Ya Ya (あの時代を忘れない)（VIHX-1859）](musicbrainz-release-vihx-1859.md) |  | B |
 | [MusicBrainz: UNDERWEAR（WPC2-7608）](musicbrainz-release-wpc2-7608.md) |  | B |
 | [MusicBrainz: 手をつなごう／愛を歌おう（WPCL-10464）](musicbrainz-release-wpcl-10464.md) |  | B |
 | [MusicBrainz: Mariya's Songbook（WPCL-11618）](musicbrainz-release-wpcl-11618.md) |  | B |
+| [MusicBrainz: 君の名前を呼んだ後に（WPCL-70002）](musicbrainz-release-wpcl-70002.md) |  | B |
 | [MusicBrainz: ワンルーム夏の恋物語（WPCV-10067）](musicbrainz-release-wpcv-10067.md) |  | B |
+| [MusicBrainz: ボナペティ!（WPCV-10082）](musicbrainz-release-wpcv-10082.md) |  | B |
 | [MusicBrainz: 愛の力（WPCV-10091）](musicbrainz-release-wpcv-10091.md) |  | B |
 | [MusicBrainz: 2 souls（WPCV-10103）](musicbrainz-release-wpcv-10103.md) |  | B |
 | [MusicBrainz: 結局 Bye Bye Bye（WPCV-10108）](musicbrainz-release-wpcv-10108.md) |  | B |
@@ -723,6 +733,7 @@
 | [MusicBrainz: 待ち合わせ（楽曲）](musicbrainz-work-machiawase.md) |  | B |
 | [MusicBrainz: One Night in Beijing (北京一夜)](musicbrainz-work-one-night-in-beijing.md) |  | B |
 | [MusicBrainz: ラッパと娘（楽曲）](musicbrainz-work-rappa-to-musume.md) |  | B |
+| [MusicBrainz: 我は海の子（楽曲）](musicbrainz-work-ware-wa-umi-no-ko.md) |  | B |
 | [NHK紅白歌合戦 紅白の歴史: 第52回（2001年）](nhk-kouhaku-history-52.md) |  | A |
 | [NHK紅白歌合戦 紅白の歴史: 第53回（2002年）](nhk-kouhaku-history-53.md) |  | A |
 | [NHK紅白歌合戦 紅白の歴史: 第54回（2003年）](nhk-kouhaku-history-54.md) |  | A |
@@ -929,6 +940,7 @@
 | [UP-FRONT WORKS: 風信子（EPCE-5278）](up-front-works-epce-5278.md) |  | A |
 | [UP-FRONT WORKS: 涙の太陽（EPCE-5282）](up-front-works-epce-5282.md) |  | A |
 | [UP-FRONT WORKS: 浪漫 〜MY DEAR BOY〜（EPCE-5286）](up-front-works-epce-5286.md) |  | A |
+| [UP-FRONT WORKS: 恋のバカンス（EPCE-5288）](up-front-works-epce-5288.md) |  | A |
 | [UP-FRONT WORKS: デュオ U&U（EPCE-5289）](up-front-works-epce-5289.md) |  | A |
 | [UP-FRONT WORKS: YOUR SONG ～青春宣誓～（EPCE-5292）](up-front-works-epce-5292.md) |  | A |
 | [UP-FRONT WORKS: ハロー！プロジェクト ラジオドラマ大阪編 Vol.2（EPCE-5298）](up-front-works-epce-5298.md) |  | A |
@@ -1004,6 +1016,7 @@
 | [UP-FRONT WORKS: MELON'S NOT DEAD（EPCE-5692）](up-front-works-epce-5692.md) |  | A |
 | [UP-FRONT WORKS: Click you Link me（EPCE-5732）](up-front-works-epce-5732.md) |  | A |
 | [UP-FRONT WORKS: 松浦亜弥 10TH ANNIVERSARY BEST（EPCE-5831）](up-front-works-epce-5831.md) |  | A |
+| [UP-FRONT WORKS: 「シングルベッド」（EPCE-5967）](up-front-works-epce-5967.md) |  | A |
 | [UP-FRONT WORKS: プッチベスト20 2020（EPCE-7556）](up-front-works-epce-7556.md) |  | A |
 | [UP-FRONT WORKS: サマーナイトタウン（EPDE-1003）](up-front-works-epde-1003.md) |  | A |
 | [UP-FRONT WORKS: Memory 青春の光（EPDE-1020）](up-front-works-epde-1020.md) |  | A |
@@ -1210,6 +1223,7 @@
 | [Wikidata: 愛知厚生年金会館（Q9666191）](wikidata-q9666191.md) |  | B |
 | [Wikidata: 名古屋ブルーノート（Q97619534）](wikidata-q97619534.md) |  | B |
 | [Wikipedia: KAN（版 111683297）](wikipedia-kan-111683297.md) |  | C |
+| [Wikipedia: 君のひとみは10000ボルト（版 111154657）](wikipedia-kimi-no-hitomi-wa-10000-volt-111154657.md) |  | C |
 | [Wikipedia: 松浦亜弥（版 111923750）](wikipedia-matsuura-aya-111923750.md) |  | C |
 | [Warner Music Japan: Mariya's Songbook（初回限定盤）（WPCL-11618/9）](wmg-compi-11088.md) |  | A |
 | [YouTube: アップフロントチャンネル（UP-FRONT GROUP の公式チャンネル）の動画一覧](youtube-channel-upfrontchannel.md) |  | A |
