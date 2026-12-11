@@ -1,5 +1,6 @@
 ---
-id: performances/2002-02-16-yokohama-arena
+id: performances/2002-02-16-yokohama-arena-1
+redirects: [performances/2002-02-16-yokohama-arena]
 type: performance
 kind: concert
 tour: tours/hello-project-2002-kotoshi-mo-sugoizo
@@ -39,5 +40,5 @@ setlist:
 sources:
   - { ref: sources/ayayakan-joint-concert-list, supports: [kind, tour, date, slot, venue, performers] }
   - { ref: sources/ayayakan-20230327, supports: [setlist_basis, setlist] }
-updated: 2026-12-10
+updated: 2026-12-11
 ---

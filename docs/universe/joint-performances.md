@@ -56,17 +56,18 @@ PRIVACY-POLICY に関わるものは書かなかった。
 | 2001-04-08 | 横浜アリーナ（14:30・18:30） | W56（C） | 登録済み `performances/2001-04-08-yokohama-arena-1`、`-2` |
 | 2001-04-14 | 大阪城ホール（14:30） | W56（C） | 登録済み `performances/2001-04-14-osaka-jo-hall` |
 
-### Hello! Project 2001 TOGETHER! サマーパーティー！（2001-07-14〜2001-07-28）
+### Hello! Project 2001 TOGETHER! サマーパーティー！（2001-07-14〜2001-07-29）
 
 | 日付 | 公演・会場 | 出典 | 状態 |
 |---|---|---|---|
-| 2001-07-14〜2001-07-28 | **Hello! Project 2001 TOGETHER! サマーパーティー！** | W56（C） | 登録済み `tours/hello-project-2001-together-summer-party` |
+| 2001-07-14〜2001-07-29 | **Hello! Project 2001 TOGETHER! サマーパーティー！** | W56（C） | 登録済み `tours/hello-project-2001-together-summer-party` |
 | 2001-07-14 | 大阪城ホール（14:30・18:30） | W56（C） | 登録済み `performances/2001-07-14-osaka-jo-hall-1`、`-2` |
 | 2001-07-15 | 大阪城ホール（14:30・18:30） | W56（C） | 登録済み `performances/2001-07-15-osaka-jo-hall-1`、`-2` |
 | 2001-07-21 | 名古屋市総合体育館 レインボーホール（18:30） | W56（C） | 登録済み `performances/2001-07-21-nagoya-rainbow-hall` |
 | 2001-07-22 | 名古屋市総合体育館 レインボーホール（14:30・18:30） | W56（C） | 登録済み `performances/2001-07-22-nagoya-rainbow-hall-1`、`-2` |
 | 2001-07-27 | 国立代々木競技場第一体育館（14:30・18:30） | W56（C） | 登録済み `performances/2001-07-27-yoyogi-daiichi-taiikukan-1`、`-2` |
 | 2001-07-28 | 国立代々木競技場第一体育館（14:30・18:30） | W56（C） | 登録済み `performances/2001-07-28-yoyogi-daiichi-taiikukan-1`、`-2` |
+| 2001-07-29 | 国立代々木競技場第一体育館（14:30・18:30） | W56（C） | 登録済み `performances/2001-07-29-yoyogi-daiichi-taiikukan-1`、`-2` |
 
 ## 2002 年
 
@@ -86,7 +87,8 @@ PRIVACY-POLICY に関わるものは書かなかった。
 | 2002-01-27 | 大阪 大阪厚生年金会館（3 回） | W44 | 登録済み `performances/2002-01-27-osaka-kosei-nenkin-kaikan-1`、`performances/2002-01-27-osaka-kosei-nenkin-kaikan-2`、`performances/2002-01-27-osaka-kosei-nenkin-kaikan-3` |
 | 2002-02-02 | 福岡 福岡サンパレス（2 回） | W44 | 登録済み `performances/2002-02-02-fukuoka-sunpalace-1`、`performances/2002-02-02-fukuoka-sunpalace-2` |
 | 2002-02-10 | 宮城 仙台サンプラザ（2 回） | W44 | 登録済み `performances/2002-02-10-sendai-sunplaza-hall-1`、`performances/2002-02-10-sendai-sunplaza-hall-2` |
-| 2002-02-16 | 横浜アリーナ。公式の日程（W44）にはない（14:30） | W56（C） | 登録済み `performances/2002-02-16-yokohama-arena` |
+| 2002-02-16 | 横浜アリーナ。公式の日程（W44）にはない（14:30・18:30） | W56（C） | 登録済み `performances/2002-02-16-yokohama-arena-1`、`-2` |
+| 2002-02-17 | 横浜アリーナ。公式の日程（W44）にはない（17:00） | W56（C） | 登録済み `performances/2002-02-17-yokohama-arena` |
 
 W44 に「中澤裕子は福岡・宮城の公演には出演しない」「2/10 仙台はカントリー娘。が出演できなくなった」とある。W1 の出演者には石井リカ、藤本美貴も載っている（W44 の版にはない）。
 
@@ -236,6 +238,12 @@ W15 の表には、郡山、富士、京都の都道府県は書かれていな�
 | 2005-07-16 | 愛知 名古屋市総合体育館 レインボーホール（2 回） | W49 | 登録済み `performances/2005-07-16-nagoya-rainbow-hall-1`、`performances/2005-07-16-nagoya-rainbow-hall-2` |
 | 2005-07-23 | 東京 国立代々木競技場 第一体育館（2 回） | W49 | 登録済み `performances/2005-07-23-yoyogi-daiichi-taiikukan-1`、`performances/2005-07-23-yoyogi-daiichi-taiikukan-2` |
 | 2005-07-24 | 東京 国立代々木競技場 第一体育館（2 回） | W49 | 登録済み `performances/2005-07-24-yoyogi-daiichi-taiikukan-1`、`performances/2005-07-24-yoyogi-daiichi-taiikukan-2` |
+
+### 松浦亜弥・W・メロン記念日コンサート in 姫路城（2005-08-20）
+
+| 日付 | 公演・会場 | 出典 | 状態 |
+|---|---|---|---|
+| 2005-08-20 | 姫路城三の丸広場特設ステージ（18:30）。出演は松浦亜弥、W、メロン記念日 | W56（C） | 登録済み `performances/2005-08-20-himeji-jo-sannomaru-hiroba`。ツアーには結ばない（1 公演） |
 
 2005 年の「ハロ☆プロ パーティ～！2005 ～松浦亜弥キャプテン公演～」と NEO は単独公演として [performances.md](performances.md) にある（D-066）。
 

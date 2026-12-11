@@ -2,7 +2,7 @@
 
 # 会場（venues）
 
-142 件。[データの一覧に戻る](../README.md)
+143 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -35,6 +35,7 @@
 | [原宿クエストホール](harajuku-quest-hall.md) | 未確認 |
 | [原町市民文化会館](haramachi-shimin-bunka-kaikan.md) | 確認済み |
 | [ハーモニーホール座間](harmony-hall-zama.md) | 確認済み |
+| [姫路城三の丸広場特設ステージ](himeji-jo-sannomaru-hiroba.md) | 未確認 |
 | [姫路市文化センター](himeji-shi-bunka-center.md) | 確認済み |
 | [ラ・クロシェット（広尾）](hiroo-la-kuroshetto.md) | 確認済み |
 | [広島厚生年金会館](hiroshima-kosei-nenkin-kaikan.md) | 確認済み |
