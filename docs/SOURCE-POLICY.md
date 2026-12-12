@@ -33,6 +33,7 @@ Web ページ、X の投稿、Issue、PR のコメントなど、外から読み
 - MusicBrainz API は 1 秒に 1 回まで。連絡先を含む User-Agent を付け、混雑の応答には時間を置いて再試行する。連絡先には窓口のメールアドレスを使い、個人のアドレスは使わない
 - Discogs は API だけを使い、個人用トークンで 1 分に 60 回まで照会する。サイトは自動で取得しない（DECISIONS の D-046）
 - YouTube は Data API v3 だけを使い、公式と確かめたチャンネルの動画一覧だけを照会する。API キーは `~/.config/matsuura-aya/youtube-api-key`（mode 600）に置く（DECISIONS の D-056）
+- 国立国会図書館サーチは、外部向けの API（SRU・OpenSearch）を使う。同時に複数の照会をせず、使った一覧とサイトに API の利用を明記する。ほかの機関のデータは、その機関の条件に従う（DECISIONS の D-107）
 - JASRAC の J-WID は使わない。注意事項が自動の検索、直接のリンク、無断の複製を禁じているため（DECISIONS の D-057）
 - Wayback Machine の保存ページは、CDX API で一覧にしてから 1 件ずつ取る（`pnpm aya-import wayback-list`・`wayback-fetch`）。CDX も保存ページも 3 秒に 1 回までにし、混雑の応答には時間を置いて再試行する。取った本文は非公開領域のキャッシュに置く。一覧（`docs/universe/wayback/`）には URL と保存の日付だけを書く
 
