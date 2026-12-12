@@ -36,6 +36,8 @@
 - 値のある項目には、すべて出典が要る。要らないのは、ID、`aliases`、`external_ids`、配信や公式のリンク、`tier`、`related`、`reflected`、`reported_only`、読みとローマ字、`note`、`updated` だけ
 - 本文（`---` の後の Markdown）も項目で、パスは `body`
 
+- 国立国会図書館サーチの書誌を出典にするときは、出典に `license: CC-BY-4.0` を書く。その出典の `supports` に挙げた項目は CC BY 4.0 で配るので、書誌から取った項目だけを挙げる（D-109）
+
 ### パスの書き方
 
 | 書き方 | 意味 |

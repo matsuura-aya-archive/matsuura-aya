@@ -60,6 +60,10 @@ export function titleOf(d: D): string {
   };
   if (d.type === "milestone") return short(d.description) || str(d.id);
   if (d.type === "quote" || d.type === "news") return `${dot(str(d.date).replace(/\?$/, ""))} ${short(d.summary)}`.trim();
+  // 出演は番組の名前、掲載は本・雑誌の名前から作る
+  const of = byId.get(str(d.type === "appearance" ? d.production : d.publication))?.data;
+  if (d.type === "appearance" && of) return `${nameJa(of)}${d.episode ? `「${str(d.episode)}」` : ""}（${dot(d.date)}）`;
+  if (d.type === "feature" && of) return `${nameJa(of)} での掲載`;
   return str(d.id);
 }
 

@@ -10,7 +10,7 @@
 | [松浦亜弥/ファーストKISS : やさしく弾けるピアノ・ソロ](first-kiss-piano-solo.md) | 2002-02 | other | 確認済み |
 | [松浦亜弥素顔のメモリアル](matsuura-aya-sugao-no-memorial.md) | 2002-06 | book | 確認済み |
 | [ファースト・デート](first-date-live-photobook.md) | 2002-06-04 | photobook | 一部が未確認 |
-| [音楽誌が書かないJポップ批評 19](ongakushi-ga-kakanai-j-pop-hihyo-19.md) | 2002-07 | mook | 確認済み |
+| [音楽誌が書かないJポップ批評 19](ongakushi-ga-kakanai-j-pop-hihyo-19.md) | 2002-07-26 | mook | 確認済み |
 | [松浦亜弥のAya・yaワールドめっちゃあやや!](matsuura-aya-no-ayaya-world.md) | 2002-09 | book | 確認済み |
 | [アロハロ！松浦亜弥写真集](alohalo.md) | 2003-02-14 | photobook | 確認済み |
 | [アヤヤとミキティ](ayaya-to-mikitty.md) | 2003-04-11 | photobook | 一部が未確認 |

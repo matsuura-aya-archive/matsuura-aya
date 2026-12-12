@@ -7,6 +7,7 @@ import {
   Performance,
   Production,
   Release,
+  SCHEMAS,
   computeStatus,
   covers,
   formatPath,
@@ -379,5 +380,19 @@ describe("網羅率（coverage）", () => {
     expect(c.credits).toEqual({ total: 2, linked: 1 });
     expect(c.sources).toEqual({ total: 1, byRank: { A: 1 }, wayback: 1, privateCopy: 1 });
     expect(renderCoverage(c)).toContain("| 人物に結んだクレジット | 1 / 2 | 50% |");
+  });
+});
+
+describe("出典の利用条件（D-109）", () => {
+  const ndl = {
+    id: "sources/ndl-x", type: "source", title: "国立国会図書館サーチ: x", kind: "import", reliability: "B",
+    url: "https://ndlsearch.ndl.go.jp/books/R100000002-I000003048666", updated: "2026-12-12",
+  };
+  it("国立国会図書館サーチの書誌には license が要る", () => {
+    expect(SCHEMAS.source.safeParse(ndl).success).toBe(false);
+    expect(SCHEMAS.source.safeParse({ ...ndl, license: "CC-BY-4.0" }).success).toBe(true);
+  });
+  it("ほかの出典には要らない", () => {
+    expect(SCHEMAS.source.safeParse({ ...ndl, url: "https://musicbrainz.org/release/x" }).success).toBe(true);
   });
 });

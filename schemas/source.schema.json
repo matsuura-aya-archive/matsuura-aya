@@ -85,6 +85,19 @@
         }
       ]
     },
+    "license": {
+      "anyOf": [
+        {
+          "type": "string",
+          "enum": [
+            "CC-BY-4.0"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
     "published": {
       "anyOf": [
         {

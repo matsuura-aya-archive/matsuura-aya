@@ -9,12 +9,14 @@ import { TYPE_LABEL, valueLabel } from "./entity.ts";
 import { REPO, SITE, titleOf } from "./html.ts";
 import { absUrl, apiUrl, pathOfId } from "./urls.ts";
 import { CC0 } from "./jsonld.ts";
+import { CC_BY, licensedFields, NDL_CREDIT } from "./license.ts";
 
 const HIDDEN = new Set(["private_copy"]);
 export const LICENSE = {
   data: CC0,
   text: "https://creativecommons.org/licenses/by/4.0/",
-  note: "データは CC0 1.0。引用した発言（quote の excerpt など）は発言者の著作物で、CC0 の対象外",
+  note: "データは CC0 1.0。引用した発言（quote の excerpt など）は発言者の著作物で、CC0 の対象外。記録に licensed があるときは、そこに挙げた項目だけが CC BY 4.0 で、attribution の表示が要る（" + NDL_CREDIT + "に由来する項目）",
+  ndl: CC_BY,
 };
 
 /** データのフォルダ（works）と種類（work）。実体のある種類だけ */
@@ -36,6 +38,7 @@ export function record(d: D) {
     status: s
       ? { state: s.state, physical: s.physical, counts: s.counts, fields: s.fields.map((f) => ({ path: f.path, state: f.state, supports: f.supports.map((x) => x.ref), resolvedConflict: f.resolvedConflict ?? undefined })) }
       : null,
+    licensed: licensedFields(d).length ? licensedFields(d) : undefined,
     data: publicData(d),
   };
 }
@@ -94,6 +97,7 @@ export function markdown(d: D): string {
     d.updated ? `updated: ${str(d.updated)}` : "",
     s ? `status: ${s.state}` : "",
     `license: ${CC0}`,
+    licensedFields(d).length ? `license_exception: ${CC_BY}` : "",
     "---",
   ].filter(Boolean);
   const out = [...fm, "", `# ${titleOf(d)}`, ""];
@@ -135,7 +139,9 @@ export function markdown(d: D): string {
     const weak = s.fields.filter((f) => f.state !== "verified").map((f) => `${f.path}（${f.state}）`);
     out.push("", "## 確認済みでない項目", "", weak.join("、"));
   }
-  out.push("", `---`, "", `出典: ${SITE}（非公式。${absUrl("")}）。データは CC0 1.0。誤りの報告: ${REPO}/issues`);
+  const licensed = licensedFields(d).map((l) => `${l.fields.join("、")} は ${l.attribution}（CC BY 4.0、${l.license}）に由来し、使うときは出所の表示が要る。`);
+  if (licensed.length) out.push("", "## CC0 でない項目", "", ...licensed);
+  out.push("", `---`, "", `出典: ${SITE}（非公式。${absUrl("")}）。データは CC0 1.0${licensed.length ? "（上の「CC0 でない項目」を除く）" : ""}。誤りの報告: ${REPO}/issues`);
   return `${out.join("\n")}\n`;
 }
 

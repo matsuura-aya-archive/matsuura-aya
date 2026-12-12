@@ -5,6 +5,7 @@ import { ENTITY_TYPES, leaves, REF_RE, type FieldState } from "@aya/schema";
 import { all, byDate, byId, entities, REPO_ROOT, statuses, str, workOfRecording, type D } from "./data.ts";
 import { dot, esc, href, link, nameJa, REPO, T, titleOf } from "./html.ts";
 import type { Notes } from "./html.ts";
+import { licensedFields } from "./license.ts";
 import { urlDir, withBase } from "./urls.ts";
 
 // ---------- 画面の言葉（ファンの言葉。D-082） ----------
@@ -28,7 +29,7 @@ const FIELD_LABEL: Record<string, string> = {
   relations: "松浦亜弥との関係", prefecture: "都道府県", address: "所在地", capacity: "収容人数", coordinates: "座標", episode: "回",
   recorded: "収録日", role: "役", billing: "扱い", jasrac_code: "JASRAC 作品コード", lyrics_url: "歌詞", cover_of: "原曲",
   chart: "チャート", tie_ups: "タイアップ", note: "備考", apple_music: "Apple Music", youtube: "YouTube", peak: "最高位",
-  weeks: "登場週数",
+  weeks: "登場週数", magazine: "雑誌", issue: "号", isbn: "ISBN", publisher: "出版社", photographer: "撮影", publication: "掲載された本・雑誌", pages: "ページ",
 };
 
 const VALUE_LABEL: Record<string, Record<string, string>> = {
@@ -39,8 +40,10 @@ const VALUE_LABEL: Record<string, Record<string, string>> = {
     fanclub: "ファンクラブ", solo: "単独", joint: "合同", "dinner-show": "ディナーショー", agency: "事務所", label: "レーベル",
     "production-company": "制作会社", broadcaster: "放送局", publisher: "出版社", career: "活動", release: "発売",
     performance: "出演", personal: "私生活", group: "グループ", unit: "ユニット", shuffle: "シャッフルユニット",
-    project: "プロジェクト", other: "その他",
+    project: "プロジェクト", magazine: "雑誌", photobook: "写真集", book: "書籍", mook: "ムック", cover: "表紙", gravure: "グラビア",
+    interview: "インタビュー", article: "記事", announcement: "告知", other: "その他",
   },
+  billing: { regular: "レギュラー", host: "司会", guest: "ゲスト", lead: "主演", supporting: "共演", cameo: "特別出演", other: "その他" },
   format: { cd: "CD", "cd+dvd": "CD＋DVD", "cd+blu-ray": "CD＋Blu-ray", dvd: "DVD", "blu-ray": "Blu-ray", vhs: "VHS", cassette: "カセット", vinyl: "アナログ盤", digital: "配信", other: "その他" },
   section: { opening: "オープニング", main: "本編", encore: "アンコール", "double-encore": "ダブルアンコール", medley: "メドレー", other: "その他" },
   role: {
@@ -141,7 +144,7 @@ export function renderValue(v: unknown, field = ""): string {
 
 // ---------- 基本データの表 ----------
 /** 表に出さない項目（名前は題名、表にするものは別の段、出典は下にまとめる） */
-const SKIP = new Set(["id", "type", "name", "aliases", "external_ids", "sources", "conflicts", "updated", "body", "imported_from", "redirects", "tracks", "chapters", "setlist", "setlist_basis", "streaming", "private_copy"]);
+const SKIP = new Set(["id", "type", "name", "aliases", "external_ids", "sources", "conflicts", "updated", "body", "imported_from", "redirects", "tracks", "chapters", "setlist", "setlist_basis", "streaming", "private_copy", "tier"]);
 /** 配列の項目ごとに確認状態を持つときの鍵（STYLE の supports のパス） */
 const keyOf = (o: D) => o.organization ?? o.role ?? o.person ?? o.as_of ?? o.kind ?? o.production;
 
@@ -183,6 +186,7 @@ const MB_TYPE: Record<string, string> = {
 };
 const EXTERNAL: Record<string, [string, (v: string, type: string) => string | null]> = {
   wikidata: ["Wikidata", (v) => `https://www.wikidata.org/wiki/${v}`],
+  ndl: ["国立国会図書館サーチ", (v) => (/^R\d+-I\d+$/.test(v) ? `https://ndlsearch.ndl.go.jp/books/${v}` : null)],
   musicbrainz: ["MusicBrainz", (v, type) => (MB_TYPE[type] ? `https://musicbrainz.org/${MB_TYPE[type]}/${v}` : null)],
 };
 export function externalUrls(d: D): string[] {
@@ -339,7 +343,7 @@ export function backrefsHtml(id: string, exclude: Set<string> = new Set()): stri
   if (!back.length) return "";
   let out = "";
   for (const type of ENTITY_TYPES) {
-    const group = back.filter((b) => b.type === type).sort((a, b) => (type === "performance" || type === "milestone" ? byDate(a.date, b.date) : listTitle(a).localeCompare(listTitle(b), "ja")));
+    const group = back.filter((b) => b.type === type).sort((a, b) => (type === "performance" || type === "milestone" || type === "appearance" ? byDate(a.date, b.date) : listTitle(a).localeCompare(listTitle(b), "ja")));
     if (!group.length) continue;
     const items = group.map((b) => `<li>${link(b.id, listTitle(b))}</li>`).join("");
     const label = `${TYPE_LABEL[type]}（${group.length}）`;
@@ -347,6 +351,17 @@ export function backrefsHtml(id: string, exclude: Set<string> = new Set()): stri
   }
   return out;
 }
+
+// ---------- CC0 で配れない項目（D-109） ----------
+export function licenseHtml(d: D): string {
+  return licensedFields(d)
+    .map((l) => {
+      const keys = [...new Set(l.fields.map((f) => f.split(/[.[]/)[0]!))].map((k) => LICENSE_LABEL[k] ?? FIELD_LABEL[k] ?? k);
+      return `<p class="small">※ このページの${esc(keys.join("、"))}は、${esc(l.attribution)}（<a href="${l.license}">CC BY 4.0</a>）に由来します。ほかの項目と違い、使うときは出所の表示が必要です。</p>`;
+    })
+    .join("");
+}
+const LICENSE_LABEL: Record<string, string> = { name: "題名", aliases: "別の表記", external_ids: "書誌 ID", body: "メモ" };
 
 // ---------- 項目ごとの確認状態 ----------
 export function fieldStatusHtml(id: string): string {

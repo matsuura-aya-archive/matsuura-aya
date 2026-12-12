@@ -5,6 +5,7 @@
 import { all, byId, str, type D } from "./data.ts";
 import { externalUrls } from "./entity.ts";
 import { titleOf } from "./html.ts";
+import { CC_BY, licensedFields } from "./license.ts";
 import { absUrl, apiUrl, pathOfId, SITE_URL } from "./urls.ts";
 
 export const CC0 = "https://creativecommons.org/publicdomain/zero/1.0/";
@@ -127,7 +128,8 @@ export function entityJsonLd(d: D): D {
     sameAs: externalUrls(d).map(wikidataEntity),
     ...sp,
     citation: creative && type !== "source" ? sources.map((s) => clean({ "@type": "CreativeWork", "@id": entityId(s.id), name: str(s.title), url: s.url ?? undefined })) : undefined,
-    license: creative ? CC0 : undefined,
+    license: creative ? (licensedFields(d).length ? [CC0, CC_BY] : CC0) : undefined,
+    creditText: creative ? [...new Set(licensedFields(d).map((l) => `${l.attribution}（CC BY 4.0）`))].join("、") || undefined : undefined,
     isAccessibleForFree: creative ? true : undefined,
     dateModified: creative ? date(d.updated) : undefined,
     subjectOf: creative ? undefined : { "@type": "WebPage", "@id": page, url: page, dateModified: date(d.updated), license: CC0, isPartOf: { "@id": WEBSITE_ID } },

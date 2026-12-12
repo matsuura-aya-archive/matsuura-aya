@@ -296,6 +296,45 @@ const DEFS: Record<string, () => ListDef> = {
       sorts: [BY_TITLE, { label: "始め（古い順）", key: "date" }],
       lead: T("出演したテレビ番組・ドラマ・舞台などの一覧です♪", "出演したテレビ番組・ドラマ・舞台などの一覧です。"),
     }),
+  appearance: () => {
+    const def = simple("appearance", {
+      heads: ["日付", "番組", "種類"],
+      row: (d) => {
+        const kind = str((byId.get(str(d.production))?.data as D | undefined)?.kind);
+        return {
+          year: yearOf(d.date),
+          data: { kind, year: yearOf(d.date), date: dateKey(d.date), title: titleOf(d) },
+          cells: [`<span class="date">${dot(d.date)}</span>`, `${link(d.id, titleOf(d).replace(/（[^（]*）$/, ""))}${statusMark(d.id)}`, esc(valueLabel("kind", kind))],
+        };
+      },
+      sorts: BY_DATE,
+      dateKey: "date",
+      lead: T("テレビやラジオなどに出演した回の一覧です♪ 当時の告知にある予定をもとにしたものもあります。", "テレビやラジオなどに出演した回の一覧です。当時の告知にある予定をもとにしたものを含みます。"),
+    });
+    def.filters = [{ key: "kind", label: "種類", options: optionsOf(def.rows, "kind").map(([v]) => [v, valueLabel("kind", v)]) }, yearFilter(def.rows)];
+    return def;
+  },
+  publication: () => {
+    const def = simple("publication", {
+      heads: ["発売日", "書名・誌名", "種類"],
+      row: (d) => ({
+        year: yearOf(d.release_date),
+        data: { kind: str(d.kind), year: yearOf(d.release_date), date: dateKey(d.release_date), title: reading(d) },
+        cells: [`<span class="date">${dot(d.release_date)}</span>`, `${link(d.id)}${statusMark(d.id)}`, esc(valueLabel("kind", d.kind))],
+      }),
+      sorts: BY_DATE,
+      dateKey: "date",
+      lead: T("写真集や本の一覧です♪", "写真集や書籍の一覧です。"),
+    });
+    def.filters = [{ key: "kind", label: "種類", options: optionsOf(def.rows, "kind").map(([v]) => [v, valueLabel("kind", v)]) }, yearFilter(def.rows)];
+    return def;
+  },
+  feature: () =>
+    simple("feature", {
+      heads: ["本・雑誌", "種類"],
+      row: (d) => ({ data: { title: titleOf(d) }, cells: [`${link(d.id)}${statusMark(d.id)}`, esc(valueLabel("kind", d.kind))] }),
+      lead: T("本や雑誌に載った記事の一覧です♪", "本や雑誌に掲載された記事の一覧です。"),
+    }),
   quote: () =>
     simple("quote", {
       heads: ["日付", "発言"],

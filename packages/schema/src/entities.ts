@@ -376,6 +376,8 @@ export const Source = z
     wayback: z.url().nullish(),
     private_copy: z.boolean().nullish(),
     publisher: nullableText,
+    // 出典のデータの利用条件。CC0 で配れず、表示が要るものだけに書く。この出典の supports にある項目は、この条件で配る（D-109）
+    license: z.enum(["CC-BY-4.0"]).nullish(),
     published: EdtfDate.nullish(),
     accessed: Day.nullish(),
     // 現物・図書館の資料の特定（盤や号の ID、ページなど）
@@ -392,6 +394,10 @@ export const Source = z
   .refine((s) => s.kind === "physical" || s.kind === "library" || !!s.url, {
     message: "web・x・streaming・import の出典には url を書く",
     path: ["url"],
+  })
+  .refine((s) => !s.url || new URL(s.url).hostname !== "ndlsearch.ndl.go.jp" || !!s.license, {
+    message: "国立国会図書館サーチの書誌には license: CC-BY-4.0 を書く（D-109）",
+    path: ["license"],
   });
 
 export const SCHEMAS = {

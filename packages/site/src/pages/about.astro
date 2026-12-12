@@ -2,6 +2,7 @@
 // ABOUT: 説明と断り書き、方針、印の意味、利用条件と連絡先、作り方（D-088、PLAN §9.1、#171）
 import Base from "../layouts/Base.astro";
 import { REPO, T, UNOFFICIAL } from "../lib/html.ts";
+import { CC_BY } from "../lib/license.ts";
 import { BASE } from "../lib/urls.ts";
 
 const issue = (t: string) => `${REPO}/issues/new?template=${t}`;
@@ -61,6 +62,7 @@ const issue = (t: string) => `${REPO}/issues/new?template=${t}`;
   <h2 class="band" id="terms">利用条件と連絡先</h2>
   <ul class="dotted">
     <li>データは <a href={`${REPO}/blob/main/LICENSE-DATA`}>CC0 1.0</a>（自由に使ってOK、表示も不要）、文章は <a href={`${REPO}/blob/main/LICENSE-CONTENT`}>CC BY 4.0</a>（当サイトの名前を書いてもらえればOK）、プログラムは <a href={`${REPO}/blob/main/LICENSE`}>MIT</a> です。引用した発言は CC0 の対象外です。</li>
+    <li id="ndl">このサイトでは、<a href="https://ndlsearch.ndl.go.jp/">国立国会図書館サーチ</a>の API を利用しています。本や雑誌の項目のうち、API で取得した国立国会図書館の書誌データに由来するものは、CC0 ではなく <a href={CC_BY}>CC BY 4.0</a> です。使うときは「国立国会図書館」の表示をお願いします。どの項目かは、各ページの出典の下に書いています。</li>
     <li><Fragment set:html={T("当サイトはリンクフリーです♪ ご報告は不要です！", "当サイトはリンクフリーです。ご連絡は不要です。")} /> バナーは<a href={`${BASE}link/#banner`}>リンク集</a>にあります。</li>
     <li>情報の提供や間違いの報告は、GitHub の Issue で受け付けています（<a href={issue("info.yml")}>情報を提供する</a> ／ <a href={issue("correction.yml")}>誤りを報告する</a>）。各ページの下のリンクから開くと、対象のページが入った状態で始められます。出典（URL、資料名とページなど）を添えてください。</li>
     <li>ご本人・所属事務所・権利者からの削除や訂正の要請は、Issue ではなく <a href={`${REPO}/blob/main/CONTACT.md`}>連絡の窓口</a>で受け付けます。確認のうえ、ただちに非公開にします。</li>
