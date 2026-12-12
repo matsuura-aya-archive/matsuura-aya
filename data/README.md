@@ -6,7 +6,7 @@
 |---|---|---|
 | [people](people/README.md) | 人物 | 292 |
 | [groups](groups/README.md) | グループ | 53 |
-| [organizations](organizations/README.md) | 組織 | 19 |
+| [organizations](organizations/README.md) | 組織 | 33 |
 | [works](works/README.md) | 楽曲 | 480 |
 | [recordings](recordings/README.md) | 音源 | 562 |
 | [release-groups](release-groups/README.md) | 作品 | 458 |
@@ -14,8 +14,8 @@
 | [tours](tours/README.md) | ツアー | 54 |
 | [performances](performances/README.md) | 公演・出演 | 771 |
 | [venues](venues/README.md) | 会場 | 143 |
-| [productions](productions/README.md) | 番組・作品 | 50 |
-| [appearances](appearances/README.md) | 出演回 | 11 |
+| [productions](productions/README.md) | 番組・作品 | 102 |
+| [appearances](appearances/README.md) | 出演回 | 91 |
 | [milestones](milestones/README.md) | 年表 | 78 |
 | [quotes](quotes/README.md) | 発言 | 1 |
-| [sources](sources/README.md) | 出典 | 1236 |
+| [sources](sources/README.md) | 出典 | 1241 |
