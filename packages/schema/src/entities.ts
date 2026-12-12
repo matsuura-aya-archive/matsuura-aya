@@ -137,16 +137,6 @@ export const ReleaseGroup = entity("release-group", {
   artist_credit: ArtistCredit,
   first_release_date: EdtfDate.nullish(),
   series_number: z.number().int().positive().nullish(),
-  chart: z
-    .array(
-      z.strictObject({
-        chart: z.string().min(1),
-        peak: z.number().int().positive(),
-        weeks: z.number().int().positive().nullish(),
-        note: nullableText,
-      }),
-    )
-    .nullish(),
   sales_reported: z
     .array(z.strictObject({ value: count, as_of: EdtfDate.nullish(), note: nullableText }))
     .nullish(),

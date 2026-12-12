@@ -798,7 +798,7 @@
 | [日本テレビ「ウタワラ」日記（2006年6月）](ntv-utawara-diary-200606.md) |  | A |
 | [昔の参戦記録ー松浦亜弥 コンサートツアー2002秋 「Yeah!めっちゃライブ」 \| ハロヲタよったん(・∀・)のハロプロと生きるブログ](ojizo-sa-12343719425.md) |  | C |
 | [ORICON NEWS: 松浦亜弥のCM出演情報](oricon-prof-266867-cm.md) |  | B |
-| [ORICON NEWS: 松浦亜弥の作品一覧](oricon-prof-266867-products.md) |  | A |
+| [ORICON NEWS: 松浦亜弥の作品一覧](oricon-prof-266867-products.md) |  | B |
 | [ORICON NEWS: 松浦亜弥のTV出演情報](oricon-prof-266867-tv.md) |  | B |
 | [Sony Music: ラブとポップ ～大人になっても忘れられない歌がある～ mixed by DJ和（AICL-3728）](sonymusic-aicl-3728.md) |  | A |
 | [Sony Music Shop: Click you Link me（アナログ盤）【完全生産限定盤】（UFWT-9001）](sonymusicshop-ufwt000009001.md) |  | A |

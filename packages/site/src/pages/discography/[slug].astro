@@ -15,12 +15,10 @@ const n = new Notes(d);
 const rels = (releasesOf.get(str(d.id)) ?? [])
   .slice()
   .sort((a, b) => str(a.release_date || "9999").localeCompare(str(b.release_date || "9999")) || (a.format === "digital" ? 1 : -1));
-const chart = (d.chart as D[] | undefined) ?? [];
 const basic = [
   ["種類", `${KIND_RG[str(d.kind)] ?? esc(d.kind)}${d.series_number ? `（${d.series_number} 作目）` : ""}`, "kind"],
   ["名義", esc(d.artist_credit?.text), "artist_credit"],
   ["発売日", dot(d.first_release_date), "first_release_date"],
-  ...(chart.length ? [["チャート", chart.map((c) => `${esc(c.chart)} 最高 <strong>${c.peak} 位</strong>${c.weeks ? `（登場 ${c.weeks} 週）` : ""}`).join("<br>"), "chart"]] : []),
 ]
   .map(([k, val, key]) => `<tr><th>${k}</th><td>${val}${n.mark(key!)}</td></tr>`)
   .join("");

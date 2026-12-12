@@ -58,7 +58,6 @@
 | `setlist` | `order` |
 | `members` | `person` |
 | `credits` | `role` |
-| `chart` | `chart` |
 | `affiliations` | `organization` |
 | `relations` | `kind` |
 | `tie_ups` | `production` |

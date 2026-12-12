@@ -7,7 +7,7 @@
 
 | ランク | 情報源 | 扱い |
 |---|---|---|
-| A | 公式（Wayback Machine に残った当時の公式ページを含む）、つんく♂公式の制作作品DB、現物（盤・誌面・映像）、配信サービスの公式クレジット、本人・関係者の公式アカウント、ORICON の人物の作品一覧のチャートの順位（D-043）、発売元の系列の直営の通販の商品ページ（D-055） | 単独で確認済み |
+| A | 公式（Wayback Machine に残った当時の公式ページを含む）、つんく♂公式の制作作品DB、現物（盤・誌面・映像）、配信サービスの公式クレジット、本人・関係者の公式アカウント、発売元の系列の直営の通販の商品ページ（D-055） | 単独で確認済み |
 | B | 主要な音楽・芸能報道、MusicBrainz、Discogs、Wikidata、国立国会図書館、大宅壮一文庫の索引、新聞のテレビ欄、Billboard JAPAN の商品紹介文（D-033） | 単独で確認済み。A と矛盾すれば A を優先する |
 | C | Wikipedia、Hello! Project Wiki、generasia、非公式の X 投稿、ファンのブログ（D-102）、一般の店の通販の商品ページ（D-055）。LiveFans は使わない（D-075） | 記録してよいが未確認 |
 | D | 伝聞、出典不明 | 原則として記録しない。例外は `d_reason` に理由を書き、未確認として扱う（DECISIONS の D-007） |
@@ -35,6 +35,7 @@ Web ページ、X の投稿、Issue、PR のコメントなど、外から読み
 - YouTube は Data API v3 だけを使い、公式と確かめたチャンネルの動画一覧だけを照会する。API キーは `~/.config/matsuura-aya/youtube-api-key`（mode 600）に置く（DECISIONS の D-056）
 - 国立国会図書館サーチは、外部向けの API（SRU・OpenSearch）を使う。同時に複数の照会をせず、使った一覧とサイトに API の利用を明記する。ほかの機関のデータは、その機関の条件に従う（DECISIONS の D-107）
 - JASRAC の J-WID は使わない。注意事項が自動の検索、直接のリンク、無断の複製を禁じているため（DECISIONS の D-057）
+- ORICON NEWS の「TV出演情報」「CM出演情報」は、ほかの資料で見つけた番組・CM の裏付けにだけ使い、一覧を写さない（DECISIONS の D-119）
 - Wayback Machine の保存ページは、CDX API で一覧にしてから 1 件ずつ取る（`pnpm aya-import wayback-list`・`wayback-fetch`）。CDX も保存ページも 3 秒に 1 回までにし、混雑の応答には時間を置いて再試行する。取った本文は非公開領域のキャッシュに置く。一覧（`docs/universe/wayback/`）には URL と保存の日付だけを書く
 
 ## 5. 保存

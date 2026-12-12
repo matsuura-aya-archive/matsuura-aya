@@ -30,7 +30,6 @@ export const KEYED_ARRAYS: Record<string, KeyFn> = {
   setlist: field("order"),
   members: field("person"),
   credits: field("role"),
-  chart: field("chart"),
   affiliations: field("organization"),
   relations: field("kind"),
   tie_ups: (item) => field("production")(item),

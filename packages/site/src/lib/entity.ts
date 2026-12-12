@@ -28,7 +28,7 @@ const FIELD_LABEL: Record<string, string> = {
   reported_only: "報道のみ", speaker: "話者", summary: "要旨", excerpt: "発言", context: "状況", from: "出どころ", members: "メンバー",
   relations: "松浦亜弥との関係", prefecture: "都道府県", address: "所在地", capacity: "収容人数", coordinates: "座標", episode: "回",
   recorded: "収録日", role: "役", billing: "扱い", jasrac_code: "JASRAC 作品コード", lyrics_url: "歌詞", cover_of: "原曲",
-  chart: "チャート", tie_ups: "タイアップ", note: "備考", apple_music: "Apple Music", youtube: "YouTube", peak: "最高位",
+  tie_ups: "タイアップ", note: "備考", apple_music: "Apple Music", youtube: "YouTube",
   weeks: "登場週数", magazine: "雑誌", issue: "号", isbn: "ISBN", publisher: "出版社", photographer: "撮影", publication: "掲載された本・雑誌", pages: "ページ",
 };
 
@@ -108,8 +108,6 @@ export function renderValue(v: unknown, field = ""): string {
         return `${fmtSpan(o.from, o.to)}${o.note ? `（${esc(o.note)}）` : ""}`;
       case "affiliations":
         return `${refLink(str(o.organization))}（${esc(valueLabel("role", o.role))}${o.from || o.to ? `、${fmtSpan(o.from, o.to)}` : ""}）`;
-      case "chart":
-        return `${esc(o.chart)} 最高 <strong>${esc(o.peak)} 位</strong>${o.weeks ? `（登場 ${esc(o.weeks)} 週）` : ""}${o.note ? `（${esc(o.note)}）` : ""}`;
       case "streaming":
         return Object.entries(o)
           .filter(([, u]) => u)

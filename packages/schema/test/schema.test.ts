@@ -215,8 +215,8 @@ describe("確認状態", () => {
   });
 
   it("値のない項目を指すパスを見つける", () => {
-    const s = computeStatus({ ...base, sources: [{ ref: "sources/official", supports: ["name", "kind", "first_release_date", "chart"] }] }, sources);
-    expect(s.danglingSupports.map((d) => d.path)).toEqual(["chart"]);
+    const s = computeStatus({ ...base, sources: [{ ref: "sources/official", supports: ["name", "kind", "first_release_date", "series_number"] }] }, sources);
+    expect(s.danglingSupports.map((d) => d.path)).toEqual(["series_number"]);
   });
 });
 

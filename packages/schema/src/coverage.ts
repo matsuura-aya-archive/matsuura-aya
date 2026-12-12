@@ -129,7 +129,6 @@ const FIELD_SPECS: Record<string, FieldSpec[]> = {
     path("初出の日付", "first_release_date"),
     path("MusicBrainz の ID", "external_ids.musicbrainz"),
     path("Wikidata の ID", "external_ids.wikidata"),
-    path("チャート", "chart"),
   ],
   release: [
     path("品番", "catalog_number"),

@@ -330,8 +330,6 @@ body.v-ab .t08, body.v-f .t03 { display: none; }
   html[data-m="k"] .list td.kind .credit::before { content: "（"; }
   html[data-m="k"] .list td.kind .credit::after { content: "）"; }
   html[data-m="k"] .list td.times:not(:empty)::before { content: "／出演 "; }
-  html[data-m="k"] .list td.peak { font-size: 12px; }
-  html[data-m="k"] .list td.peak:not(:empty)::before { content: "オリコン最高 "; }
   html[data-m="k"] .tracks td.num:last-child:not(:empty)::before { content: "時間："; }
   html[data-m="k"] .list tr, html[data-m="k"] .info td { border-bottom-color: #bbb; }
   html[data-m="k"] .hist td:nth-child(2) { padding-left: 6px; }
@@ -385,8 +383,8 @@ details summary { cursor: pointer; font-size: 13px; }
   html[data-m="k"] .v-ab .site-head { padding: 6px 4px 2px; }
   html[data-m="k"] .v-f .site-head { padding: 12px 4px 8px; }
 }
-/* 一覧の列（cols）。最高位は折らない */
-.list td.peak, .list td.kind { white-space: nowrap; }
+/* 一覧の列（cols）。種類は折らない */
+.list td.kind { white-space: nowrap; }
 .list td.shrink { width: 1%; white-space: nowrap; }
 @media (max-width: 640px) {
   html[data-m="k"] .list td.sung:not(:empty)::before { content: "／歌唱 "; }

@@ -70,27 +70,25 @@ const KIND_ORDER = ["single", "digital-single", "ep", "album", "best", "compilat
 function discography(): ListDef {
   const rows: Row[] = all("release-group").filter((e) => sungGroup(e.data as D)).map((e) => {
     const d = e.data as D;
-    const chart = (d.chart as D[] | undefined)?.[0];
     const gi = String(Math.max(0, KIND_ORDER.indexOf(str(d.kind)))).padStart(2, "0");
     return {
       year: yearOf(d.first_release_date),
       group: str(d.kind),
-      data: { kind: str(d.kind), year: yearOf(d.first_release_date), date: dateKey(d.first_release_date), gk: `${gi}|${dateKey(d.first_release_date)}`, title: reading(d), peak: chart?.peak ?? 999 },
+      data: { kind: str(d.kind), year: yearOf(d.first_release_date), date: dateKey(d.first_release_date), gk: `${gi}|${dateKey(d.first_release_date)}`, title: reading(d) },
       cells: [
         `<span class="date">${dot(d.first_release_date) || "発売日不明"}</span>`,
         `<span class="tag tag-${esc(d.kind)}">${KIND_RG[str(d.kind)] ?? esc(d.kind)}</span>`,
         `${link(d.id)}${statusMark(d.id)}`,
-        chart ? `${chart.peak} 位` : "",
       ],
     };
   });
   return {
     title: "ディスコグラフィ", current: "ディスコグラフィ", description: "松浦亜弥のシングル・アルバム・映像作品の一覧", unit: "作品",
     lead: T("シングル・アルバム・映像作品の一覧です♪ 題名をクリックすると、盤ごとの品番や収録曲が見られますヨ☆", "シングル・アルバム・映像作品の一覧です。題名をクリックすると、盤ごとの品番や収録曲をご覧いただけます。"),
-    heads: ["発売日", "種類", "題名", "最高位"], cols: ["shrink", "kind shrink", "", "num peak shrink"], rows,
+    heads: ["発売日", "種類", "題名"], cols: ["shrink", "kind shrink", ""], rows,
     filters: [{ key: "kind", label: "種類", options: optionsOf(rows, "kind", KIND_RG) }, yearFilter(rows)],
     groups: KIND_ORDER.filter((k) => rows.some((r) => r.group === k)).map((k) => [k, KIND_RG[k] ?? k]),
-    sorts: [{ label: "種類ごと（古い順）", key: "gk", sec: "group" }, { label: "発売日（古い順）", key: "date" }, { label: "発売日（新しい順）", key: "date", desc: true }, { label: "題名（読みの順）", key: "title" }, { label: "オリコン最高位", key: "peak", num: true }],
+    sorts: [{ label: "種類ごと（古い順）", key: "gk", sec: "group" }, { label: "発売日（古い順）", key: "date" }, { label: "発売日（新しい順）", key: "date", desc: true }, { label: "題名（読みの順）", key: "title" }],
     dateKey: "date",
   };
 }

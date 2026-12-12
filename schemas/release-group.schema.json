@@ -212,58 +212,6 @@
         }
       ]
     },
-    "chart": {
-      "anyOf": [
-        {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "properties": {
-              "chart": {
-                "type": "string",
-                "minLength": 1
-              },
-              "peak": {
-                "type": "integer",
-                "exclusiveMinimum": 0,
-                "maximum": 9007199254740991
-              },
-              "weeks": {
-                "anyOf": [
-                  {
-                    "type": "integer",
-                    "exclusiveMinimum": 0,
-                    "maximum": 9007199254740991
-                  },
-                  {
-                    "type": "null"
-                  }
-                ]
-              },
-              "note": {
-                "anyOf": [
-                  {
-                    "type": "string",
-                    "minLength": 1
-                  },
-                  {
-                    "type": "null"
-                  }
-                ]
-              }
-            },
-            "required": [
-              "chart",
-              "peak"
-            ],
-            "additionalProperties": false
-          }
-        },
-        {
-          "type": "null"
-        }
-      ]
-    },
     "sales_reported": {
       "anyOf": [
         {
