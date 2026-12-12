@@ -2,10 +2,11 @@
 // 種類ごとに、表の列、行の値（data-*）、絞り込み、並べ替えを決める。描画は components/ListPage.astro
 import { REF_RE } from "@aya/schema";
 import { all, byId, statuses, str, sung, sungGroup, sungPerfsOfWork, sungRecording, sungRelease, type D } from "./data.ts";
+import { MATSUURA, matsuuraGroups } from "./agents.ts";
 import { liveStats, venueMap } from "./stats.ts";
 import { BASE } from "./urls.ts";
 import { appearancesOf, artistCredit, backrefs, groupsOfWork, productionWhen, TYPE_LABEL, valueLabel } from "./entity.ts";
-import { dot, dotWd, esc, firstSentence, FORMAT, KIND_RG, link, nameJa, PERF_KIND, T, titleOf } from "./html.ts";
+import { dot, dotWd, esc, firstSentence, FORMAT, KIND_RG, link, nameJa, PERF_KIND, span, T, titleOf } from "./html.ts";
 
 export type Row = {
   cells: string[];
@@ -198,24 +199,32 @@ function people(): ListDef {
   }
   const members = new Set<string>();
   for (const e of all("group")) for (const m of (e.data.members as D[] | undefined) ?? []) members.add(str(m.person));
-  const ROLES: Record<string, string> = { writer: "作家", costar: "共演", member: "グループのメンバー", other: "その他" };
-  const rows: Row[] = all("person").map((e) => {
+  // 節の順。複数に当たる人は、最初に当たる節に 1 度だけ出す（D-117）
+  const ROLES: [string, string][] = [["costar", "共演"], ["writer", "作家"], ["member", "グループのメンバー"], ["other", "その他"]];
+  const label = new Map(ROLES);
+  const rows: Row[] = all("person").filter((e) => e.data.id !== MATSUURA).map((e) => {
     const d = e.data as D;
     const id = str(d.id);
-    const roles = [writers.has(id) && "writer", costars.has(id) && "costar", members.has(id) && "member"].filter(Boolean) as string[];
+    const roles = [costars.has(id) && "costar", writers.has(id) && "writer", members.has(id) && "member"].filter(Boolean) as string[];
     if (!roles.length) roles.push("other");
     const n = backrefs.get(id)?.size ?? 0;
+    const gi = ROLES.findIndex(([k]) => k === roles[0]);
     return {
-      data: { role: roles.join(" "), title: reading(d), refs: n },
-      cells: [`${link(d.id)}${statusMark(d.id)}`, `<span class="small">${esc(d.name?.kana ?? "")}</span>`, roles.map((r) => `<span class="tag">${ROLES[r]}</span>`).join(" "), `${n}`],
+      group: roles[0],
+      data: { role: roles.join(" "), title: reading(d), refs: n, gk: `${gi}|${String(99999 - n).padStart(5, "0")}|${reading(d)}` },
+      cells: [`${link(d.id)}${statusMark(d.id)}`, `<span class="small">${esc(d.name?.kana ?? "")}</span>`, roles.map((r) => `<span class="tag">${label.get(r)}</span>`).join(" "), `${n}`],
     };
   });
   return {
     title: "人物", current: "", description: "松浦亜弥と関わりのある人物の一覧", unit: "人",
-    lead: T("松浦亜弥さんと一緒にお仕事をした人たちの一覧です♪", "楽曲の作家、公演の共演者など、松浦亜弥さんと関わりのある人物の一覧です。"),
-    heads: ["名前", "読み", "関わり", "記録"], rows,
-    filters: [{ key: "role", label: "関わり", options: Object.entries(ROLES) }],
-    sorts: [BY_TITLE, { label: "記録の数（多い順）", key: "refs", desc: true, num: true }],
+    lead: T(
+      `松浦亜弥さんと一緒にお仕事をした人たちの一覧です♪ 松浦亜弥さんご本人は<a href="${BASE}${MATSUURA}/">プロフィール</a>へどうぞ☆`,
+      `楽曲の作家、公演の共演者など、松浦亜弥さんと関わりのある人物の一覧です。松浦亜弥さん本人は<a href="${BASE}${MATSUURA}/">プロフィール</a>をご覧ください。`,
+    ),
+    heads: ["名前", "読み", "関わり", "記録"], cols: ["", "", "roles", "num refs shrink"], rows,
+    filters: [{ key: "role", label: "関わり", options: ROLES.filter(([k]) => rows.some((r) => str(r.data.role).split(" ").includes(k))) }],
+    sorts: [{ label: "関わりごと（記録の多い順）", key: "gk", sec: "group" }, BY_TITLE, { label: "記録の数（多い順）", key: "refs", desc: true, num: true }],
+    groups: ROLES.filter(([k]) => rows.some((r) => r.group === k)),
   };
 }
 
@@ -309,13 +318,22 @@ const DEFS: Record<string, () => ListDef> = {
     return def;
   },
   group: () => {
+    const joined = new Set(matsuuraGroups().map((g) => str(g.group.id)));
     const def = simple("group", {
       heads: ["グループ", "種類", "活動期間"],
+      cols: ["", "kind shrink", "when shrink"],
       row: (d) => {
         const p = (d.periods as D[] | undefined)?.[0];
-        return { data: { kind: str(d.kind), title: reading(d), date: dateKey(p?.from) }, cells: [`${link(d.id)}${statusMark(d.id)}`, esc(valueLabel("kind", d.kind)), p ? `<span class="date">${dot(p.from)}〜${dot(p.to)}</span>` : ""] };
+        const g = joined.has(str(d.id)) ? "joined" : "others";
+        const date = dateKey(p?.from);
+        return {
+          group: g,
+          data: { kind: str(d.kind), title: reading(d), date, gk: `${g === "joined" ? 0 : 1}|${date}|${reading(d)}` },
+          cells: [`${link(d.id)}${statusMark(d.id)}`, esc(valueLabel("kind", d.kind)), p ? `<span class="date">${p.from ? span(p.from, p.to) : `〜${dot(p.to)}`}</span>` : ""],
+        };
       },
-      sorts: [BY_TITLE, { label: "活動の始め（古い順）", key: "date" }],
+      sorts: [{ label: "参加の別（古い順）", key: "gk", sec: "group" }, { label: "活動の始め（古い順）", key: "date" }, BY_TITLE],
+      groups: [["joined", "松浦亜弥が参加"], ["others", "共演したグループなど"]],
       lead: T("松浦亜弥さんが参加したグループや、共演したグループの一覧です♪", "松浦亜弥さんが参加したグループや、共演したグループの一覧です。"),
     });
     def.filters = [{ key: "kind", label: "種類", options: optionsOf(def.rows, "kind", { group: "グループ", unit: "ユニット", shuffle: "シャッフルユニット", project: "プロジェクト", other: "その他" }) }];

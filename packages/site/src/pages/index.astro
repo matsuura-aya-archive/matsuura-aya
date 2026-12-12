@@ -13,6 +13,7 @@ const upd = updateTexts
   .map((x, i) => `<li><span class="date">${T(`[${dot(x.date)}]`, `【${x.date.slice(5).replace("-", "/")}】`)}</span> ${T(x.html03, x.html08)}${i < 3 ? ' <span class="new">NEW!</span>' : ""}</li>`)
   .join("");
 const entrance: [string, string, string, string][] = [
+  ["people/matsuura-aya/", "プロフィール", "松浦亜弥さんの略歴と、参加したグループ☆", "松浦亜弥さんの略歴と、参加したグループ"],
   ["discography/", "ディスコグラフィ", `シングル・アルバム・映像作品、全 ${counts.作品} 作品！`, `シングル・アルバム・映像作品（全 ${counts.作品} 作品）`],
   ["songs/", "楽曲", `作詞・作曲と、歌われた記録。全 ${counts.楽曲} 曲♪`, `作詞・作曲と、歌われた記録（全 ${counts.楽曲} 曲）`],
   ["performances/", "ライブ", `コンサートの曲順など。${counts.公演} 公演分☆`, `コンサートの曲順など（${counts.公演} 公演）`],

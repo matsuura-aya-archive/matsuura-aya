@@ -24,6 +24,7 @@ const THEMES = [
 // メニューは英語の大文字（D-085）。左は現在地の判定に使う名前
 const MENU: [string, string, string][] = [
   ["トップ", "", "TOP"],
+  ["プロフィール", "people/matsuura-aya/", "PROFILE"],
   ["ディスコグラフィ", "discography/", "DISCOGRAPHY"],
   ["楽曲", "songs/", "SONGS"],
   ["ライブ", "performances/", "LIVE"],
@@ -35,7 +36,7 @@ const MENU: [string, string, string][] = [
   ["リンク", "link/", "LINK"],
   ["サイト", "about/", "ABOUT"],
 ];
-/** 携帯の番号のメニューのキー。10 個目からは、数字のほかのキー（# と *） */
+/** 携帯の番号のメニューのキー。11 個目からは、数字のほかのキー（# と *） */
 const keyOf = (i: number) => "0123456789#*"[i]!;
 const pageTitle = current === "トップ" ? SITE : `${title} - ${SITE}`;
 const themeLinks = THEMES.map((x) => `<a href="#" data-theme="${x.key}">${x.name}</a>`).join(" ");

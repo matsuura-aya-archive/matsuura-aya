@@ -72,7 +72,7 @@ export function fmtDate(v: unknown): string {
   if (range.length === 2) return `${range[0] === ".." ? "" : dot(range[0])}〜${range[1] === ".." ? "" : dot(range[1])}`;
   return s.endsWith("?") ? `${dot(s.slice(0, -1))}（不確実）` : dot(s);
 }
-const fmtSpan = (from: unknown, to: unknown) => from && str(from) === str(to) ? fmtDate(from) : `${from ? fmtDate(from) : ""}〜${to ? fmtDate(to) : ""}`;
+const fmtSpan = (from: unknown, to: unknown) => /^\[/.test(str(from)) || /^\[/.test(str(to)) ? [from && `${fmtDate(from)}から`, to && `${fmtDate(to)}まで`].filter(Boolean).join("、") : from && str(from) === str(to) ? fmtDate(from) : `${from ? fmtDate(from) : ""}〜${to ? fmtDate(to) : ""}`;
 
 /** 参照（`performances/x#3` は曲順の何曲目か） */
 export function refLink(id: string): string {
@@ -345,6 +345,8 @@ for (const e of entities) {
     for (const v of Array.isArray(leaf.value) ? leaf.value : [leaf.value]) if (typeof v === "string" && REF_RE.test(v)) add(v.split("#")[0]!);
   }
   for (const s of (e.data.sources as { ref: string }[] | undefined) ?? []) add(s.ref);
+  // 名義は leaves では配列のままなので、別に読む
+  for (const p of ((e.data.artist_credit as D | undefined)?.parts as D[] | undefined) ?? []) if (p.ref) add(str(p.ref));
 }
 
 /** 一覧で同じ題名の盤を見分ける */
@@ -354,7 +356,7 @@ export function listTitle(d: D): string {
     return `${titleOf(d)}${d.edition ? ` ${d.edition}` : ""}${tag ? `（${tag}）` : ""}`;
   }
   if (d.type === "performance") return `${dot(d.date)} ${titleOf(d)}`;
-  if (d.type === "milestone") return `${dot(d.date)} ${firstSentence(d.description)}`;
+  if (d.type === "milestone") return `${fmtDate(d.date)} ${firstSentence(d.description)}`;
   return titleOf(d);
 }
 

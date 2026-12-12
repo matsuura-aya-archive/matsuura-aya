@@ -57,7 +57,15 @@ export const PERF_KIND: Record<string, string> = { concert: "コンサート", t
 
 /** 最初の文（「。」まで）。名前の中の「。」（モーニング娘。など）では切らない */
 export function firstSentence(v: unknown): string {
-  return str(v).replace(/娘。/g, "娘\u0000").split("。")[0]!.replace(/\u0000/g, "。");
+  // かっこの中の「。」でも切らない（切ると、かっこが開いたままになる）
+  const s = str(v);
+  let depth = 0;
+  for (let i = 0; i < s.length; i++) {
+    if ("（「『".includes(s[i]!)) depth++;
+    else if ("）」』".includes(s[i]!)) depth = Math.max(0, depth - 1);
+    else if (s[i] === "。" && depth === 0 && s[i - 1] !== "娘") return s.slice(0, i);
+  }
+  return s.replace(/([^娘])。$/, "$1");
 }
 
 export const nameJa = (d: D | undefined) => str(d?.name?.ja ?? d?.name ?? d?.title ?? d?.id);

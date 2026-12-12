@@ -2,7 +2,7 @@
 // 実体のページ（#169。D-081 の URL、D-082 の印と出典、D-083 のプレーヤー、PLAN §9.1）。
 // 作品（/discography/）は discography/[slug].astro にある。ほかの種類はすべてここで作る（他の歌手だけが歌った楽曲も。D-077）
 import Base from "../../layouts/Base.astro";
-import { byDate, byId, entities, perfsOfWork, slugOf, str, sung, sungPerfsOfWork, type D } from "../../lib/data.ts";
+import { counts, byDate, byId, entities, perfsOfWork, slugOf, str, sung, sungPerfsOfWork, type D } from "../../lib/data.ts";
 import { barsTable, byYear, venueMap } from "../../lib/stats.ts";
 import { entityHead } from "../../lib/jsonld.ts";
 import {
@@ -11,6 +11,7 @@ import {
 } from "../../lib/entity.ts";
 import { dot, dotWd, esc, firstSentence, KIND_RG, link, Notes, PERF_KIND, pageFoot, T, titleOf, whereOf } from "../../lib/html.ts";
 import { CC_BY, licensedFields } from "../../lib/license.ts";
+import { creditedGroups, creditedWorks, MATSUURA, matsuuraGroups, sharedLives } from "../../lib/agents.ts";
 import { BASE, urlDir } from "../../lib/urls.ts";
 
 export function getStaticPaths() {
@@ -38,7 +39,8 @@ const type = str(d.type);
 const n = new Notes(d);
 // 出来事のページの題は、一覧と違って 40 字で切らない（最初の文をそのまま）
 const title = type === "milestone" ? firstSentence(d.description) || titleOf(d) : titleOf(d);
-const [listName, current] = LIST[type] ?? [TYPE_LABEL[type] ?? type, ""];
+const isMatsuura = id === MATSUURA;
+const [listName, current] = isMatsuura ? ["人物", "プロフィール"] : LIST[type] ?? [TYPE_LABEL[type] ?? type, ""];
 const isSource = type === "source";
 
 // 種類ごとの段。[見出し, HTML]。空の段は出さない
@@ -127,6 +129,25 @@ if (isSource) {
     const chapters = chaptersHtml(d, n);
     if (chapters) sections.push(["収録内容（章）", chapters]);
   }
+  if (isMatsuura) {
+    // 本人のページはプロフィール（D-117）。作品や公演は数が多いので、一覧への入口だけを置く
+    const joined = matsuuraGroups();
+    for (const g of joined) shown.add(str(g.group.id));
+    sections.push([`参加したグループ（${joined.length}）`, `<table class="list sched"><thead><tr><th>時期</th><th>グループ</th></tr></thead><tbody>${joined.map((g) => `<tr><td class="shrink"><span class="date">${g.when}</span></td><td>${link(g.group.id)}</td></tr>`).join("")}</tbody></table><p class="small">※ 時期は松浦亜弥さんの在籍の期間です。分からないものは空けています。</p>`]);
+    const entry: [string, string, string][] = [
+      ["discography/", "ディスコグラフィ", `${counts.作品} 作品`], ["songs/", "楽曲", `${counts.楽曲} 曲`], ["performances/", "ライブ", `${counts.公演} 公演`],
+      ["appearances/", "出演", `${entities.filter((x) => x.data.type === "appearance").length} 回`], ["productions/", "番組・舞台", `${entities.filter((x) => x.data.type === "production").length} 件`],
+      ["publications/", "雑誌・本", `${entities.filter((x) => x.data.type === "publication").length} 冊`], ["history/", "年表", ""],
+    ];
+    sections.push(["記録", `<ul class="plain-list">${entry.map(([p, l, c]) => `<li><a href="${BASE}${p}">${l}</a>${c ? `（${c}）` : ""}</li>`).join("")}</ul>`]);
+    for (const x of entities) if (["release-group", "release", "recording", "work", "tour", "performance", "milestone"].includes(str(x.data.type))) shown.add(str(x.data.id));
+  } else if (type === "person" || type === "group") {
+    for (const s of [creditedGroups(id), creditedWorks(id), sharedLives(id)]) {
+      if (!s) continue;
+      sections.push([s.title, s.html]);
+      for (const x of s.ids) shown.add(x);
+    }
+  }
   if (type === "production") {
     // 出演した回（ツアーのページの日程と同じ型。D-116）。出典は回のページにある
     const apps = appearancesOf(id);
@@ -187,6 +208,7 @@ const description = `${TYPE_LABEL[type] ?? ""}：${title}${type === "performance
   <h1 class="page-title">{title}</h1>
   {(reading || lead) && <p class="reading" set:html={[lead, reading].filter(Boolean).join("　")} />}
   {aliases.length > 0 && <p class="small">別の表記：{aliases.join("、")}</p>}
+  {isMatsuura && body && <><h2 class="band">プロフィール</h2><div class="memo" set:html={body} /></>}
   {(basic || !sections.length) && <>
     <h2 class="band">{isSource ? "出典の情報" : "基本データ"}</h2>
     <table class="info" set:html={basic || `<tr><td>${pending()}</td></tr>`} />
@@ -195,7 +217,7 @@ const description = `${TYPE_LABEL[type] ?? ""}：${title}${type === "performance
   {player && <Fragment set:html={player} />}
   {player && <script is:inline>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".player-btn");if(!b)return;var f=document.createElement("iframe"),h=+b.getAttribute("data-h");f.src=b.getAttribute("data-src");f.title="プレーヤー";f.loading="lazy";f.allow="autoplay *; encrypted-media *; fullscreen *";f.setAttribute("allowfullscreen","");f.className=h?"player-frame":"player-frame player-video";if(h)f.height=h;b.parentNode.replaceChild(f,b)})</script>}
   {sections.map(([h, html]) => <><h2 class="band">{h}</h2><Fragment set:html={html} /></>)}
-  {body && <><h2 class="band">メモ</h2><div class="memo" set:html={body} /></>}
+  {!isMatsuura && body && <><h2 class="band">メモ</h2><div class="memo" set:html={body} /></>}
   <Fragment set:html={n.sourcesHtml()} />
   <Fragment set:html={licenseHtml(d)} />
   {back && <><h2 class="band">{isSource ? "この出典を使う記録" : "関連するページ"}</h2><Fragment set:html={back} /></>}

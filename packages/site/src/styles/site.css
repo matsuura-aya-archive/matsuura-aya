@@ -190,7 +190,7 @@ table { border-collapse: collapse; width: 100%; }
 .v-f .logo-sub { font: italic 13px Georgia, "Times New Roman", serif; letter-spacing: 1px; text-shadow: 0 0 3px var(--p3), 0 1px 1px var(--p3); }
 /* 上の横並びのメニュー: 淡い地に英字、細い縦線 */
 .v-f .topnav { display: flex; flex-wrap: wrap; background: linear-gradient(#fff, var(--pale)); border: solid var(--line); border-width: 1px 0; }
-.v-f .topnav a { flex: 1 0 auto; text-align: center; color: var(--p3); padding: 5px 4px; font: 12px Georgia, "Times New Roman", serif; letter-spacing: 0; border-right: 1px solid var(--line); }
+.v-f .topnav a { flex: 1 0 auto; text-align: center; color: var(--p3); padding: 5px 4px; font: 11px/1.6 Georgia, "Times New Roman", serif; letter-spacing: 0; border-right: 1px solid var(--line); }
 .v-f .topnav a:last-child { border-right: 0; }
 .v-f .topnav a:hover, .v-f .topnav .cur { background: var(--p2); color: #fff !important; text-decoration: none; }
 .v-f .ticker { color: var(--p3); background: var(--pale2); }
@@ -324,6 +324,8 @@ body.v-ab .t08, body.v-f .t03 { display: none; }
   html[data-m="k"] .list td.num { text-align: left; }
   html[data-m="k"] .list td.kind { padding-left: 6px; }
   html[data-m="k"] .list td.when { padding-left: 8px; }
+  html[data-m="k"] .list td.roles { padding-left: 6px; }
+  html[data-m="k"] .list td.refs:not(:empty)::before { content: "／記録 "; }
   html[data-m="k"] .list td.kind .credit { display: inline; }
   html[data-m="k"] .list td.kind .credit::before { content: "（"; }
   html[data-m="k"] .list td.kind .credit::after { content: "）"; }
