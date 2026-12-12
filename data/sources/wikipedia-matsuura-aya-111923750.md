@@ -12,6 +12,6 @@ publisher: Wikipedia
 published: null
 accessed: 2026-12-06
 item: null
-locator: 作品の節の「DVD/VHS（コンサート）」
-updated: 2026-12-06
+locator: 作品の節の「DVD/VHS（コンサート）」。「写真集」「書籍」「関連書籍」の節
+updated: 2026-12-12
 ---
