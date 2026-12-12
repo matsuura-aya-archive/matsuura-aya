@@ -1,6 +1,7 @@
 // 網羅率の集計（docs/PLAN.md §10.1 の coverage-audit、#103）。CLI の `aya coverage` とサイトの /coverage/ で使う
 import type { EntityFile } from "./load.ts";
 import type { EntityStatus } from "./verification.ts";
+import { recordingsSungByMatsuura, releaseGroupsSungByMatsuura, releasesSungByMatsuura, worksSungByMatsuura } from "./sung.ts";
 
 /** docs/universe/ の全件の一覧（作品の一覧だけ。wayback/ は保存ページの一覧なので除く）。パスはリポジトリのルートから */
 export const UNIVERSE_FILES: [name: string, file: string][] = [
@@ -177,8 +178,17 @@ export function computeCoverage(
   statuses: Map<string, EntityStatus>,
   universes: { name: string; markdown: string }[],
 ): Coverage {
+  // 作品・盤・音源・楽曲は、松浦が歌うものだけを数える（サイトの一覧・収録件数と同じ。D-092、D-077、D-115）
+  const sungSets: Record<string, Set<string>> = {
+    "release-group": releaseGroupsSungByMatsuura(entities),
+    release: releasesSungByMatsuura(entities),
+    recording: recordingsSungByMatsuura(entities),
+    work: worksSungByMatsuura(entities),
+  };
+  const counted = (e: EntityFile) => sungSets[String(e.data.type)]?.has(String(e.data.id)) ?? true;
   const byType = new Map<string, EntityFile[]>();
   for (const e of entities) {
+    if (!counted(e)) continue;
     const t = String(e.data.type);
     if (!byType.has(t)) byType.set(t, []);
     byType.get(t)!.push(e);

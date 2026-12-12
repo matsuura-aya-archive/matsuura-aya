@@ -1,10 +1,10 @@
 // 一覧のページの中身（#170。D-082: 即時の絞り込み・並べ替え・件数）。
 // 種類ごとに、表の列、行の値（data-*）、絞り込み、並べ替えを決める。描画は components/ListPage.astro
-import { all, byId, statuses, str, sung, sungGroup, sungPerfsOfWork, type D } from "./data.ts";
+import { all, byId, statuses, str, sung, sungGroup, sungPerfsOfWork, sungRecording, sungRelease, type D } from "./data.ts";
 import { liveStats, venueMap } from "./stats.ts";
 import { BASE } from "./urls.ts";
 import { artistCredit, backrefs, groupsOfWork, TYPE_LABEL, valueLabel } from "./entity.ts";
-import { dot, esc, FORMAT, KIND_RG, link, nameJa, PERF_KIND, T, titleOf } from "./html.ts";
+import { dot, esc, firstSentence, FORMAT, KIND_RG, link, nameJa, PERF_KIND, T, titleOf } from "./html.ts";
 
 export type Row = {
   cells: string[];
@@ -12,9 +12,12 @@ export type Row = {
   data: Record<string, string | number>;
   /** 年の見出し（日付の順のとき） */
   year?: string;
+  /** 節の見出し（groups の値。sec: "group" の並びのとき） */
+  group?: string;
 };
 export type Filter = { key: string; label: string; options: [string, string][] };
-export type Sort = { label: string; key: string; desc?: boolean; num?: boolean };
+/** sec: "group" は groups の節の見出しを出す並び（当時のディスコグラフィの「種類ごとの節」） */
+export type Sort = { label: string; key: string; desc?: boolean; num?: boolean; sec?: "group" };
 export type ListDef = {
   title: string;
   current: string;
@@ -23,9 +26,13 @@ export type ListDef = {
   /** 件数の数え方（作品、曲、公演…） */
   unit: string;
   heads: string[];
+  /** 列ごとの class（td に付ける。題名の列には title が自動で付く） */
+  cols?: string[];
   rows: Row[];
   filters: Filter[];
   sorts: Sort[];
+  /** 節（値、見出し）。この順に並べ、上に飛び先の行を出す */
+  groups?: [string, string][];
   /** 説明の下、絞り込みの上に出す HTML（統計、地図。#173） */
   extra?: string;
   /** 日付の並べ替えのキー（年の見出しを出す） */
@@ -56,13 +63,17 @@ const BY_DATE: Sort[] = [
 const BY_TITLE: Sort = { label: "名前（読みの順）", key: "title" };
 
 // ---------- DISCOGRAPHY ----------
+/** 種類の節の順（当時のファンサイトの SINGLE｜ALBUM｜VIDEO の型。D-113、research/web/14） */
+const KIND_ORDER = ["single", "digital-single", "ep", "album", "best", "compilation", "video", "other"];
 function discography(): ListDef {
   const rows: Row[] = all("release-group").filter((e) => sungGroup(e.data as D)).map((e) => {
     const d = e.data as D;
     const chart = (d.chart as D[] | undefined)?.[0];
+    const gi = String(Math.max(0, KIND_ORDER.indexOf(str(d.kind)))).padStart(2, "0");
     return {
       year: yearOf(d.first_release_date),
-      data: { kind: str(d.kind), year: yearOf(d.first_release_date), date: dateKey(d.first_release_date), title: reading(d), peak: chart?.peak ?? 999 },
+      group: str(d.kind),
+      data: { kind: str(d.kind), year: yearOf(d.first_release_date), date: dateKey(d.first_release_date), gk: `${gi}|${dateKey(d.first_release_date)}`, title: reading(d), peak: chart?.peak ?? 999 },
       cells: [
         `<span class="date">${dot(d.first_release_date) || "発売日不明"}</span>`,
         `<span class="tag tag-${esc(d.kind)}">${KIND_RG[str(d.kind)] ?? esc(d.kind)}</span>`,
@@ -74,9 +85,10 @@ function discography(): ListDef {
   return {
     title: "ディスコグラフィ", current: "ディスコグラフィ", description: "松浦亜弥のシングル・アルバム・映像作品の一覧", unit: "作品",
     lead: T("シングル・アルバム・映像作品の一覧です♪ 題名をクリックすると、盤ごとの品番や収録曲が見られますヨ☆", "シングル・アルバム・映像作品の一覧です。題名をクリックすると、盤ごとの品番や収録曲をご覧いただけます。"),
-    heads: ["発売日", "種類", "題名", "最高位"], rows,
+    heads: ["発売日", "種類", "題名", "最高位"], cols: ["shrink", "kind shrink", "", "num peak shrink"], rows,
     filters: [{ key: "kind", label: "種類", options: optionsOf(rows, "kind", KIND_RG) }, yearFilter(rows)],
-    sorts: [{ label: "発売日（古い順）", key: "date" }, { label: "発売日（新しい順）", key: "date", desc: true }, { label: "題名（読みの順）", key: "title" }, { label: "オリコン最高位", key: "peak", num: true }],
+    groups: KIND_ORDER.filter((k) => rows.some((r) => r.group === k)).map((k) => [k, KIND_RG[k] ?? k]),
+    sorts: [{ label: "種類ごと（古い順）", key: "gk", sec: "group" }, { label: "発売日（古い順）", key: "date" }, { label: "発売日（新しい順）", key: "date", desc: true }, { label: "題名（読みの順）", key: "title" }, { label: "オリコン最高位", key: "peak", num: true }],
     dateKey: "date",
   };
 }
@@ -108,7 +120,7 @@ function songs(): ListDef {
   return {
     title: "楽曲", current: "楽曲", description: "松浦亜弥が歌った楽曲の一覧", unit: "曲",
     lead: T("松浦亜弥さんが歌った楽曲の一覧です♪ ライブで歌った回数も分かりますヨ☆", "松浦亜弥さんが歌った楽曲の一覧です。初めて収録された作品と、記録のある歌唱の回数を載せています。"),
-    heads: ["曲名", "初めて収録された作品", "歌唱"], rows,
+    heads: ["曲名", "初めて収録された作品", "歌唱"], cols: ["", "", "num sung shrink"], rows,
     filters: [yearFilter(rows), { key: "live", label: "歌唱の記録", options: [["yes", "あり"], ["no", "なし"]] }],
     sorts: [{ label: "曲名（読みの順）", key: "title" }, { label: "初出（古い順）", key: "date" }, { label: "初出（新しい順）", key: "date", desc: true }, { label: "歌唱の回数（多い順）", key: "sung", desc: true, num: true }],
     dateKey: "date",
@@ -118,16 +130,38 @@ function songs(): ListDef {
 // ---------- LIVE（公演と出演） ----------
 const SHOW_KIND: Record<string, string> = { solo: "単独", joint: "合同", "dinner-show": "ディナーショー", fanclub: "ファンクラブ", ...PERF_KIND };
 function performances(): ListDef {
-  const rows: Row[] = all("performance").map((e) => {
+  // ツアーは 1 行にまとめ（各公演はツアーのページの日程から）、ツアーに属さない公演・出演は 1 行ずつ（D-113）
+  const perfs = all("performance").map((e) => e.data as D);
+  const byTour = new Map<string, D[]>();
+  for (const p of perfs) if (p.tour) (byTour.get(str(p.tour)) ?? byTour.set(str(p.tour), []).get(str(p.tour))!).push(p);
+  const songsOf = (p: D) => ((p.setlist as D[] | undefined) ?? []).length;
+  const tourRows: Row[] = all("tour").map((e) => {
     const d = e.data as D;
-    const tour = d.tour ? (byId.get(str(d.tour))?.data as D | undefined) : undefined;
-    // 単独・合同はツアーの種類。ツアーに属さないものは公演の種類
-    const kind = tour?.kind && tour.kind !== "other" ? str(tour.kind) : str(d.kind);
+    const ps = byTour.get(str(d.id)) ?? [];
+    const kind = d.kind && d.kind !== "other" ? str(d.kind) : str(ps[0]?.kind ?? d.kind);
+    const from = d.period?.from ?? ps.map((p) => dateKey(p.date)).sort()[0];
+    const to = d.period?.to;
+    const songsN = Math.max(0, ...ps.map(songsOf));
+    const prefs = [...new Set(ps.map((p) => str((byId.get(str(p.venue))?.data as D | undefined)?.prefecture)).filter(Boolean))].join(" ");
+    return {
+      year: yearOf(from),
+      data: { kind, year: yearOf(from), date: dateKey(from), title: reading(d), pref: prefs, setlist: songsN ? "yes" : "no", songs: songsN, n: ps.length },
+      cells: [
+        `<span class="date">${dot(from)}${to && to !== from ? `〜${str(to).slice(0, 4) === str(from).slice(0, 4) ? dot(to).slice(5) : dot(to)}` : ""}</span>`,
+        `<span class="tag tag-live">${esc(SHOW_KIND[kind] ?? kind)}</span>`,
+        `${link(d.id)}${statusMark(d.id)}`,
+        ps.length ? `${ps.length} 公演` : "",
+        songsN ? `${songsN} 曲` : "",
+      ],
+    };
+  });
+  const soloRows: Row[] = perfs.filter((d) => !d.tour).map((d) => {
     const venue = byId.get(str(d.venue))?.data as D | undefined;
-    const songsN = ((d.setlist as D[] | undefined) ?? []).length;
+    const songsN = songsOf(d);
+    const kind = str(d.kind);
     return {
       year: yearOf(d.date),
-      data: { kind, year: yearOf(d.date), date: `${dateKey(d.date)}${str(d.slot)}`, title: reading(d), pref: str(venue?.prefecture), setlist: songsN ? "yes" : "no", songs: songsN },
+      data: { kind, year: yearOf(d.date), date: `${dateKey(d.date)}${str(d.slot)}`, title: reading(d), pref: str(venue?.prefecture), setlist: songsN ? "yes" : "no", songs: songsN, n: 1 },
       cells: [
         `<span class="date">${dot(d.date)}</span>`,
         `<span class="tag tag-live">${esc(SHOW_KIND[kind] ?? kind)}</span>`,
@@ -137,13 +171,17 @@ function performances(): ListDef {
       ],
     };
   });
+  const rows = [...tourRows, ...soloRows];
   return {
-    title: "ライブ", current: "ライブ", description: "松浦亜弥の公演・出演の一覧", unit: "公演",
-    lead: T("コンサートやテレビで歌った記録の一覧です☆ 曲順の分かる公演は、曲数も出ていますヨ♪", "コンサートやテレビなどの公演・出演の一覧です。曲順の分かっている公演は、曲数を載せています。"),
-    heads: ["日付", "区分", "公演", "会場", "曲順"], rows,
+    title: "ライブ", current: "ライブ", description: "松浦亜弥のツアー・公演・出演の一覧", unit: "件",
+    lead: T(
+      `コンサートやテレビで歌った記録の一覧です☆ ツアーは 1 行にまとめていて、日程と曲順はツアーのページで見られますヨ♪（全 ${perfs.length} 公演）`,
+      `コンサートやテレビなどの公演・出演の一覧です。ツアーは 1 行にまとめ、日程と曲順はツアーのページに載せています（全 ${perfs.length} 公演）。`,
+    ),
+    heads: ["日付", "区分", "ツアー・公演", "会場・公演数", "曲順"], cols: ["shrink", "kind shrink", "", "w-venue", "num songs shrink"], rows,
     extra: liveStats(),
     filters: [{ key: "kind", label: "区分", options: optionsOf(rows, "kind", SHOW_KIND) }, yearFilter(rows), { key: "setlist", label: "曲順", options: [["yes", "あり"], ["no", "なし"]] }],
-    sorts: [...BY_DATE, { label: "曲数（多い順）", key: "songs", desc: true, num: true }],
+    sorts: [...BY_DATE, { label: "公演数（多い順）", key: "n", desc: true, num: true }, { label: "曲数（多い順）", key: "songs", desc: true, num: true }],
     dateKey: "date",
   };
 }
@@ -181,8 +219,8 @@ function people(): ListDef {
 }
 
 // ---------- その他の種類 ----------
-function simple(type: string, opts: Partial<ListDef> & { heads: string[]; row: (d: D) => Row }): ListDef {
-  const rows = all(type).map((e) => opts.row(e.data as D));
+function simple(type: string, opts: Partial<ListDef> & { heads: string[]; row: (d: D) => Row; keep?: (d: D) => boolean }): ListDef {
+  const rows = all(type).filter((e) => !opts.keep || opts.keep(e.data as D)).map((e) => opts.row(e.data as D));
   return {
     title: TYPE_LABEL[type] ?? type, current: "", description: `${TYPE_LABEL[type]}の一覧`, unit: "件",
     lead: T(`${TYPE_LABEL[type]}の一覧です♪`, `${TYPE_LABEL[type]}の一覧です。`), rows, filters: [], sorts: [BY_TITLE],
@@ -198,6 +236,7 @@ const DEFS: Record<string, () => ListDef> = {
   person: people,
   release: () => {
     const def = simple("release", {
+      keep: sungRelease,
       heads: ["発売日", "形態", "盤", "品番"],
       row: (d) => ({
         year: yearOf(d.release_date),
@@ -213,6 +252,7 @@ const DEFS: Record<string, () => ListDef> = {
   },
   recording: () => {
     const def = simple("recording", {
+      keep: sungRecording,
       heads: ["音源", "バージョン", "名義", "長さ"],
       row: (d) => ({
         data: { version: str(d.version), title: reading(d) },
@@ -275,7 +315,7 @@ const DEFS: Record<string, () => ListDef> = {
       row: (d) => ({
         year: yearOf(d.date),
         data: { kind: str(d.kind), year: yearOf(d.date), date: dateKey(d.date), title: str(d.description) },
-        cells: [`<span class="date">${dot(d.date)}</span>`, `<span class="tag tag-ms">${esc(KIND[str(d.kind)] ?? d.kind)}</span>`, `${link(d.id, str(d.description).split("。")[0])}${statusMark(d.id)}`],
+        cells: [`<span class="date">${dot(d.date)}</span>`, `<span class="tag tag-ms">${esc(KIND[str(d.kind)] ?? d.kind)}</span>`, `${link(d.id, firstSentence(d.description))}${statusMark(d.id)}`],
       }),
       sorts: BY_DATE,
       dateKey: "date",

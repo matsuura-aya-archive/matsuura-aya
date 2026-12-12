@@ -2,7 +2,7 @@
 // プレビューは、ブランチから取り出した data/ を AYA_DATA_ROOT、そのコミットを AYA_DATA_REF で指す（ops/vm-lab/aya-preview）
 import { execFileSync } from "node:child_process";
 import { join } from "node:path";
-import { loadDataset, matsuuraAgents, validateDataset, worksSungByMatsuura, type EntityFile, type EntityStatus } from "@aya/schema";
+import { loadDataset, matsuuraAgents, recordingsSungByMatsuura, releaseGroupsSungByMatsuura, releasesSungByMatsuura, validateDataset, worksSungByMatsuura, type EntityFile, type EntityStatus } from "@aya/schema";
 
 export type D = Record<string, any>;
 
@@ -33,19 +33,7 @@ for (const r of all("release")) {
   if (!releasesOf.has(g)) releasesOf.set(g, []);
   releasesOf.get(g)!.push(r.data);
 }
-/**
- * 一覧に出す作品（D-077 に合わせる）。名義に松浦かそのグループがいる作品と、松浦かそのグループの名義の音源を収めた作品（V.A. など）。
- * 合同公演の曲の初出として登録した、ほかの歌手だけの作品は一覧と件数に入れない（ページは作る）
- */
 const agents = matsuuraAgents(loaded);
-const creditHit = (c: unknown) => (((c as D | undefined)?.parts as D[] | undefined) ?? []).some((p) => agents.has(str(p.ref)));
-/** 映像の章（`performances/x#3`）で、松浦かそのグループが歌っているか（判定は worksSungByMatsuura と同じ） */
-function chapterSung(ref: unknown): boolean {
-  const [base, order] = str(ref).split("#");
-  const p = dataOf(base);
-  const item = ((p?.setlist as D[] | undefined) ?? []).find((s) => String(s.order) === order);
-  return !!item && itemSung(p!, item);
-}
 /** 公演の曲順の 1 曲を、松浦かそのグループが歌ったか（判定は worksSungByMatsuura と同じ。歌唱メンバーのない項目は、出演者が松浦とそのグループだけの公演に限る） */
 export function itemSung(p: D, item: D): boolean {
   const sp = (item.performers as string[] | undefined) ?? [];
@@ -53,14 +41,17 @@ export function itemSung(p: D, item: D): boolean {
   const performers = (p.performers as string[] | undefined) ?? [];
   return performers.length === 0 || performers.every((x) => agents.has(x));
 }
-export function sungGroup(g: D): boolean {
-  if (creditHit(g.artist_credit)) return true;
-  return (releasesOf.get(str(g.id)) ?? []).some(
-    (r) =>
-      ((r.tracks as D[] | undefined) ?? []).some((t) => creditHit(dataOf(t.recording)?.artist_credit)) ||
-      ((r.chapters as D[] | undefined) ?? []).some((c) => chapterSung(c.performance)),
-  );
-}
+/**
+ * 一覧に出す作品（D-092）。判定は packages/schema の releaseGroupsSungByMatsuura（網羅率と同じ）。
+ * 合同公演の曲の初出として登録した、ほかの歌手だけの作品は一覧と件数に入れない（ページは作る）
+ */
+const sungGroups = releaseGroupsSungByMatsuura(loaded);
+export const sungGroup = (g: D): boolean => sungGroups.has(str(g.id));
+/** 盤と音源も、松浦が歌うものだけを一覧と件数に出す（D-115。ページは作る） */
+const sungReleases = releasesSungByMatsuura(loaded);
+const sungRecordings = recordingsSungByMatsuura(loaded);
+export const sungRelease = (r: D): boolean => sungReleases.has(str(r.id));
+export const sungRecording = (r: D): boolean => sungRecordings.has(str(r.id));
 
 export const workOfRecording = (rid: string) => str(dataOf(rid)?.work);
 /** 楽曲ごとの、曲順に入っている公演（誰が歌ったかを問わない） */
@@ -85,7 +76,7 @@ for (const p of all("performance")) {
 export const counts: Record<string, number> = {
   楽曲: sungWorks().length,
   作品: all("release-group").filter((e) => sungGroup(e.data as D)).length,
-  盤: all("release").length,
+  盤: all("release").filter((e) => sungRelease(e.data as D)).length,
   公演: all("performance").length,
   出典: all("source").length,
 };
@@ -102,16 +93,16 @@ function gitLines(args: string[]): string[] {
   }
 }
 
-/** data/ のフォルダ（種類）の数え方。左の順で文に並べる */
-const KIND_LABEL: Record<string, string> = {
-  "release-groups": "作品", releases: "盤", works: "楽曲", recordings: "音源", performances: "公演", sources: "出典",
-  milestones: "出来事", people: "人物", groups: "グループ", tours: "ツアー", venues: "会場",
+/** 更新欄で名前を出す種類（data/ のフォルダ）と、その順。先にあるものほど名前を出す */
+export const UPDATE_KINDS: Record<string, string> = {
+  "release-groups": "作品", tours: "ツアー", publications: "雑誌・本", productions: "番組・舞台", works: "楽曲", milestones: "出来事", groups: "グループ",
+  people: "人物", performances: "公演", appearances: "出演", features: "掲載", organizations: "会社・団体", venues: "会場", releases: "盤", recordings: "音源", sources: "出典",
 };
 
-export type Update = { date: string; t03: string; t08: string };
-/** 日ごとに、追加・更新したファイルを種類別に数えた文。2003 は文（〜しました！）、2008 は体言止め（〜件追加） */
+export type Update = { date: string; added: string[]; modified: number };
+/** 日ごとに、追加した実体の ID（UPDATE_KINDS の順）と、更新した実体の数。文にするのは lib/updates.ts */
 export const updates: Update[] = (() => {
-  const byDate = new Map<string, { a: Map<string, Set<string>>; m: Map<string, Set<string>> }>();
+  const byDate = new Map<string, { a: Map<string, string[]>; m: Set<string> }>();
   let date = "";
   for (const l of gitLines(["log", DATA_REF, "--format=@%cs", "--name-status", "--", "data/"])) {
     if (l.startsWith("@")) {
@@ -120,23 +111,20 @@ export const updates: Update[] = (() => {
     }
     const [st, path] = l.split("\t");
     const dir = path?.split("/")[1];
-    if (!dir || !KIND_LABEL[dir] || !path!.endsWith(".md") || path!.endsWith("README.md")) continue;
-    if (!byDate.has(date)) byDate.set(date, { a: new Map(), m: new Map() });
+    if (!dir || !UPDATE_KINDS[dir] || !path!.endsWith(".md") || path!.endsWith("README.md")) continue;
+    const id = `${dir}/${path!.split("/")[2]!.replace(/\.md$/, "")}`;
+    if (!byDate.has(date)) byDate.set(date, { a: new Map(), m: new Set() });
     const e = byDate.get(date)!;
-    const bucket = st === "A" ? e.a : st === "M" ? e.m : undefined;
-    if (!bucket) continue;
-    if (!bucket.has(dir)) bucket.set(dir, new Set());
-    bucket.get(dir)!.add(path!);
+    if (st === "A") {
+      if (!e.a.has(dir)) e.a.set(dir, []);
+      if (!e.a.get(dir)!.includes(id)) e.a.get(dir)!.push(id);
+    } else if (st === "M") e.m.add(id);
   }
   return [...byDate.entries()].slice(0, 8).map(([date, e]) => {
-    // 同じ日に追加して更新したものは、追加だけに数える
-    for (const [dir, s] of e.m) for (const x of e.a.get(dir) ?? []) s.delete(x);
-    const part = (m: Map<string, Set<string>>, sp: string) =>
-      Object.keys(KIND_LABEL).filter((k) => m.get(k)?.size).map((k) => `${KIND_LABEL[k]}${sp}${m.get(k)!.size}${sp}件`).join("・");
-    const [add3, mod3, add8, mod8] = [part(e.a, " "), part(e.m, " "), part(e.a, ""), part(e.m, "")];
-    const t03 = [add3 && `${add3}を追加しました！`, mod3 && `${mod3}の情報を更新しました♪`].filter(Boolean).join("　");
-    const t08 = [add8 && `${add8}追加`, mod8 && `${mod8}の情報を更新`].filter(Boolean).join("／");
-    return { date, t03, t08 };
+    // 同じ日に追加して更新したものは、追加だけに数える。今はない実体（後で消した・改名した）は数えない
+    const added = Object.keys(UPDATE_KINDS).flatMap((k) => e.a.get(k) ?? []).filter((id) => byId.has(id));
+    const modified = [...e.m].filter((id) => byId.has(id) && !added.includes(id)).length;
+    return { date, added, modified };
   });
 })();
 /** 最初のコミットの日（Since） */

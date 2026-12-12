@@ -1,7 +1,8 @@
 ---
 // 全ページの枠（ADR 0007）。当時の個人サイト風の 2 テーマ（2003・2008）を、同じ HTML と body の class で切り替える（D-086、D-090）
 import "../styles/site.css";
-import { counts, since, updates } from "../lib/data.ts";
+import { counts, entities, since, updates } from "../lib/data.ts";
+import { updateTexts } from "../lib/updates.ts";
 import { counter, dot, esc, REPO, SITE, T, UNOFFICIAL } from "../lib/html.ts";
 import { BASE } from "../lib/urls.ts";
 
@@ -34,7 +35,7 @@ const MENU: [string, string, string][] = [
 ];
 const pageTitle = current === "トップ" ? SITE : `${title} - ${SITE}`;
 const themeLinks = THEMES.map((x) => `<a href="#" data-theme="${x.key}">${x.name}</a>`).join(" ");
-const u0 = updates[0];
+const u0 = updateTexts[0];
 const ticker = u0
   ? T(
       `☆★ 松浦亜弥さんの非公式データベースへようこそ♪ ★☆　最終更新 ${dot(u0.date)}：${esc(u0.t03)}　☆★ データ（CC0）も文章（CC BY 4.0）も、自由に使ってくださいネ！ ★☆`,
@@ -42,6 +43,12 @@ const ticker = u0
     )
   : UNOFFICIAL;
 const countsList = Object.entries(counts);
+// 2008 の 3 段のカウンター（D-112。当時の「合計・今日・昨日」の型。訪問者ではなく収録の数。直近 2 回の更新日に追加した数）
+const md = (d: string) => d.slice(5).replace("-", "/");
+const three: [string, string][] = [
+  ["Total", entities.length.toLocaleString("ja-JP")],
+  ...updates.slice(0, 2).map((u): [string, string] => [md(u.date), `+${u.added.length.toLocaleString("ja-JP")}`]),
+];
 const beacon = process.env.AYA_CF_BEACON_TOKEN;
 ---
 <!doctype html>
@@ -77,6 +84,7 @@ const beacon = process.env.AYA_CF_BEACON_TOKEN;
           <div class="side-box cal-box"><div class="side-title">CALENDAR</div><div id="cal" data-base={BASE}></div></div>
           <div class="side-box">
             <div class="side-title">収録件数</div>
+            <dl class="counts3">{three.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}</dl>
             <dl class="counts">{countsList.map(([k, n]) => <><dt>{k}</dt><dd set:html={counter(n)} /></>)}</dl>
             <p class="since">Since {dot(since)}</p>
           </div>
@@ -111,7 +119,7 @@ const beacon = process.env.AYA_CF_BEACON_TOKEN;
       </footer>
     </div>
     <script is:inline>
-      function markTheme(){var t=document.body.className.slice(2);document.querySelectorAll("[data-theme]").forEach(function(a){a.classList.toggle("on",a.getAttribute("data-theme")===t)});document.querySelectorAll("[data-ph03]").forEach(function(x){x.placeholder=x.getAttribute(t==="f"?"data-ph08":"data-ph03")})}
+      function markTheme(){var t=document.body.className.slice(2);document.querySelectorAll("[data-theme]").forEach(function(a){a.classList.toggle("on",a.getAttribute("data-theme")===t)});var n=matchMedia("(max-width: 640px)").matches;document.querySelectorAll("[data-ph03]").forEach(function(x){var k=t==="f"?"data-ph08":"data-ph03";x.placeholder=(n&&x.getAttribute(k+"s"))||x.getAttribute(k)})}
       markTheme();
       document.querySelectorAll("[data-theme]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var t=a.getAttribute("data-theme");document.body.className="v-"+t;try{localStorage.setItem("aya-theme",t)}catch(_){}markTheme()})});
     </script>

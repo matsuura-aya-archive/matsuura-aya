@@ -13,14 +13,15 @@ for (const s of src) {
   if (!groups.has(k)) groups.set(k, []);
   groups.get(k)!.push(s);
 }
-const sorted = [...groups.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], "ja"));
+// 信頼度の高い出典の多い発行元から（A の数、B の数、件数の順。D-114）
+const nRank = (l: D[], r: string) => l.filter((x) => x.reliability === r).length;
+const sorted = [...groups.entries()].sort((a, b) => nRank(b[1], "A") - nRank(a[1], "A") || nRank(b[1], "B") - nRank(a[1], "B") || b[1].length - a[1].length || a[0].localeCompare(b[0], "ja"));
 const rankOf = (l: D[]) =>
   ["A", "B", "C", "D"]
     .map((r) => [r, l.filter((s) => s.reliability === r).length] as const)
     .filter(([, n]) => n)
     .map(([r, n]) => `<span class="rank rank-${r}">${r}</span> ${n} 件`)
     .join("　");
-const idx = sorted.map(([k, l], i) => `<a href="#p${i}">${esc(k)}</a>（${l.length}）`).join(" ／ ");
 const secs = sorted
   .map(([k, l], i) => {
     const items = l
@@ -31,7 +32,7 @@ const secs = sorted
         return `<li><span class="rank rank-${esc(s.reliability)}">${esc(s.reliability)}</span>${link(s.id)}${ext}${s.accessed ? ` <span class="small date">（${dot(s.accessed)} 取得）</span>` : ""} <span class="small">… ${backrefs.get(str(s.id))?.size ?? 0} 件の記録で参照</span></li>`;
       })
       .join("");
-    return `<h2 class="band" id="p${i}">${esc(k)}（${l.length} 件）</h2><p class="small">信頼度：${rankOf(l)}</p><ul class="plain-list sources-list">${items}</ul>`;
+    return `<details class="fold" id="p${i}"><summary><h2 class="band">${esc(k)}（${l.length} 件）</h2></summary><p class="small">信頼度：${rankOf(l)}</p><ul class="plain-list sources-list">${items}</ul></details>`;
   })
   .join("");
 ---
@@ -39,7 +40,8 @@ const secs = sorted
   <h1 class="page-title">出典</h1>
   <p set:html={T(`当サイトの記録の、もとになっている資料の一覧です☆ 発行元ごとにまとめてあります。全 ${src.length} 件♪`, `当サイトの記録のもとになっている資料の一覧です。発行元ごとにまとめています（全 ${src.length} 件）。`)} />
   <p class="small">信頼度の内訳：<Fragment set:html={rankOf(src)} /></p>
-  <p class="small" set:html={idx} />
+  <p class="small" set:html={T("発行元の名前を押すと、出典の一覧が開きます♪", "発行元の名前を押すと、出典の一覧が開きます。")} />
   <Fragment set:html={secs} />
+  <script is:inline>function o(){var d=location.hash&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==="DETAILS")d.open=true}addEventListener("hashchange",o);o()</script>
   <p class="small">※ A・B は公式や報道などの確かな出典、C・D は参考程度の出典です。くわしくは<a href={`${BASE}about/#marks`}>このサイトについて</a>を<Fragment set:html={T("どうぞ！", "ご覧ください。")} /></p>
 </Base>

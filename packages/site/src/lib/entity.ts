@@ -3,7 +3,7 @@
 import { execFileSync } from "node:child_process";
 import { ENTITY_TYPES, leaves, REF_RE, type FieldState } from "@aya/schema";
 import { all, byDate, byId, entities, REPO_ROOT, statuses, str, workOfRecording, type D } from "./data.ts";
-import { dot, esc, href, link, nameJa, REPO, T, titleOf } from "./html.ts";
+import { dot, esc, firstSentence, href, link, nameJa, REPO, T, titleOf } from "./html.ts";
 import type { Notes } from "./html.ts";
 import { licensedFields } from "./license.ts";
 import { urlDir, withBase } from "./urls.ts";
@@ -177,7 +177,10 @@ export function basicRows(d: D, n: Notes, skip: Set<string> = new Set()): string
 export function readingLine(d: D, n: Notes): string {
   const name = (d.name as D | null | undefined) ?? {};
   const parts = [esc(name.kana), name.romaji ? `<span class="roman">${esc(name.romaji)}</span>` : "", name.en && name.en !== name.romaji ? `<span class="roman">${esc(name.en)}</span>` : ""].filter(Boolean);
-  return parts.length || n.mark("name") ? `${parts.join("　")}${name.ja ? n.mark("name") : ""}` : "";
+  const mark = name.ja ? n.mark("name") : "";
+  // 読みのない名前は、印だけが浮かないように「名前の出典」と添える
+  if (!parts.length) return mark ? `<span class="small">名前の出典</span>${mark}` : "";
+  return `${parts.join("　")}${mark}`;
 }
 
 const MB_TYPE: Record<string, string> = {
@@ -240,29 +243,36 @@ export function creditsOf(work: D | undefined, rec: D | undefined, extra: D[] = 
   return [...parts].map(([r, names]) => `${esc(r)}：${names.join("、")}`).join("　");
 }
 
+/** 全行の出典が同じときの、表の上の 1 行（D-114） */
+const commonLine = (sup: string) => (sup ? `<p class="small">出典（全行）${sup}</p>` : "");
+
 export function tracksHtml(d: D, n: Notes): string {
-  const rows = ((d.tracks as D[] | undefined) ?? [])
+  const all_ = (d.tracks as D[] | undefined) ?? [];
+  const common = n.common(all_.map((t) => `tracks[${trackKey(t)}]`));
+  const rows = all_
     .map((t) => {
       const rec = byId.get(str(t.recording))?.data as D | undefined;
       const work = byId.get(str(rec?.work ?? t.work))?.data as D | undefined;
       const ver = rec?.version && rec.version !== "original" ? ` <span class="ver">${esc(rec.version_label ?? valueLabel("version", rec.version))}</span>` : "";
       const title = work ? link(work.id) : rec ? link(rec.id) : esc(t.title);
       const recLink = rec && work ? ` <a class="small" href="${href(str(rec.id))}">［音源］</a>` : "";
-      return `<tr><td class="num">${trackNo(t)}</td><td class="title">${title}${ver}${recLink}${n.mark(`tracks[${trackKey(t)}]`)}<div class="credit">${creditsOf(work, rec, (t.credits as D[]) ?? [])}</div></td><td class="num">${esc(rec?.duration ?? "")}</td></tr>`;
+      return `<tr><td class="num">${trackNo(t)}</td><td class="title">${title}${ver}${recLink}${n.mark(`tracks[${trackKey(t)}]`, !!common)}<div class="credit">${creditsOf(work, rec, (t.credits as D[]) ?? [])}</div></td><td class="num">${esc(rec?.duration ?? "")}</td></tr>`;
     })
     .join("");
-  return rows ? `<table class="list tracks"><thead><tr><th>No.</th><th>曲名</th><th>長さ</th></tr></thead><tbody>${rows}</tbody></table>` : "";
+  return rows ? `${commonLine(common)}<table class="list tracks"><thead><tr><th>No.</th><th>曲名</th><th>長さ</th></tr></thead><tbody>${rows}</tbody></table>` : "";
 }
 
 export function chaptersHtml(d: D, n: Notes): string {
-  const rows = ((d.chapters as D[] | undefined) ?? [])
+  const all_ = (d.chapters as D[] | undefined) ?? [];
+  const common = n.common(all_.map((c) => `chapters[${trackKey(c)}]`));
+  const rows = all_
     .map((c) => {
       const key = trackKey(c);
       const what = c.performance ? refLink(str(c.performance)) : esc(c.title);
-      return `<tr id="ch-${esc(key)}"><td class="num">${trackNo(c)}</td><td class="title">${what}${n.mark(`chapters[${key}]`)}</td><td class="num">${esc(c.duration ?? "")}</td></tr>`;
+      return `<tr id="ch-${esc(key)}"><td class="num">${trackNo(c)}</td><td class="title">${what}${n.mark(`chapters[${key}]`, !!common)}</td><td class="num">${esc(c.duration ?? "")}</td></tr>`;
     })
     .join("");
-  return rows ? `<table class="list tracks"><thead><tr><th>No.</th><th>内容</th><th>長さ</th></tr></thead><tbody>${rows}</tbody></table>` : "";
+  return rows ? `${commonLine(common)}<table class="list tracks"><thead><tr><th>No.</th><th>内容</th><th>長さ</th></tr></thead><tbody>${rows}</tbody></table>` : "";
 }
 
 /** 曲順（試作の形: 区切りの帯、歌唱はソロ以外だけ、映像化の章） */
@@ -285,6 +295,7 @@ export function setlistHtml(d: D, n: Notes): string {
   const isAll = (ps: string[]) => everyone.size > 1 && ps.length === everyone.size && ps.every((p) => everyone.has(p));
   const solo = (ps: string[]) => ps.length === 1 && ps[0] === "people/matsuura-aya";
   const hasVideo = chapterOf.size > 0;
+  const common = n.common(setlist.map((x) => `setlist[${str(x.order)}]`));
   let last = "";
   const rows = setlist
     .map((s) => {
@@ -296,10 +307,10 @@ export function setlistHtml(d: D, n: Notes): string {
       const note = [s.medley ? `メドレー：${esc(s.medley)}` : "", s.partial ? "一部だけ" : "", esc(s.note)].filter(Boolean).join("。");
       const key = str(s.order);
       const song = s.work ? link(s.work) : esc(s.title);
-      return `${head}<tr id="${esc(key)}"><td class="num">${esc(key)}</td><td class="title">${song}${n.mark(`setlist[${key}]`)}${note ? `<div class="credit">${note}</div>` : ""}</td><td class="who">${who}</td>${hasVideo ? `<td class="num">${chapterOf.get(key) ?? ""}</td>` : ""}</tr>`;
+      return `${head}<tr id="${esc(key)}"><td class="num">${esc(key)}</td><td class="title">${song}${n.mark(`setlist[${key}]`, !!common)}${note ? `<div class="credit">${note}</div>` : ""}</td><td class="who">${who}</td>${hasVideo ? `<td class="num">${chapterOf.get(key) ?? ""}</td>` : ""}</tr>`;
     })
     .join("");
-  return `<table class="list setlist"><thead><tr><th>No.</th><th>曲</th><th>歌唱（松浦亜弥のソロ以外）</th>${hasVideo ? `<th>${videoHead}</th>` : ""}</tr></thead><tbody>${rows}</tbody></table>`;
+  return `${commonLine(common)}<table class="list setlist"><thead><tr><th>No.</th><th>曲</th><th>歌唱（松浦亜弥のソロ以外）</th>${hasVideo ? `<th>${videoHead}</th>` : ""}</tr></thead><tbody>${rows}</tbody></table>`;
 }
 
 /** 本文（Markdown の段落。今のデータは地の文だけ） */
@@ -333,7 +344,7 @@ export function listTitle(d: D): string {
     return `${titleOf(d)}${d.edition ? ` ${d.edition}` : ""}${tag ? `（${tag}）` : ""}`;
   }
   if (d.type === "performance") return `${dot(d.date)} ${titleOf(d)}`;
-  if (d.type === "milestone") return `${dot(d.date)} ${str(d.description).split("。")[0]}`;
+  if (d.type === "milestone") return `${dot(d.date)} ${firstSentence(d.description)}`;
   return titleOf(d);
 }
 

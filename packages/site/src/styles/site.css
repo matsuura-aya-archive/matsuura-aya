@@ -2,6 +2,8 @@
 
 /* ===== 共通の骨組み ===== */
 * { box-sizing: border-box; }
+/* hidden 属性は、スマホの表を縦積みにする display より優先する（並べ替えで空になった年の見出しを隠す） */
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
@@ -245,7 +247,13 @@ table { border-collapse: collapse; width: 100%; }
 /* ===== スマホ（640px 以下） ===== */
 @media (max-width: 640px) {
   .cols { display: block; padding: 6px; }
-  html[data-m="k"] .topnav { display: none; }
+  /* 上の横並びメニュー（折り返す）。下の番号付きのメニューも残す */
+  html[data-m="k"] .topnav { display: flex; flex-wrap: wrap; justify-content: center; padding: 2px 4px; }
+  html[data-m="k"] .topnav a { flex: 0 0 auto; padding: 3px 7px; font-size: 12px; letter-spacing: 0; }
+  html[data-m="k"] .v-ab .topnav { background: var(--pale); border-bottom: 1px dashed var(--line); }
+  html[data-m="k"] .v-ab .topnav a { color: var(--dark); font-weight: bold; text-decoration: none; }
+  html[data-m="k"] .v-ab .topnav a.cur { color: var(--accent); }
+  html[data-m="k"] .v-f .topnav a { border-right: 0; }
   .info th { width: 6em; }
   .v-ab .logo { font-size: 20px; min-width: 0; }
 
@@ -363,3 +371,45 @@ details summary { cursor: pointer; font-size: 13px; }
 .chart svg a:hover rect { opacity: .75; }
 .chart .bar-rel rect { fill: #ff7a00; } .chart .bar-live rect { fill: #0000cc; } .chart .bar-ms rect { fill: #ff3399; }
 .v-f .chart .bar-rel rect { fill: var(--p2); } .v-f .chart .bar-live rect { fill: var(--c2); } .v-f .chart .bar-ms rect { fill: #f5b53d; }
+
+/* スマホの頭: 題の枠を薄くして高さを詰める（上の横並びのメニューと合わせて。D-110） */
+@media (max-width: 640px) {
+  html[data-m="k"] .v-ab .logo { padding: 4px 6px 2px; }
+  html[data-m="k"] .v-ab .site-head { padding: 6px 4px 2px; }
+  html[data-m="k"] .v-f .site-head { padding: 12px 4px 8px; }
+}
+/* 一覧の列（cols）。最高位は折らない */
+.list td.peak, .list td.kind { white-space: nowrap; }
+.list td.shrink { width: 1%; white-space: nowrap; }
+@media (max-width: 640px) {
+  html[data-m="k"] .list td.sung:not(:empty)::before { content: "／歌唱 "; }
+  html[data-m="k"] .list td.songs:not(:empty)::before { content: "／曲順 "; }
+}
+
+/* 2008: 3 段のカウンター（Total／直近の更新日 2 回の追加）。種類ごとの内訳は下に小さく。2003 は黒地に緑の内訳だけ */
+.counts3 { display: none; }
+.v-f .counts3 { display: grid; grid-template-columns: auto 1fr; gap: 1px 6px; margin: 6px 8px 2px; padding-bottom: 4px; border-bottom: 1px dotted var(--line); font: 11px Verdana, sans-serif; color: #666; }
+.v-f .counts3 dt { color: var(--p3); } .v-f .counts3 dd { margin: 0; text-align: right; letter-spacing: 1px; }
+.v-f .counts dt, .v-f .counter { font-size: 10px; }
+/* NEW! は 2003 だけ点滅（当時の動く NEW 画像の代わり）。2008 は止める（D-112） */
+.v-f .new { animation: none; }
+.jump { margin: 4px 0 8px; }
+.list td.w-venue { width: 8em; }
+@media (max-width: 640px) {
+  html[data-m="k"] .sched td + td::before { content: " "; }
+}
+@media (max-width: 640px) {
+  /* 曲順: 番号と曲名を 1 行に。映像の章は「映像の章 n」と添える */
+  html[data-m="k"] .setlist td.title { display: inline; }
+  html[data-m="k"] .setlist td.num:last-child:not(:first-child) { display: block; font-size: 12px; padding-left: 1.6em; }
+  html[data-m="k"] .setlist td.num:last-child:not(:first-child):not(:empty)::before { content: "映像の章 "; }
+}
+/* 開け閉めできる節（SOURCES の発行元）。見出しの帯をそのまま押せる形にする */
+details.fold > summary { list-style: none; cursor: pointer; }
+details.fold > summary::-webkit-details-marker { display: none; }
+details.fold > summary .band::after { content: " ▼"; font-size: 10px; }
+details.fold[open] > summary .band::after { content: " ▲"; }
+details.fold > summary .band { margin: 4px 0; }
+/* 網羅: 棒（■□）は折らないが、「まだ登録していない」の開け閉めは折る（スマホで横にはみ出さない） */
+.cov td.mono details { white-space: normal; font-family: inherit; }
+html .cov tbody th, html .v-ab .cov tbody th, html .v-f .cov tbody th { white-space: normal; }

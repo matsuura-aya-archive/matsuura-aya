@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   computeCoverage,
+  releaseGroupsSungByMatsuura,
   parseUniverse,
   renderCoverage,
   EdtfDate,
@@ -372,6 +373,9 @@ describe("網羅率（coverage）", () => {
       { file: "data/works/a.md", data: { id: "works/a", type: "work", name: { ja: "A", kana: "えー" }, credits: [{ role: "lyricist", ref: "people/x", as: "X" }, { role: "composer", as: "Y" }] } },
       { file: "data/works/b.md", data: { id: "works/b", type: "work", name: { ja: "B", kana: null }, credits: [] } },
       { file: "data/sources/s.md", data: { id: "sources/s", type: "source", reliability: "A", wayback: "https://web.archive.org/x", private_copy: true } },
+      // 楽曲は松浦が歌うものだけを数える（D-077）。どちらも松浦の名義の音源がある
+      { file: "data/recordings/a.md", data: { id: "recordings/a", type: "recording", work: "works/a", artist_credit: { text: "松浦亜弥", parts: [{ ref: "people/matsuura-aya" }] } } },
+      { file: "data/recordings/b.md", data: { id: "recordings/b", type: "recording", work: "works/b", artist_credit: { text: "松浦亜弥", parts: [{ ref: "people/matsuura-aya" }] } } },
     ];
     const c = computeCoverage(entities, new Map(), []);
     const work = c.fields.find((f) => f.type === "work")!;
@@ -380,6 +384,28 @@ describe("網羅率（coverage）", () => {
     expect(c.credits).toEqual({ total: 2, linked: 1 });
     expect(c.sources).toEqual({ total: 1, byRank: { A: 1 }, wayback: 1, privateCopy: 1 });
     expect(renderCoverage(c)).toContain("| 人物に結んだクレジット | 1 / 2 | 50% |");
+  });
+
+  it("作品・盤・音源・楽曲は、松浦が歌うものだけを数える（D-092、D-077、D-115）", () => {
+    const mine = { text: "松浦亜弥", parts: [{ ref: "people/matsuura-aya" }] };
+    const other = { text: "ほかの歌手", parts: [{ ref: "people/other" }] };
+    const entities = [
+      { file: "data/release-groups/m.md", data: { id: "release-groups/m", type: "release-group", artist_credit: mine } },
+      { file: "data/release-groups/o.md", data: { id: "release-groups/o", type: "release-group", artist_credit: other } },
+      { file: "data/release-groups/va.md", data: { id: "release-groups/va", type: "release-group", artist_credit: { text: "V.A.", parts: [] } } },
+      { file: "data/releases/va.md", data: { id: "releases/va", type: "release", release_group: "release-groups/va", tracks: [{ no: 1, recording: "recordings/m" }] } },
+      { file: "data/recordings/m.md", data: { id: "recordings/m", type: "recording", work: "works/m", artist_credit: mine } },
+      { file: "data/recordings/o.md", data: { id: "recordings/o", type: "recording", work: "works/o", artist_credit: other } },
+      { file: "data/works/m.md", data: { id: "works/m", type: "work" } },
+      { file: "data/works/o.md", data: { id: "works/o", type: "work" } },
+    ];
+    expect([...releaseGroupsSungByMatsuura(entities)].sort()).toEqual(["release-groups/m", "release-groups/va"]);
+    const c = computeCoverage(entities, new Map(), []);
+    expect(c.states.find((s) => s.type === "release-group")?.total).toBe(2);
+    expect(c.states.find((s) => s.type === "work")?.total).toBe(1);
+    // 盤は松浦が歌う作品の盤だけ、音源は松浦かそのグループの名義のものだけ（D-115）
+    expect(c.states.find((s) => s.type === "release")?.total).toBe(1);
+    expect(c.states.find((s) => s.type === "recording")?.total).toBe(1);
   });
 });
 

@@ -55,3 +55,52 @@ export function worksSungByMatsuura(entities: EntityFile[]): Set<string> {
   }
   return out;
 }
+
+/**
+ * 松浦が歌う作品（release-group）の ID（D-092）。DISCOGRAPHY の一覧、収録件数、網羅率はこれだけを数える
+ * - 名義に松浦かそのグループがいる作品
+ * - その名義の音源を収めた作品（V.A. など）
+ * - 映像の章（`performances/x#3`）で、松浦かそのグループが歌う作品（判定は worksSungByMatsuura の曲順と同じ）
+ */
+export function releaseGroupsSungByMatsuura(entities: EntityFile[]): Set<string> {
+  const agents = matsuuraAgents(entities);
+  const hit = (ids: string[]) => ids.some((id) => agents.has(id));
+  const byId = new Map(entities.map((e) => [String(e.data.id), e.data]));
+  const chapterSung = (ref: unknown): boolean => {
+    const [base, order] = String(ref ?? "").split("#");
+    const p = byId.get(base ?? "");
+    const item = ((p?.setlist as D[] | undefined) ?? []).find((s) => String(s.order) === order);
+    if (!p || !item) return false;
+    const sp = refs(item.performers);
+    if (sp.length) return hit(sp);
+    const performers = refs(p.performers);
+    return performers.length === 0 || performers.every((x) => agents.has(x));
+  };
+  const out = new Set<string>();
+  for (const e of entities) {
+    const d = e.data as D;
+    if (d.type === "release-group" && hit(creditRefs(d.artist_credit))) out.add(String(d.id));
+    if (d.type !== "release" || typeof d.release_group !== "string") continue;
+    const sung =
+      ((d.tracks as D[] | undefined) ?? []).some((t) => hit(creditRefs(byId.get(String(t.recording ?? ""))?.artist_credit))) ||
+      ((d.chapters as D[] | undefined) ?? []).some((c) => chapterSung(c.performance));
+    if (sung) out.add(d.release_group);
+  }
+  return out;
+}
+
+/** 松浦かそのグループの名義の音源の ID。音源の一覧と網羅率はこれだけを数える（D-115） */
+export function recordingsSungByMatsuura(entities: EntityFile[]): Set<string> {
+  const agents = matsuuraAgents(entities);
+  const out = new Set<string>();
+  for (const e of entities) if (e.data.type === "recording" && creditRefs(e.data.artist_credit).some((r) => agents.has(r))) out.add(String(e.data.id));
+  return out;
+}
+
+/** 松浦が歌う作品（releaseGroupsSungByMatsuura）の盤の ID。盤の一覧、収録件数、網羅率はこれだけを数える（D-115） */
+export function releasesSungByMatsuura(entities: EntityFile[]): Set<string> {
+  const groups = releaseGroupsSungByMatsuura(entities);
+  const out = new Set<string>();
+  for (const e of entities) if (e.data.type === "release" && groups.has(String(e.data.release_group))) out.add(String(e.data.id));
+  return out;
+}

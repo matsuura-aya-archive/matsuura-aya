@@ -41,11 +41,19 @@ const tracks = ((main?.tracks as D[]) ?? [])
     return `<tr><td class="num">${t.disc && t.disc > 1 ? `${t.disc}-` : ""}${t.no}</td><td>${title} ${ver}<div class="credit">${creditsLine(work, rec)}</div></td><td class="num">${esc(rec?.duration ?? "")}</td></tr>`;
   })
   .join("");
-const workIds = new Set(((main?.tracks as D[]) ?? []).map((t) => workOfRecording(str(t.recording)) || str(t.work)).filter(Boolean));
-const lives = [...workIds]
-  .flatMap((w) => (sungPerfsOfWork.get(w) ?? []).map((p) => ({ w, p })))
-  .sort((a, b) => byDate(a.p.date, b.p.date));
-const liveHtml = lives.map((x) => `<li><span class="date">${dot(x.p.date)}</span> ${link(x.w)} ⇒ ${link(x.p.id)}${whereOf(x.p) ? `（${esc(whereOf(x.p))}）` : ""}</li>`).join("");
+// 歌われた記録は公演ごとに 1 行。曲は収録順に並べる
+const workOrder = [...new Set(((main?.tracks as D[]) ?? []).map((t) => workOfRecording(str(t.recording)) || str(t.work)).filter(Boolean))];
+const perfWorks = new Map<string, { p: D; ws: string[] }>();
+for (const w of workOrder)
+  for (const p of sungPerfsOfWork.get(w) ?? []) {
+    const k = str(p.id);
+    if (!perfWorks.has(k)) perfWorks.set(k, { p, ws: [] });
+    perfWorks.get(k)!.ws.push(w);
+  }
+const lives = [...perfWorks.values()].sort((a, b) => byDate(a.p.date, b.p.date));
+const liveHtml = lives
+  .map((x) => `<li><span class="date">${dot(x.p.date)}</span> ${link(x.p.id)}${whereOf(x.p) ? `（${esc(whereOf(x.p))}）` : ""}<div class="credit">${x.ws.map((w) => link(w)).join("、")}</div></li>`)
+  .join("");
 const title = titleOf(d);
 ---
 <Base title={title} current="ディスコグラフィ" description={`${KIND_RG[str(d.kind)] ?? "作品"}: ${title}`} head={entityHead(d)}>

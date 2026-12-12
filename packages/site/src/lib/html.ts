@@ -44,18 +44,27 @@ export const ROLE: Record<string, string> = { lyricist: "作詞", composer: "作
 export const VERSION: Record<string, string> = { instrumental: "インストゥルメンタル", remix: "リミックス", other: "別バージョン" };
 export const PERF_KIND: Record<string, string> = { concert: "コンサート", tv: "テレビ", radio: "ラジオ", event: "イベント", festival: "フェス", fanclub: "ファンクラブ", stage: "舞台" };
 
+/** 最初の文（「。」まで）。名前の中の「。」（モーニング娘。など）では切らない */
+export function firstSentence(v: unknown): string {
+  return str(v).replace(/娘。/g, "娘\u0000").split("。")[0]!.replace(/\u0000/g, "。");
+}
+
 export const nameJa = (d: D | undefined) => str(d?.name?.ja ?? d?.name ?? d?.title ?? d?.id);
 
 export function titleOf(d: D): string {
   if (d.type === "performance") {
     const tour = d.tour ? byId.get(d.tour)?.data : undefined;
-    return d.name ? nameJa(d) : tour ? nameJa(tour) : "公演";
+    if (d.name) return nameJa(d);
+    if (tour) return nameJa(tour);
+    // 名前もツアーもない公演は、会場と種類から呼ぶ（例: 新天地 ARK でのコンサート）
+    const venue = nameJa(byId.get(str(d.venue))?.data);
+    return venue ? `${venue}${/[\x21-\x7e]$/.test(venue) ? " " : ""}での${PERF_KIND[str(d.kind)] ?? "公演"}` : PERF_KIND[str(d.kind)] ?? "公演";
   }
   if (d.type === "source") return str(d.title);
   if (d.name || d.title) return nameJa(d);
   // 名前のない種類は、日付と内容の最初の文から作る
   const short = (v: unknown) => {
-    const first = str(v).split("。")[0]!;
+    const first = firstSentence(v);
     return first.length > 40 ? `${first.slice(0, 39)}…` : first;
   };
   if (d.type === "milestone") return short(d.description) || str(d.id);
@@ -92,13 +101,28 @@ export class Notes {
   get status() {
     return statuses.get(str(this.d.id));
   }
-  /** 項目（先頭のキー）の印と出典の番号 */
-  mark(key: string): string {
-    const fields = (this.status?.fields ?? []).filter((f) => f.path === key || f.path.startsWith(key + ".") || f.path.startsWith(key + "["));
+  private fieldsOf(key: string) {
+    return (this.status?.fields ?? []).filter((f) => f.path === key || f.path.startsWith(key + ".") || f.path.startsWith(key + "["));
+  }
+  /** 項目の出典の番号（小さい順） */
+  nums(key: string): number[] {
     const refs = new Set<string>();
-    for (const f of fields) for (const s of f.supports) refs.add(s.ref);
-    const nums = [...refs].map((r) => this.list.indexOf(r) + 1).filter((n) => n > 0).sort((a, b) => a - b);
-    const sup = nums.length ? `<sup class="fn">${nums.map((n) => `<a href="#src-${n}">[${n}]</a>`).join("")}</sup>` : "";
+    for (const f of this.fieldsOf(key)) for (const s of f.supports) refs.add(s.ref);
+    return [...refs].map((r) => this.list.indexOf(r) + 1).filter((n) => n > 0).sort((a, b) => a - b);
+  }
+  sup(nums: number[]): string {
+    return nums.length ? `<sup class="fn">${nums.map((n) => `<a href="#src-${n}">[${n}]</a>`).join("")}</sup>` : "";
+  }
+  /** 表の全行（keys）の出典が同じなら、その印（表の上に 1 度だけ出す）。違えば空 */
+  common(keys: string[]): string {
+    if (keys.length < 2) return "";
+    const sets = keys.map((k) => this.nums(k).join(","));
+    return sets[0] && sets.every((x) => x === sets[0]) ? this.sup(this.nums(keys[0]!)) : "";
+  }
+  /** 項目（先頭のキー）の印と出典の番号。noRefs は、表の上に共通の印を出したときに番号を省く */
+  mark(key: string, noRefs = false): string {
+    const fields = this.fieldsOf(key);
+    const sup = noRefs ? "" : this.sup(this.nums(key));
     let badge = "";
     if (fields.some((f) => f.state === "conflict")) badge = `<span class="st st-conflict">食い違いあり</span>`;
     else if (fields.some((f) => f.state === "missing")) badge = `<span class="st st-missing">出典なし</span>`;

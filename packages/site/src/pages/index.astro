@@ -1,21 +1,24 @@
 ---
 // TOP: 入口と検索、「今日は何の日？」、更新欄（D-082、D-087、D-089）。検索は Pagefind（#172。search.js）
 import Base from "../layouts/Base.astro";
-import { counts, updates } from "../lib/data.ts";
+import { counts } from "../lib/data.ts";
+import { updateTexts } from "../lib/updates.ts";
 import { dated } from "../lib/dated.ts";
 import { dot, esc, REPO, SITE, T } from "../lib/html.ts";
 import { CC0, entityId, WEBSITE_ID } from "../lib/jsonld.ts";
 import { BASE, SITE_URL } from "../lib/urls.ts";
 
 const datedWithBase = dated.map((x) => ({ ...x, u: BASE + x.u }));
-const upd = updates
-  .map((x, i) => `<li><span class="date">${T(`[${dot(x.date)}]`, `【${x.date.slice(5).replace("-", "/")}】`)}</span> ${T(esc(x.t03), esc(x.t08))}${i < 3 ? ' <span class="new">NEW!</span>' : ""}</li>`)
+const upd = updateTexts
+  .map((x, i) => `<li><span class="date">${T(`[${dot(x.date)}]`, `【${x.date.slice(5).replace("-", "/")}】`)}</span> ${T(x.html03, x.html08)}${i < 3 ? ' <span class="new">NEW!</span>' : ""}</li>`)
   .join("");
 const entrance: [string, string, string, string][] = [
   ["discography/", "ディスコグラフィ", `シングル・アルバム・映像作品、全 ${counts.作品} 作品！`, `シングル・アルバム・映像作品（全 ${counts.作品} 作品）`],
   ["songs/", "楽曲", `作詞・作曲と、歌われた記録。全 ${counts.楽曲} 曲♪`, `作詞・作曲と、歌われた記録（全 ${counts.楽曲} 曲）`],
   ["performances/", "ライブ", `コンサートの曲順など。${counts.公演} 公演分☆`, `コンサートの曲順など（${counts.公演} 公演）`],
   ["history/", "年表", "デビューから今までの出来事を、年ごとに♪", "デビューから現在までの出来事を、年ごとに"],
+  ["sources/", "出典", "記録のもとにした資料を、発行元ごとに。信頼度つき☆", "記録のもとにした資料を、発行元ごとに（信頼度つき）"],
+  ["coverage/", "網羅率", "どこまで記録できたか、種類ごとに♪", "どこまで記録できたかを、種類ごとに"],
   ["about/", "このサイトについて", "当サイトについて・印の意味・利用条件。初めての方はこちらからどうぞ☆", "当サイトについて・印の意味・利用条件。初めての方はご一読ください。"],
 ];
 // メニューにない一覧への入口
@@ -46,7 +49,7 @@ const todayNone = T("今日の出来事は、まだ見つかっていません�
   )} />
   <h2 class="band">サイト内検索</h2>
   <form class="search" action={`${BASE}search/`} method="get" role="search">
-    <input id="q" name="q" type="search" placeholder="曲名・作品名を入れてネ（読み・ローマ字でもOK）" data-ph03="曲名・作品名を入れてネ（読み・ローマ字でもOK）" data-ph08="曲名・作品名（読み・ローマ字でも検索できます）" aria-label="検索" />
+    <input id="q" name="q" type="search" placeholder="曲名・作品名を入れてネ（読み・ローマ字でもOK）" data-ph03="曲名・作品名を入れてネ（読み・ローマ字でもOK）" data-ph08="曲名・作品名（読み・ローマ字でも検索できます）" data-ph03s="曲名・作品名（読みでもOK）" data-ph08s="曲名・作品名（読みでも可）" aria-label="検索" />
     <button type="submit">検索</button>
   </form>
   <ul id="results" class="results"></ul>

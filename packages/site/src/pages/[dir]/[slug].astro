@@ -9,7 +9,7 @@ import {
   backrefsHtml, basicRows, bodyHtml, licenseHtml, chaptersHtml, externalLinks, fieldStatusHtml, groupsOfWork, historyHtml,
   listUrl, pending, playersHtml, readingLine, recordingsOfWork, setlistHtml, tracksHtml, TYPE_LABEL, valueLabel,
 } from "../../lib/entity.ts";
-import { dot, esc, KIND_RG, link, Notes, PERF_KIND, pageFoot, T, titleOf, whereOf } from "../../lib/html.ts";
+import { dot, esc, firstSentence, KIND_RG, link, Notes, PERF_KIND, pageFoot, T, titleOf, whereOf } from "../../lib/html.ts";
 import { CC_BY } from "../../lib/license.ts";
 import { BASE, urlDir } from "../../lib/urls.ts";
 
@@ -35,7 +35,8 @@ const d = e.data as D;
 const id = str(d.id);
 const type = str(d.type);
 const n = new Notes(d);
-const title = titleOf(d);
+// 出来事のページの題は、一覧と違って 40 字で切らない（最初の文をそのまま）
+const title = type === "milestone" ? firstSentence(d.description) || titleOf(d) : titleOf(d);
 const [listName, current] = LIST[type] ?? [TYPE_LABEL[type] ?? type, ""];
 const isSource = type === "source";
 
@@ -90,6 +91,33 @@ if (isSource) {
   const basis = d.setlist_basis ? `<p class="small">曲順の根拠：${esc(valueLabel("setlist_basis", d.setlist_basis))}${n.mark("setlist_basis")}</p>` : "";
   const table = setlistHtml(d, n);
   sections.push([`曲順`, table ? basis + table : `<p>${T("曲順は、まだ調べ中です…。分かり次第UPします！", "曲順は現在調べ中です。わかり次第、更新します。")}</p>`]);
+} else if (type === "tour") {
+  // ツアーのページ: 日程の表と曲順（当時のファンサイトのツアーのページの型。LIVE の一覧はツアーを 1 行にまとめる。D-113）
+  basic = basicRows(d, n);
+  const perfs = entities
+    .filter((x) => x.data.type === "performance" && x.data.tour === id)
+    .map((x) => x.data as D)
+    .sort((a, b) => byDate(a.date, b.date) || str(a.slot).localeCompare(str(b.slot)));
+  for (const p of perfs) shown.add(str(p.id));
+  const WD = "日月火水木金土";
+  const wd = (v: unknown) => (/^\d{4}-\d{2}-\d{2}$/.test(str(v)) ? `（${WD[new Date(`${str(v)}T00:00:00Z`).getUTCDay()]}）` : "");
+  const songsOf = (p: D) => ((p.setlist as D[] | undefined) ?? []).length;
+  const rows = perfs
+    .map((p) => {
+      const v = byId.get(str(p.venue))?.data as D | undefined;
+      const pref = v?.prefecture ? `（${esc(str(v.prefecture).replace(/[都府県]$/, ""))}）` : "";
+      const k = songsOf(p);
+      return `<tr><td class="shrink"><a href="${BASE}performances/${slugOf(str(p.id))}/">${dot(p.date)}${wd(p.date)}</a></td><td>${v ? link(v.id) : ""}${pref}</td><td class="shrink">${esc(p.slot ?? "")}</td><td class="num shrink">${k ? `<a href="${BASE}performances/${slugOf(str(p.id))}/">${k} 曲</a>` : ""}</td></tr>`;
+    })
+    .join("");
+  if (rows) sections.push([`日程（${perfs.length} 公演）`, `<table class="list sched"><thead><tr><th>公演日</th><th>会場</th><th>開演</th><th>曲順</th></tr></thead><tbody>${rows}</tbody></table>`]);
+  const withSet = perfs.filter(songsOf);
+  if (withSet.length) {
+    const p = withSet[0]!;
+    const pn = new Notes(p);
+    const others = withSet.length > 1 ? `<p class="small">${T(`ほかに ${withSet.length - 1} 公演の曲順があります♪ 上の日程の表から見てネ！`, `ほかに ${withSet.length - 1} 公演の曲順があります。上の日程の表からご覧ください。`)}</p>` : "";
+    sections.push([`曲順（${[dot(p.date), esc(whereOf(p))].filter(Boolean).join(" ")}）`, `${setlistHtml(p, pn)}${others}`]);
+  }
 } else {
   basic = basicRows(d, n);
   if (type === "release" || type === "recording") player = playersHtml(d.streaming);
@@ -104,6 +132,25 @@ if (isSource) {
   if (type === "venue") {
     const map = venueMap(BASE, id);
     if (map) sections.push(["地図", map]);
+    // この会場での公演。ツアーは 1 行にまとめる（LIVE の一覧と同じ。D-113）
+    const ps = entities.filter((x) => x.data.type === "performance" && x.data.venue === id).map((x) => x.data as D).sort((a, b) => byDate(a.date, b.date) || str(a.slot).localeCompare(str(b.slot)));
+    for (const p of ps) shown.add(str(p.id));
+    const seen = new Set<string>();
+    const lines: string[] = [];
+    for (const p of ps) {
+      if (!p.tour) {
+        lines.push(`<li><span class="date">${dot(p.date)}</span> <a href="${BASE}performances/${slugOf(str(p.id))}/">${esc(titleOf(p))}</a>${p.slot ? `（${esc(p.slot)}）` : ""}</li>`);
+        continue;
+      }
+      const t = str(p.tour);
+      if (seen.has(t)) continue;
+      seen.add(t);
+      const tp = ps.filter((x) => x.tour === t);
+      const days = [...new Set(tp.map((x) => dot(x.date)))];
+      const when = days.length > 1 ? `${days[0]}〜${days.at(-1)!.slice(0, 4) === days[0]!.slice(0, 4) ? days.at(-1)!.slice(5) : days.at(-1)}` : days[0];
+      lines.push(`<li><span class="date">${when}</span> ${link(t)}（${tp.length} 公演）</li>`);
+    }
+    if (lines.length) sections.push([`この会場での公演（${ps.length} 公演）`, `<ul class="dated">${lines.join("")}</ul>`]);
   }
 }
 
@@ -115,7 +162,7 @@ const back = backrefsHtml(id, shown);
 const description = `${TYPE_LABEL[type] ?? ""}：${title}${type === "performance" ? `（${dot(d.date)}、${whereOf(d)}）` : ""}`;
 ---
 <Base title={title} current={current} description={description} head={entityHead(d)}>
-  <p class="crumb"><a href={BASE}>トップ</a> &gt; <a href={listUrl(type)}>{listName}</a> &gt; {title}</p>
+  <p class="crumb"><a href={BASE}>トップ</a> &gt; <a href={listUrl(type)}>{listName}</a> &gt; {type === "performance" && d.tour && <><Fragment set:html={link(str(d.tour))} /> &gt; </>}{type === "performance" && d.tour ? `${dot(d.date)} ${whereOf(d)}` : title}</p>
   <h1 class="page-title">{title}</h1>
   {(reading || lead) && <p class="reading" set:html={[lead, reading].filter(Boolean).join("　")} />}
   {aliases.length > 0 && <p class="small">別の表記：{aliases.join("、")}</p>}
