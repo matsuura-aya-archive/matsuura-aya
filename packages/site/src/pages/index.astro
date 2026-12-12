@@ -1,7 +1,7 @@
 ---
 // TOP: 入口と検索、「今日は何の日？」、更新欄（D-082、D-087、D-089）。検索は Pagefind（#172。search.js）
 import Base from "../layouts/Base.astro";
-import { counts } from "../lib/data.ts";
+import { all, counts } from "../lib/data.ts";
 import { updateTexts } from "../lib/updates.ts";
 import { dated } from "../lib/dated.ts";
 import { dot, esc, REPO, SITE, T } from "../lib/html.ts";
@@ -16,6 +16,8 @@ const entrance: [string, string, string, string][] = [
   ["discography/", "ディスコグラフィ", `シングル・アルバム・映像作品、全 ${counts.作品} 作品！`, `シングル・アルバム・映像作品（全 ${counts.作品} 作品）`],
   ["songs/", "楽曲", `作詞・作曲と、歌われた記録。全 ${counts.楽曲} 曲♪`, `作詞・作曲と、歌われた記録（全 ${counts.楽曲} 曲）`],
   ["performances/", "ライブ", `コンサートの曲順など。${counts.公演} 公演分☆`, `コンサートの曲順など（${counts.公演} 公演）`],
+  ["appearances/", "出演", `テレビ・ラジオに出た回を日付の順に。${all("appearance").length} 回分♪`, `テレビ・ラジオに出演した回を、日付の順に（${all("appearance").length} 回）`],
+  ["publications/", "雑誌・本", `写真集や、載った雑誌など。全 ${all("publication").length} 冊☆`, `写真集・書籍と、掲載された雑誌（全 ${all("publication").length} 冊）`],
   ["history/", "年表", "デビューから今までの出来事を、年ごとに♪", "デビューから現在までの出来事を、年ごとに"],
   ["sources/", "出典", "記録のもとにした資料を、発行元ごとに。信頼度つき☆", "記録のもとにした資料を、発行元ごとに（信頼度つき）"],
   ["coverage/", "網羅率", "どこまで記録できたか、種類ごとに♪", "どこまで記録できたかを、種類ごとに"],
@@ -23,7 +25,7 @@ const entrance: [string, string, string, string][] = [
 ];
 // メニューにない一覧への入口
 const others: [string, string][] = [
-  ["people/", "人物"], ["groups/", "グループ"], ["organizations/", "会社・団体"], ["productions/", "番組・舞台"], ["appearances/", "出演"], ["publications/", "雑誌・本"], ["editions/", "盤"], ["recordings/", "音源"],
+  ["people/", "人物"], ["groups/", "グループ"], ["organizations/", "会社・団体"], ["productions/", "番組・舞台"], ["editions/", "盤"], ["recordings/", "音源"],
   ["tours/", "ツアー"], ["venues/", "会場"], ["milestones/", "出来事"],
 ];
 const ld = {

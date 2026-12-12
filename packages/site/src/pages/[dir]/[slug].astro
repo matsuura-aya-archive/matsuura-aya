@@ -6,11 +6,11 @@ import { byDate, byId, entities, perfsOfWork, slugOf, str, sung, sungPerfsOfWork
 import { barsTable, byYear, venueMap } from "../../lib/stats.ts";
 import { entityHead } from "../../lib/jsonld.ts";
 import {
-  backrefsHtml, basicRows, bodyHtml, licenseHtml, chaptersHtml, externalLinks, fieldStatusHtml, groupsOfWork, historyHtml,
+  appearancesOf, backrefsHtml, basicRows, bodyHtml, licenseHtml, chaptersHtml, externalLinks, fieldStatusHtml, groupsOfWork, historyHtml,
   listUrl, pending, playersHtml, readingLine, recordingsOfWork, setlistHtml, tracksHtml, TYPE_LABEL, valueLabel,
 } from "../../lib/entity.ts";
-import { dot, esc, firstSentence, KIND_RG, link, Notes, PERF_KIND, pageFoot, T, titleOf, whereOf } from "../../lib/html.ts";
-import { CC_BY } from "../../lib/license.ts";
+import { dot, dotWd, esc, firstSentence, KIND_RG, link, Notes, PERF_KIND, pageFoot, T, titleOf, whereOf } from "../../lib/html.ts";
+import { CC_BY, licensedFields } from "../../lib/license.ts";
 import { BASE, urlDir } from "../../lib/urls.ts";
 
 export function getStaticPaths() {
@@ -22,6 +22,7 @@ export function getStaticPaths() {
 // 一覧のページの名前（メニューと合わせる）と、メニューで光らせる項目
 const LIST: Record<string, [string, string]> = {
   work: ["楽曲", "楽曲"], performance: ["ライブ", "ライブ"], source: ["出典", "出典"], milestone: ["年表", "年表"],
+  production: ["番組・舞台", "出演"], appearance: ["出演", "出演"], publication: ["雑誌・本", "雑誌・本"], feature: ["掲載", "雑誌・本"],
 };
 // 出典のページで見せる項目と順（D-051。private_copy は出さない）
 const SOURCE_FIELDS: [string, string][] = [
@@ -99,15 +100,13 @@ if (isSource) {
     .map((x) => x.data as D)
     .sort((a, b) => byDate(a.date, b.date) || str(a.slot).localeCompare(str(b.slot)));
   for (const p of perfs) shown.add(str(p.id));
-  const WD = "日月火水木金土";
-  const wd = (v: unknown) => (/^\d{4}-\d{2}-\d{2}$/.test(str(v)) ? `（${WD[new Date(`${str(v)}T00:00:00Z`).getUTCDay()]}）` : "");
   const songsOf = (p: D) => ((p.setlist as D[] | undefined) ?? []).length;
   const rows = perfs
     .map((p) => {
       const v = byId.get(str(p.venue))?.data as D | undefined;
       const pref = v?.prefecture ? `（${esc(str(v.prefecture).replace(/[都府県]$/, ""))}）` : "";
       const k = songsOf(p);
-      return `<tr><td class="shrink"><a href="${BASE}performances/${slugOf(str(p.id))}/">${dot(p.date)}${wd(p.date)}</a></td><td>${v ? link(v.id) : ""}${pref}</td><td class="shrink">${esc(p.slot ?? "")}</td><td class="num shrink">${k ? `<a href="${BASE}performances/${slugOf(str(p.id))}/">${k} 曲</a>` : ""}</td></tr>`;
+      return `<tr><td class="shrink"><a href="${BASE}performances/${slugOf(str(p.id))}/">${dotWd(p.date)}</a></td><td>${v ? link(v.id) : ""}${pref}</td><td class="shrink">${esc(p.slot ?? "")}</td><td class="num shrink">${k ? `<a href="${BASE}performances/${slugOf(str(p.id))}/">${k} 曲</a>` : ""}</td></tr>`;
     })
     .join("");
   if (rows) sections.push([`日程（${perfs.length} 公演）`, `<table class="list sched"><thead><tr><th>公演日</th><th>会場</th><th>開演</th><th>曲順</th></tr></thead><tbody>${rows}</tbody></table>`]);
@@ -127,6 +126,28 @@ if (isSource) {
     if (tracks) sections.push([`収録曲${(d.tracks as D[]).length ? `（${(d.tracks as D[]).length} 曲）` : ""}`, tracks]);
     const chapters = chaptersHtml(d, n);
     if (chapters) sections.push(["収録内容（章）", chapters]);
+  }
+  if (type === "production") {
+    // 出演した回（ツアーのページの日程と同じ型。D-116）。出典は回のページにある
+    const apps = appearancesOf(id);
+    for (const a of apps) shown.add(str(a.id));
+    const rows = apps.map((a) => {
+      const about = [a.episode && `「${esc(a.episode)}」`, a.billing && esc(valueLabel("billing", a.billing)), a.role && `役：${esc(a.role)}`, esc(str(a.body).trim())].filter(Boolean).join("　");
+      return `<tr><td class="shrink"><a href="${BASE}appearances/${slugOf(str(a.id))}/">${dotWd(a.date)}</a></td><td>${about}</td></tr>`;
+    });
+    if (rows.length) sections.push([`出演した回（${rows.length} 回）`, `<table class="list sched"><thead><tr><th>日付</th><th>内容</th></tr></thead><tbody>${rows.join("")}</tbody></table>`]);
+  }
+  if (type === "publication") {
+    const feats = entities.filter((x) => x.data.type === "feature" && x.data.publication === id).map((x) => x.data as D);
+    for (const f of feats) shown.add(str(f.id));
+    const rows = feats.map((f) => {
+      const memo = str(f.body).trim();
+      const kind = f.kind === "other" ? "" : esc(valueLabel("kind", f.kind));
+      return `<tr><td><a href="${BASE}features/${slugOf(str(f.id))}/">${f.name ? esc(titleOf(f)) : "松浦亜弥の掲載"}</a>${memo ? `<div class="credit">${esc(memo)}</div>` : ""}</td><td class="shrink">${kind}</td><td class="shrink">${f.pages ? `p. ${esc(f.pages)}` : ""}</td></tr>`;
+    });
+    // 掲載の項目が国立国会図書館の書誌に由来するときは、ここでも出所を書く（D-109）
+    const by = [...new Set(feats.flatMap((f) => licensedFields(f)).map((l) => `${esc(l.attribution)}（<a href="${l.license}">CC BY 4.0</a>）`))];
+    if (rows.length) sections.push(["掲載", `<table class="list feat"><thead><tr><th>記事</th><th>種類</th><th>ページ</th></tr></thead><tbody>${rows.join("")}</tbody></table>${by.length ? `<p class="small">※ 掲載の情報は、${by.join("、")}に由来します。</p>` : ""}`]);
   }
   if (type === "milestone") lead = esc(dot(d.date));
   if (type === "venue") {

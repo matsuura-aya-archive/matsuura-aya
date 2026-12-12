@@ -42,6 +42,17 @@ export const FORMAT: Record<string, string> = {
 };
 export const ROLE: Record<string, string> = { lyricist: "作詞", composer: "作曲", arranger: "編曲", chorus: "コーラス", performer: "演奏", other: "その他" };
 export const VERSION: Record<string, string> = { instrumental: "インストゥルメンタル", remix: "リミックス", other: "別バージョン" };
+/** 曜日付きの日付（2002.02.10（日））。年月日のそろわない日付は、曜日を付けない */
+export function dotWd(date: unknown): string {
+  const s = str(date);
+  return /^\d{4}-\d{2}-\d{2}$/.test(s) ? `${dot(s)}（${"日月火水木金土"[new Date(`${s}T00:00:00Z`).getUTCDay()]}）` : dot(s);
+}
+/** 期間。1 日だけなら 1 つの日付、同じ年なら終わりの年を省く。open は、終わりの分からない期間に「〜」を付けるか（映画の公開日には付けない） */
+export const span = (from: unknown, to: unknown, open = true) => {
+  const [a, b] = [str(from), str(to)];
+  if (!b) return `${dot(a)}${open ? "〜" : ""}`;
+  return a === b ? dot(a) : `${dot(a)}〜${a.slice(0, 4) === b.slice(0, 4) ? dot(b).slice(5) : dot(b)}`;
+};
 export const PERF_KIND: Record<string, string> = { concert: "コンサート", tv: "テレビ", radio: "ラジオ", event: "イベント", festival: "フェス", fanclub: "ファンクラブ", stage: "舞台" };
 
 /** 最初の文（「。」まで）。名前の中の「。」（モーニング娘。など）では切らない */

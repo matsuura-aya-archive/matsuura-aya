@@ -3,7 +3,7 @@
 import { execFileSync } from "node:child_process";
 import { ENTITY_TYPES, leaves, REF_RE, type FieldState } from "@aya/schema";
 import { all, byDate, byId, entities, REPO_ROOT, statuses, str, workOfRecording, type D } from "./data.ts";
-import { dot, esc, firstSentence, href, link, nameJa, REPO, T, titleOf } from "./html.ts";
+import { dot, esc, firstSentence, href, link, nameJa, REPO, span, T, titleOf } from "./html.ts";
 import type { Notes } from "./html.ts";
 import { licensedFields } from "./license.ts";
 import { urlDir, withBase } from "./urls.ts";
@@ -72,7 +72,7 @@ export function fmtDate(v: unknown): string {
   if (range.length === 2) return `${range[0] === ".." ? "" : dot(range[0])}〜${range[1] === ".." ? "" : dot(range[1])}`;
   return s.endsWith("?") ? `${dot(s.slice(0, -1))}（不確実）` : dot(s);
 }
-const fmtSpan = (from: unknown, to: unknown) => `${from ? fmtDate(from) : ""}〜${to ? fmtDate(to) : ""}`;
+const fmtSpan = (from: unknown, to: unknown) => from && str(from) === str(to) ? fmtDate(from) : `${from ? fmtDate(from) : ""}〜${to ? fmtDate(to) : ""}`;
 
 /** 参照（`performances/x#3` は曲順の何曲目か） */
 export function refLink(id: string): string {
@@ -322,6 +322,16 @@ export function bodyHtml(d: D, n: Notes): string {
   return ps.map((p) => `<p>${p}</p>`).join("");
 }
 
+// ---------- 番組の時期 ----------
+/** 番組に出演した回（日付の順） */
+export const appearancesOf = (id: string): D[] => all("appearance").map((e) => e.data as D).filter((a) => a.production === id).sort((a, b) => byDate(a.date, b.date));
+/** 番組・舞台の時期。放送・公開の期間がなければ、登録した出演の日付から出す（番組の期間と読まれないように「出演」を付ける）。date は並べるための始めの日付 */
+export function productionWhen(d: D): { date: string; text: string } {
+  if (d.period) return { date: str(d.period.from), text: span(d.period.from, d.period.to, d.kind !== "film") };
+  const dates = appearancesOf(str(d.id)).map((a) => str(a.date));
+  return dates.length ? { date: dates[0]!, text: `出演 ${span(dates[0], dates.at(-1))}` } : { date: "", text: "" };
+}
+
 // ---------- 関係の逆引き ----------
 export const backrefs = new Map<string, Set<string>>();
 for (const e of entities) {
@@ -356,9 +366,15 @@ export function backrefsHtml(id: string, exclude: Set<string> = new Set()): stri
   for (const type of ENTITY_TYPES) {
     const group = back.filter((b) => b.type === type).sort((a, b) => (type === "performance" || type === "milestone" || type === "appearance" ? byDate(a.date, b.date) : listTitle(a).localeCompare(listTitle(b), "ja")));
     if (!group.length) continue;
-    const items = group.map((b) => `<li>${link(b.id, listTitle(b))}</li>`).join("");
+    // 番組と本は、時期・発売日を付けて古い順に並べる（日付のないものは最後）
+    const when = (b: D) => (type === "production" ? productionWhen(b) : { date: str(b.release_date), text: dot(b.release_date) });
+    const dated = type === "production" || type === "publication";
+    if (dated) group.sort((a, b) => (when(a).date || "9999").localeCompare(when(b).date || "9999"));
+    const items = group.map((b) => `<li>${dated && when(b).text ? `<span class="date">${when(b).text}</span> ` : ""}${link(b.id, listTitle(b))}</li>`).join("");
     const label = `${TYPE_LABEL[type]}（${group.length}）`;
-    out += group.length > 12 ? `<details><summary>${label}</summary><ul class="plain-list">${items}</ul></details>` : `<h3 class="sub">${label}</h3><ul class="plain-list">${items}</ul>`;
+    // 放送局や出版社のページは、番組や本の一覧が本体なので畳まない
+    const fold = group.length > 12 && !(dated && byId.get(id)?.data.type === "organization");
+    out += fold ? `<details><summary>${label}</summary><ul class="plain-list">${items}</ul></details>` : `<h3 class="sub">${label}</h3><ul class="plain-list">${items}</ul>`;
   }
   return out;
 }

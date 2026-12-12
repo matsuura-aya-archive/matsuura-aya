@@ -1,10 +1,11 @@
 // 一覧のページの中身（#170。D-082: 即時の絞り込み・並べ替え・件数）。
 // 種類ごとに、表の列、行の値（data-*）、絞り込み、並べ替えを決める。描画は components/ListPage.astro
+import { REF_RE } from "@aya/schema";
 import { all, byId, statuses, str, sung, sungGroup, sungPerfsOfWork, sungRecording, sungRelease, type D } from "./data.ts";
 import { liveStats, venueMap } from "./stats.ts";
 import { BASE } from "./urls.ts";
-import { artistCredit, backrefs, groupsOfWork, TYPE_LABEL, valueLabel } from "./entity.ts";
-import { dot, esc, firstSentence, FORMAT, KIND_RG, link, nameJa, PERF_KIND, T, titleOf } from "./html.ts";
+import { appearancesOf, artistCredit, backrefs, groupsOfWork, productionWhen, TYPE_LABEL, valueLabel } from "./entity.ts";
+import { dot, dotWd, esc, firstSentence, FORMAT, KIND_RG, link, nameJa, PERF_KIND, T, titleOf } from "./html.ts";
 
 export type Row = {
   cells: string[];
@@ -229,6 +230,18 @@ function simple(type: string, opts: Partial<ListDef> & { heads: string[]; row: (
 }
 const withRefs = (id: unknown) => backrefs.get(str(id))?.size ?? 0;
 
+// ---------- 番組・舞台、出演、雑誌・本（D-116） ----------
+/** 番組・舞台の節の順。番組は、レギュラーとそれ以外に分ける */
+const PRODUCTION_ORDER: [string, string][] = [
+  ["drama", "ドラマ"], ["film", "映画"], ["stage", "舞台"], ["regular", "レギュラー番組"], ["tv-program", "テレビ番組（ゲストなど）"], ["radio-program", "ラジオ番組（ゲストなど）"],
+  ["web", "Web"], ["cm", "CM"], ["other", "その他"],
+];
+/** 雑誌・本の節の順 */
+const PUBLICATION_ORDER = ["photobook", "book", "mook", "magazine", "other"];
+const credit = (html: string) => (html ? `<div class="credit">${html}</div>` : "");
+/** 番組の放送局・制作の名前 */
+const orgNames = (d: D) => ((d.organizations as unknown[] | undefined) ?? []).map((o) => esc(nameJa(byId.get(str(o))?.data))).filter(Boolean).join("、");
+
 const DEFS: Record<string, () => ListDef> = {
   "release-group": discography,
   work: songs,
@@ -329,44 +342,99 @@ const DEFS: Record<string, () => ListDef> = {
       heads: ["名前", "種類"],
       row: (d) => ({ data: { title: reading(d) }, cells: [`${link(d.id)}${statusMark(d.id)}`, esc(valueLabel("kind", d.kind))] }),
     }),
-  production: () =>
-    simple("production", {
-      heads: ["番組・舞台", "種類", "期間"],
-      row: (d) => ({ data: { title: reading(d), date: dateKey(d.period?.from) }, cells: [`${link(d.id)}${statusMark(d.id)}`, esc(valueLabel("kind", d.kind)), d.period ? `<span class="date">${dot(d.period.from)}〜${dot(d.period.to)}</span>` : ""] }),
-      sorts: [BY_TITLE, { label: "始め（古い順）", key: "date" }],
-      lead: T("出演したテレビ番組・ドラマ・舞台などの一覧です♪", "出演したテレビ番組・ドラマ・舞台などの一覧です。"),
-    }),
+  production: () => {
+    const kindOf = (d: D) => {
+      const k = str(d.kind);
+      return k !== "tv-program" && k !== "radio-program" ? k : d.regular ? "regular" : k;
+    };
+    const def = simple("production", {
+      current: "出演",
+      heads: ["番組・舞台", "種類", "時期", "出演"],
+      cols: ["", "kind shrink", "when shrink", "num times shrink"],
+      row: (d) => {
+        const n = appearancesOf(str(d.id)).length;
+        const { date: at, text: when } = productionWhen(d);
+        const date = dateKey(at);
+        const gi = String(Math.max(0, PRODUCTION_ORDER.findIndex(([k]) => k === kindOf(d)))).padStart(2, "0");
+        return {
+          group: kindOf(d),
+          year: yearOf(at),
+          data: { kind: str(d.kind), title: reading(d), date, gk: `${gi}|${date}`, n },
+          cells: [`${link(d.id)}${statusMark(d.id)}${credit(orgNames(d))}`, esc(valueLabel("kind", d.kind)), when ? `<span class="date">${when}</span>` : "", n ? `${n} 回` : ""],
+        };
+      },
+      sorts: [{ label: "種類ごと（古い順）", key: "gk", sec: "group" }, { label: "時期（古い順）", key: "date" }, { label: "時期（新しい順）", key: "date", desc: true }, BY_TITLE, { label: "出演の回数（多い順）", key: "n", desc: true, num: true }],
+      dateKey: "date",
+      lead: T(
+        `出演したテレビ番組・ドラマ・映画・舞台などの一覧です♪ 出演した回を日付の順に見たい方は<a href="${BASE}appearances/">出演の一覧</a>へどうぞ☆`,
+        `出演したテレビ番組・ドラマ・映画・舞台などの一覧です。出演した回は、<a href="${BASE}appearances/">出演の一覧</a>に日付の順で載せています。`,
+      ),
+    });
+    def.groups = PRODUCTION_ORDER.filter(([k]) => def.rows.some((r) => r.group === k));
+    return def;
+  },
   appearance: () => {
     const def = simple("appearance", {
-      heads: ["日付", "番組", "種類"],
+      current: "出演",
+      unit: "回",
+      heads: ["日付", "番組", "放送局", "種類"],
+      cols: ["shrink", "", "", "kind shrink"],
       row: (d) => {
-        const kind = str((byId.get(str(d.production))?.data as D | undefined)?.kind);
+        const prod = byId.get(str(d.production))?.data as D | undefined;
+        const kind = str(prod?.kind);
         return {
           year: yearOf(d.date),
           data: { kind, year: yearOf(d.date), date: dateKey(d.date), title: titleOf(d) },
-          cells: [`<span class="date">${dot(d.date)}</span>`, `${link(d.id, titleOf(d).replace(/（[^（]*）$/, ""))}${statusMark(d.id)}`, esc(valueLabel("kind", kind))],
+          cells: [`<span class="date">${dotWd(d.date)}</span>`, `${link(d.id, titleOf(d).replace(/（[^（]*）$/, ""))}${statusMark(d.id)}`, prod ? orgNames(prod) : "", esc(valueLabel("kind", kind))],
         };
       },
       sorts: BY_DATE,
       dateKey: "date",
-      lead: T("テレビやラジオなどに出演した回の一覧です♪ 当時の告知にある予定をもとにしたものもあります。", "テレビやラジオなどに出演した回の一覧です。当時の告知にある予定をもとにしたものを含みます。"),
+      lead: T(
+        `テレビやラジオなどに出演した回の一覧です♪ 当時の告知にある予定をもとにしたものもあります。ドラマ・映画・舞台・CM やレギュラー番組は<a href="${BASE}productions/">番組・舞台の一覧</a>へどうぞ☆`,
+        `テレビやラジオなどに出演した回の一覧です。当時の告知にある予定をもとにしたものを含みます。ドラマ・映画・舞台・CM やレギュラー番組は、<a href="${BASE}productions/">番組・舞台の一覧</a>をご覧ください。`,
+      ),
     });
     def.filters = [{ key: "kind", label: "種類", options: optionsOf(def.rows, "kind").map(([v]) => [v, valueLabel("kind", v)]) }, yearFilter(def.rows)];
     return def;
   },
   publication: () => {
+    // 載り方（表紙、インタビューなど）。種類の分からない掲載（other）は出さない
+    const featured = new Map<string, Set<string>>();
+    for (const e of all("feature")) {
+      const f = e.data as D;
+      if (f.kind === "other") continue;
+      const id = str(f.publication);
+      (featured.get(id) ?? featured.set(id, new Set()).get(id)!).add(valueLabel("kind", f.kind));
+    }
     const def = simple("publication", {
+      current: "雑誌・本",
+      unit: "冊",
       heads: ["発売日", "書名・誌名", "種類"],
-      row: (d) => ({
-        year: yearOf(d.release_date),
-        data: { kind: str(d.kind), year: yearOf(d.release_date), date: dateKey(d.release_date), title: reading(d) },
-        cells: [`<span class="date">${dot(d.release_date)}</span>`, `${link(d.id)}${statusMark(d.id)}`, esc(valueLabel("kind", d.kind))],
-      }),
-      sorts: BY_DATE,
+      cols: ["shrink", "", "kind shrink"],
+      row: (d) => {
+        const gi = String(Math.max(0, PUBLICATION_ORDER.indexOf(str(d.kind)))).padStart(2, "0");
+        // 雑誌の名前の「（2001年12月1日発売）」は、左の列の発売日と同じなら一覧では省く
+        const [y, m, day] = str(d.release_date).split("-").map(Number);
+        const issued = `（${y}年${m}月${day}日発売）`;
+        const publisher = REF_RE.test(str(d.publisher)) ? nameJa(byId.get(str(d.publisher))?.data) : str(d.publisher);
+        return {
+          group: str(d.kind),
+          year: yearOf(d.release_date),
+          data: { kind: str(d.kind), year: yearOf(d.release_date), date: dateKey(d.release_date), gk: `${gi}|${dateKey(d.release_date)}`, title: reading(d) },
+          cells: [
+            `<span class="date">${dot(d.release_date) || "発売日不明"}</span>`,
+            `${link(d.id, titleOf(d).replace(issued, ""))}${statusMark(d.id)}${credit([esc(publisher), d.photographer && `撮影：${esc(d.photographer)}`].filter(Boolean).join("　"))}`,
+            `${esc(valueLabel("kind", d.kind))}${credit([...(featured.get(str(d.id)) ?? [])].map(esc).join("、"))}`,
+          ],
+        };
+      },
+      sorts: [{ label: "種類ごと（古い順）", key: "gk", sec: "group" }, { label: "発売日（古い順）", key: "date" }, { label: "発売日（新しい順）", key: "date", desc: true }, { label: "題名（読みの順）", key: "title" }],
       dateKey: "date",
-      lead: T("写真集や本の一覧です♪", "写真集や書籍の一覧です。"),
+      lead: T("写真集や本、載った雑誌の一覧です♪", "写真集や書籍と、掲載された雑誌の一覧です。"),
     });
     def.filters = [{ key: "kind", label: "種類", options: optionsOf(def.rows, "kind").map(([v]) => [v, valueLabel("kind", v)]) }, yearFilter(def.rows)];
+    def.groups = PUBLICATION_ORDER.filter((k) => def.rows.some((r) => r.group === k)).map((k) => [k, valueLabel("kind", k)]);
     return def;
   },
   feature: () =>
