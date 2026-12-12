@@ -1,0 +1,31 @@
+# データとコードの検査とサイトのビルド（docs/PLAN.md §12.1）。check（PR）と main（main への push）が使う
+# 手元の代わりの ops/github/local-ci.mjs と、検査の内容をそろえる
+name: check
+description: 型検査、テスト、データの検査、サイトのビルド
+runs:
+  using: composite
+  steps:
+    # pnpm の保存領域はキャッシュしない。実測では、キャッシュの復元と install の時間の差がなかった
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 26
+    # pnpm/action-setup は 9 秒かかるので、npm で同じ版を入れる
+    - name: pnpm を入れる
+      shell: bash
+      run: npm install -g "pnpm@$(node -p "require('./package.json').packageManager.split(/[@+]/)[1]")"
+    - shell: bash
+      run: pnpm install --frozen-lockfile
+    - shell: bash
+      run: pnpm typecheck
+    - shell: bash
+      run: pnpm test
+    - name: schemas/ が最新か
+      shell: bash
+      run: node packages/schema/scripts/gen-json-schema.ts --check
+    - shell: bash
+      run: pnpm aya validate
+    - name: data/ の索引が最新か
+      shell: bash
+      run: pnpm aya index --check
+    - shell: bash
+      run: pnpm site:build

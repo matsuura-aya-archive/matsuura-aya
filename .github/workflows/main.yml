@@ -1,5 +1,6 @@
-# main への PR を経由しない変更を見つけて知らせる（docs/PLAN.md §10.5）
-name: guard-main
+# main への push の検査。PR の検査の後に main が進んでいることがあるので、マージした後の形でもう一度確かめる
+# あわせて、PR を経由しない変更を見つけて知らせる（docs/PLAN.md §10.5）
+name: main
 on:
   push:
     branches: [main]
@@ -9,10 +10,17 @@ permissions:
   # コミットに結び付いた PR を読む（listPullRequestsAssociatedWithCommit）
   pull-requests: read
 jobs:
-  guard:
+  main:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/github-script@v7
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/check
+      # 検査が失敗しても必ず行う。コミットと PR の結び付きが API に出るまで待つことがあるので、検査の後に置く
+      - name: PR を経由しない変更がないか
+        if: always()
+        uses: actions/github-script@v7
         env:
           DISCORD_WEBHOOK: ${{ secrets.AYA_DISCORD_WEBHOOK }}
         with:

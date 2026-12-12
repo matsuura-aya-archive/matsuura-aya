@@ -1,95 +1,171 @@
-# レビュー判定（docs/adr/0006）
+# レビュー判定とマージ（docs/adr/0006）
 #
-# - 判定のコードは、マージ先（main）のものを使う。PR の側のコードは実行しない。PR からはデータのファイルを読むだけ
-# - 「自動」ならチェックを通す。「要確認」なら、ユーザー（リポジトリ変数 AYA_REVIEWER）が今のコミットを承認するまで失敗にする
+# - check が成功した後と、AYA_REVIEWER がレビューしたときに動く
+# - 判定のコードは main のものを使う。PR の側のコードは実行しない。PR からはデータのファイルを読むだけ
+# - 「自動」か、AYA_REVIEWER が今のコミットを承認した「要確認」の PR だけを、check の成功を確かめてからマージする
 # - 判定の理由を PR にコメントし、PR の本文に Review: auto / human を書く（マージのコミットに残る）
+# - workflow_run のジョブは PR のチェックに出ないので、結果をコミットのステータス review-gate に書く
 name: review-gate
 on:
-  pull_request_target:
-    types: [opened, synchronize, reopened, edited, ready_for_review]
+  workflow_run:
+    workflows: [check]
+    types: [completed]
   pull_request_review:
     types: [submitted, dismissed]
 permissions:
   contents: read
+  actions: read
   pull-requests: write
-concurrency:
-  group: review-gate-${{ github.event.pull_request.number }}
-  cancel-in-progress: true
+  statuses: write
 jobs:
   gate:
+    # 条件に合わない起動は skip になり、課金されない
+    if: >-
+      (github.event_name == 'workflow_run'
+        && github.event.workflow_run.event == 'pull_request'
+        && github.event.workflow_run.conclusion == 'success')
+      || (github.event_name == 'pull_request_review'
+        && github.event.pull_request.base.ref == 'main'
+        && github.event.review.user.login == vars.AYA_REVIEWER
+        && github.event.review.state != 'commented')
     runs-on: ubuntu-latest
     steps:
+      - name: 対象の PR
+        id: pr
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const run = context.payload.workflow_run;
+            const from = context.payload.pull_request;
+            const sha = run ? run.head_sha : from.head.sha;
+            const head = run ? `${run.head_repository.owner.login}:${run.head_branch}` : from.head.label;
+            const prs = (await github.rest.pulls.list({ owner, repo, state: "open", base: "main", head })).data;
+            const pr = prs.find((p) => p.head.sha === sha);
+            if (!pr) return core.info("対象の PR がない（閉じたか、新しいコミットがある）");
+            core.setOutput("number", pr.number);
+            core.setOutput("sha", sha);
+            core.setOutput("ref", pr.head.ref);
+            core.setOutput("repo", pr.head.repo.full_name);
       - name: 判定のコード（main）
+        if: steps.pr.outputs.number
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.base.ref }}
+          ref: main
           path: base
           fetch-depth: 0
+          persist-credentials: false
       - name: PR のデータ（実行しない）
+        if: steps.pr.outputs.number
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ steps.pr.outputs.sha }}
+          repository: ${{ steps.pr.outputs.repo }}
           path: pr
           fetch-depth: 0
           persist-credentials: false
-      # 非公開リポジトリでも認証なしで取れるよう、手元の main のチェックアウトから取り込む
-      - name: マージ先を PR の側に取り込む
-        run: git -C pr fetch --no-tags "$GITHUB_WORKSPACE/base" "HEAD:refs/aya/base"
-      - uses: pnpm/action-setup@v4
-        with:
-          package_json_file: base/package.json
-      - uses: actions/setup-node@v4
+      - if: steps.pr.outputs.number
+        uses: actions/setup-node@v4
         with:
           node-version: 26
-      - run: pnpm install --frozen-lockfile
-        working-directory: base
       - name: 判定
-        id: classify
+        if: steps.pr.outputs.number
         env:
-          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          HEAD_REF: ${{ steps.pr.outputs.ref }}
           FORCE_REVIEW: ${{ vars.AYA_FORCE_REVIEW }}
         run: |
+          # 非公開リポジトリでも認証なしで取れるよう、手元の main のチェックアウトから取り込む
+          git -C pr fetch --no-tags "$GITHUB_WORKSPACE/base" "HEAD:refs/aya/base"
+          cd base
+          npm install -g "pnpm@$(node -p "require('./package.json').packageManager.split(/[@+]/)[1]")"
+          pnpm install --frozen-lockfile
+          cd ..
           args=(classify --root "$GITHUB_WORKSPACE/pr" --base refs/aya/base --branch "$HEAD_REF" --json)
           [[ "$FORCE_REVIEW" == "true" ]] && args+=(--force-review)
           node base/packages/cli/src/main.ts "${args[@]}" > classify.json
           cat classify.json
-      - name: 結果を PR に書き、チェックの成否を決める
+      - name: 結果を PR に書き、マージするかを決める
+        if: steps.pr.outputs.number
+        id: decide
         uses: actions/github-script@v7
         env:
           REVIEWER: ${{ vars.AYA_REVIEWER }}
+          NUMBER: ${{ steps.pr.outputs.number }}
+          SHA: ${{ steps.pr.outputs.sha }}
         with:
           script: |
             const fs = require("node:fs");
             const result = JSON.parse(fs.readFileSync("classify.json", "utf8"));
-            const pr = context.payload.pull_request;
             const { owner, repo } = context.repo;
-            const reviewer = process.env.REVIEWER;
+            const { REVIEWER: reviewer, SHA: sha } = process.env;
+            const pull_number = Number(process.env.NUMBER);
+            const pr = (await github.rest.pulls.get({ owner, repo, pull_number })).data;
+            const auto = result.decision === "auto";
 
             let approved = false;
-            if (result.decision === "review" && reviewer) {
-              const reviews = await github.paginate(github.rest.pulls.listReviews, { owner, repo, pull_number: pr.number });
-              const mine = reviews.filter((r) => r.user.login === reviewer && r.commit_id === pr.head.sha);
+            if (!auto && reviewer) {
+              const reviews = await github.paginate(github.rest.pulls.listReviews, { owner, repo, pull_number });
+              const mine = reviews.filter((r) => r.user?.login === reviewer && r.commit_id === sha);
               approved = mine.length > 0 && mine[mine.length - 1].state === "APPROVED";
             }
-            const mode = result.decision === "auto" ? "auto" : "human";
 
             // 本文の Review: 行を書き換える
             const body = (pr.body ?? "").replace(/\n?Review: (auto|human)\s*$/m, "");
-            const newBody = `${body.trimEnd()}\n\nReview: ${mode}\n`;
-            if (newBody !== pr.body) await github.rest.pulls.update({ owner, repo, pull_number: pr.number, body: newBody });
+            const newBody = `${body.trimEnd()}\n\nReview: ${auto ? "auto" : "human"}\n`;
+            if (newBody !== pr.body) await github.rest.pulls.update({ owner, repo, pull_number, body: newBody });
 
             // 理由のコメント（1 件を書き換えて使う）
             const marker = "<!-- aya-review-gate -->";
-            const lines = result.decision === "auto"
+            const lines = auto
               ? ["判定: **自動**。検査がすべて通れば自動でマージする。"]
-              : ["判定: **要確認**。承認するまでマージしない。", "", ...result.reasons.map((r) => `- ${r.message}${r.file ? `: \`${r.file}\`` : ""}${r.path ? ` \`${r.path}\`` : ""}`)];
-            const text = `${marker}\n${lines.join("\n")}\n\n判定したコード: \`${context.payload.pull_request.base.ref}\`、コミット ${pr.head.sha.slice(0, 7)}`;
-            const comments = await github.paginate(github.rest.issues.listComments, { owner, repo, issue_number: pr.number });
+              : ["判定: **要確認**。承認するまでマージしない。", "", ...result.reasons.slice(0, 100).map((r) => `- ${r.message}${r.file ? `: \`${r.file}\`` : ""}${r.path ? ` \`${r.path}\`` : ""}`), ...(result.reasons.length > 100 ? [`- ほか ${result.reasons.length - 100} 件`] : [])];
+            const text = `${marker}\n${lines.join("\n")}\n\n判定したコード: \`main\`、コミット ${sha.slice(0, 7)}`;
+            const comments = await github.paginate(github.rest.issues.listComments, { owner, repo, issue_number: pull_number });
             const existing = comments.find((c) => c.body?.startsWith(marker));
             if (existing) await github.rest.issues.updateComment({ owner, repo, comment_id: existing.id, body: text });
-            else await github.rest.issues.createComment({ owner, repo, issue_number: pr.number, body: text });
+            else await github.rest.issues.createComment({ owner, repo, issue_number: pull_number, body: text });
 
-            if (result.decision === "review" && !approved) {
-              core.setFailed(reviewer ? `要確認: ${reviewer} の承認を待っている` : "要確認: リポジトリ変数 AYA_REVIEWER が設定されていない");
-            }
+            // 承認を待つ間は pending（通っていない）にする
+            const passed = auto || approved;
+            await github.rest.repos.createCommitStatus({
+              owner, repo, sha,
+              context: "review-gate",
+              state: passed ? "success" : "pending",
+              description: auto ? "自動" : approved ? `要確認: ${reviewer} が承認した` : reviewer ? `要確認: ${reviewer} の承認を待っている` : "要確認: リポジトリ変数 AYA_REVIEWER が設定されていない",
+            });
+            if (!passed) return;
+            if (pr.draft) return core.info("下書きなのでマージしない");
+
+            // 承認が check より先のときは、check の成功で起動した側がマージする
+            const runs = (await github.rest.actions.listWorkflowRuns({ owner, repo, workflow_id: "check.yml", event: "pull_request", head_sha: sha, per_page: 100 })).data.workflow_runs;
+            const latest = runs.sort((a, b) => b.run_number - a.run_number)[0];
+            if (latest?.conclusion !== "success") return core.info("check がまだ成功していない");
+            core.setOutput("merge", "true");
+      # GITHUB_TOKEN でマージすると次のワークフローが起動しないので、App のトークンを使う。マージするときだけ作る
+      - id: app
+        if: steps.decide.outputs.merge == 'true'
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ vars.AYA_APP_ID }}
+          private-key: ${{ secrets.AYA_APP_PRIVATE_KEY }}
+      - name: マージ
+        if: steps.decide.outputs.merge == 'true'
+        uses: actions/github-script@v7
+        env:
+          NUMBER: ${{ steps.pr.outputs.number }}
+          SHA: ${{ steps.pr.outputs.sha }}
+        with:
+          github-token: ${{ steps.app.outputs.token }}
+          script: |
+            const { owner, repo } = context.repo;
+            const pull_number = Number(process.env.NUMBER);
+            const pr = (await github.rest.pulls.get({ owner, repo, pull_number })).data;
+            if (pr.state !== "open" || pr.draft || pr.base.ref !== "main") return core.info("開いていないか、下書きか、マージ先が main でない");
+            // sha を渡すので、判定の後に push されていればマージは失敗する
+            await github.rest.pulls.merge({
+              owner, repo, pull_number, sha: process.env.SHA,
+              merge_method: "squash",
+              commit_title: `${pr.title} (#${pr.number})`,
+              commit_message: pr.body ?? "",
+            });
+            core.info(`#${pr.number} をマージした`);

@@ -1,0 +1,19 @@
+# PR の検査（docs/PLAN.md §12.1）。成功すると review-gate が起動し、判定とマージを行う
+# 課金はジョブごとに 1 分単位の切り上げなので、検査とビルドを 1 つのジョブにまとめる
+# main 以外への PR は検査しない。マージ先を後から main に変えた PR は、閉じて開き直すと検査される
+name: check
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/check
