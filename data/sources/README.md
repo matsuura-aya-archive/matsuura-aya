@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-1380 件。[データの一覧に戻る](../README.md)
+1383 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -256,8 +256,11 @@
 | [松浦亜弥　資生堂ティセラCM出演決定！](helloproject-news-aya-cm.md) |  | A |
 | [☆松浦亜弥、1日警察署長に挑戦☆](helloproject-news-aya-syotyo.md) |  | A |
 | [松浦亜弥×藤本美貴　新ユニット『GAM(ギャム)』　結成](helloproject-newslist-gam-0606152600.md) |  | A |
+| [松浦亜弥DVD「LIVE　IN　上海」発売延期のお知らせ](helloproject-newslist-matsuura-0609271200.md) |  | A |
 | [ニッポン放送podcast「松浦亜弥のオールナイトニッポン　水深25時」スタート!](helloproject-newslist-matsuura-0609292035.md) |  | A |
+| [松浦亜弥　NEWアルバム「ダブルレインボウ」発売記念イベント　決定！](helloproject-newslist-matsuura-0709131530.md) |  | A |
 | [WOWOW「コラボ☆ラボ」に松浦亜弥がレギュラー出演決定！](helloproject-newslist-matsuura-0804011330.md) |  | A |
+| [FC会員の皆様へ松浦亜弥「ミュージックファイター」観覧受付のお知らせ](helloproject-newslist-matsuura-0805021900.md) |  | A |
 | [FC会員の皆様へ松浦亜弥「HEY!HEY!HEY!」観覧受付のお知らせ](helloproject-newslist-matsuura-0805141800.md) |  | A |
 | [9/23（火・祝）松浦亜弥 出演、ドキュメンタリーフィルム 「きずな＋ ～上海に瞳をこらして～」東京ミッドタウンで開催！](helloproject-newslist-matsuura-0809181630.md) |  | A |
 | [モーニング娘。おとめ組 official web site: プロフィール](helloproject-otome-profile-2003.md) |  | A |

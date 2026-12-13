@@ -2,7 +2,7 @@
 
 # 会場（venues）
 
-143 件。[データの一覧に戻る](../README.md)
+144 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -119,6 +119,7 @@
 | [新天地 ARK](shanghai-xintiandi-ark.md) | 確認済み |
 | [渋川市民会館](shibukawa-shimin-kaikan.md) | 確認済み |
 | [Shibuya O-EAST](shibuya-o-east.md) | 確認済み |
+| [品川インターシティホール](shinagawa-intercity-hall.md) | 確認済み |
 | [品川プリンスホテル アネックスタワー プリンスホール](shinagawa-prince-hotel-annex-tower-prince-hall.md) | 確認済み |
 | [品川プリンスホテル エグゼクティブタワー メインバンケットホール](shinagawa-prince-hotel-executive-tower-main-banquet-hall.md) | 確認済み |
 | [静岡市民文化会館](shizuoka-shimin-bunka-kaikan.md) | 確認済み |
