@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-1383 件。[データの一覧に戻る](../README.md)
+1384 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -243,6 +243,7 @@
 | [松浦亜弥 official web site ニュース（2004年6月5日の保存）](helloproject-matsuuraaya-news-20040605.md) |  | A |
 | [松浦亜弥 official web site ニュース（2004年6月11日の保存）](helloproject-matsuuraaya-news-20040611.md) |  | A |
 | [松浦亜弥 official web site ニュース（2004年6月24日の保存）](helloproject-matsuuraaya-news-20040624.md) |  | A |
+| [松浦亜弥 official web site ニュース（2004年7月7日の保存）](helloproject-matsuuraaya-news-20040707.md) |  | A |
 | [松浦亜弥 official web site ニュース（2004年11月16日の保存）](helloproject-matsuuraaya-news-20041116.md) |  | A |
 | [松浦亜弥 official web site ニュース（2005年3月3日の保存）](helloproject-matsuuraaya-news-20050303.md) |  | A |
 | [松浦亜弥 official web site ニュース（2005年4月1日の保存）](helloproject-matsuuraaya-news-20050401.md) |  | A |

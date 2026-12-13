@@ -2,7 +2,7 @@
 
 # 出版物（publications）
 
-82 件。[データの一覧に戻る](../README.md)
+148 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -87,4 +87,70 @@
 | [一度は見たい! アイドル＆グラビア名作写真集ガイド](idol-gravure-meisaku-shashinshu-guide.md) | 2025-01-24 | book | 確認済み |
 | [阿部和重覚書](abe-kazushige-oboegaki.md) | 2026-03-27 | book | 確認済み |
 | [平成かわいい文化史](heisei-kawaii-bunkashi.md) | 2026-07-28 | book | 確認済み |
+| [weekly oricon（号は不明）](helloproject-magazine-20011008-01.md) |  | magazine | 確認済み |
+| [月刊スカウト（号は不明）](helloproject-magazine-20011008-02.md) |  | magazine | 確認済み |
+| [ザッピィ（号は不明）](helloproject-magazine-20011203-01.md) |  | magazine | 確認済み |
+| [月刊歌謡曲（号は不明）](helloproject-magazine-20011203-02.md) |  | magazine | 確認済み |
+| [JUNON（号は不明）](helloproject-magazine-20011203-03.md) |  | magazine | 確認済み |
+| [What's in?（号は不明）](helloproject-magazine-20011203-04.md) |  | magazine | 確認済み |
+| [ザッピィ（別冊）（号は不明）](helloproject-magazine-20011203-05.md) |  | magazine | 確認済み |
+| [ウルトラONE（号は不明）](helloproject-magazine-20011203-06.md) |  | magazine | 確認済み |
+| [CDデータ（号は不明）](helloproject-magazine-20011203-07.md) |  | magazine | 確認済み |
+| [CD HITS!（号は不明）](helloproject-magazine-20011203-08.md) |  | magazine | 確認済み |
+| [週刊少年マガジン（号は不明）](helloproject-magazine-20011203-09.md) |  | magazine | 確認済み |
+| [iモードスタイル（号は不明）](helloproject-magazine-20011203-10.md) |  | magazine | 確認済み |
+| [B.L.T（号は不明）](helloproject-magazine-20011203-11.md) |  | magazine | 確認済み |
+| [SONG KONG（号は不明）](helloproject-magazine-20011203-12.md) |  | magazine | 確認済み |
+| [月刊スカイパーフェクTV!（号は不明）](helloproject-magazine-20011203-13.md) |  | magazine | 確認済み |
+| [プチSeven（号は不明）](helloproject-magazine-20011211-01.md) |  | magazine | 確認済み |
+| [小学5年生（号は不明）](helloproject-magazine-20011211-02.md) |  | magazine | 確認済み |
+| [小学6年生（号は不明）](helloproject-magazine-20011211-03.md) |  | magazine | 確認済み |
+| [mina（号は不明）](helloproject-magazine-20020127-01.md) |  | magazine | 確認済み |
+| [GIRLSザッピィ（号は不明）](helloproject-magazine-20020127-02.md) |  | magazine | 確認済み |
+| [GIRL POP増刊（号は不明）](helloproject-magazine-20020127-03.md) |  | magazine | 確認済み |
+| [COOL TRANS（号は不明）](helloproject-magazine-20020127-04.md) |  | magazine | 確認済み |
+| [ヤングマガジン（号は不明）](helloproject-magazine-20020211-01.md) |  | magazine | 確認済み |
+| [CD HITS（号は不明）](helloproject-magazine-20020211-02.md) |  | magazine | 確認済み |
+| [CDでーた（号は不明）](helloproject-magazine-20020211-03.md) |  | magazine | 確認済み |
+| [ソングコングGirl POP（号は不明）](helloproject-magazine-20020802-01.md) |  | magazine | 確認済み |
+| [Girlsザッピィ（号は不明）](helloproject-magazine-20020802-02.md) |  | magazine | 確認済み |
+| [BLT（号は不明）](helloproject-magazine-20020802-03.md) |  | magazine | 確認済み |
+| [FLASH（号は不明）](helloproject-magazine-20020802-04.md) |  | magazine | 確認済み |
+| [UP TO BOY（号は不明）](helloproject-magazine-20021002-01.md) |  | magazine | 確認済み |
+| [ソングコング（号は不明）](helloproject-magazine-20021002-02.md) |  | magazine | 確認済み |
+| [MUSIC CREATER（号は不明）](helloproject-magazine-20021002-03.md) |  | magazine | 確認済み |
+| [What'sIN?（号は不明）](helloproject-magazine-20021002-04.md) |  | magazine | 確認済み |
+| [Weeekly Oricon（号は不明）](helloproject-magazine-20021002-05.md) |  | magazine | 確認済み |
+| [CD HITS！（号は不明）](helloproject-magazine-20021002-06.md) |  | magazine | 確認済み |
+| [月刊ザテレビジョン（号は不明）](helloproject-magazine-20021002-07.md) |  | magazine | 確認済み |
+| [GIRL POP（号は不明）](helloproject-magazine-20021201-01.md) |  | magazine | 確認済み |
+| [ミュージッククリエーター（号は不明）](helloproject-magazine-20030210-01.md) |  | magazine | 確認済み |
+| [Junie（号は不明）](helloproject-magazine-20030210-02.md) |  | magazine | 確認済み |
+| [Weekly Oricon（号は不明）](helloproject-magazine-20030210-03.md) |  | magazine | 確認済み |
+| [ヤングジャンプ（号は不明）](helloproject-magazine-20030210-04.md) |  | magazine | 確認済み |
+| [MORE（号は不明）](helloproject-magazine-20030210-05.md) |  | magazine | 確認済み |
+| [Girl POP（号は不明）](helloproject-magazine-20030210-06.md) |  | magazine | 確認済み |
+| [週刊ザ・テレビジョン（号は不明）](helloproject-magazine-20030210-07.md) |  | magazine | 確認済み |
+| [What's IN?（号は不明）](helloproject-magazine-20030415-01.md) |  | magazine | 確認済み |
+| [kindai（号は不明）](helloproject-magazine-20030415-02.md) |  | magazine | 確認済み |
+| [B.L.T.（号は不明）](helloproject-magazine-20030415-03.md) |  | magazine | 確認済み |
+| [TVガイド（号は不明）](helloproject-magazine-20030415-04.md) |  | magazine | 確認済み |
+| [nicola（号は不明）](helloproject-magazine-20030415-05.md) |  | magazine | 確認済み |
+| [What's IN（号は不明）](helloproject-magazine-20030608-01.md) |  | magazine | 確認済み |
+| [月刊ザ・テレビジョン（号は不明）](helloproject-magazine-20030608-02.md) |  | magazine | 確認済み |
+| [Weeklyぴあ（号は不明）](helloproject-magazine-20030608-03.md) |  | magazine | 確認済み |
+| [COOL TRANCE（号は不明）](helloproject-magazine-20030608-04.md) |  | magazine | 確認済み |
+| [TVぴあ（号は不明）](helloproject-magazine-20030608-05.md) |  | magazine | 確認済み |
+| [Girl pop（号は不明）](helloproject-magazine-20030608-06.md) |  | magazine | 確認済み |
+| [ピチレモン（号は不明）](helloproject-magazine-20030608-07.md) |  | magazine | 確認済み |
+| [non-no（号は不明）](helloproject-magazine-20030608-08.md) |  | magazine | 確認済み |
+| [学年誌(3.5.6)（号は不明）](helloproject-magazine-20030608-09.md) |  | magazine | 確認済み |
+| [ちゃお（号は不明）](helloproject-magazine-20030608-10.md) |  | magazine | 確認済み |
+| [anan（号は不明）](helloproject-magazine-20030608-11.md) |  | magazine | 確認済み |
+| [TV LIFE（号は不明）](helloproject-magazine-20030608-12.md) |  | magazine | 確認済み |
+| [Girlpop（号は不明）](helloproject-magazine-20030810-01.md) |  | magazine | 確認済み |
+| [BOMB（号は不明）](helloproject-magazine-20030810-02.md) |  | magazine | 確認済み |
+| [Olive（号は不明）](helloproject-magazine-20030810-03.md) |  | magazine | 確認済み |
+| [junon（号は不明）](helloproject-magazine-20030810-04.md) |  | magazine | 確認済み |
+| [ガールズザッピィ（号は不明）](helloproject-magazine-20030810-05.md) |  | magazine | 確認済み |
 | [松浦亜弥 マニアックライブ Vol.2 プレミアムフォトブック](maniac-live-2-premium-photobook.md) |  | photobook | 確認済み |

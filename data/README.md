@@ -16,9 +16,9 @@
 | [venues](venues/README.md) | 会場 | 144 |
 | [productions](productions/README.md) | 番組・作品 | 153 |
 | [appearances](appearances/README.md) | 出演回 | 181 |
-| [publications](publications/README.md) | 出版物 | 82 |
-| [features](features/README.md) | 掲載 | 58 |
+| [publications](publications/README.md) | 出版物 | 148 |
+| [features](features/README.md) | 掲載 | 124 |
 | [milestones](milestones/README.md) | 年表 | 78 |
 | [quotes](quotes/README.md) | 発言 | 6 |
 | [cultural-references](cultural-references/README.md) | 文化的影響 | 44 |
-| [sources](sources/README.md) | 出典 | 1383 |
+| [sources](sources/README.md) | 出典 | 1384 |
