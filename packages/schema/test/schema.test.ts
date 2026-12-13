@@ -8,6 +8,7 @@ import {
   Performance,
   Production,
   Release,
+  ReleaseGroup,
   SCHEMAS,
   computeStatus,
   covers,
@@ -82,6 +83,36 @@ describe("公演の曲順", () => {
   it("曲順の根拠は complete か video", () => {
     expect(Performance.safeParse(performance([], { setlist_basis: "video" })).success).toBe(true);
     expect(Performance.safeParse(performance([], { setlist_basis: "guess" })).success).toBe(false);
+  });
+});
+
+describe("映像商品（D-123）", () => {
+  const group = (kind: string, extra: Record<string, unknown> = {}) => ({
+    id: "release-groups/x",
+    type: "release-group",
+    name: { ja: "作品" },
+    kind,
+    sources: [{ ref: "sources/official", supports: ["name", "kind"] }],
+    updated: "2026-12-13",
+    ...extra,
+  });
+  it("名義を省けるのは映像作品だけ", () => {
+    expect(ReleaseGroup.safeParse(group("video")).success).toBe(true);
+    expect(ReleaseGroup.safeParse(group("single")).success).toBe(false);
+    expect(ReleaseGroup.safeParse(group("single", { artist_credit: { text: "松浦亜弥", parts: [{ as: "松浦亜弥" }] } })).success).toBe(true);
+  });
+  it("制作物から映像作品を指せる", () => {
+    const production = {
+      id: "productions/x",
+      type: "production",
+      name: { ja: "映画" },
+      kind: "film",
+      video: ["release-groups/x"],
+      sources: [{ ref: "sources/official", supports: ["name", "kind", "video"] }],
+      updated: "2026-12-13",
+    };
+    expect(Production.safeParse(production).success).toBe(true);
+    expect(Production.safeParse({ ...production, video: ["releases/x"] }).success).toBe(false);
   });
 });
 

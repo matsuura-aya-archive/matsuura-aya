@@ -134,13 +134,17 @@ export const Recording = entity("recording", {
 
 export const ReleaseGroup = entity("release-group", {
   kind: z.enum(["single", "album", "ep", "best", "compilation", "video", "digital-single", "other"]),
-  artist_credit: ArtistCredit,
+  // 名義の表記のない映画・ドラマ・番組の映像商品だけ省ける（D-123）
+  artist_credit: ArtistCredit.nullish(),
   first_release_date: EdtfDate.nullish(),
   series_number: z.number().int().positive().nullish(),
   sales_reported: z
     .array(z.strictObject({ value: count, as_of: EdtfDate.nullish(), note: nullableText }))
     .nullish(),
   tie_ups: z.array(ref(["productions"])).nullish(),
+}).refine((g) => g.artist_credit || g.kind === "video", {
+  message: "artist_credit を書く（省けるのは映像作品だけ。D-123）",
+  path: ["artist_credit"],
 });
 
 const Track = z
@@ -255,6 +259,8 @@ export const Production = entity("production", {
   schedule: z.array(ScheduleItem).nullish(),
   theme_songs: z.array(ref(["works"])).nullish(),
   matsuura_role: nullableText,
+  // 映像商品（映画・ドラマ・番組の DVD など）。D-123
+  video: z.array(ref(["release-groups"])).nullish(),
 });
 
 export const Appearance = entity(

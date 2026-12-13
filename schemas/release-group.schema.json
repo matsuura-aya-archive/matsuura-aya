@@ -142,52 +142,59 @@
       ]
     },
     "artist_credit": {
-      "type": "object",
-      "properties": {
-        "text": {
-          "type": "string",
-          "minLength": 1
-        },
-        "parts": {
-          "minItems": 1,
-          "type": "array",
-          "items": {
-            "type": "object",
-            "properties": {
-              "ref": {
-                "anyOf": [
-                  {
-                    "type": "string",
-                    "pattern": "^(?:people|groups)\\/[a-z0-9]+(?:-[a-z0-9]+)*$"
-                  },
-                  {
-                    "type": "null"
-                  }
-                ]
-              },
-              "as": {
-                "type": "string",
-                "minLength": 1
-              },
-              "join": {
-                "type": [
-                  "string",
-                  "null"
-                ]
-              }
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1
             },
-            "required": [
-              "as"
-            ],
-            "additionalProperties": false
-          }
+            "parts": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ref": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "pattern": "^(?:people|groups)\\/[a-z0-9]+(?:-[a-z0-9]+)*$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "as": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "join": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                },
+                "required": [
+                  "as"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "text",
+            "parts"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
         }
-      },
-      "required": [
-        "text",
-        "parts"
-      ],
-      "additionalProperties": false
+      ]
     },
     "first_release_date": {
       "anyOf": [
@@ -405,7 +412,6 @@
     "type",
     "name",
     "kind",
-    "artist_credit",
     "sources",
     "updated"
   ],
