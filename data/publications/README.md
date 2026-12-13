@@ -2,7 +2,7 @@
 
 # 出版物（publications）
 
-78 件。[データの一覧に戻る](../README.md)
+82 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -57,6 +57,7 @@
 | [Junon（2003年2月24日発売）](junon-2003-02-24.md) | 2003-02-24 | magazine | 確認済み |
 | [Kindai（2003年2月24日発売）](kindai-2003-02-24.md) | 2003-02-24 | magazine | 確認済み |
 | [Myojo（2003年2月24日発売）](myojo-2003-02-24.md) | 2003-02-24 | magazine | 確認済み |
+| [青の炎シナリオブック メイキングPHOTO付](ao-no-honoo-scenario-book.md) | 2003-03-11 | book | 確認済み |
 | [アヤヤとミキティ](ayaya-to-mikitty.md) | 2003-04-11 | photobook | 一部が未確認 |
 | [ユリイカ 35巻9号](eureka-2003-06.md) | 2003-06 | magazine | 確認済み |
 | [松浦亜弥love](matsuura-aya-love.md) | 2003-06 | book | 確認済み |
@@ -83,4 +84,7 @@
 | [読売ウイークリー 67巻50号](yomiuri-weekly-2008-11-02.md) | 2008-11-02 | magazine | 確認済み |
 | [週刊文春 53巻11号](shukan-bunshun-2011-03-17.md) | 2011-03-17 | magazine | 確認済み |
 | [アイドル楽曲ディスクガイド](idol-music-disc-guide.md) | 2014-03 | book | 確認済み |
+| [一度は見たい! アイドル＆グラビア名作写真集ガイド](idol-gravure-meisaku-shashinshu-guide.md) | 2025-01-24 | book | 確認済み |
+| [阿部和重覚書](abe-kazushige-oboegaki.md) | 2026-03-27 | book | 確認済み |
+| [平成かわいい文化史](heisei-kawaii-bunkashi.md) | 2026-07-28 | book | 確認済み |
 | [松浦亜弥 マニアックライブ Vol.2 プレミアムフォトブック](maniac-live-2-premium-photobook.md) |  | photobook | 確認済み |

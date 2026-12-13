@@ -2,10 +2,12 @@
 
 # 掲載（features）
 
-54 件。[データの一覧に戻る](../README.md)
+58 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 種別 | 状態 |
 |---|---|---|
+| [現実と幻像見せる彼方の星――松浦亜弥コンサート](matsuura-aya-in-abe-kazushige-oboegaki.md) | article | 確認済み |
+| [matsuura-aya-in-ao-no-honoo-scenario-book](matsuura-aya-in-ao-no-honoo-scenario-book.md) | other | 確認済み |
 | [matsuura-aya-in-bokura-no-ongaku-taidanshu-1](matsuura-aya-in-bokura-no-ongaku-taidanshu-1.md) | interview | 確認済み |
 | [matsuura-aya-in-bomb-2003-06-09](matsuura-aya-in-bomb-2003-06-09.md) | other | 確認済み |
 | [matsuura-aya-in-cd-data-2002-10-05](matsuura-aya-in-cd-data-2002-10-05.md) | other | 確認済み |
@@ -23,7 +25,9 @@
 | [matsuura-aya-in-girls-hits-2001-12-29](matsuura-aya-in-girls-hits-2001-12-29.md) | other | 確認済み |
 | [matsuura-aya-in-girls-hits-2002-12-01](matsuura-aya-in-girls-hits-2002-12-01.md) | other | 確認済み |
 | [matsuura-aya-in-girls-zappy-2002-01-08](matsuura-aya-in-girls-zappy-2002-01-08.md) | other | 確認済み |
+| [matsuura-aya-in-heisei-kawaii-bunkashi](matsuura-aya-in-heisei-kawaii-bunkashi.md) | other | 確認済み |
 | [matsuura-aya-in-hot-dog-press-2002-02-11](matsuura-aya-in-hot-dog-press-2002-02-11.md) | cover | 確認済み |
+| [matsuura-aya-in-idol-gravure-meisaku-shashinshu-guide](matsuura-aya-in-idol-gravure-meisaku-shashinshu-guide.md) | article | 確認済み |
 | [巻頭インタビュー "一所懸命"自分らしく生きる--松浦亜弥 歌手](matsuura-aya-in-jc-2005-3.md) | interview | 確認済み |
 | [matsuura-aya-in-junie-2001-12-23](matsuura-aya-in-junie-2001-12-23.md) | other | 確認済み |
 | [matsuura-aya-in-junon-2003-02-24](matsuura-aya-in-junon-2003-02-24.md) | other | 確認済み |

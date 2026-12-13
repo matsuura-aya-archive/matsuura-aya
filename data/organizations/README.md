@@ -2,7 +2,7 @@
 
 # 組織（organizations）
 
-59 件。[データの一覧に戻る](../README.md)
+62 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 種別 | 状態 |
 |---|---|---|
@@ -23,10 +23,12 @@
 | [FM大阪](fm-osaka.md) | broadcaster | 確認済み |
 | [FM横浜](fm-yokohama.md) | broadcaster | 確認済み |
 | [フジテレビ](fuji-tv.md) | broadcaster | 確認済み |
+| [玄光社](genkosha.md) | publisher | 確認済み |
 | [GyaO](gyao.md) | other | 確認済み |
 | [hachama](hachama.md) | label | 確認済み |
 | [InterFM](interfm.md) | broadcaster | 確認済み |
 | [角川書店](kadokawa-shoten.md) | publisher | 確認済み |
+| [河出書房新社](kawade-shobo-shinsha.md) | publisher | 確認済み |
 | [KBS京都](kbs-kyoto.md) | broadcaster | 確認済み |
 | [Kiss-FM KOBE](kiss-fm-kobe.md) | broadcaster | 確認済み |
 | [講談社](kodansha.md) | publisher | 確認済み |
@@ -44,6 +46,7 @@
 | [ラジオ大阪](radio-osaka.md) | broadcaster | 確認済み |
 | [南海放送](rnb.md) | broadcaster | 確認済み |
 | [鹿砦社](rokusaisha.md) | publisher | 確認済み |
+| [彩図社](saizusha.md) | publisher | 確認済み |
 | [青土社](seidosha.md) | publisher | 確認済み |
 | [新潮社](shinchosha.md) | publisher | 確認済み |
 | [ソニー・マガジンズ](sony-magazines.md) | publisher | 確認済み |

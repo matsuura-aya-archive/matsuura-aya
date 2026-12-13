@@ -6,7 +6,7 @@
 |---|---|---|
 | [people](people/README.md) | 人物 | 294 |
 | [groups](groups/README.md) | グループ | 53 |
-| [organizations](organizations/README.md) | 組織 | 59 |
+| [organizations](organizations/README.md) | 組織 | 62 |
 | [works](works/README.md) | 楽曲 | 480 |
 | [recordings](recordings/README.md) | 音源 | 562 |
 | [release-groups](release-groups/README.md) | 作品 | 476 |
@@ -16,9 +16,9 @@
 | [venues](venues/README.md) | 会場 | 143 |
 | [productions](productions/README.md) | 番組・作品 | 152 |
 | [appearances](appearances/README.md) | 出演回 | 180 |
-| [publications](publications/README.md) | 出版物 | 78 |
-| [features](features/README.md) | 掲載 | 54 |
+| [publications](publications/README.md) | 出版物 | 82 |
+| [features](features/README.md) | 掲載 | 58 |
 | [milestones](milestones/README.md) | 年表 | 78 |
 | [quotes](quotes/README.md) | 発言 | 6 |
 | [cultural-references](cultural-references/README.md) | 文化的影響 | 44 |
-| [sources](sources/README.md) | 出典 | 1375 |
+| [sources](sources/README.md) | 出典 | 1379 |
