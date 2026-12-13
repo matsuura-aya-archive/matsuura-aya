@@ -2,7 +2,7 @@
 
 # 組織（organizations）
 
-53 件。[データの一覧に戻る](../README.md)
+55 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 種別 | 状態 |
 |---|---|---|
@@ -13,6 +13,7 @@
 | [朝日放送](asahi-hoso.md) | broadcaster | 確認済み |
 | [朝日新聞出版](asahi-shimbun-shuppan.md) | publisher | 確認済み |
 | [アスペクト](aspect.md) | publisher | 確認済み |
+| [BS12ch TwellV](bs12-twellv.md) | broadcaster | 確認済み |
 | [文芸春秋](bungei-shunju.md) | publisher | 確認済み |
 | [文化放送](bunka-hoso.md) | broadcaster | 確認済み |
 | [コアハウス](core-house.md) | publisher | 確認済み |
@@ -57,5 +58,6 @@
 | [UP-FRONT WORKS](up-front-works.md) | label | 確認済み |
 | [Viewsic](viewsic.md) | broadcaster | 確認済み |
 | [ワニブックス](wani-books.md) | publisher | 確認済み |
+| [WOWOW](wowow.md) | broadcaster | 確認済み |
 | [読売新聞東京本社](yomiuri-shimbun-tokyo-honsha.md) | publisher | 確認済み |
 | [zetima](zetima.md) | label | 確認済み |

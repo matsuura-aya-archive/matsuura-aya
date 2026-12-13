@@ -2,7 +2,7 @@
 
 # 番組・作品（productions）
 
-144 件。[データの一覧に戻る](../README.md)
+146 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -36,6 +36,7 @@
 | [センターイン CM（2007 年）](center-in-cm-2007.md) | 2007 | cm | 確認済み |
 | [あややゴルフ2](ayaya-golf-2.md) | 2007-04-04 | tv-program | 確認済み |
 | [メレンゲの気持ち](merenge-no-kimochi.md) | 2007-04-07 | tv-program | 確認済み |
+| [コラボ☆ラボ 〜夢の音楽工房〜](collabo-labo.md) | 2008-04-08 | tv-program | 一部が未確認 |
 | [本気でオンリーユー](honki-de-only-you.md) | 2008-09-12 | stage | 確認済み |
 | [ファミリーマート フライドチキン CM（2008 年）](family-mart-fried-chicken-cm-2008.md) | 2008-12 | cm | 確認済み |
 | [めざましごはん キャンペーン CM（2009 年）](mezamashi-gohan-cm-2009.md) | 2009 | cm | 確認済み |
@@ -79,6 +80,7 @@
 | [8時です!みんなのモンダイ](hachiji-desu-minna-no-mondai.md) |  | tv-program | 確認済み |
 | [劇場版とっとこハム太郎 はむはむぱらだいちゅ！ ハム太郎と不思議のオニの絵本塔](hamtaro-oni-no-ehontou.md) |  | film | 確認済み |
 | [HAND IN HAND](hand-in-hand.md) |  | other | 確認済み |
+| [ハワイに恋して](hawaii-ni-koishite.md) |  | tv-program | 確認済み |
 | [ハローキッズ](hello-kids.md) |  | tv-program | 確認済み |
 | [ハロー！モーニング。](hello-morning.md) |  | tv-program | 確認済み |
 | [HEY! HEY! HEY!](hey-hey-hey.md) |  | tv-program | 確認済み |
