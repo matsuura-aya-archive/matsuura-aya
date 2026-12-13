@@ -2,7 +2,7 @@
 
 # 作品（release-groups）
 
-458 件。[データの一覧に戻る](../README.md)
+463 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -203,6 +203,7 @@
 | [22歳の私](22sai-no-watashi.md) | 2003-08-13 | single | 確認済み |
 | [SEXY NIGHT～忘れられない彼～](sexy-night-wasurerarenai-kare.md) | 2003-08-20 | single | 確認済み |
 | [抱いてよ！ PLEASE GO ON](daite-yo-please-go-on.md) | 2003-08-27 | single | 確認済み |
+| [ハローランド](epbe-5087.md) | 2003-08-27 | video | 確認済み |
 | [MI DA RA 摩天楼](mi-da-ra-matenro.md) | 2003-09-10 | single | 確認済み |
 | [コンサートツアー2003春 松リングPINK](epbe-5089.md) | 2003-09-18 | video | 確認済み |
 | [シングルV「THE LAST NIGHT」](epbe-5090.md) | 2003-09-26 | video | 確認済み |
@@ -347,6 +348,7 @@
 | [プッチベスト 7](epce-5447.md) | 2006-12-20 | album | 確認済み |
 | [松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』](epbe-5225.md) | 2007-01-17 | video | 確認済み |
 | [僕らが生きる MY ASIA](bokura-ga-ikiru-my-asia.md) | 2007-01-24 | single | 確認済み |
+| [ハロプロアワー Vol.5](epbe-5227.md) | 2007-01-24 | video | 確認済み |
 | [ニューヨーク物語り](toct-40086.md) | 2007-01-31 | single | 確認済み |
 | [笑顔YESヌード](egao-yes-nude.md) | 2007-02-14 | single | 確認済み |
 | [桜チラリ](sakura-chirari.md) | 2007-02-21 | single | 確認済み |
@@ -356,6 +358,9 @@
 | [シングルV「LU LU LU」](hkbn-50080.md) | 2007-03-28 | video | 確認済み |
 | [1stGAM～甘い誘惑～](hkcn-50053.md) | 2007-05-23 | album | 確認済み |
 | [恋する♡エンジェル♡ハート](koisuru-angel-heart.md) | 2007-05-23 | single | 確認済み |
+| [娘DOKYU！「絵流田4丁目の人々」Vol.1](epbe-5247.md) | 2007-06-13 | video | 確認済み |
+| [娘DOKYU！「絵流田4丁目の人々」Vol.2](epbe-5248.md) | 2007-06-13 | video | 確認済み |
+| [娘DOKYU！「絵流田4丁目の人々」Vol.3](epbe-5252.md) | 2007-07-04 | video | 確認済み |
 | [青春万歳!](gfcg-11302.md) | 2007-07-25 | single | 確認済み |
 | [愛しき悪友へ](itoshiki-tomo-e.md) | 2007-08-08 | single | 確認済み |
 | [歌ドキッ！ Vol.3](epbe-5258.md) | 2007-08-22 | video | 確認済み |

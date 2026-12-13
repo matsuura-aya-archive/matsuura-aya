@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-1299 件。[データの一覧に戻る](../README.md)
+1304 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -873,6 +873,7 @@
 | [UP-FRONT WORKS: 燃えろ！マナー部 Vol．1（EPBE-5079）](up-front-works-epbe-5079.md) |  | A |
 | [UP-FRONT WORKS: 燃えろ！マナー部 Vol．2（EPBE-5080）](up-front-works-epbe-5080.md) |  | A |
 | [UP-FRONT WORKS: シングルV「壊れない愛がほしいの・GET UP！ラッパー・BE ALL RIGHT！」（EPBE-5081）](up-front-works-epbe-5081.md) |  | A |
+| [UP-FRONT WORKS: ハローランド（EPBE-5087）](up-front-works-epbe-5087.md) |  | A |
 | [UP-FRONT WORKS: コンサートツアー2003春 松リングPINK（EPBE-5089）](up-front-works-epbe-5089.md) |  | A |
 | [UP-FRONT WORKS: シングルV「THE LAST NIGHT」（EPBE-5090）](up-front-works-epbe-5090.md) |  | A |
 | [UP-FRONT WORKS: プッチベスト4 DVD（EPBE-5100）](up-front-works-epbe-5100.md) |  | A |
@@ -905,6 +906,10 @@
 | [UP-FRONT WORKS: リボンの騎士 ザ・ミュージカル DVD（EPBE-5216）](up-front-works-epbe-5216.md) |  | A |
 | [UP-FRONT WORKS: プッチベスト 7 DVD（EPBE-5221）](up-front-works-epbe-5221.md) |  | A |
 | [UP-FRONT WORKS: 松浦亜弥コンサートツアー2006秋 『進化ノ季節・・・』（EPBE-5225）](up-front-works-epbe-5225.md) |  | A |
+| [UP-FRONT WORKS: ハロプロアワー Vol.5（EPBE-5227）](up-front-works-epbe-5227.md) |  | A |
+| [UP-FRONT WORKS: 娘DOKYU！「絵流田4丁目の人々」Vol.1（EPBE-5247）](up-front-works-epbe-5247.md) |  | A |
+| [UP-FRONT WORKS: 娘DOKYU！「絵流田4丁目の人々」Vol.2（EPBE-5248）](up-front-works-epbe-5248.md) |  | A |
+| [UP-FRONT WORKS: 娘DOKYU！「絵流田4丁目の人々」Vol.3（EPBE-5252）](up-front-works-epbe-5252.md) |  | A |
 | [UP-FRONT WORKS: 歌ドキッ！ Vol.3（EPBE-5258）](up-front-works-epbe-5258.md) |  | A |
 | [UP-FRONT WORKS: 歌ドキッ！ Vol.4（EPBE-5259）](up-front-works-epbe-5259.md) |  | A |
 | [UP-FRONT WORKS: シングルV「笑顔」（EPBE-5261）](up-front-works-epbe-5261.md) |  | A |
