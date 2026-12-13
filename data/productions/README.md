@@ -2,7 +2,7 @@
 
 # 番組・作品（productions）
 
-152 件。[データの一覧に戻る](../README.md)
+153 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -72,6 +72,7 @@
 | [CDTV](cdtv.md) |  | tv-program | 確認済み |
 | [カラリオ CM（2004 年）](colorio-cm-2004.md) |  | cm | 確認済み |
 | [カウントダウン・ジャパン](countdown-japan.md) |  | radio-program | 確認済み |
+| [薬物乱用防止運動「ダメ。ゼッタイ」の看板（2006 年）](dame-zettai-2006.md) |  | other | 確認済み |
 | [デジタルドリームライブ](digital-dream-live.md) |  | tv-program | 確認済み |
 | [ETV特集](etv-tokushu.md) |  | tv-program | 確認済み |
 | [生放送！いよいよ始まる！愛・地球博開幕スペシャル EXPOスーパーガイド](expo-super-guide.md) |  | tv-program | 確認済み |

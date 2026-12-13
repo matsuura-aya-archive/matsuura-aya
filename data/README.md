@@ -14,11 +14,11 @@
 | [tours](tours/README.md) | ツアー | 54 |
 | [performances](performances/README.md) | 公演・出演 | 771 |
 | [venues](venues/README.md) | 会場 | 143 |
-| [productions](productions/README.md) | 番組・作品 | 152 |
+| [productions](productions/README.md) | 番組・作品 | 153 |
 | [appearances](appearances/README.md) | 出演回 | 180 |
 | [publications](publications/README.md) | 出版物 | 82 |
 | [features](features/README.md) | 掲載 | 58 |
 | [milestones](milestones/README.md) | 年表 | 78 |
 | [quotes](quotes/README.md) | 発言 | 6 |
 | [cultural-references](cultural-references/README.md) | 文化的影響 | 44 |
-| [sources](sources/README.md) | 出典 | 1379 |
+| [sources](sources/README.md) | 出典 | 1380 |
