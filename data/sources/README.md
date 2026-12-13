@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-1384 件。[データの一覧に戻る](../README.md)
+1391 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -141,6 +141,7 @@
 | [音楽ナタリー: 松浦亜弥がめっちゃ歌う！“25周年同士”のコラボ「キシリクリスタル」新Web CM公開](natalie-music-674401.md) | 2026-06-02 | B |
 | [春日井製菓: 「松浦亜弥×キシリクリスタル」デビュー25周年夢のコラボレーション！新WEB CM6月2日（火）公開！](prtimes-kasugai-20260602.md) | 2026-06-02 | A |
 | [Wikipedia: ハロー!プロジェクトの作品・出演一覧（版 111750780）](wikipedia-hello-project-works-list.md) | 2026-11-13 | C |
+| [2004 44th ACC CM FESTIVAL 入賞作品発表会 特別賞 入賞作品リスト](acc-awards-2004-tokubetu.md) |  | A |
 | [Apple Music: Addicted - Single - 松浦亜弥](apple-music-album-1653968840.md) |  | A |
 | [Apple Music: ふたり大阪 - Single - 松浦亜弥](apple-music-album-428879804.md) |  | A |
 | [Billboard JAPAN: （オムニバス）「ＦＳ５　卒業」 \| PKCP-5035 \| 4571114631856](billboard-japan-goods-60306.md) |  | B |
@@ -169,6 +170,9 @@
 | [Billboard JAPAN: 松浦亜弥「チョコレート魂」 \| EPCE-5617 \| 4942463561727](billboard-japan-goods-87643.md) |  | B |
 | [Billboard JAPAN: 後浦なつみ「後浦なつみコンサートツアー★２００５★春　トライアングルエナジー」 \| HKBN-50053 \| 4942463830533](billboard-japan-goods-88237.md) |  | B |
 | [ブックオフ公式オンラインストア: アロハロ！松浦亜弥DVD（EPBE3021）](bookoff-used-0011018343.md) |  | C |
+| [第34回 日本有線大賞 平成13年(2001年)](cansystem-grandprix-34.md) |  | B |
+| [第35回 日本有線大賞 平成14年(2002年)](cansystem-grandprix-35.md) |  | B |
+| [第36回 日本有線大賞 平成15年(2003年)](cansystem-grandprix-36.md) |  | B |
 | [日本コロムビア: 劇場版 とっとこハム太郎「ハム太郎とふしぎのオニの絵本塔」オリジナル サウンドトラック（COCX-33381）](columbia-cocx-33381.md) |  | A |
 | [Discogs: コーラスジャパン「根の歌」（UMCK-5303）](discogs-release-13428417.md) |  | B |
 | [Discogs: 松浦亜弥「First Kiss」（UFWT-9013~4）](discogs-release-13818818.md) |  | B |
@@ -177,6 +181,7 @@
 | [映画.com: 青の炎](eiga-com-movie-40694.md) |  | B |
 | [凱旋コンサート！松浦亜弥コンサートツアー2003「あややヒットパレード！」 at 姫路市文化センター - アナザーディメンション](estpolis-2003-10-24994.md) |  | C |
 | [「松浦亜弥コンサートツアー2004秋 ～松 クリスタル～ at 三木市文化会館」ライブレポート - アナザーディメンション](estpolis-2004-10-1498.md) |  | C |
+| [第16回日本ゴールドディスク大賞](golddisc-award-16.md) |  | A |
 | [版元ドットコム: 青の炎シナリオブック メイキングＰＨＯＴＯ付 蜷川　幸雄(著) - ＫＡＤＯＫＡＷＡ](hanmoto-9784048734523.md) |  | B |
 | [版元ドットコム: 阿部和重覚書 阿部 和重(著) - 河出書房新社](hanmoto-9784309032559.md) |  | B |
 | [版元ドットコム: 一度は見たい! アイドル＆グラビア名作写真集ガイド 徳重 龍徳(著) - 玄光社](hanmoto-9784768319338.md) |  | B |
@@ -290,6 +295,8 @@
 | [FIVE STARS on Tuesday](interfm-fivestars-tue-20071031.md) |  | A |
 | [iTunes Search API: 松浦亜弥（artistId 80269133）の作品と曲](itunes-lookup-80269133.md) |  | A |
 | [稲垣潤一 Official Site: 男と女 -TWO HEARTS TWO VOICES-](j-inagaki-discography-308.md) |  | A |
+| [歴代受賞者一覧（日本ジュエリー ベスト ドレッサー賞）](jewelry-fes-pastwinners.md) |  | A |
+| [GOLDEN ARROW AWARDS 受賞者一覧](jmagazine-golden-list-2008.md) |  | A |
 | [安倍総理の動き: 薬物乱用防止キャンペーン](kantei-abephoto-20070615-yakubutu.md) |  | A |
 | [小泉総理の動き: 薬物乱用防止キャンペーン](kantei-koizumiphoto-20060616-yakubutu.md) |  | A |
 | [紀伊國屋書店ウェブストア: ライブレボリューション２１ 春～大阪城ホール最終日～（EPBE-3011）](kinokuniya-dsg-10-4942463301194.md) |  | C |
