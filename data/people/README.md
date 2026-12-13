@@ -2,7 +2,7 @@
 
 # 人物（people）
 
-292 件。[データの一覧に戻る](../README.md)
+294 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -41,6 +41,7 @@
 | [羽場仁志](haba-hitoshi.md) | 確認済み |
 | [羽賀朱音](haga-akane.md) | 確認済み |
 | [萩原舞](hagiwara-mai.md) | 確認済み |
+| [はるな愛](haruna-ai.md) | 確認済み |
 | [橋本由香利](hashimoto-yukari.md) | 確認済み |
 | [hasie](hasie.md) | 確認済み |
 | [はたけ](hatake-sharan-q.md) | 確認済み |
@@ -125,6 +126,7 @@
 | [Lehua Sandbo](lehua-sandbo.md) | 確認済み |
 | [リンリン](lin-lin.md) | 確認済み |
 | [劉佳慧](liu-jia-hui.md) | 確認済み |
+| [前田健](maeda-ken.md) | 確認済み |
 | [前田有紀](maeda-yuki.md) | 確認済み |
 | [前嶋康明](maejima-yasuaki.md) | 確認済み |
 | [前山田健一](maeyamada-kenichi.md) | 確認済み |
