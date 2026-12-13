@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-1323 件。[データの一覧に戻る](../README.md)
+1329 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -16,7 +16,9 @@
 | [愛・地球博 公式サイト: 9月25日(日)万博トピックス](expo2005-topics-0925.md) | 2005-09-25 | A |
 | [岐阜公演感想: ハロー日記](ayarika-2005-10-post-fa40.md) | 2005-10-30 | C |
 | [越谷公演感想: ハロー日記](ayarika-2005-11-post-79c3.md) | 2005-11-03 | C |
+| [6/9更新！GyaO「ハロプロアワー」最新情報](helloproject-news-gyao-0606091000.md) | 2006-06-09 | A |
 | [７／７ 更新！ＧｙａＯ「ハロプロアワー」最新情報](helloproject-news-gyao-0607062048.md) | 2006-07-07 | A |
+| [８／18　更新！ＧｙａＯ「ハロプロアワー」最新情報](helloproject-news-gyao-h-0608181140.md) | 2006-08-18 | A |
 | [ORICON NEWS: 桜塚やっくん、あややに“ガッカリだよ！”と言えずマジヘコみ！？](oricon-news-34847.md) | 2006-09-15 | B |
 | [松浦亜弥コンサートツアー2006秋『進化ノ季節…』グリーンホール相模大野公演中止のお知らせ](helloproject-news-aya-0610092110.md) | 2006-10-09 | A |
 | [松浦亜弥コンサート　10/9(月・祝）相模大野公演・払い戻しのご案内](helloproject-news-matsuura-0610101200.md) | 2006-10-10 | A |
@@ -271,6 +273,8 @@
 | [Hello! Project 公式サイト 松浦亜弥の舞台の日程（2007年5月31日の保存）](helloproject-schedule-stage-matsuura-20070531.md) |  | A |
 | [Hello! Project 公式サイト 松浦亜弥の舞台の日程（2008年4月22日の保存）](helloproject-schedule-stage-matsuura-20080422.md) |  | A |
 | [【あ】02/05 松浦亜弥 マニアックライブvol.4 赤坂BLITZ \| ☆ズ Diary 別室](ho4org-11157393981.md) |  | C |
+| [FIVE STARS](interfm-fivestars-20071024.md) |  | A |
+| [FIVE STARS on Tuesday](interfm-fivestars-tue-20071031.md) |  | A |
 | [iTunes Search API: 松浦亜弥（artistId 80269133）の作品と曲](itunes-lookup-80269133.md) |  | A |
 | [稲垣潤一 Official Site: 男と女 -TWO HEARTS TWO VOICES-](j-inagaki-discography-308.md) |  | A |
 | [安倍総理の動き: 薬物乱用防止キャンペーン](kantei-abephoto-20070615-yakubutu.md) |  | A |
@@ -829,6 +833,8 @@
 | [ORICON NEWS: 松浦亜弥のCM出演情報](oricon-prof-266867-cm.md) |  | B |
 | [ORICON NEWS: 松浦亜弥の作品一覧](oricon-prof-266867-products.md) |  | B |
 | [ORICON NEWS: 松浦亜弥のTV出演情報](oricon-prof-266867-tv.md) |  | B |
+| [南海放送60年史（電子ブック）](rnb-60th-history-p38.md) |  | A |
+| [サカキマンゴー 公式ウェブサイト : 媒体での紹介：2008年](sakakimango-media-2008.md) |  | A |
 | [Sony Music: ラブとポップ ～大人になっても忘れられない歌がある～ mixed by DJ和（AICL-3728）](sonymusic-aicl-3728.md) |  | A |
 | [Sony Music Shop: Click you Link me（アナログ盤）【完全生産限定盤】（UFWT-9001）](sonymusicshop-ufwt000009001.md) |  | A |
 | [第18回高崎映画祭　受賞者・受賞作品](takasakifilmfes-awards-18.md) |  | A |

@@ -2,7 +2,7 @@
 
 # 組織（organizations）
 
-55 件。[データの一覧に戻る](../README.md)
+59 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 種別 | 状態 |
 |---|---|---|
@@ -23,7 +23,9 @@
 | [FM大阪](fm-osaka.md) | broadcaster | 確認済み |
 | [FM横浜](fm-yokohama.md) | broadcaster | 確認済み |
 | [フジテレビ](fuji-tv.md) | broadcaster | 確認済み |
+| [GyaO](gyao.md) | other | 確認済み |
 | [hachama](hachama.md) | label | 確認済み |
+| [InterFM](interfm.md) | broadcaster | 確認済み |
 | [角川書店](kadokawa-shoten.md) | publisher | 確認済み |
 | [KBS京都](kbs-kyoto.md) | broadcaster | 確認済み |
 | [Kiss-FM KOBE](kiss-fm-kobe.md) | broadcaster | 確認済み |
@@ -38,7 +40,9 @@
 | [日本テレビ](nippon-tv.md) | broadcaster | 確認済み |
 | [PICCOLO TOWN](piccolo-town.md) | label | 確認済み |
 | [PONY CANYON](pony-canyon.md) | label | 確認済み |
+| [青森放送](rab.md) | broadcaster | 確認済み |
 | [ラジオ大阪](radio-osaka.md) | broadcaster | 確認済み |
+| [南海放送](rnb.md) | broadcaster | 確認済み |
 | [鹿砦社](rokusaisha.md) | publisher | 確認済み |
 | [青土社](seidosha.md) | publisher | 確認済み |
 | [新潮社](shinchosha.md) | publisher | 確認済み |
