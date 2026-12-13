@@ -22,5 +22,5 @@
 | [milestones](milestones/README.md) | 年表 | 78 |
 | [quotes](quotes/README.md) | 発言 | 6 |
 | [cultural-references](cultural-references/README.md) | 文化的影響 | 44 |
-| [news](news/README.md) | ニュース | 171 |
-| [sources](sources/README.md) | 出典 | 1541 |
+| [news](news/README.md) | ニュース | 237 |
+| [sources](sources/README.md) | 出典 | 1593 |
