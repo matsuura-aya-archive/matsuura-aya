@@ -15,7 +15,7 @@
 | [performances](performances/README.md) | 公演・出演 | 771 |
 | [venues](venues/README.md) | 会場 | 143 |
 | [productions](productions/README.md) | 番組・作品 | 152 |
-| [appearances](appearances/README.md) | 出演回 | 179 |
+| [appearances](appearances/README.md) | 出演回 | 180 |
 | [publications](publications/README.md) | 出版物 | 78 |
 | [features](features/README.md) | 掲載 | 54 |
 | [milestones](milestones/README.md) | 年表 | 78 |
