@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-1329 件。[データの一覧に戻る](../README.md)
+1331 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -251,6 +251,8 @@
 | [松浦亜弥×藤本美貴　新ユニット『GAM(ギャム)』　結成](helloproject-newslist-gam-0606152600.md) |  | A |
 | [ニッポン放送podcast「松浦亜弥のオールナイトニッポン　水深25時」スタート!](helloproject-newslist-matsuura-0609292035.md) |  | A |
 | [WOWOW「コラボ☆ラボ」に松浦亜弥がレギュラー出演決定！](helloproject-newslist-matsuura-0804011330.md) |  | A |
+| [FC会員の皆様へ松浦亜弥「HEY!HEY!HEY!」観覧受付のお知らせ](helloproject-newslist-matsuura-0805141800.md) |  | A |
+| [9/23（火・祝）松浦亜弥 出演、ドキュメンタリーフィルム 「きずな＋ ～上海に瞳をこらして～」東京ミッドタウンで開催！](helloproject-newslist-matsuura-0809181630.md) |  | A |
 | [モーニング娘。おとめ組 official web site: プロフィール](helloproject-otome-profile-2003.md) |  | A |
 | [モーニング娘。さくら組 official web site: プロフィール](helloproject-sakura-profile-2003.md) |  | A |
 | [ハロー！プロジェクト 公式サイト 松浦亜弥のスケジュール ディナーショー（2006年11月3日の保存）](helloproject-schedule-dinner-matsuura-20061103.md) |  | A |

@@ -2,7 +2,7 @@
 
 # 番組・作品（productions）
 
-151 件。[データの一覧に戻る](../README.md)
+152 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -103,6 +103,7 @@
 | [ジュニアのど自慢](junior-nodojiman.md) |  | tv-program | 確認済み |
 | [ジャスト](just.md) |  | tv-program | 確認済み |
 | [課外授業 ようこそ先輩](kagai-jugyo-yokoso-senpai.md) |  | tv-program | 確認済み |
+| [きずな＋ ～上海に瞳をこらして～](kizuna-plus.md) |  | film | 確認済み |
 | [LUNCH ON Kiss](lunch-on-kiss.md) |  | radio-program | 確認済み |
 | [Mの黙示録](m-no-mokushiroku.md) |  | tv-program | 確認済み |
 | [松浦亜弥のオールナイトニッポン](matsuura-aya-all-night-nippon.md) |  | radio-program | 確認済み |
