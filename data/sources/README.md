@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-1304 件。[データの一覧に戻る](../README.md)
+1323 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -807,6 +807,25 @@
 | [日本テレビ「ウタワラ」日記（2006年6月）](ntv-utawara-diary-200606.md) |  | A |
 | [日本テレビ「ウタワラ」10月1日（日）放送](ntv-utawara-oa-20061001.md) |  | A |
 | [昔の参戦記録ー松浦亜弥 コンサートツアー2002秋 「Yeah!めっちゃライブ」 \| ハロヲタよったん(・∀・)のハロプロと生きるブログ](ojizo-sa-12343719425.md) |  | C |
+| [ORICON NEWS: 青の炎 Blu-ray](oricon-prod-1120671.md) |  | B |
+| [ORICON NEWS: 青の炎](oricon-prod-1120739.md) |  | B |
+| [ORICON NEWS: 青の炎 特別版](oricon-prod-519143.md) |  | B |
+| [ORICON NEWS: 青の炎〈二宮和也コレクターズエディション〉](oricon-prod-519322.md) |  | B |
+| [ORICON NEWS: 青の炎〈松浦亜弥コレクターズエディション〉](oricon-prod-519323.md) |  | B |
+| [ORICON NEWS: 24HOUR TELEVISION スペシャルドラマ2003 ふたり～私たちが選んだ道](oricon-prod-533798.md) |  | B |
+| [ORICON NEWS: 松浦亜弥のLOVE GIFT 2004](oricon-prod-541291.md) |  | B |
+| [ORICON NEWS: 愛情イッポン! Vol.1](oricon-prod-574048.md) |  | B |
+| [ORICON NEWS: 愛情イッポン! Vol.2](oricon-prod-574051.md) |  | B |
+| [ORICON NEWS: 愛情イッポン! Vol.3](oricon-prod-574052.md) |  | B |
+| [ORICON NEWS: 愛情イッポン! Vol.4](oricon-prod-574053.md) |  | B |
+| [ORICON NEWS: 愛情イッポン! DVD-BOX](oricon-prod-574054.md) |  | B |
+| [ORICON NEWS: 劇場版 とっとこハム太郎 ハム太郎とふしぎのオニの絵本塔](oricon-prod-601336.md) |  | B |
+| [ORICON NEWS: ハローキッズ Vol.2](oricon-prod-637516.md) |  | B |
+| [ORICON NEWS: 松浦亜弥×美勇伝 YO-YO GIRL MISSION ～メイキングオブ『スケバン刑事 コードネーム=麻宮サキ』～](oricon-prod-662547.md) |  | B |
+| [ORICON NEWS: スケバン刑事 コードネーム=麻宮サキ コレクターズエディション【20,000セット限定生産】](oricon-prod-692018.md) |  | B |
+| [ORICON NEWS: スケバン刑事 コードネーム=麻宮サキ 通常版](oricon-prod-692022.md) |  | B |
+| [ORICON NEWS: 青の炎 廉価(期間限定)](oricon-prod-710045.md) |  | B |
+| [ORICON NEWS: ザ・クイズショウ 2009 DVD-BOX](oricon-prod-828429.md) |  | B |
 | [ORICON NEWS: 松浦亜弥のCM出演情報](oricon-prof-266867-cm.md) |  | B |
 | [ORICON NEWS: 松浦亜弥の作品一覧](oricon-prof-266867-products.md) |  | B |
 | [ORICON NEWS: 松浦亜弥のTV出演情報](oricon-prof-266867-tv.md) |  | B |
