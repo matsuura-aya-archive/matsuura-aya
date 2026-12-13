@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-1333 件。[データの一覧に戻る](../README.md)
+1375 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -369,9 +369,51 @@
 | [MusicBrainz: 矢口真里](musicbrainz-artist-yaguchi-mari.md) |  | B |
 | [MusicBrainz: 山川豊](musicbrainz-artist-yamakawa-yutaka.md) |  | B |
 | [MusicBrainz: ZYX](musicbrainz-artist-zyx.md) |  | B |
+| [MusicBrainz: 田中れいな「笑顔に涙〜THANK YOU! DEAR MY FRIENDS〜」（録音）](musicbrainz-recording-0848aeaa.md) |  | B |
+| [MusicBrainz: 指原莉乃「Yeah!めっちゃホリディ」（録音）](musicbrainz-recording-0d6d9544.md) |  | B |
+| [MusicBrainz: Girls² feat. Gorie「♡桃色片想い♡」（録音）](musicbrainz-recording-22c4191f.md) |  | B |
+| [MusicBrainz: 嗣永桃子・徳永千奈美・須藤茉麻「GET UP! ラッパー (Unreleased Cover Ver.)」（録音）](musicbrainz-recording-2565ff16.md) |  | B |
+| [MusicBrainz: 岡井千聖「笑顔に涙〜THANK YOU! DEAR MY FRIENDS〜」（録音）](musicbrainz-recording-270537f7.md) |  | B |
+| [MusicBrainz: 岡井千聖「LOVE涙色」（録音）](musicbrainz-recording-298227b9.md) |  | B |
+| [MusicBrainz: 加納エミリ×イックバル「ドッキドキ！LOVEメール」（録音）](musicbrainz-recording-2ca950cd.md) |  | B |
+| [MusicBrainz: 鈴木あんず、白藤環、日向奈央、夏目ハル「Yeah！めっちゃホリディ」（録音）](musicbrainz-recording-30038255.md) |  | B |
+| [MusicBrainz: 新垣里沙「LOVE涙色」（録音）](musicbrainz-recording-31e4a264.md) |  | B |
+| [MusicBrainz: Vega☆オルゴール「チョコレート魂」（録音）](musicbrainz-recording-3c731bea.md) |  | B |
+| [MusicBrainz: 菅谷梨沙子「Yeah! めっちゃホリディ」（録音）](musicbrainz-recording-3dd4f9e4.md) |  | B |
+| [MusicBrainz: 立花日菜「♡桃色片想い♡ - from CrosSing」（録音）](musicbrainz-recording-57b981ec.md) |  | B |
+| [MusicBrainz: 亀井絵里「LOVE涙色」（録音）](musicbrainz-recording-5bbda3e4.md) |  | B |
+| [MusicBrainz: Pastel＊Palettes & マイメロディ「♡桃色片想い♡ (Cover)」（録音）](musicbrainz-recording-5df4e932.md) |  | B |
+| [MusicBrainz: 腐乱シュタイナー「桃色片想い」（録音）](musicbrainz-recording-632e6a39.md) |  | B |
+| [MusicBrainz: SorAZ「Yeah!めっちゃホリディ」（録音）](musicbrainz-recording-678d9b38.md) |  | B |
+| [MusicBrainz: 菅谷梨沙子「LOVE涙色」（録音）](musicbrainz-recording-681bb3e6.md) |  | B |
+| [MusicBrainz: 内田ゆう「♡桃色片想い♡」（録音）](musicbrainz-recording-690b63d9.md) |  | B |
+| [MusicBrainz: 原由実「Yeah! めっちゃホリディ」（録音）](musicbrainz-recording-7e0cfb66.md) |  | B |
+| [MusicBrainz: 夏焼雅「LOVE涙色」（録音）](musicbrainz-recording-829b61d3.md) |  | B |
+| [MusicBrainz: 寺嶋由芙「気がつけば あなた」（録音）](musicbrainz-recording-84c483dd.md) |  | B |
+| [MusicBrainz: 高橋愛「dearest.」（録音）](musicbrainz-recording-85d3bf66.md) |  | B |
+| [MusicBrainz: 双海真美(CV:下田麻美)「Yeah! めっちゃホリディ」（録音）](musicbrainz-recording-89af761f.md) |  | B |
+| [MusicBrainz: 新垣里沙「笑顔に涙〜THANK YOU! DEAR MY FRIENDS〜」（録音）](musicbrainz-recording-8ed0850f.md) |  | B |
+| [MusicBrainz: つんく♂「草原の人」（録音）](musicbrainz-recording-925ba5f3.md) |  | B |
+| [MusicBrainz: つんく♂「YOUR SONG～青春宣誓～」（録音）](musicbrainz-recording-934099ec.md) |  | B |
+| [MusicBrainz: 矢島舞美「笑顔に涙〜THANK YOU! DEAR MY FRIENDS〜」（録音）](musicbrainz-recording-9f2ed921.md) |  | B |
+| [MusicBrainz: 星井美希「ね～え?」（録音）](musicbrainz-recording-a856aee9.md) |  | B |
+| [MusicBrainz: GHOST COMPANY「Yeah!めっちゃホリディ」（録音）](musicbrainz-recording-ad13a7a4.md) |  | B |
 | [MusicBrainz: 明日が来る前に（録音）](musicbrainz-recording-ashita-ga-kuru-mae-ni.md) |  | B |
+| [MusicBrainz: 岩橋玄樹「♡桃色片想い♡」（録音）](musicbrainz-recording-b54dc7af.md) |  | B |
+| [MusicBrainz: 亀井絵里「笑顔に涙〜THANK YOU! DEAR MY FRIENDS〜」（録音）](musicbrainz-recording-b7c24592.md) |  | B |
+| [MusicBrainz: 御伽原江良「♡桃色片想い♡」（録音）](musicbrainz-recording-bbaabe44.md) |  | B |
+| [MusicBrainz: つんく♂「気がつけば あなた」（録音）](musicbrainz-recording-bd1d6150.md) |  | B |
+| [MusicBrainz: えりぴよ(CV:ファイルーズあい)「♡桃色片想い♡」（録音）](musicbrainz-recording-c03f2567.md) |  | B |
+| [MusicBrainz: 泪橋学園女子カバー部「Yeah!めっちゃホリディ」（録音）](musicbrainz-recording-c05a98d0.md) |  | B |
+| [MusicBrainz: 櫻井桃華(CV:照井春佳)「♡桃色片想い♡」（録音）](musicbrainz-recording-c5289be9.md) |  | B |
+| [MusicBrainz: 高橋愛「LOVE涙色」（録音）](musicbrainz-recording-c601d4b3.md) |  | B |
+| [MusicBrainz: 菅谷梨沙子「笑顔に涙〜THANK YOU! DEAR MY FRIENDS〜」（録音）](musicbrainz-recording-c7ed924f.md) |  | B |
 | [MusicBrainz: ドッキドキ! LOVEメール（録音）](musicbrainz-recording-dokki-doki-love-mail.md) |  | B |
 | [MusicBrainz: ドッキドキ! LOVEメール (instrumental)（録音）](musicbrainz-recording-dokki-doki-love-mail-instrumental.md) |  | B |
+| [MusicBrainz: 吉川友「LOVE涙色」（録音）](musicbrainz-recording-e02b2703.md) |  | B |
+| [MusicBrainz: 周防パトラ「ね～え？」（録音）](musicbrainz-recording-eefa53c3.md) |  | B |
+| [MusicBrainz: DJ後藤まりこ「100回のKISS」（録音）](musicbrainz-recording-f0c354da.md) |  | B |
+| [MusicBrainz: 嗣永桃子「笑顔に涙〜THANK YOU! DEAR MY FRIENDS〜」（録音）](musicbrainz-recording-fba0671a.md) |  | B |
 | [MusicBrainz: 待ち合わせ（録音）](musicbrainz-recording-machiawase.md) |  | B |
 | [MusicBrainz: 赤いスイートピー（07SH 1112）](musicbrainz-release-07sh-1112.md) |  | B |
 | [MusicBrainz: 天才!LET'S GO あややム（EPCE-5331）](musicbrainz-release-1e1eff71.md) |  | B |
