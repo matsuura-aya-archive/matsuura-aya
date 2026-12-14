@@ -12,6 +12,7 @@ dependencies = [
 [dependency-groups]
 rag = [
   "onnxruntime",
+  "pypdf",
   "sentence-transformers",
   "sentencepiece",
   "sqlite-vec",

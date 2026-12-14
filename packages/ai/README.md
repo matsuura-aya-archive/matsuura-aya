@@ -1,6 +1,6 @@
 # packages/ai
 
-松浦亜弥 非公式情報アーカイブの MCP サーバ（ADR 0008 §2）。`aya export` が作る `aya.sqlite` を読み取り専用で引く。
+松浦亜弥 非公式情報アーカイブの MCP サーバ（ADR 0008 §2）と、公開・非公開のベクトル索引（§3）。`aya export` が作る `aya.sqlite` を読み取り専用で引く。
 
 ## 準備
 
@@ -22,6 +22,21 @@ Claude Code に足すときの例（`.mcp.json`）:
 { "mcpServers": { "aya": { "command": "uv", "args": ["run", "--directory", "packages/ai", "python", "-m", "aya_mcp"] } } }
 ```
 
+## ベクトル索引（意味の検索）
+
+`uv sync --group rag` で埋め込みの依存（CPU 版の PyTorch、sentence-transformers、sqlite-vec、pypdf。約 1.3 GB）を入れる。モデルは Ruri v3 130m（初回に Hugging Face から約 500 MB を取る）。
+
+```sh
+cd packages/ai
+uv run python -m aya_mcp.index public    # dist/export/aya-vec.sqlite（実体ごとの文章）
+uv run python -m aya_mcp.index private   # 非公開領域の index/private-vec.sqlite（保存した出典の本文）
+```
+
+- どちらも、変わった文書だけを読み直し、新しい文章の塊だけを埋め込む。消えた文書の塊は消す。途中で止めても、次の実行で続きから作る
+- 非公開の索引は、非公開領域（`/media/recordings/matsuura-aya-private`。環境変数 `AYA_PRIVATE_ROOT`）の外には書かない。`sources/` の HTML・テキスト・PDF・wikitext と、`research/` の取ってきた資料（HTML・PDF・wikitext）を読む。`research/` の作業のメモ（Markdown、テキスト、JSON）は入れない。`_` で始まるフォルダ（MusicBrainz のキャッシュ）も入れない
+- 非公開の索引から MCP が返すのは、出典の ID、信頼度、ファイルの場所、100 字以下の抜き出しだけ。本文を丸ごと返さない
+- サーバは索引を、初めて意味の検索をするときに開く（モデルの読み込みに数十秒）。`--vec`、`--private-vec` で場所を変え、`--no-private` で非公開の索引を使わない
+
 ## 道具
 
 | 道具 | 類型 | 内容 |
@@ -33,7 +48,8 @@ Claude Code に足すときの例（`.mcp.json`）:
 | `timeline` | 集計 | 期間の出来事を日付順に並べる |
 | `song_stats` | 集計 | 楽曲の歌唱回数・初披露・最後の歌唱・年ごとの回数・音源・収録盤（`song_uses`。packages/schema の `matsuuraSongUses`） |
 | `related` | 文脈 | 実体が参照するものと、実体を参照するもの |
-| `search_quotes` | 発言 | 発言の要旨・抜き出し・場面。今は公開データだけ（非公開の本文は §3 で足す） |
+| `search_quotes` | 発言 | `scope=public`（既定）は登録した発言の要旨・抜き出し・場面。`private` は保存した出典の本文の文字列の一致（100 字以下の抜き出し）。`all` は両方 |
+| `semantic_search` | 事実の検索・発言 | 意味の近さで探す。`scope` は `search_quotes` と同じ。`type` で公開の実体の種類を絞る |
 | `about` | — | データの版と件数 |
 
 確認状態は `aya export` が packages/schema で計算した値で、ここでは計算し直さない（ADR 0002）。
@@ -41,5 +57,5 @@ Claude Code に足すときの例（`.mcp.json`）:
 ## テスト
 
 ```sh
-cd packages/ai && uv run pytest
+cd packages/ai && uv run pytest      # ベクトル索引のテストは rag の依存の組がないと飛ばす
 ```

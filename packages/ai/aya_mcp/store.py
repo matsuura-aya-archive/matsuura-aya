@@ -62,6 +62,10 @@ class Store:
     def _row(self, entity_id: str) -> sqlite3.Row | None:
         return self.db.execute("SELECT * FROM entities WHERE id = ?", (entity_id,)).fetchone()
 
+    def brief_of(self, entity_id: str) -> dict[str, Any] | None:
+        r = self._row(entity_id)
+        return self._brief(r) if r else None
+
     def name_of(self, entity_id: str) -> str | None:
         r = self.db.execute("SELECT name FROM entities WHERE id = ?", (entity_id,)).fetchone()
         return r["name"] if r else None
