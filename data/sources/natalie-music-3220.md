@@ -10,6 +10,6 @@ private_copy: true
 publisher: ナタリー
 published: 2007-08-30
 accessed: 2026-12-13
-locator: null
-updated: 2026-12-13
+locator: "「あややニュース」の段落"
+updated: 2026-12-14
 ---

@@ -2,10 +2,11 @@
 
 # 文化的影響（cultural-references）
 
-93 件。[データの一覧に戻る](../README.md)
+94 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
+| [コナミの音楽ゲーム「drummania 7thMIX」への「桃色片想い」の収録](drummania-7thmix-momoiro-kataomoi.md) | 2002-08-30 | song-use | 未確認 |
 | [内田ゆう「♡桃色片想い♡」](cover-epce-5141-1-690b63d9.md) | 2002-10-23 | cover | 確認済み |
 | [腐乱シュタイナー「♡桃色片想い♡」](cover-epce-5141-1-632e6a39.md) | 2003-05-21 | cover | 確認済み |
 | [つんく♂「草原の人」](cover-epce-5191-1-925ba5f3.md) | 2004-02-18 | cover | 確認済み |

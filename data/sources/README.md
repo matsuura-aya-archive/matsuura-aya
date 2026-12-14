@@ -2,7 +2,7 @@
 
 # 出典（sources）
 
-1638 件。[データの一覧に戻る](../README.md)
+1640 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 信頼度 |
 |---|---|---|
@@ -1113,6 +1113,7 @@
 | [NHK紅白歌合戦 紅白の歴史: 第56回（2005年）](nhk-kouhaku-history-56.md) |  | A |
 | [NHK紅白歌合戦 紅白の歴史: 第57回（2006年）](nhk-kouhaku-history-57.md) |  | A |
 | [日本テレビ「あややゴルフ」番組内容](ntv-ayaya-contents-20060702.md) |  | A |
+| [日本テレビ「日テレNEWS24 イメージソング「笑顔」松浦亜弥」（あややNEWS）](ntv-ayayanews-20071226.md) |  | A |
 | [日本テレビ「メレンゲの気持ち」出演者のお知らせ: 松浦亜弥コンサート情報](ntv-meringue-oshirase-20071124.md) |  | A |
 | [日本テレビ「メレンゲの気持ち」出演者のお知らせ: 松浦亜弥さんコンサート情報](ntv-meringue-oshirase-20090822.md) |  | A |
 | [日本テレビ「ティンティンTOWN！」アヤヤのお部屋（放送内容リスト）](ntv-tintin-ayaya-list.md) |  | A |
@@ -1642,5 +1643,6 @@
 | [Wikipedia: KAN（版 111683297）](wikipedia-kan-111683297.md) |  | C |
 | [Wikipedia: 君のひとみは10000ボルト（版 111154657）](wikipedia-kimi-no-hitomi-wa-10000-volt-111154657.md) |  | C |
 | [Wikipedia: 松浦亜弥（版 111923750）](wikipedia-matsuura-aya-111923750.md) |  | C |
+| [GuitarFreaks&DrumMania大辞典（wikiwiki）: drummania 7thMix](wikiwiki-gfdmdaiziten-drummania-7thmix.md) |  | C |
 | [Warner Music Japan: Mariya's Songbook（初回限定盤）（WPCL-11618/9）](wmg-compi-11088.md) |  | A |
 | [YouTube: アップフロントチャンネル（UP-FRONT GROUP の公式チャンネル）の動画一覧](youtube-channel-upfrontchannel.md) |  | A |

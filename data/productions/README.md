@@ -2,7 +2,7 @@
 
 # 番組・作品（productions）
 
-165 件。[データの一覧に戻る](../README.md)
+170 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -40,6 +40,7 @@
 | [あややゴルフ2](ayaya-golf-2.md) | 2007-04-04 | tv-program | 確認済み |
 | [メレンゲの気持ち](merenge-no-kimochi.md) | 2007-04-07 | tv-program | 確認済み |
 | [ETC 普及促進 PR の CM（スーダラ節）](etc-cm-2007.md) | 2007-08 | cm | 確認済み |
+| [あややNEWS](ayaya-news.md) | 2007-08-24 | tv-program | 確認済み |
 | [FIVE STARS](five-stars.md) | 2007-10-02 | radio-program | 一部が未確認 |
 | [コラボ☆ラボ 〜夢の音楽工房〜](collabo-labo.md) | 2008-04-08 | tv-program | 一部が未確認 |
 | [ヤンピーススペシャル ヤンキー先生！義家弘介の夢への第一歩](yanpiece-special-2008.md) | 2008-04-21 | radio-program | 確認済み |
@@ -131,6 +132,8 @@
 | [MUSIX!](musix.md) |  | tv-program | 確認済み |
 | [日本の名曲！青春のヒットパレード（仮）](nihon-no-meikyoku-2008.md) |  | tv-program | 確認済み |
 | [日テレNEWS24](nittele-news24.md) |  | tv-program | 確認済み |
+| [NNNニュースリアルタイム](nnn-news-realtime.md) |  | tv-program | 確認済み |
+| [Oha4](oha4.md) |  | tv-program | 確認済み |
 | [おはよう朝日です](ohayo-asahi-desu.md) |  | tv-program | 確認済み |
 | [音楽屋](ongakuya.md) |  | tv-program | 確認済み |
 | [大沢悠里のゆうゆうワイド](osawa-yuri-yuyu-wide.md) |  | radio-program | 確認済み |
@@ -141,6 +144,7 @@
 | [プリッツ CM（2002 年）](pretz-cm-2002.md) |  | cm | 確認済み |
 | [ぷよぷよフィーバー CM（2004 年）](puyo-puyo-fever-cm-2004.md) |  | cm | 確認済み |
 | [レディオ・マガジン WHAT'S IN?](radio-magazine-whats-in.md) |  | radio-program | 確認済み |
+| [ラジかるッ](rajikaru.md) |  | tv-program | 確認済み |
 | [サクラとさつき](sakura-to-satsuki.md) |  | drama | 確認済み |
 | [サタデーカウントダウンショー](saturday-countdown-show.md) |  | radio-program | 確認済み |
 | [SATURDAY STORM](saturday-storm.md) |  | radio-program | 確認済み |
@@ -171,3 +175,4 @@
 | [やる気MANMAN](yaruki-manman.md) |  | radio-program | 確認済み |
 | [洋服の青山 テレビCM](yofuku-no-aoyama-cm-2005.md) |  | cm | 確認済み |
 | [ヤングタウン](young-town.md) |  | radio-program | 確認済み |
+| [ズームインSUPER](zoom-in-super.md) |  | tv-program | 確認済み |
