@@ -22,5 +22,6 @@
 | [milestones](milestones/README.md) | 年表 | 87 |
 | [quotes](quotes/README.md) | 発言 | 6 |
 | [cultural-references](cultural-references/README.md) | 文化的影響 | 45 |
+| [distributions](distributions/README.md) | 配信・公開 | 17 |
 | [news](news/README.md) | ニュース | 237 |
 | [sources](sources/README.md) | 出典 | 1593 |

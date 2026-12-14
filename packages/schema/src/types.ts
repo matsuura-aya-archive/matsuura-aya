@@ -19,6 +19,7 @@ export const TYPE_DIRS = {
   milestone: "milestones",
   quote: "quotes",
   "cultural-reference": "cultural-references",
+  distribution: "distributions",
   news: "news",
   source: "sources",
 } as const;

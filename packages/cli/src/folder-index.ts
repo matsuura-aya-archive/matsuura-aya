@@ -27,6 +27,7 @@ const DIR_LABEL: Record<EntityDir, string> = {
   milestones: "年表",
   quotes: "発言",
   "cultural-references": "文化的影響",
+  distributions: "配信・公開",
   news: "ニュース",
   sources: "出典",
 };

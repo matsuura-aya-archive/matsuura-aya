@@ -15,7 +15,7 @@ const TYPE: Record<string, string> = {
   person: "Person", group: "MusicGroup", organization: "Organization", work: "MusicComposition", recording: "MusicRecording",
   "release-group": "MusicAlbum", release: "MusicRelease", tour: "EventSeries", performance: "MusicEvent", venue: "Place",
   appearance: "Event", publication: "CreativeWork", feature: "CreativeWork", award: "Thing", milestone: "Event", quote: "Quotation",
-  "cultural-reference": "CreativeWork", news: "CreativeWork", source: "CreativeWork",
+  "cultural-reference": "CreativeWork", distribution: "Event", news: "CreativeWork", source: "CreativeWork",
 };
 /** CreativeWork の下位の型（citation、license を付けられる） */
 const CREATIVE = new Set(["MusicComposition", "MusicRecording", "MusicAlbum", "MusicRelease", "CreativeWork", "Quotation", "TVSeries", "RadioSeries", "Movie", "CreativeWorkSeries"]);

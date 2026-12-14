@@ -13,7 +13,7 @@ export const TYPE_LABEL: Record<string, string> = {
   person: "人物", group: "グループ", organization: "会社・団体", work: "楽曲", recording: "音源", "release-group": "作品",
   release: "盤", tour: "ツアー", performance: "ライブ・出演", venue: "会場", production: "番組・舞台", appearance: "出演",
   publication: "雑誌・本", feature: "掲載", award: "受賞", milestone: "出来事", quote: "発言", "cultural-reference": "文化的影響",
-  news: "ニュース", source: "出典",
+  distribution: "配信・公開", news: "ニュース", source: "出典",
 };
 
 const FIELD_LABEL: Record<string, string> = {
@@ -30,6 +30,7 @@ const FIELD_LABEL: Record<string, string> = {
   recorded: "収録日", role: "役", billing: "扱い", jasrac_code: "JASRAC 作品コード", lyrics_url: "歌詞", cover_of: "原曲",
   tie_ups: "タイアップ", note: "備考", apple_music: "Apple Music", youtube: "YouTube",
   weeks: "登場週数", magazine: "雑誌", issue: "号", isbn: "ISBN", publisher: "出版社", photographer: "撮影", publication: "掲載された本・雑誌", pages: "ページ",
+  end: "終わり", platform: "配信・公開の場", organization: "会社・団体", targets: "対象",
 };
 
 const VALUE_LABEL: Record<string, Record<string, string>> = {
@@ -42,6 +43,7 @@ const VALUE_LABEL: Record<string, Record<string, string>> = {
     performance: "出演", personal: "私生活", group: "グループ", unit: "ユニット", shuffle: "シャッフルユニット",
     project: "プロジェクト", magazine: "雑誌", photobook: "写真集", book: "書籍", mook: "ムック", cover: "表紙", gravure: "グラビア",
     interview: "インタビュー", article: "記事", announcement: "告知", other: "その他",
+    download: "ダウンロード", ringtone: "着うた・着メロ", streaming: "定額配信",
   },
   billing: { regular: "レギュラー", host: "司会", guest: "ゲスト", lead: "主演", supporting: "共演", cameo: "特別出演", other: "その他" },
   format: { cd: "CD", "cd+dvd": "CD＋DVD", "cd+blu-ray": "CD＋Blu-ray", dvd: "DVD", "blu-ray": "Blu-ray", vhs: "VHS", cassette: "カセット", vinyl: "アナログ盤", digital: "配信", other: "その他" },

@@ -87,6 +87,7 @@ export function titleOf(d: D): string {
     return first.length > 40 ? `${first.slice(0, 39)}…` : first;
   };
   if (d.type === "milestone") return short(d.description) || str(d.id);
+  if (d.type === "distribution") return `${dot(str(d.date).replace(/\?$/, ""))} ${short(d.description)}`.trim();
   if (d.type === "quote" || d.type === "news") return `${dot(str(d.date).replace(/\?$/, ""))} ${short(d.summary)}`.trim();
   // 出演は番組の名前、掲載は本・雑誌の名前から作る
   const of = byId.get(str(d.type === "appearance" ? d.production : d.publication))?.data;

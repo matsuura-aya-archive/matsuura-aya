@@ -165,7 +165,7 @@
           "type": "array",
           "items": {
             "type": "string",
-            "pattern": "^(?:people|groups|organizations|works|recordings|release-groups|releases|tours|performances|venues|productions|appearances|publications|features|awards|milestones|quotes|cultural-references|news|sources)\\/[a-z0-9]+(?:-[a-z0-9]+)*$"
+            "pattern": "^(?:people|groups|organizations|works|recordings|release-groups|releases|tours|performances|venues|productions|appearances|publications|features|awards|milestones|quotes|cultural-references|distributions|news|sources)\\/[a-z0-9]+(?:-[a-z0-9]+)*$"
           }
         },
         {

@@ -342,6 +342,21 @@ export const CulturalReference = entity("cultural-reference", {
   description: z.string().min(1),
 });
 
+// 配信と映像の公開（D-136）。盤にならない配信（先行配信、着うた、着メロ）と、PV・リリックビデオ・公演の映像の公開を 1 件ずつ記録する
+export const Distribution = entity(
+  "distribution",
+  {
+    kind: z.enum(["download", "ringtone", "streaming", "video", "other"]),
+    date: EdtfDate,
+    end: EdtfDate.nullish(),
+    platform: nullableText,
+    organization: ref(["organizations"]).nullish(),
+    targets: z.array(anyRef).nullish(),
+    description: z.string().min(1),
+  },
+  { named: false },
+);
+
 export const News = entity(
   "news",
   {
@@ -415,6 +430,7 @@ export const SCHEMAS = {
   milestone: Milestone,
   quote: Quote,
   "cultural-reference": CulturalReference,
+  distribution: Distribution,
   news: News,
   source: Source,
 } as const satisfies Record<EntityType, z.ZodType>;

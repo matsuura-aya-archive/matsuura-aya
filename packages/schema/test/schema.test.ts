@@ -4,6 +4,7 @@ import {
   releaseGroupsSungByMatsuura,
   parseUniverse,
   renderCoverage,
+  Distribution,
   EdtfDate,
   Performance,
   Production,
@@ -113,6 +114,28 @@ describe("映像商品（D-123）", () => {
     };
     expect(Production.safeParse(production).success).toBe(true);
     expect(Production.safeParse({ ...production, video: ["releases/x"] }).success).toBe(false);
+  });
+});
+
+describe("配信と映像の公開（D-136）", () => {
+  const distribution = {
+    id: "distributions/x",
+    type: "distribution",
+    date: "2006-01-25",
+    end: "2006-02-28",
+    kind: "download",
+    platform: "MaXMuse",
+    targets: ["works/x"],
+    description: "CD の発売に先立って先行配信した",
+    sources: [{ ref: "sources/official", supports: ["date", "end", "kind", "platform", "targets", "description"] }],
+    updated: "2026-12-14",
+  };
+  it("日付、種別、場、対象、内容を書ける。名前は要らない", () => {
+    expect(Distribution.safeParse(distribution).success).toBe(true);
+  });
+  it("決まっていない種別や、内容のないものを拒む", () => {
+    expect(Distribution.safeParse({ ...distribution, kind: "cd" }).success).toBe(false);
+    expect(Distribution.safeParse({ ...distribution, description: "" }).success).toBe(false);
   });
 });
 

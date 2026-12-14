@@ -59,6 +59,8 @@ function details(d: D): string[] {
       return [str(d.date), whereOf(d), PERF_KIND[str(d.kind)] ?? "", ...((d.setlist as D[] | undefined) ?? []).map((s) => (s.work ? nameJa(byId.get(str(s.work))?.data) : str(s.title)))];
     case "milestone":
       return [str(d.date), str(d.description)];
+    case "distribution":
+      return [str(d.date), str(d.platform), str(d.description)];
     case "source":
       return [str(d.publisher), str(d.published)];
     case "venue":
