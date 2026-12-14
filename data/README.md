@@ -21,7 +21,7 @@
 | [awards](awards/README.md) | 受賞 | 10 |
 | [milestones](milestones/README.md) | 年表 | 88 |
 | [quotes](quotes/README.md) | 発言 | 67 |
-| [cultural-references](cultural-references/README.md) | 文化的影響 | 59 |
+| [cultural-references](cultural-references/README.md) | 文化的影響 | 93 |
 | [distributions](distributions/README.md) | 配信・公開 | 17 |
 | [news](news/README.md) | ニュース | 237 |
-| [sources](sources/README.md) | 出典 | 1606 |
+| [sources](sources/README.md) | 出典 | 1638 |
