@@ -2,7 +2,7 @@
 
 # 人物（people）
 
-294 件。[データの一覧に戻る](../README.md)
+296 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -144,6 +144,7 @@
 | [松尾和博](matsuo-kazuhiro.md) | 確認済み |
 | [荒井由実](matsutoya-yumi.md) | 確認済み |
 | [松浦亜弥](matsuura-aya.md) | 確認済み |
+| [松坂桃李](matsuzaka-tori.md) | 確認済み |
 | [道重さゆみ](michishige-sayumi.md) | 確認済み |
 | [Mika Todd](mika-todd.md) | 確認済み |
 | [南こうせつ](minami-kosetsu.md) | 確認済み |
@@ -273,6 +274,7 @@
 | [鶴由雄](tsuru-yoshio.md) | 確認済み |
 | [上田ケンジ](ueda-kenji.md) | 確認済み |
 | [上田紅葉](ueda-momiji.md) | 確認済み |
+| [上田晋也](ueda-shinya.md) | 確認済み |
 | [上野圭市](ueno-keiichi.md) | 確認済み |
 | [上杉洋史](uesugi-hiroshi.md) | 確認済み |
 | [梅田えりか](umeda-erika.md) | 確認済み |

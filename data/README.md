@@ -4,7 +4,7 @@
 
 | フォルダ | 内容 | 件数 |
 |---|---|---|
-| [people](people/README.md) | 人物 | 294 |
+| [people](people/README.md) | 人物 | 296 |
 | [groups](groups/README.md) | グループ | 53 |
 | [organizations](organizations/README.md) | 組織 | 62 |
 | [works](works/README.md) | 楽曲 | 480 |
@@ -19,9 +19,9 @@
 | [publications](publications/README.md) | 出版物 | 148 |
 | [features](features/README.md) | 掲載 | 124 |
 | [awards](awards/README.md) | 受賞 | 10 |
-| [milestones](milestones/README.md) | 年表 | 87 |
-| [quotes](quotes/README.md) | 発言 | 6 |
+| [milestones](milestones/README.md) | 年表 | 88 |
+| [quotes](quotes/README.md) | 発言 | 66 |
 | [cultural-references](cultural-references/README.md) | 文化的影響 | 45 |
 | [distributions](distributions/README.md) | 配信・公開 | 17 |
 | [news](news/README.md) | ニュース | 237 |
-| [sources](sources/README.md) | 出典 | 1595 |
+| [sources](sources/README.md) | 出典 | 1603 |
