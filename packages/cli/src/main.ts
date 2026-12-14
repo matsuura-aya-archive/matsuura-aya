@@ -25,6 +25,7 @@ import { classify } from "./classify.ts";
 import { checkLinks, linkTargets, renderLinkReport } from "./links.ts";
 import { buildFolderIndexes, staleIndexes, writeIndexes } from "./folder-index.ts";
 import { autoMergedFiles, pickFacts } from "./sample.ts";
+import { writeExport } from "./export.ts";
 
 const USAGE = `使い方: aya <コマンド> [オプション]
 
@@ -39,6 +40,7 @@ const USAGE = `使い方: aya <コマンド> [オプション]
   links [--json]                        外部リンク（Wayback の保存のない出典の URL、配信のリンク）の死活を確かめる（PLAN §6.4）。切れていれば 1 で終わる
   sample [--since 日付] [--count 件数] [--seed 種] [--ref main]
                                         抜き取り検査の対象を選び、JSON で出す（docs/PLAN.md §10.10）
+  export [--out <フォルダ>]              MCP サーバと Release 用の aya.sqlite と aya.json を作る（docs/adr/0008。既定は dist/export）
 
 共通: --root <リポジトリのルート>（省略時はカレントから上にたどる）
 種類: ${ENTITY_TYPES.join(", ")}`;
@@ -217,6 +219,7 @@ async function main(argv: string[]): Promise<number> {
     allowPositionals: true,
     options: {
       root: { type: "string" },
+      out: { type: "string" },
       json: { type: "boolean", default: false },
       name: { type: "string" },
       type: { type: "string" },
@@ -267,6 +270,19 @@ async function main(argv: string[]): Promise<number> {
       const { entities, errors } = loadDataset(root);
       const { candidates, facts } = pickFacts(validateDataset(entities, errors), files, count, seed);
       console.log(JSON.stringify({ since, ref: values.ref, seed, files: files.size, candidates, facts }, null, 2));
+      return 0;
+    }
+    case "export": {
+      const { entities, errors } = loadDataset(root);
+      const result = validateDataset(entities, errors);
+      const n = result.issues.filter((i) => i.level === "error").length;
+      if (n > 0) {
+        console.error(`data/ に誤りが ${n} 件ある。aya validate で直してから書き出す`);
+        return 1;
+      }
+      const outDir = resolve(values.out ?? join(root, "dist", "export"));
+      const ex = writeExport(root, outDir, result);
+      console.log(`${outDir} に書き出した（実体 ${ex.meta.entities} 件、参照 ${ex.meta.refs} 件）`);
       return 0;
     }
     case "classify": {
