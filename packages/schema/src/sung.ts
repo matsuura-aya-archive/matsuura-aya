@@ -20,40 +20,72 @@ export function matsuuraAgents(entities: EntityFile[]): Set<string> {
 const creditRefs = (credit: unknown): string[] =>
   ((credit as { parts?: { ref?: string }[] } | null | undefined)?.parts ?? []).map((p) => p?.ref).filter((r): r is string => typeof r === "string");
 
+/** 松浦が楽曲を歌った記録 1 件（公演の曲順の 1 項目、松浦の名義の音源、その音源を収めた盤のトラック） */
+export interface SongUse {
+  work: string;
+  via: "performance" | "recording" | "release";
+  /** 公演・音源・盤の ID */
+  ref: string;
+  /** `setlist[3]`、`tracks[2]`（2 枚組は `tracks[1-2]`）など。音源は null */
+  path: string | null;
+  /** 公演の日付、盤の発売日。音源は null */
+  date: string | null;
+}
+
 /**
- * 松浦が歌った楽曲の ID。次のどれかに当たるもの
+ * 松浦が楽曲を歌った記録の一覧。次のどれかに当たるもの
  * - 名義に松浦かそのグループがいる音源の楽曲
  * - 公演の曲順で、歌唱メンバーに松浦かそのグループがいる楽曲。歌唱メンバーのない項目は、
  *   公演の出演者が松浦とそのグループだけ（または出演者の記載がない）ときだけ数える
+ * - 盤のトラックのうち、上の音源を収めたもの
  * - 名義に松浦かそのグループがいる作品の盤で、音源のない（楽曲だけの）トラック
  */
-export function worksSungByMatsuura(entities: EntityFile[]): Set<string> {
+export function matsuuraSongUses(entities: EntityFile[]): SongUse[] {
   const agents = matsuuraAgents(entities);
   const hit = (ids: string[]) => ids.some((id) => agents.has(id));
   const byId = new Map(entities.map((e) => [String(e.data.id), e.data]));
-  const out = new Set<string>();
-  const add = (w: unknown) => typeof w === "string" && out.add(w);
+  const str = (v: unknown): string | null => (typeof v === "string" && v !== "" ? v : null);
+  const out: SongUse[] = [];
+  const sungRecordings = new Set<string>();
+  for (const e of entities) {
+    const d = e.data as D;
+    if (d.type === "recording" && hit(creditRefs(d.artist_credit))) sungRecordings.add(String(d.id));
+  }
 
   for (const e of entities) {
     const d = e.data as D;
-    if (d.type === "recording" && hit(creditRefs(d.artist_credit))) add(d.work);
+    const id = String(d.id);
+    if (d.type === "recording" && sungRecordings.has(id)) {
+      const work = str(d.work);
+      if (work) out.push({ work, via: "recording", ref: id, path: null, date: null });
+    }
     if (d.type === "performance") {
       const performers = refs(d.performers);
       const soloShow = performers.length === 0 || performers.every((p) => agents.has(p));
       for (const s of (d.setlist as D[] | undefined) ?? []) {
         const sp = refs(s.performers);
         if (sp.length > 0 ? !hit(sp) : !soloShow) continue;
-        add(s.work);
-        if (typeof s.recording === "string") add(byId.get(s.recording)?.work);
+        const path = `setlist[${String(s.order ?? "")}]`;
+        const works = new Set([str(s.work), typeof s.recording === "string" ? str(byId.get(s.recording)?.work) : null]);
+        for (const work of works) if (work) out.push({ work, via: "performance", ref: id, path, date: str(d.date) });
       }
     }
     if (d.type === "release") {
       const group = typeof d.release_group === "string" ? byId.get(d.release_group) : undefined;
-      if (!group || !hit(creditRefs(group.artist_credit))) continue;
-      for (const t of (d.tracks as D[] | undefined) ?? []) if (!t.recording) add(t.work);
+      const groupSung = !!group && hit(creditRefs(group.artist_credit));
+      for (const t of (d.tracks as D[] | undefined) ?? []) {
+        const rec = str(t.recording);
+        const work = rec ? (sungRecordings.has(rec) ? str(byId.get(rec)?.work) : null) : groupSung ? str(t.work) : null;
+        if (work) out.push({ work, via: "release", ref: id, path: t.disc ? `tracks[${String(t.disc)}-${String(t.no ?? "")}]` : `tracks[${String(t.no ?? "")}]`, date: str(d.release_date) });
+      }
     }
   }
   return out;
+}
+
+/** 松浦が歌った楽曲の ID（matsuuraSongUses の楽曲） */
+export function worksSungByMatsuura(entities: EntityFile[]): Set<string> {
+  return new Set(matsuuraSongUses(entities).map((u) => u.work));
 }
 
 /**

@@ -3,7 +3,7 @@ import { execFileSync } from "node:child_process";
 import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { DatabaseSync } from "node:sqlite";
-import type { EntityStatus, ValidationResult } from "@aya/schema";
+import { matsuuraSongUses, type EntityStatus, type SongUse, type ValidationResult } from "@aya/schema";
 import { entityDate, entityLabel } from "./folder-index.ts";
 
 export interface ExportedEntity {
@@ -31,6 +31,8 @@ export interface ExportResult {
   meta: { commit: string | null; created: string; entities: number; refs: number; counts: Record<string, number> };
   entities: ExportedEntity[];
   refs: Ref[];
+  /** 松浦が楽曲を歌った記録（packages/schema の matsuuraSongUses。曲ごとの集計に使う） */
+  songUses: SongUse[];
 }
 
 /** frontmatter の値のうち、存在する実体の ID を指す文字列を、項目のパスと組にして拾う */
@@ -113,6 +115,7 @@ export function buildExport(root: string, result: ValidationResult, now = new Da
     meta: { commit: gitCommit(root), created: now.toISOString(), entities: entities.length, refs: refs.length, counts },
     entities,
     refs,
+    songUses: matsuuraSongUses(dataset.entities),
   };
 }
 
@@ -146,6 +149,8 @@ CREATE INDEX fields_path ON fields (id, path);
 CREATE TABLE refs (src TEXT NOT NULL, path TEXT NOT NULL, dst TEXT NOT NULL);
 CREATE INDEX refs_src ON refs (src);
 CREATE INDEX refs_dst ON refs (dst);
+CREATE TABLE song_uses (work TEXT NOT NULL, via TEXT NOT NULL, ref TEXT NOT NULL, path TEXT, date TEXT);
+CREATE INDEX song_uses_work ON song_uses (work, via);
 CREATE VIRTUAL TABLE entities_fts USING fts5 (id UNINDEXED, name, text, tokenize = 'trigram');
 `;
 
@@ -177,6 +182,8 @@ export function writeSqlite(file: string, ex: ExportResult, ids: ReadonlySet<str
     }
     const ref = db.prepare("INSERT INTO refs (src, path, dst) VALUES (?, ?, ?)");
     for (const r of ex.refs) ref.run(r.src, r.path, r.dst);
+    const use = db.prepare("INSERT INTO song_uses (work, via, ref, path, date) VALUES (?, ?, ?, ?, ?)");
+    for (const u of ex.songUses) use.run(u.work, u.via, u.ref, u.path, u.date);
     db.exec("COMMIT");
     db.exec("VACUUM");
   } finally {
