@@ -2,7 +2,7 @@
 
 # 人物（people）
 
-296 件。[データの一覧に戻る](../README.md)
+297 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 状態 |
 |---|---|
@@ -289,6 +289,7 @@
 | [山沢大洋](yamasawa-taiyo.md) | 確認済み |
 | [山崎淳](yamazaki-jun.md) | 確認済み |
 | [山﨑愛生](yamazaki-mei.md) | 確認済み |
+| [山崎夢羽](yamazaki-yuhane.md) | 確認済み |
 | [柳原尋美](yanagihara-hiromi.md) | 確認済み |
 | [柳沢英樹](yanagisawa-hideki.md) | 確認済み |
 | [矢野博康](yano-hiroyasu.md) | 確認済み |
