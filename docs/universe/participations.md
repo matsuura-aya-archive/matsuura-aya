@@ -74,6 +74,8 @@ PLAN §5.8 の「全件」のうち、名義に松浦もユニットもない作
 | 歌ドキッ！ Vol.9 | DVD | 2008-04-09 |  |  | [EPBE-5285](https://up-front-works.jp/release/404/) |  |  |  | `release-groups/epbe-5285` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | さだのうた | Album |  | 2008-10-22 |  |  | [d5bf0cb1](https://musicbrainz.org/release-group/d5bf0cb1-3eb7-36dc-89f0-0171246d4e0a) |  |  | `release-groups/frca-1198` |  |
 | 男と女 -TWO HEARTS TWO VOICES- | Album |  | 2008-11-19 |  |  | [c6caccfb](https://musicbrainz.org/release-group/c6caccfb-89d4-4e8b-8938-8b9fb549811f) |  |  | `release-groups/uicz-4187` |  |
+| バラードベスト | Album（稲垣潤一のベスト） | 2009-03-11 |  |  | 稲垣潤一の公式（UICZ-4195） |  |  |  | `release-groups/uicz-4195` | MusicBrainz の一覧から漏れていた。報道の反映の確認（2026-12-14）で見つかった |
+| Junichi Inagaki Live Tour 2010 ～featuring “男と女”～ | DVD（稲垣潤一） | 2012-12-19 |  |  | 稲垣潤一の公式（POBD-25044） |  |  |  | `release-groups/pobd-25044` | 同上。2010-06 の東京国際フォーラム ホールC の公演。松浦はゲスト |
 | ハロー！プロジェクトシャッフルユニット メガベスト | CDアルバム | 2008-12-10 |  |  | [EPCE-5602](https://up-front-works.jp/release/709/) |  |  |  | `release-groups/epce-5602` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | ハロー！プロジェクトスペシャルユニット メガベスト | CDアルバム | 2008-12-10 |  |  | [EPCE-5604](https://up-front-works.jp/release/711/) |  |  |  | `release-groups/epce-5604` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | プッチベスト 9 DVD | DVD | 2008-12-10 |  |  | [EPBE-5312](https://up-front-works.jp/release/423/) |  |  |  | `release-groups/epbe-5312` | MusicBrainz の松浦の作品にない（品番で結べない） |

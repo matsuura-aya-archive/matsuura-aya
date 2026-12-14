@@ -9,8 +9,8 @@
 | [organizations](organizations/README.md) | 組織 | 62 |
 | [works](works/README.md) | 楽曲 | 480 |
 | [recordings](recordings/README.md) | 音源 | 562 |
-| [release-groups](release-groups/README.md) | 作品 | 476 |
-| [releases](releases/README.md) | 盤 | 619 |
+| [release-groups](release-groups/README.md) | 作品 | 479 |
+| [releases](releases/README.md) | 盤 | 623 |
 | [tours](tours/README.md) | ツアー | 55 |
 | [performances](performances/README.md) | 公演・出演 | 774 |
 | [venues](venues/README.md) | 会場 | 144 |
@@ -24,4 +24,4 @@
 | [cultural-references](cultural-references/README.md) | 文化的影響 | 45 |
 | [distributions](distributions/README.md) | 配信・公開 | 17 |
 | [news](news/README.md) | ニュース | 237 |
-| [sources](sources/README.md) | 出典 | 1593 |
+| [sources](sources/README.md) | 出典 | 1595 |

@@ -2,7 +2,7 @@
 
 # 盤（releases）
 
-619 件。[データの一覧に戻る](../README.md)
+623 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 品番 | 状態 |
 |---|---|---|---|
@@ -441,6 +441,7 @@
 | [君の好きなとこ](dfcl-1341.md) | 2007-02-28 | DFCL-1341 | 確認済み |
 | [LU LU LU](hkcn-50046.md) | 2007-03-21 | HKCN-50046 | 確認済み |
 | [LU LU LU](hkcn-50048.md) | 2007-03-21 | HKCN-50048 | 確認済み |
+| [ダイスキ楽天イーグルス](k0300036.md) | 2007-03-24 | K0300036 | 確認済み |
 | [シングルV「LU LU LU」](hkbn-50080.md) | 2007-03-28 | HKBN-50080 | 確認済み |
 | [Hello! Project 2007 Winter LIVE DVD BOX](hkbn-50081.md) | 2007-03-28 | HKBN-50081 | 確認済み |
 | [スケバン刑事 コードネーム=麻宮サキ 通常版](dstd-02646.md) | 2007-04-21 | DSTD-02646 | 確認済み |
@@ -544,6 +545,7 @@
 | [ケンチャナ ～大丈夫～](pkcp-2043.md) | 2009-02-25 | PKCP-2043 | 確認済み |
 | [抱きしめて 抱きしめて](pkcp-5133.md) | 2009-03-11 | PKCP-5133 | 確認済み |
 | [抱きしめて 抱きしめて](pkcp-5135.md) | 2009-03-11 | PKCP-5135 | 確認済み |
+| [バラードベスト](uicz-4195.md) | 2009-03-11 | UICZ-4195 | 確認済み |
 | [プラチナ 9 DISC](epce-5629.md) | 2009-03-18 | EPCE-5629 | 確認済み |
 | [プラチナ 9 DISC](epce-5631.md) | 2009-03-18 | EPCE-5631 | 確認済み |
 | [Hello! Project 2009 Winter ワンダフルハーツ公演 ～ 革命元年 ～/エルダークラブ公演～Thank you for your LOVE！～](hkbn-50108.md) | 2009-03-25 | HKBN-50108 | 確認済み |
@@ -568,6 +570,7 @@
 | [ふたり大阪](futari-osaka-digital.md) | 2011-03-30 |  | 確認済み |
 | [万才！ガッタス Gatas Long Interview](ufbw-1086.md) | 2011-05-10 | UFBW-1086 | 確認済み |
 | [松浦亜弥 10TH ANNIVERSARY BEST](epce-5831.md) | 2011-12-21 | EPCE-5831 | 確認済み |
+| [Junichi Inagaki Live Tour 2010 ～featuring “男と女”～](pobd-25044.md) | 2012-12-19 | POBD-25044 | 確認済み |
 | [Best Time](ikcq-1008.md) | 2013-05-08 | IKCQ-1008 | 確認済み |
 | [「シングルベッド」](epce-5967.md) | 2013-07-17 | EPCE-5967 | 確認済み |
 | [「シングルベッド」](epce-5969.md) | 2013-07-17 | EPCE-5969 | 確認済み |
@@ -592,6 +595,7 @@
 | [Precious Days](precious-days-cd.md) | 2024-10-23 | WPCL-13607 | 確認済み |
 | [LOVE涙色](recotai-0012.md) | 2024-11-03 | RECOTAI-0012 | 確認済み |
 | [Yeah!めっちゃホリディ](recotai-0013.md) | 2024-11-03 | RECOTAI-0013 | 確認済み |
+| [♡桃色片想い♡](momoiro-kataomoi-rsd-2025.md) | 2025-04-12 |  | 確認済み |
 | [100回のKISS](100kai-no-kiss-apple-music.md) |  |  | 確認済み |
 | [松浦亜弥 10TH ANNIVERSARY BEST](aya-matsuura-10th-anniversary-best-apple-music.md) |  |  | 確認済み |
 | [松浦亜弥: ベスト1](best-1-apple-music.md) |  |  | 確認済み |

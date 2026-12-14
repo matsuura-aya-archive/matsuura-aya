@@ -26,7 +26,7 @@ PLAN §5.8 の「全件」のうち、松浦がメンバーに入っているユ
 | メロディーズ | Single | 2006-10-18 | 2006-10-18 |  | [HKCN-50040](https://up-front-works.jp/release/2568/) | [3f092752](https://musicbrainz.org/release-group/3f092752-f493-34a1-86dc-2a81c25af6ab) |  |  | `release-groups/hkcn-50040` |  |
 | シングルV「メロディーズ」 | DVDシングルV | 2006-11-15 |  |  | [HKBN-50074](https://up-front-works.jp/release/2564/) |  |  |  | `release-groups/hkbn-50074` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | LU LU LU | Single | 2007-03-21 | 2007-03-21 |  | [HKCN-50046](https://up-front-works.jp/release/2571/) | [0251b142](https://musicbrainz.org/release-group/0251b142-e493-3504-94a2-2f54d6be8b14) |  |  | `release-groups/lu-lu-lu` |  |
-| ダイスキ楽天イーグルス | Single |  | 2007-03-24 |  |  | [2d0f87ae](https://musicbrainz.org/release-group/2d0f87ae-938a-32e1-a7a0-6ee58fa6e418) |  |  |  |  |
+| ダイスキ楽天イーグルス | Single |  | 2007-03-24 |  |  | [2d0f87ae](https://musicbrainz.org/release-group/2d0f87ae-938a-32e1-a7a0-6ee58fa6e418) |  |  | `release-groups/daisuki-rakuten-eagles` | 公式の一覧になく、音楽ナタリー（2007-03-27。B）で登録。品番 K0300036、会場販売・通信販売のみ |
 | シングルV「LU LU LU」 | DVDシングルV | 2007-03-28 |  |  | [HKBN-50080](https://up-front-works.jp/release/2565/) |  |  |  | `release-groups/hkbn-50080` | MusicBrainz の松浦の作品にない（品番で結べない） |
 | 1st GAM～甘い誘惑～ | Album | 2007-05-23 | 2007-05-23 |  | [HKCN-50053](https://up-front-works.jp/release/2574/) | [75de2101](https://musicbrainz.org/release-group/75de2101-4688-37d2-8966-ec3bb4faf8ab) |  |  | `release-groups/hkcn-50053` |  |
 | 1stコンサートツアー2007初夏 ～グレイト亜弥＆美貴～ | DVD | 2007-08-29 |  |  | [HKBN-50088](https://up-front-works.jp/release/2566/) |  |  |  | `release-groups/hkbn-50088` | MusicBrainz の松浦の作品にない（品番で結べない） |

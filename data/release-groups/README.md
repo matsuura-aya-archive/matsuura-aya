@@ -2,7 +2,7 @@
 
 # 作品（release-groups）
 
-476 件。[データの一覧に戻る](../README.md)
+479 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -365,6 +365,7 @@
 | [桜チラリ](sakura-chirari.md) | 2007-02-21 | single | 確認済み |
 | [君の好きなとこ](dfcl-1341.md) | 2007-02-28 | single | 確認済み |
 | [LU LU LU](lu-lu-lu.md) | 2007-03-21 | single | 確認済み |
+| [ダイスキ楽天イーグルス](daisuki-rakuten-eagles.md) | 2007-03-24 | single | 確認済み |
 | [Hello! Project 2007 Winter LIVE DVD BOX](hello-project-2007-winter-live-dvd-box.md) | 2007-03-28 | video | 確認済み |
 | [シングルV「LU LU LU」](hkbn-50080.md) | 2007-03-28 | video | 確認済み |
 | [スケバン刑事 コードネーム=麻宮サキ](dstd-02646.md) | 2007-04-21 | video | 確認済み |
@@ -441,6 +442,7 @@
 | [アメリカンポップス＆スタンダード ～テネシーワルツ～](fkcx-5041.md) | 2009-02-25 | album | 確認済み |
 | [ケンチャナ ～大丈夫～](pkcp-2043.md) | 2009-02-25 | single | 確認済み |
 | [抱きしめて 抱きしめて](dakishimete-dakishimete.md) | 2009-03-11 | single | 確認済み |
+| [バラードベスト](uicz-4195.md) | 2009-03-11 | best | 確認済み |
 | [プラチナ 9 DISC](platinum-9-disc.md) | 2009-03-18 | album | 確認済み |
 | [Hello! Project 2009 Winter ワンダフルハーツ公演 ～ 革命元年 ～/エルダークラブ公演～Thank you for your LOVE！～](hkbn-50108.md) | 2009-03-25 | video | 確認済み |
 | [Many Happy Returns](many-happy-returns.md) | 2009-03-25 | album | 確認済み |
@@ -462,6 +464,7 @@
 | [ふたり大阪](futari-osaka-digital.md) | 2011-03-30 | digital-single | 確認済み |
 | [万才！ガッタス Gatas Long Interview](ufbw-1086.md) | 2011-05-10 | video | 確認済み |
 | [松浦亜弥 10TH ANNIVERSARY BEST](aya-matsuura-10th-anniversary-best.md) | 2011-12-21 | best | 確認済み |
+| [Junichi Inagaki Live Tour 2010 ～featuring “男と女”～](pobd-25044.md) | 2012-12-19 | video | 確認済み |
 | [Best Time](best-time.md) | 2013-05-08 | album | 確認済み |
 | [SONGS of RAKUTEN EAGLES](songs-of-rakuten-eagles.md) | 2013-10-16 | album | 確認済み |
 | [Mariya's Songbook](wpcl-11618.md) | 2013-12-04 | compilation | 確認済み |
