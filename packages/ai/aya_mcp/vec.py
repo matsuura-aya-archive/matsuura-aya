@@ -25,24 +25,24 @@ from typing import Any
 from .textify import RESEARCH_EXT, SOURCE_EXT, chunk, extract, snippet, text_hash
 
 MODEL = "cl-nagoya/ruri-v3-130m"
-DIM = 512
+DIM = 512  # 130m の次元。310m は 768（索引を作るときにモデルから決める）
 DOC_PREFIX = "検索文書: "
 QUERY_PREFIX = "検索クエリ: "
 PRIVATE_ROOT = Path(os.environ.get("AYA_PRIVATE_ROOT", "/media/recordings/matsuura-aya-private"))
 SNIPPET_MAX = 100  # 非公開の索引から返す抜き出しの上限（ADR 0008 §3）
 
-SCHEMA = f"""
+SCHEMA = """
 CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT);
 CREATE TABLE IF NOT EXISTS texts (id INTEGER PRIMARY KEY, hash TEXT NOT NULL UNIQUE, text TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS docs (key TEXT PRIMARY KEY, fingerprint TEXT NOT NULL, info TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS chunks (key TEXT NOT NULL, ord INTEGER NOT NULL, text_id INTEGER NOT NULL, PRIMARY KEY (key, ord));
 CREATE INDEX IF NOT EXISTS chunks_text ON chunks (text_id);
-CREATE VIRTUAL TABLE IF NOT EXISTS vec_texts USING vec0 (embedding float[{DIM}] distance_metric=cosine);
+CREATE VIRTUAL TABLE IF NOT EXISTS vec_texts USING vec0 (embedding float[{dim}] distance_metric=cosine);
 CREATE VIRTUAL TABLE IF NOT EXISTS texts_fts USING fts5 (text, content='texts', content_rowid='id', tokenize='trigram');
 """
 
 
-def connect(path: Path, readonly: bool = False) -> sqlite3.Connection:
+def connect(path: Path, readonly: bool = False, dim: int = DIM) -> sqlite3.Connection:
     import sqlite_vec  # rag の依存の組
 
     db = sqlite3.connect(f"file:{path}?mode=ro", uri=True, check_same_thread=False) if readonly else sqlite3.connect(path)
@@ -51,7 +51,7 @@ def connect(path: Path, readonly: bool = False) -> sqlite3.Connection:
     db.enable_load_extension(False)
     db.row_factory = sqlite3.Row
     if not readonly:
-        db.executescript(SCHEMA)
+        db.executescript(SCHEMA.format(dim=dim))
     return db
 
 
@@ -64,17 +64,38 @@ class Embedder:
 
     def _load(self) -> Any:
         if self._model is None:
+            import logging
+
             from sentence_transformers import SentenceTransformer
 
-            self._model = SentenceTransformer(self.name, device="cpu")
+            logging.getLogger("httpx").setLevel(logging.WARNING)
+            try:
+                # 取得済みなら Hugging Face に問い合わせない
+                self._model = SentenceTransformer(self.name, device="cpu", local_files_only=True)
+            except OSError:
+                self._model = SentenceTransformer(self.name, device="cpu")
         return self._model
 
+    @property
+    def dim(self) -> int:
+        return int(self._load().get_sentence_embedding_dimension())
+
     def docs(self, texts: list[str]) -> list[bytes]:
-        vecs = self._load().encode([DOC_PREFIX + t for t in texts], batch_size=16, normalize_embeddings=True)
+        vecs = self._load().encode([DOC_PREFIX + t for t in texts], batch_size=16, normalize_embeddings=True, show_progress_bar=False)
         return [v.astype("float32").tobytes() for v in vecs]
 
     def query(self, text: str) -> bytes:
-        return self._load().encode([QUERY_PREFIX + text], normalize_embeddings=True)[0].astype("float32").tobytes()
+        return self._load().encode([QUERY_PREFIX + text], normalize_embeddings=True, show_progress_bar=False)[0].astype("float32").tobytes()
+
+
+_EMBEDDERS: dict[str, Embedder] = {}
+
+
+def get_embedder(name: str) -> Embedder:
+    """同じモデルは 1 回だけ読み込む（公開・非公開の索引で共有する）"""
+    if name not in _EMBEDDERS:
+        _EMBEDDERS[name] = Embedder(name)
+    return _EMBEDDERS[name]
 
 
 @dataclass
@@ -214,11 +235,13 @@ def ensure_private_path(path: Path) -> None:
 
 
 class VecIndex:
-    def __init__(self, path: Path, embedder: Embedder, private: bool) -> None:
+    def __init__(self, path: Path, private: bool, embedder: Embedder | None = None) -> None:
         if not path.exists():
             raise FileNotFoundError(f"{path} がない。先に `python -m aya_mcp.index {'private' if private else 'public'}` を実行する")
         self.db = connect(path, readonly=True)
-        self.embedder = embedder
+        model = self.db.execute("SELECT value FROM meta WHERE key = 'model'").fetchone()
+        # 索引を作ったモデルで質問を埋め込む
+        self.embedder = embedder or get_embedder(model["value"] if model else MODEL)
         self.private = private
 
     def knn(self, query: str, k: int) -> list[tuple[int, float]]:
@@ -226,14 +249,18 @@ class VecIndex:
         rows = self.db.execute("SELECT rowid, distance FROM vec_texts WHERE embedding MATCH ? AND k = ?", (q, k)).fetchall()
         return [(r["rowid"], r["distance"]) for r in rows]
 
-    def hits(self, text_ids: list[tuple[int, float]], query: str) -> list[dict[str, Any]]:
-        """塊を、それを含む実体・ファイルごとの結果にする。非公開は抜き出しを SNIPPET_MAX 字までにする"""
+    def hits(self, text_ids: list[tuple[int, float | None]], query: str) -> list[dict[str, Any]]:
+        """塊を、それを含む実体・ファイルごとの結果にする（同じ実体・ファイルは最初の 1 件だけ）。非公開は抜き出しを SNIPPET_MAX 字までにする"""
         out = []
+        seen: set[str] = set()
         for tid, dist in text_ids:
             text = self.db.execute("SELECT text FROM texts WHERE id = ?", (tid,)).fetchone()["text"]
             places = self.db.execute("SELECT c.key, c.ord, d.info FROM chunks c JOIN docs d ON d.key = c.key WHERE c.text_id = ? ORDER BY c.key", (tid,)).fetchall()
             for p in places:
-                item: dict[str, Any] = {"key": p["key"], "chunk": p["ord"], "score": round(1 - dist, 4), **json.loads(p["info"])}
+                if p["key"] in seen:
+                    continue
+                seen.add(p["key"])
+                item: dict[str, Any] = {"key": p["key"], "chunk": p["ord"], "score": None if dist is None else round(1 - dist, 4), **json.loads(p["info"])}
                 item["snippet"] = snippet(text, query, SNIPPET_MAX if self.private else 200)
                 out.append(item)
         return out
@@ -249,7 +276,7 @@ class VecIndex:
         else:
             like = "%" + q.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_") + "%"
             rows = self.db.execute("SELECT id AS rowid FROM texts WHERE text LIKE ? ESCAPE '\\' LIMIT ?", (like, limit)).fetchall()
-        return self.hits([(r["rowid"], 0.0) for r in rows], q)
+        return self.hits([(r["rowid"], None) for r in rows], q)[:limit]
 
 
 def main(argv: list[str] | None = None) -> None:
@@ -261,10 +288,11 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--db", type=Path, default=Path(os.environ.get("AYA_DB", root / "dist" / "export" / "aya.sqlite")), help="aya.sqlite")
     p.add_argument("--out", type=Path, default=None, help="索引のパス（既定は公開 dist/export/aya-vec.sqlite、非公開は非公開領域の index/private-vec.sqlite）")
     p.add_argument("--private-root", type=Path, default=PRIVATE_ROOT)
+    p.add_argument("--model", default=MODEL, help="埋め込みのモデル（評価で 310m と比べるときに変える。既定は Ruri v3 130m）")
     args = p.parse_args(argv)
     if not args.db.exists():
         raise SystemExit(f"{args.db} がない。先に `pnpm aya export` を実行する")
-    embedder = Embedder()
+    embedder = Embedder(args.model)
     if args.scope == "public":
         out = args.out or args.db.parent / "aya-vec.sqlite"
         docs: Iterable[Doc] = public_docs(args.db)
@@ -273,7 +301,11 @@ def main(argv: list[str] | None = None) -> None:
         ensure_private_path(out)
         out.parent.mkdir(parents=True, exist_ok=True)
         docs = private_docs(args.private_root, args.db)
-    db = connect(out)
+    if out.exists():
+        made = connect(out, readonly=True).execute("SELECT value FROM meta WHERE key = 'model'").fetchone()
+        if made and made["value"] != args.model:
+            raise SystemExit(f"{out} は {made['value']} で作った索引。モデルを変えるなら別の --out にする")
+    db = connect(out, dim=embedder.dim)
     log = lambda m: print(m, file=sys.stderr, flush=True)  # noqa: E731
     stats = update(db, docs, embedder, log=log)
     db.execute("INSERT OR REPLACE INTO meta (key, value) VALUES ('scope', ?)", (args.scope,))

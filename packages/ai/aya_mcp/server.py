@@ -14,7 +14,7 @@ from mcp.server.mcpserver import MCPServer
 from mcp.server.transport_security import TransportSecuritySettings
 
 from .store import Store
-from .vec import PRIVATE_ROOT, Embedder, VecIndex
+from .vec import PRIVATE_ROOT, VecIndex
 
 SCOPES = ("public", "private", "all")
 
@@ -24,7 +24,6 @@ class Semantic:
 
     def __init__(self, public_path: Path | None, private_path: Path | None) -> None:
         self.paths = {"public": public_path, "private": private_path}
-        self.embedder = Embedder()
         self._open: dict[str, VecIndex] = {}
 
     def index(self, scope: str) -> VecIndex:
@@ -33,7 +32,7 @@ class Semantic:
             if path is None:
                 raise LookupError(f"{scope} の索引は、このサーバでは使わない設定になっている")
             try:
-                self._open[scope] = VecIndex(path, self.embedder, private=scope == "private")
+                self._open[scope] = VecIndex(path, private=scope == "private")
             except ModuleNotFoundError as e:
                 raise LookupError(f"埋め込みの依存がない（{e.name}）。`uv sync --group rag` で入れる") from e
             except FileNotFoundError as e:

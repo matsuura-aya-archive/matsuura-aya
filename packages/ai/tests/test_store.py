@@ -109,3 +109,34 @@ async def test_server_tools(store: Store) -> None:
     server = build_server(store)
     names = {t.name for t in await server.list_tools()}
     assert {"search", "get_entity", "list_entities", "count", "timeline", "song_stats", "related", "search_quotes", "about"} <= names
+
+
+def test_reopens_replaced_file(store: Store, tmp_path: Path) -> None:
+    import shutil
+    import sqlite3
+
+    f = tmp_path / "aya.sqlite"
+    shutil.copy(store.path, f)
+    s = Store(f)
+    before = s.meta()["entities"]
+    # 書き出しと同じく、別のファイルを書いてから置き換える
+    tmp = tmp_path / "aya.sqlite.tmp"
+    shutil.copy(store.path, tmp)
+    db = sqlite3.connect(tmp)
+    db.execute("UPDATE meta SET value = '1' WHERE key = 'entities'")
+    db.commit()
+    db.close()
+    tmp.rename(f)
+    assert s.meta()["entities"] == "1" != before
+
+
+def test_eval_questions_refer_to_existing_entities(store: Store) -> None:
+    """評価の質問の正解の ID が、データにあること（データの変更で消えたら気づく）"""
+    yaml = pytest.importorskip("yaml")
+    questions = yaml.safe_load((ROOT / "packages/ai/eval/questions.yaml").read_text(encoding="utf-8"))
+    cats = {q["category"] for q in questions}
+    assert cats == {"fact", "aggregate", "context", "quote"}
+    assert all(sum(q["category"] == c for q in questions) >= 10 for c in cats)
+    ids = [e for q in questions for e in q.get("expect", [])] + [v for q in questions for v in q.get("tool_expect", []) if "/" in str(v)]
+    missing = [i for i in ids if store.brief_of(i) is None]
+    assert missing == []

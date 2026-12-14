@@ -1,0 +1,239 @@
+# MCP サーバの評価の質問（ADR 0008 §5、D-133）。Claude が案と正解を作り、ユーザーが質問を足す。
+#
+# 各問の項目:
+#   id: 類型の略号と番号
+#   category: fact（事実の検索）、aggregate（集計・統計）、context（文脈・解説）、quote（発言・エピソード）
+#   question: 自然な言い方の質問。semantic_search（公開）にそのまま渡す
+#   expect: 意味の検索の上位 5 件に入るべき実体の ID（再現率 = 入った数 / 書いた数）
+#   tool: 決まった道具の呼び出し（省略可）。name は MCP の道具の名前、args はその引数
+#   tool_expect: 道具の結果の JSON に含まれるべき文字列（実体の ID か値）
+#
+# 正解は data/ に登録した実体の ID。件数のように登録が増えると変わる値は書かず、初披露の公演や最初の盤のように変わりにくいものを書く。
+
+- id: fact-01
+  category: fact
+  question: 松浦亜弥のデビュー曲は何で、いつ発売された？
+  expect: [milestones/2001-04-11-debut]
+  tool: {name: search, args: {query: デビュー, type: milestone}}
+  tool_expect: [milestones/2001-04-11-debut]
+- id: fact-02
+  category: fact
+  question: 紅白歌合戦に初めて出たのはいつで、何を歌った？
+  expect: [milestones/2001-12-31-kouhaku-52]
+  tool: {name: search, args: {query: 紅白歌合戦に初めて, type: milestone}}
+  tool_expect: [milestones/2001-12-31-kouhaku-52]
+- id: fact-03
+  category: fact
+  question: 初めて主演したドラマは？
+  expect: [milestones/2002-08-09-tenshi-no-utagoe]
+  tool: {name: search, args: {query: 初めての主演ドラマ, type: milestone}}
+  tool_expect: [milestones/2002-08-09-tenshi-no-utagoe]
+- id: fact-04
+  category: fact
+  question: 初めて出演した映画は何？
+  expect: [milestones/2002-06-12-ao-no-honoo-crank-in, productions/ao-no-honoo]
+  tool: {name: get_entity, args: {id: milestones/2002-06-12-ao-no-honoo-crank-in}}
+  tool_expect: [青の炎]
+- id: fact-05
+  category: fact
+  question: 藤本美貴と組んだユニットの名前は？
+  expect: [groups/gam, milestones/2006-06-15-gam-formed]
+  tool: {name: search, args: {query: 藤本美貴とのユニット}}
+  tool_expect: [milestones/2006-06-15-gam-formed]
+- id: fact-06
+  category: fact
+  question: ハロー！プロジェクトを卒業したのはいつ？
+  expect: [milestones/2009-03-31-hello-project-graduation]
+  tool: {name: get_entity, args: {id: milestones/2009-03-31-hello-project-graduation}}
+  tool_expect: [2009-03-31]
+- id: fact-07
+  category: fact
+  question: 松浦亜弥のオフィシャルファンクラブの名前は？
+  expect: [milestones/2009-04-ayaway]
+  tool: {name: search, args: {query: ファンクラブ, type: milestone}}
+  tool_expect: [AYAWAY]
+- id: fact-08
+  category: fact
+  question: 13 年ぶりに出した新曲は？
+  expect: [milestones/2022-11-25-addicted]
+  tool: {name: search, args: {query: 13 年ぶり, type: milestone}}
+  tool_expect: [milestones/2022-11-25-addicted]
+- id: fact-09
+  category: fact
+  question: 初めて時代劇に出演した作品は？
+  expect: [milestones/2003-01-02-chushingura]
+  tool: {name: search, args: {query: 時代劇, type: milestone}}
+  tool_expect: [milestones/2003-01-02-chushingura]
+- id: fact-10
+  category: fact
+  question: 台湾でプロ野球の始球式をしたのはいつ？
+  expect: [milestones/2002-05-14-taiwan-ceremonial-pitch]
+  tool: {name: search, args: {query: 始球式, type: milestone}}
+  tool_expect: [milestones/2002-05-14-taiwan-ceremonial-pitch]
+
+- id: aggregate-01
+  category: aggregate
+  question: 「桃色片想い」を初めてコンサートで歌ったのはどの公演？
+  expect: [works/epce-5141-1]
+  tool: {name: song_stats, args: {work: 桃色片想い}}
+  tool_expect: [performances/2002-02-16-yokohama-arena-1]
+- id: aggregate-02
+  category: aggregate
+  question: 「Yeah!めっちゃホリディ」の初披露の公演は？
+  expect: [works/epce-5158-1]
+  tool: {name: song_stats, args: {work: "Yeah!めっちゃホリディ"}}
+  tool_expect: [performances/2002-06-02-tokyo-kokusai-forum]
+- id: aggregate-03
+  category: aggregate
+  question: 「LOVE涙色」を初めて歌った舞台は？
+  expect: [works/epce-5117-1]
+  tool: {name: song_stats, args: {work: LOVE涙色}}
+  tool_expect: [performances/2001-12-31-nhk-hall]
+- id: aggregate-04
+  category: aggregate
+  question: 「砂を噛むように…NAMIDA」を最後に歌ったのはいつ？
+  expect: [works/suna-wo-kamu-yo-ni-namida]
+  tool: {name: song_stats, args: {work: 砂を噛むように…NAMIDA}}
+  tool_expect: ["2013-12-20"]
+- id: aggregate-05
+  category: aggregate
+  question: 「ドッキドキ！LOVEメール」が最初に収録された盤は？
+  expect: [works/dokki-doki-love-mail]
+  tool: {name: song_stats, args: {work: "ドッキドキ！LOVEメール"}}
+  tool_expect: [releases/epce-5096]
+- id: aggregate-06
+  category: aggregate
+  question: 「笑顔に涙」を最後に歌った日は？
+  expect: [works/epce-5136-6]
+  tool: {name: song_stats, args: {work: 笑顔に涙}}
+  tool_expect: ["2012-02-05"]
+- id: aggregate-07
+  category: aggregate
+  question: 「ね〜え?」を初めて歌った公演と、最初の盤は？
+  expect: [works/epce-5203-1]
+  tool: {name: song_stats, args: {work: "ね〜え?"}}
+  tool_expect: [performances/2003-04-06-matsudo-mori-no-hall-21-2, releases/epce-5203]
+- id: aggregate-08
+  category: aggregate
+  question: 紅白歌合戦に出場した年をすべて挙げて
+  expect: [milestones/2001-12-31-kouhaku-52, milestones/2002-12-31-kouhaku-53, milestones/2003-12-31-kouhaku-54, milestones/2004-12-31-kouhaku-55, milestones/2005-12-31-kouhaku-56]
+  tool: {name: search, args: {query: 紅白歌合戦, type: milestone}}
+  tool_expect: [milestones/2001-12-31-kouhaku-52, milestones/2002-12-31-kouhaku-53, milestones/2003-12-31-kouhaku-54, milestones/2004-12-31-kouhaku-55, milestones/2005-12-31-kouhaku-56, milestones/2006-12-31-kouhaku-57]
+- id: aggregate-09
+  category: aggregate
+  question: 2009 年にあった主な出来事を時系列で
+  expect: [milestones/2009-03-31-hello-project-graduation, milestones/2009-04-ayaway, milestones/2009-08-26-ayablog]
+  tool: {name: timeline, args: {date_from: "2009", types: [milestone]}}
+  tool_expect: [milestones/2009-03-31-hello-project-graduation, milestones/2009-04-ayaway, milestones/2009-08-26-ayablog]
+- id: aggregate-10
+  category: aggregate
+  question: 2006 年の主な出来事は？
+  expect: [milestones/2006-06-15-gam-formed, milestones/2006-09-30-sukeban-deka-release, milestones/2006-10-09-sagami-ono-cancel]
+  tool: {name: timeline, args: {date_from: "2006", types: [milestone]}}
+  tool_expect: [milestones/2006-06-15-gam-formed, milestones/2006-09-30-sukeban-deka-release, milestones/2006-10-09-sagami-ono-cancel]
+
+- id: context-01
+  category: context
+  question: GAM とはどんなユニットで、どんな活動をした？
+  expect: [groups/gam, milestones/2006-06-15-gam-formed, milestones/2007-05-26-gam-1st-tour]
+  tool: {name: related, args: {id: groups/gam}}
+  tool_expect: [people/fujimoto-miki]
+- id: context-02
+  category: context
+  question: ハロー！プロジェクトを卒業することになった経緯は？
+  expect: [milestones/2008-10-19-hello-project-graduation-announced, milestones/2009-02-01-elder-club-graduation-concert, milestones/2009-03-31-hello-project-graduation]
+- id: context-03
+  category: context
+  question: 2009 年以降しばらくライブツアーを休んだのはなぜ？
+  expect: [milestones/2009-08-26-ayablog, quotes/2011-08-30-live-break-reason, milestones/2011-08-30-endometriosis]
+- id: context-04
+  category: context
+  question: 2006 年の相模大野のコンサートが中止になった理由は？
+  expect: [milestones/2006-10-09-sagami-ono-cancel, milestones/2006-10-10-concert-cancel-apology]
+- id: context-05
+  category: context
+  question: 映画「あの頃。」で松浦亜弥はどう扱われた？
+  expect: [cultural-references/anokoro-film]
+  tool: {name: get_entity, args: {id: cultural-references/anokoro-film}}
+  tool_expect: [あの頃。]
+- id: context-06
+  category: context
+  question: 地元の姫路とはどんな関わりがある？
+  expect: [milestones/2005-himeji-kanko-taishi, milestones/2008-03-18-himeji-kashihaku]
+- id: context-07
+  category: context
+  question: 竹内まりやとはどんなつながりがある？
+  expect: [milestones/2008-05-29-honki-de-only-you, quotes/2011-11-10-takeuchi-mariya-song, milestones/2024-07-11-precious-days-announced]
+- id: context-08
+  category: context
+  question: 稲垣潤一とのデュエットについて教えて
+  expect: [milestones/2010-06-06-inagaki-junichi-concert-guest, quotes/2009-03-inagaki-duet-offer, quotes/2010-06-06-inagaki-concert]
+- id: context-09
+  category: context
+  question: 薬物乱用防止のキャンペーンでどんな活動をした？
+  expect: [milestones/2006-06-16-pm-courtesy-call, milestones/2007-06-15-pm-courtesy-call, milestones/2007-06-08-yakubutsu-ranyo-boshi-taikai]
+- id: context-10
+  category: context
+  question: 東日本大震災のあと、どんな支援の活動に参加した？
+  expect: [milestones/2011-04-09-ai-wa-katsu-yokohama, milestones/2011-05-28-ai-wa-katsu-kstadium, quotes/2011-05-28-ai-wa-katsu]
+
+- id: quote-01
+  category: quote
+  question: デビュー曲のレコーディングで楽しかったことは？
+  expect: [quotes/2001-debut-single-recording]
+  tool: {name: search_quotes, args: {query: イエーイ}}
+  tool_expect: [quotes/2001-debut-single-recording]
+- id: quote-02
+  category: quote
+  question: 「あやや」というニックネームは誰が付けた？
+  expect: [quotes/2013-08-04-iida-kaori-nickname]
+  tool: {name: search_quotes, args: {query: ニックネーム}}
+  tool_expect: [quotes/2013-08-04-iida-kaori-nickname]
+- id: quote-03
+  category: quote
+  question: つんくは松浦亜弥をどう評価している？
+  expect: [quotes/2023-09-19-tsunku-ayaya]
+  tool: {name: search_quotes, args: {speaker: people/tsunku}}
+  tool_expect: [quotes/2023-09-19-tsunku-ayaya]
+- id: quote-04
+  category: quote
+  question: 後藤真希とは仲が悪かったの？
+  expect: [quotes/2018-09-02-goto-maki-rivalry, quotes/2018-09-03-goto-maki-blog]
+  tool: {name: search_quotes, args: {speaker: people/goto-maki}}
+  tool_expect: [quotes/2018-09-02-goto-maki-rivalry]
+- id: quote-05
+  category: quote
+  question: 自分にとってコンサートはどんな場所だと言っていた？
+  expect: [quotes/2009-09-kobe-shimbun-concert]
+  tool: {name: search_quotes, args: {query: 自分らしく}}
+  tool_expect: [quotes/2009-09-kobe-shimbun-concert]
+- id: quote-06
+  category: quote
+  question: ファンクラブを AYAWAY と名付けた理由は？
+  expect: [quotes/2009-09-kobe-shimbun-ayaway]
+  tool: {name: search_quotes, args: {query: AYAWAY}}
+  tool_expect: [quotes/2009-09-kobe-shimbun-ayaway]
+- id: quote-07
+  category: quote
+  question: 11 年ぶりのテレビ CM の撮影でどんなことを感じた？
+  expect: [quotes/2022-04-14-nescafe-excella-cm, quotes/2022-04-14-nescafe-before-shooting]
+  tool: {name: search_quotes, args: {query: 年半ぶり}}
+  tool_expect: [quotes/2022-04-14-nescafe-excella-cm]
+- id: quote-08
+  category: quote
+  question: 藤本美貴は松浦亜弥のどこがプロだと言った？
+  expect: [quotes/2026-01-10-fujimoto-miki-pro]
+  tool: {name: search_quotes, args: {speaker: people/fujimoto-miki}}
+  tool_expect: [quotes/2026-01-10-fujimoto-miki-pro]
+- id: quote-09
+  category: quote
+  question: 上田晋也が感じた松浦亜弥のオーラの話
+  expect: [quotes/2025-01-23-ueda-shinya-aura, quotes/2025-10-09-ueda-shinya-aura]
+  tool: {name: search_quotes, args: {speaker: people/ueda-shinya}}
+  tool_expect: [quotes/2025-01-23-ueda-shinya-aura, quotes/2025-10-09-ueda-shinya-aura]
+- id: quote-10
+  category: quote
+  question: ドラマ「いのちの奇跡」の役づくりについて何と話した？
+  expect: [quotes/2006-10-10-inochi-no-kiseki]
+  tool: {name: search_quotes, args: {query: 佳美}}
+  tool_expect: [quotes/2006-10-10-inochi-no-kiseki]

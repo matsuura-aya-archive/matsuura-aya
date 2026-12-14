@@ -1,6 +1,6 @@
 // aya export（ADR 0008 §1）。data/ から MCP サーバと月次の Release が読む SQLite と JSON を作る
 import { execFileSync } from "node:child_process";
-import { mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { DatabaseSync } from "node:sqlite";
 import { matsuuraSongUses, type EntityStatus, type SongUse, type ValidationResult } from "@aya/schema";
@@ -194,7 +194,12 @@ export function writeSqlite(file: string, ex: ExportResult, ids: ReadonlySet<str
 export function writeExport(root: string, outDir: string, result: ValidationResult): ExportResult {
   const ex = buildExport(root, result);
   mkdirSync(outDir, { recursive: true });
-  writeSqlite(join(outDir, "aya.sqlite"), ex, new Set(result.dataset.byId.keys()));
-  writeFileSync(join(outDir, "aya.json"), JSON.stringify({ meta: ex.meta, entities: ex.entities }) + "\n");
+  // 一時ファイルに書いてから置き換える（読んでいる MCP サーバが書きかけのファイルを開かないように）
+  const sqlite = join(outDir, "aya.sqlite");
+  writeSqlite(`${sqlite}.tmp`, ex, new Set(result.dataset.byId.keys()));
+  renameSync(`${sqlite}.tmp`, sqlite);
+  const json = join(outDir, "aya.json");
+  writeFileSync(`${json}.tmp`, JSON.stringify({ meta: ex.meta, entities: ex.entities }) + "\n");
+  renameSync(`${json}.tmp`, json);
   return ex;
 }

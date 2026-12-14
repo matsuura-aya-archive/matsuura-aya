@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import re
 import sqlite3
+import unicodedata
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -41,8 +42,20 @@ class Store:
     def __post_init__(self) -> None:
         if not self.path.exists():
             raise FileNotFoundError(f"{self.path} がない。先に `pnpm aya export` を実行する")
-        self.db = sqlite3.connect(f"file:{self.path}?mode=ro", uri=True, check_same_thread=False)
-        self.db.row_factory = sqlite3.Row
+        self._conn: sqlite3.Connection | None = None
+        self._ino = 0
+
+    @property
+    def db(self) -> sqlite3.Connection:
+        """毎晩の aya export がファイルを置き換えたら、開き直す（再起動しなくても新しい版を引く）"""
+        ino = self.path.stat().st_ino
+        if self._conn is None or ino != self._ino:
+            if self._conn is not None:
+                self._conn.close()
+            self._conn = sqlite3.connect(f"file:{self.path}?mode=ro", uri=True, check_same_thread=False)
+            self._conn.row_factory = sqlite3.Row
+            self._ino = ino
+        return self._conn
 
     # ---- 共通 ----
 
@@ -224,9 +237,16 @@ class Store:
         exact = self.db.execute("SELECT * FROM entities WHERE type = 'work' AND name = ?", (work,)).fetchall()
         if exact:
             return [self._brief(r) for r in exact]
-        norm = re.sub(r"[♡♥\s]", "", work)
+        def fold(s: str) -> str:
+            # 全角・半角（？と?など）と、♡・空白の違いを無視する
+            return re.sub(r"[♡♥\s]", "", unicodedata.normalize("NFKC", s)).replace("〜", "~").replace("～", "~")
+
+        norm = fold(work)
         rows = self.db.execute("SELECT * FROM entities WHERE type = 'work'").fetchall()
-        return [self._brief(r) for r in rows if norm and norm in re.sub(r"[♡♥\s]", "", r["name"])][:10]
+        same = [r for r in rows if norm and fold(r["name"]) == norm]
+        if same:
+            return [self._brief(r) for r in same]
+        return [self._brief(r) for r in rows if norm and norm in fold(r["name"])][:10]
 
     def song_stats(self, work_id: str) -> dict[str, Any] | None:
         work = self._row(work_id)

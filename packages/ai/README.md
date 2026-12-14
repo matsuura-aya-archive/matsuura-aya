@@ -59,3 +59,17 @@ uv run python -m aya_mcp.index private   # 非公開領域の index/private-vec.
 ```sh
 cd packages/ai && uv run pytest      # ベクトル索引のテストは rag の依存の組がないと飛ばす
 ```
+
+## 評価
+
+[`eval/questions.yaml`](eval/questions.yaml) に、4 類型（事実の検索、集計・統計、文脈・解説、発言・エピソード）ごとに 10 問ずつ、質問と正解の実体の ID を置く（ADR 0008 §5）。質問はユーザーが足してよい。
+
+```sh
+cd packages/ai
+uv run python -m eval.run                                           # 意味の検索の再現率（上位 5 件）と、道具の結果
+uv run python -m eval.run --vec <索引> --label <名前> --out ../../docs/eval/<日付>.md
+```
+
+- 意味の検索は、質問をそのまま `semantic_search`（公開）に渡し、正解の ID が上位 5 件に入る割合を測る。集計の質問は道具（`song_stats`、`timeline` など）で答えるもので、意味の検索の値は低くてよい
+- 正解の ID がデータから消えると、`uv run pytest` が落ちる
+- 結果は `docs/eval/` に残す

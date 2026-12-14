@@ -47,6 +47,10 @@ class FakeEmbedder(vec.Embedder):
         super().__init__("fake")
         self.calls = 0
 
+    @property
+    def dim(self) -> int:
+        return vec.DIM
+
     def _vec(self, text: str) -> bytes:
         import struct
 
@@ -91,7 +95,7 @@ def test_private_index_incremental(tmp_path: Path) -> None:
     assert db.execute("SELECT count(*) FROM vec_texts").fetchone()[0] == s3["texts"]
     db.close()
 
-    idx = vec.VecIndex(tmp_path / "v.sqlite", emb, private=True)
+    idx = vec.VecIndex(tmp_path / "v.sqlite", private=True, embedder=emb)
     hits = idx.search("姫路で歌手を目指した", k=3)
     assert hits[0]["key"] == "sources/foo-interview/2026-12-01.html"
     assert hits[0]["folder"] == "foo-interview"

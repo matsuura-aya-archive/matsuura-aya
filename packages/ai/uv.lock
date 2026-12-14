@@ -63,6 +63,7 @@ dev = [
 rag = [
     { name = "onnxruntime" },
     { name = "pypdf" },
+    { name = "pyyaml" },
     { name = "sentence-transformers" },
     { name = "sentencepiece" },
     { name = "sqlite-vec" },
@@ -77,6 +78,7 @@ dev = [{ name = "pytest" }]
 rag = [
     { name = "onnxruntime" },
     { name = "pypdf" },
+    { name = "pyyaml" },
     { name = "sentence-transformers" },
     { name = "sentencepiece" },
     { name = "sqlite-vec" },
