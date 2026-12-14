@@ -2,7 +2,7 @@
 
 # ツアー（tours）
 
-54 件。[データの一覧に戻る](../README.md)
+55 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -53,6 +53,7 @@
 | [松浦亜弥コンサートツアー2009秋 ～想いあふれて～](concert-tour-2009-aki-omoi-afurete.md) | 2009-09-05 | solo | 一部が未確認 |
 | [松浦亜弥 クリスマスディナーショー2009](xmas-dinner-show-2009.md) | 2009-12-20 | dinner-show | 確認済み |
 | [松浦亜弥 Special Live 2010 at STB139](special-live-2010-at-stb139.md) | 2010-02-14 | solo | 確認済み |
+| [松浦亜弥 Special Live 2010 at フラミンゴ ジ アルーシャ](special-live-2010-at-flamingo.md) | 2010-02-27 | solo | 確認済み |
 | [松浦亜弥 マニアックライブ vol.3](maniac-live-vol3-2010.md) | 2010-06-26 | fanclub | 確認済み |
 | [松浦亜弥 COTTON CLUB LIVE](cotton-club-live-2010.md) | 2010-09-11 | solo | 確認済み |
 | [松浦亜弥 “Click you Link me” スペシャルナイト](click-you-link-me-special-night-2010.md) | 2010-12-10 | solo | 確認済み |

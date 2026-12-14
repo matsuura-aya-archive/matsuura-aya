@@ -2,7 +2,7 @@
 
 # 文化的影響（cultural-references）
 
-44 件。[データの一覧に戻る](../README.md)
+45 件。[データの一覧に戻る](../README.md)
 
 | 名前 | 日付 | 種別 | 状態 |
 |---|---|---|---|
@@ -12,6 +12,7 @@
 | [つんく♂「YOUR」](cover-your-song-seishun-sensei-934099ec.md) | 2005-07-13 | cover | 確認済み |
 | [つんく♂「気がつけば」](cover-ki-ga-tsukeba-anata-bd1d6150.md) | 2006-06-28 | cover | 確認済み |
 | [菅谷梨沙子「Yeah!めっちゃホリディ」](cover-epce-5158-1-3dd4f9e4.md) | 2006-07-05 | cover | 確認済み |
+| [「MUSIC FAIR21」2200 回記念公演の「桃色片想い」](music-fair-2008-momoiro-kataomoi.md) | 2008-03-01 | cover | 確認済み |
 | [岡井千聖「LOVE涙色」](cover-epce-5117-1-298227b9.md) | 2010-11-27 | cover | 確認済み |
 | [亀井絵里「LOVE涙色」](cover-epce-5117-1-5bbda3e4.md) | 2010-12-08 | cover | 確認済み |
 | [亀井絵里「笑顔に涙」](cover-epce-5136-6-b7c24592.md) | 2010-12-08 | cover | 確認済み |
