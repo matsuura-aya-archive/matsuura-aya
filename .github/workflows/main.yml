@@ -19,7 +19,8 @@ jobs:
       - uses: ./.github/actions/check
       # 検査が失敗しても必ず行う。コミットと PR の結び付きが API に出るまで待つことがあるので、検査の後に置く
       - name: PR を経由しない変更がないか
-        if: always()
+        # 公開用のリポジトリ（AYA_PUBLIC）は publish.py が PR を経ずに push するので、見ない（ADR 0009）
+        if: always() && vars.AYA_PUBLIC != 'true'
         uses: actions/github-script@v7
         env:
           DISCORD_WEBHOOK: ${{ secrets.AYA_DISCORD_WEBHOOK }}

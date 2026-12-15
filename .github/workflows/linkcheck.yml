@@ -13,6 +13,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   check:
+    # 直す作業は作業用のリポジトリで行うので、公開用（AYA_PUBLIC）では動かさない（ADR 0009）
+    if: vars.AYA_PUBLIC != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:

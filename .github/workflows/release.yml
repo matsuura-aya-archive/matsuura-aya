@@ -1,0 +1,48 @@
+# データ（JSON・SQLite）を毎月の GitHub Release にする（docs/PLAN.md §12.1、#82）
+# 公開用のリポジトリ（変数 AYA_PUBLIC が true）だけで動く（ADR 0009）。説明文は ops/release/notes.mjs が作る
+name: release
+on:
+  schedule:
+    - cron: "0 1 1 * *" # 毎月 1 日 10:00（日本時間）
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: release
+  cancel-in-progress: false
+jobs:
+  release:
+    if: vars.AYA_PUBLIC == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+      - run: pnpm install --frozen-lockfile
+      # aya export は検査に通ったデータだけを書き出す
+      - run: pnpm -s aya export --out dist/export
+      - name: Release を作る
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          month="$(TZ=Asia/Tokyo date +%Y-%m)"
+          tag="data-$month"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "$tag はもうある"
+            exit 0
+          fi
+          args=(dist/export/aya.json)
+          previous="$(gh release list --limit 100 --json tagName --jq '[.[].tagName | select(startswith("data-"))] | sort | last // empty')"
+          if [[ -n "$previous" ]]; then
+            gh release download "$previous" --pattern aya.json.gz --dir previous
+            gunzip previous/aya.json.gz
+            args+=(previous/aya.json "$previous")
+          fi
+          node ops/release/notes.mjs "${args[@]}" > notes.md
+          gzip -9 dist/export/aya.json dist/export/aya.sqlite
+          gh release create "$tag" dist/export/aya.json.gz dist/export/aya.sqlite.gz \
+            --target "$GITHUB_SHA" --title "データ $month" --notes-file notes.md

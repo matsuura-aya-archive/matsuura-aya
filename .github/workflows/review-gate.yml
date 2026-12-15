@@ -20,14 +20,15 @@ permissions:
 jobs:
   gate:
     # 条件に合わない起動は skip になり、課金されない
+    # 公開用のリポジトリ（AYA_PUBLIC）では PR をマージしない（ADR 0009）
     if: >-
-      (github.event_name == 'workflow_run'
+      vars.AYA_PUBLIC != 'true' && ((github.event_name == 'workflow_run'
         && github.event.workflow_run.event == 'pull_request'
         && github.event.workflow_run.conclusion == 'success')
       || (github.event_name == 'pull_request_review'
         && github.event.pull_request.base.ref == 'main'
         && github.event.review.user.login == vars.AYA_REVIEWER
-        && github.event.review.state != 'commented')
+        && github.event.review.state != 'commented'))
     runs-on: ubuntu-latest
     steps:
       - name: 対象の PR
