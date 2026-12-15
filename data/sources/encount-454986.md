@@ -5,7 +5,7 @@ title: "ENCOUNT: アンガールズ田中、「CDを整理して来たら出て�
 kind: web
 reliability: B
 url: https://encount.press/archives/454986/
-wayback: null
+wayback: https://web.archive.org/web/20261213192226/https://encount.press/archives/454986/
 private_copy: true
 publisher: ENCOUNT
 published: 2023-05-10

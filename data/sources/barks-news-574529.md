@@ -5,7 +5,7 @@ title: "BARKS: MaXMuse、「モーニング娘。」の音楽データを4/29よ
 kind: web
 reliability: B
 url: https://barks.jp/news/574529
-wayback: null
+wayback: https://web.archive.org/web/20261214190731/https://barks.jp/news/574529/
 private_copy: true
 publisher: BARKS
 published: 2005-03-31

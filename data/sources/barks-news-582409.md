@@ -5,7 +5,7 @@ title: "BARKS: MaXMuseがあややとゴマキのニューシングルを配信�
 kind: web
 reliability: B
 url: https://barks.jp/news/582409
-wayback: null
+wayback: https://web.archive.org/web/20261214190758/https://barks.jp/news/582409/
 private_copy: true
 publisher: BARKS
 published: 2006-01-24

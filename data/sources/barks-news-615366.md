@@ -5,7 +5,7 @@ title: "BARKS: はるな愛デビュー 「紅白はハーフタイムショー�
 kind: web
 reliability: B
 url: https://barks.jp/news/615366
-wayback: null
+wayback: https://web.archive.org/web/20261214191240/https://barks.jp/news/615366/
 private_copy: true
 publisher: BARKS
 published: 2008-11-12

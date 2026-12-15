@@ -5,7 +5,7 @@ title: "BARKS: とても濡れている松浦亜弥──そのすごさを再�
 kind: web
 reliability: B
 url: https://barks.jp/news/591266
-wayback: null
+wayback: https://web.archive.org/web/20261214191052/https://barks.jp/news/591266/
 private_copy: true
 publisher: BARKS
 published: 2006-11-30

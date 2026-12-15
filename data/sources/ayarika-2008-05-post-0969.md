@@ -5,7 +5,7 @@ title: "亜弥コン＠座間: ハロー日記"
 kind: web
 reliability: C
 url: http://ayarika.cocolog-nifty.com/ayarika/2008/05/post_0969.html
-wayback: null
+wayback: https://web.archive.org/web/20261211200335/http://ayarika.cocolog-nifty.com/ayarika/2008/05/post_0969.html
 private_copy: true
 publisher: ハロー日記（ファンのブログ）
 published: 2008-05-24

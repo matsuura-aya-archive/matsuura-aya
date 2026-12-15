@@ -5,7 +5,7 @@ title: "ENCOUNT: 藤本美貴が「一番プロだと感じたアイドル」実
 kind: web
 reliability: B
 url: https://encount.press/archives/924209/
-wayback: null
+wayback: https://web.archive.org/web/20261214191709/https://encount.press/archives/924209/
 private_copy: true
 publisher: ENCOUNT
 published: 2026-01-11

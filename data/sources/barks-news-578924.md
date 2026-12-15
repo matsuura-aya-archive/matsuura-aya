@@ -5,7 +5,7 @@ title: "BARKS: MaXMuse、松浦亜弥の新曲を配信、メッセージも聞�
 kind: web
 reliability: B
 url: https://barks.jp/news/578924
-wayback: null
+wayback: https://web.archive.org/web/20261214190708/https://barks.jp/news/578924/
 private_copy: true
 publisher: BARKS
 published: 2005-09-12

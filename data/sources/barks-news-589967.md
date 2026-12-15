@@ -5,7 +5,7 @@ title: "BARKS: キスだけじゃない！ 亜弥＆美貴の新曲PVは見ど�
 kind: web
 reliability: B
 url: https://barks.jp/news/589967
-wayback: null
+wayback: https://web.archive.org/web/20261214191040/https://barks.jp/news/589967/
 private_copy: true
 publisher: BARKS
 published: 2006-10-20

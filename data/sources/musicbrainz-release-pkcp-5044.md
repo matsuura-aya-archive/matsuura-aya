@@ -6,7 +6,7 @@ kind: import
 reliability: B
 url: https://musicbrainz.org/release/9cf6bc9b-5e96-4b30-b3c0-0a6c8c95a5d3
 wayback: null
-private_copy: false
+private_copy: true
 publisher: MusicBrainz
 published: null
 accessed: 2026-12-09

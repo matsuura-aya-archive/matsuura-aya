@@ -5,7 +5,7 @@ title: "BARKS: あやや！ なっち！ リンキン！ DA！ OnGenの最新特
 kind: web
 reliability: B
 url: https://barks.jp/news/586884
-wayback: null
+wayback: https://web.archive.org/web/20261214190952/https://barks.jp/news/586884/
 private_copy: true
 publisher: BARKS
 published: 2006-06-23

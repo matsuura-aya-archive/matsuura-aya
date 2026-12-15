@@ -5,7 +5,7 @@ title: "2004 44th ACC CM FESTIVAL 入賞作品発表会 特別賞 入賞作品�
 kind: web
 reliability: A
 url: https://www.acc-awards.com/festival/2004fes_result/tokubetu.php
-wayback: null
+wayback: https://web.archive.org/web/20261213190809/https://www.acc-awards.com/festival/2004fes_result/tokubetu.php
 private_copy: true
 publisher: ACC
 published: null

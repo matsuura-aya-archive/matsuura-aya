@@ -5,7 +5,7 @@ title: "Billboard JAPAN: 藤本美貴、“ベストカップル”に感動　�
 kind: web
 reliability: B
 url: https://www.billboard-japan.com/d_news/detail/15773
-wayback: null
+wayback: https://web.archive.org/web/20261213191937/https://www.billboard-japan.com/d_news/detail/15773
 private_copy: true
 publisher: Billboard JAPAN
 published: 2013-10-17

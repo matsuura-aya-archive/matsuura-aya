@@ -5,7 +5,7 @@ title: "BARKS: music.jpでハロプロメンバーの着うたフル（R)を配�
 kind: web
 reliability: B
 url: https://barks.jp/news/584678
-wayback: null
+wayback: https://web.archive.org/web/20261214190933/https://barks.jp/news/584678/
 private_copy: true
 publisher: BARKS
 published: 2006-04-05

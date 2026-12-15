@@ -5,7 +5,7 @@ title: "BARKS: MaXMuse、Berryzと松浦亜弥の限定配信を開始！"
 kind: web
 reliability: B
 url: https://barks.jp/news/584270
-wayback: null
+wayback: https://web.archive.org/web/20261214190837/https://barks.jp/news/584270/
 private_copy: true
 publisher: BARKS
 published: 2006-03-23

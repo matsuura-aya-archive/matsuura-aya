@@ -5,7 +5,7 @@ title: "ENCOUNT: Girls2、6周年記念ライブでゴリエとコラボ　「�
 kind: web
 reliability: B
 url: https://encount.press/archives/818377/
-wayback: null
+wayback: https://web.archive.org/web/20261213192236/https://encount.press/archives/818377/
 private_copy: true
 publisher: ENCOUNT
 published: 2025-06-28

@@ -5,7 +5,7 @@ title: "BARKS: 稲垣潤一、『男と女』をステージでパフォーマ�
 kind: web
 reliability: B
 url: https://barks.jp/news/642797
-wayback: null
+wayback: https://web.archive.org/web/20261214191504/https://barks.jp/news/642797/
 private_copy: true
 publisher: BARKS
 published: 2010-06-06

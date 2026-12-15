@@ -5,7 +5,7 @@ title: "BARKS: KAN、加藤紀子、ドリームモーニング娘。らが楽�
 kind: web
 reliability: B
 url: https://barks.jp/news/658458
-wayback: null
+wayback: https://web.archive.org/web/20261214191419/https://barks.jp/news/658458/
 private_copy: true
 publisher: BARKS
 published: 2011-05-28

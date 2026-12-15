@@ -5,7 +5,7 @@ title: "BARKS: 「松浦亜弥×キシリクリスタル」デビュー25周年�
 kind: web
 reliability: B
 url: https://barks.jp/news/1069024
-wayback: null
+wayback: https://web.archive.org/web/20261214190632/https://barks.jp/news/1069024/
 private_copy: true
 publisher: BARKS
 published: 2026-06-02

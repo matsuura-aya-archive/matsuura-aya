@@ -5,7 +5,7 @@ title: "BARKS: アップフロント所属アーティスト全131人、「愛�
 kind: web
 reliability: B
 url: https://barks.jp/news/655632
-wayback: null
+wayback: https://web.archive.org/web/20261214191409/https://barks.jp/news/655632/
 private_copy: true
 publisher: BARKS
 published: 2011-04-06
