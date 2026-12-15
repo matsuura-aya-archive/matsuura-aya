@@ -16,7 +16,9 @@ cd packages/ai && uv sync            # MCP サーバだけ。埋め込み（RAG�
   - 0.0.0.0 では待ち受けない（tailnet の外に出さない。D-133）。Host ヘッダは `--allowed-host` に書いた名前だけを受ける
 - `aya.sqlite` の場所は `--db` か環境変数 `AYA_DB` で変えられる（既定は `dist/export/aya.sqlite`）
 
-Claude Code に足すときの例（`.mcp.json`）:
+vm-lab では `aya-mcp.service`（ops/vm-lab/README）が HTTP で常駐し、Claude Code・T3 はユーザーの設定でそこにつなぐ（`claude mcp add --scope user --transport http aya http://<tailnet のアドレス>:8765/mcp`。`setup.sh` が行う）。埋め込みのモデルでメモリを約 900 MB 使うので、vm-lab ではセッションごとに stdio で起動しない。
+
+ほかの機械で stdio で使うときの例（`.mcp.json`）:
 
 ```json
 { "mcpServers": { "aya": { "command": "uv", "args": ["run", "--directory", "packages/ai", "python", "-m", "aya_mcp"] } } }
