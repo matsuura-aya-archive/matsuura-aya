@@ -19,6 +19,11 @@ runs:
       run: pnpm typecheck
     - shell: bash
       run: pnpm test
+    # packages/ai（MCP サーバ）のテスト。埋め込みの依存（--group rag）は入れないので、索引のテストは飛ばす
+    - uses: astral-sh/setup-uv@v6
+    - name: Python のテスト
+      shell: bash
+      run: uv run --directory packages/ai --locked pytest -q
     - name: schemas/ が最新か
       shell: bash
       run: node packages/schema/scripts/gen-json-schema.ts --check
