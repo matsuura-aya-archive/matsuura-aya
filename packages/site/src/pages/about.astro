@@ -69,6 +69,6 @@ const issue = (t: string) => `${REPO}/issues/new?template=${t}`;
   </ul>
 
   <h2 class="band" id="operator">運営者</h2>
-  <p>GitHub の Organization <a href="https://github.com/matsuura-aya-archive">matsuura-aya-archive</a> が運営しています。運営しているアカウントは <a href="https://github.com/matsuura-aya-archive">matsuura-aya-archive</a> です。データと作り方は、すべて<a href={REPO}>リポジトリ</a>で公開しています。</p>
+  <p>GitHub の Organization <a href="https://github.com/matsuura-aya-archive">matsuura-aya-archive</a> が運営しています。データと作り方は、すべて<a href={REPO}>リポジトリ</a>で公開しています。</p>
   {process.env.AYA_CF_BEACON_TOKEN && <p class="small">アクセスの集計に Cloudflare Web Analytics を使っています（Cookie を使わない集計です）。</p>}
 </Base>
