@@ -4,9 +4,17 @@
 
 > ファンによる非公式の記録であり、本人・所属事務所とは無関係です。
 
-## 状態
+## 見る・使う
 
-公開の前に、音楽のデータを深めています（Phase 2.5。公開は Phase 3）。計画は `docs/PLAN.md` にあります。
+- サイト: https://matsuura-aya.matsu-archive.workers.dev/
+- データ: `data/` の Markdown と YAML。JSON と SQLite にまとめたものは、毎月の [Releases](https://github.com/matsuura-aya-archive/matsuura-aya/releases) で配布します。確認済みでない項目も、確認状態を付けて収録しています
+- 調べものと更新は主に AI（Claude）が行い、運営者が確かめています。計画は `docs/PLAN.md`、判断の記録は `docs/DECISIONS.md` にあります
+
+## 情報の提供と誤りの報告
+
+[Issue](https://github.com/matsuura-aya-archive/matsuura-aya/issues/new/choose) で受け付けています。出典（URL、資料名とページなど）を添えてください。
+
+このリポジトリは、作業用の非公開リポジトリからの写しです。Pull Request は取り込めないので、直したい箇所も Issue で教えてください。文書やコミットに出てくる「#」や「No.」の付いた番号は、作業用のリポジトリのもので、ここの Issue とは関係ありません。
 
 ## 構成
 
