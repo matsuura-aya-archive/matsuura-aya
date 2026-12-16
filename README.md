@@ -8,20 +8,20 @@
 
 - サイト: https://matsuura-aya.matsu-archive.workers.dev/
 - データ: `data/` の Markdown と YAML。JSON と SQLite にまとめたものは、毎月の [Releases](https://github.com/matsuura-aya-archive/matsuura-aya/releases) で配布します。確認済みでない項目も、確認状態を付けて収録しています
-- 調べものと更新は主に AI（Claude）が行い、運営者が確かめています。計画は `docs/PLAN.md`、判断の記録は `docs/DECISIONS.md` にあります
+- 調べものと更新は主に AI（Claude）が行い、運営者が確かめています。書き方、出典、私生活、権利の方針は `docs/` にあります
 
 ## 情報の提供と誤りの報告
 
 [Issue](https://github.com/matsuura-aya-archive/matsuura-aya/issues/new/choose) で受け付けています。出典（URL、資料名とページなど）を添えてください。
 
-このリポジトリは、作業用の非公開リポジトリからの写しです。Pull Request は取り込めないので、直したい箇所も Issue で教えてください。文書やコミットに出てくる「#」や「No.」の付いた番号は、作業用のリポジトリのもので、ここの Issue とは関係ありません。
+このリポジトリは、作業用の非公開リポジトリから、データ、コード、方針の文書を写したものです。Pull Request は取り込めないので、直したい箇所も Issue で教えてください。文書やコミットに出てくる「#」や「No.」の付いた番号は、作業用のリポジトリのもので、ここの Issue とは関係ありません。計画（PLAN）、判断の記録（DECISIONS と「D-」の付いた番号）、設計判断（ADR）は、作業用のリポジトリにだけあります。
 
 ## 構成
 
 - `data/`: 正本。Markdown と YAML frontmatter で書き、スキーマで検証する
 - `packages/`: スキーマ、CLI、取り込み、サイト、AI 連携
-- `docs/`: 計画、方針、ADR
-- `ops/`: 実行環境の再構築と定期処理
+- `docs/`: 方針の文書、用語集、作品や公演の全件の一覧
+- `ops/`: 毎月の Release の説明文を作るスクリプト
 
 ## ライセンス
 
